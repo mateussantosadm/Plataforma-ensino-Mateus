@@ -116,6 +116,11 @@ html[data-theme=dark] .exam-guide{--tip-blue:#5cc8ff;--tip-red:#ff8c96;--tip-gol
 
 /* 4.8: apenas o painel de boas-vindas. */
 .hero.hero-multi h1{margin:0 0 7px}.hero.hero-multi .hero-welcome{font-weight:650;font-size:clamp(15px,2.2vw,20px);color:#f2f6ff;max-width:100%;margin:0 0 4px}.hero.hero-multi .hero-subtitle{color:#bccbdc;max-width:100%;margin:0 0 17px}.hero-multi select{display:block;width:100%;min-width:0;min-height:44px;padding:11px 36px 11px 13px;border:1px solid #50667e;border-radius:11px;background:#17283a;color:#f1f6ff;font:inherit;font-size:15px;cursor:pointer;position:relative;text-overflow:ellipsis}.hero-multi select:focus-visible{outline:2px solid #75c9f8;outline-offset:2px}.hero-multi select:disabled{opacity:.7;cursor:wait}.hero-multi option{background:#17283a;color:#f1f6ff}@media(max-width:700px){.hero.hero-multi{padding:20px 16px}.hero.hero-multi .hero-subtitle{font-size:14px}.hero-multi select{font-size:14px}}
+
+.admin-profile summary{cursor:pointer;padding:8px 0;overflow-wrap:anywhere}.admin-profile summary strong{margin-right:8px}.admin-role-label{display:inline-block;font-size:12px;font-weight:750;color:var(--accent);background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:2px 8px;vertical-align:middle}.admin-profile-email{display:block;color:var(--muted);font-size:14px;margin-top:4px}.admin-profile-info{margin:6px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}.admin-profile-info p{margin:0 0 6px;font-size:14px}.admin-profile-info p:last-child{margin-bottom:0}
+
+/* v4.9 — gestão de sessões */
+.v49-sessions{margin:12px 0}.v49-session{border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0}.v49-session p,.v49-note{font-size:12px;margin:5px 0;opacity:.85}.v49-actions{display:flex;flex-wrap:wrap;gap:4px}.v49-danger{color:#b42318!important;border-color:#d97770!important}html[data-theme=dark] .v49-danger{color:#ffb4ad!important}.admin-profile summary{cursor:pointer}.admin-profile-email{overflow-wrap:anywhere}
 </style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
@@ -432,7 +437,62 @@ function clearRetry(){clearTimeout(retryTimer);retryTimer=0;failureSince=0;failu
   clearTimeout(retryTimer);retryTimer=setTimeout(()=>{retryTimer=0;check(true)},Math.min(20000,5000*2**(failures-1)));
  }
 exit.onclick=async()=>{const r=await client.auth.signOut({scope:'local'});if(r.error){alert('Não foi possível encerrar a sessão. Tente novamente.');return;}invalidate(true);};
-async function showAdmin(){if(!admin)return;const r=await client.from('osm_requests').select('user_id,name,email,status,requested_at').order('requested_at',{ascending:false});if(r.error){alert('Não foi possível carregar solicitações.');return;}app.innerHTML='<section class="card"><h1>Autorizações</h1><p>Gerencie as solicitações individuais.</p><button class="btn secondary" id="admin-back">Voltar</button><div id="requests"></div></section>';$('admin-back').onclick=()=>launched?window.home():check();const list=$('requests');if(!r.data.length)list.textContent='Nenhuma solicitação.';for(const p of r.data){const row=document.createElement('div');row.className='adminline';const h=document.createElement('strong');h.textContent=p.name;const detail=document.createElement('p');detail.textContent=p.email+' · '+labels[p.status];row.append(h,detail);for(const [status,label] of [['approved','Aprovar'],['denied','Recusar'],['blocked','Bloquear']]){if(status===p.status||p.user_id===user.id)continue;const b=document.createElement('button');b.className='btn secondary';b.textContent=label;b.onclick=async()=>{b.disabled=true;const update=await client.from('osm_requests').update({status}).eq('user_id',p.user_id).select('status').single();if(update.error){alert('Não foi possível alterar a autorização.');b.disabled=false;return;}if(p.user_id===user.id&&launched&&status!=='approved'){invalidate();return;}await showAdmin();};row.append(b);}list.append(row);}}
+// v4.9 — gerenciamento de sessões; autorização e revogação validadas pelo banco.
+async function showAdmin(){
+ if(!admin||!approved)return;
+ const r=await client.from('osm_requests').select('user_id,name,email,status,requested_at').order('requested_at',{ascending:false});
+ if(r.error){alert('Não foi possível carregar solicitações.');return;}
+ app.innerHTML='<section class="card"><h1>Autorizações</h1><p>Gerencie as solicitações e sessões de acesso. Clique em um usuário para consultar seus dispositivos.</p><button class="btn secondary" id="admin-back">Voltar</button><div id="requests"></div></section>';
+ $('admin-back').onclick=()=>launched?window.home():check(); const list=$('requests');
+ const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+ const btn=(label,action,cls='btn secondary')=>{const b=el('button',label,cls);b.type='button';b.onclick=action;return b;};
+ const date=(value)=>value?new Date(value).toLocaleString('pt-BR'):'Não informado';
+ if(!r.data.length)list.textContent='Nenhuma solicitação.';
+ for(const p of r.data){
+  const own=p.user_id===user.id;
+  const row=el('div',undefined,'adminline'), profile=el('details',undefined,'admin-profile'), summary=el('summary'), name=el('strong',p.name);
+  summary.append(name);if(own)summary.append(el('span','Administrador','admin-role-label'));
+  summary.append(el('span',p.email,'admin-profile-email'),el('span',labels[p.status]||p.status,'admin-profile-email'));
+  const info=el('div',undefined,'admin-profile-info');if(own)info.append(el('p','Perfil: Administrador · Sua conta'),el('p','Permissões: gerenciar autorizações e conteúdos.'));
+  const sessions=el('div',undefined,'v49-sessions');
+  async function loadSessions(){
+   sessions.replaceChildren(el('p','Consultando sessões…'));
+   try{
+    const result=await bounded(client.rpc('osm_list_sessions',{p_user:p.user_id}));
+    if(result.error)throw result.error;
+    sessions.replaceChildren(el('strong','Dispositivos e sessões'));
+    sessions.append(el('p','Identificação aproximada pelo navegador; o horário exibido é a atualização da sessão.','v49-note'));
+    if(!result.data?.length){sessions.append(el('p','Nenhuma sessão disponível.'));return;}
+    for(const device of result.data){
+     const item=el('div',undefined,'v49-session');
+     item.append(el('strong',device.device||'Navegador não identificado'),el('p',device.is_current?'Sua sessão atual':'Sessão registrada'),el('p','Conexão: '+date(device.created_at)),el('p','Última atualização: '+date(device.last_refresh)));
+     if(!device.is_current){const remove=btn('Remover sessão',async()=>{
+      if(!confirm('Remover esta sessão? O acesso aos conteúdos será revogado, sem excluir a conta.'))return;
+      remove.disabled=true;
+      try{const out=await bounded(client.rpc('osm_revoke_session',{p_session:device.session_id}));if(out.error||out.data!==true)throw out.error||new Error('Sessão não encontrada');await loadSessions();}
+      catch(e){alert('Não foi possível remover a sessão. Confira a conexão e tente novamente.');remove.disabled=false;}
+     },'btn secondary v49-danger');item.append(remove);}
+     sessions.append(item);
+    }
+   }catch(e){sessions.replaceChildren(el('p','Não foi possível consultar as sessões.'),btn('Tentar novamente',loadSessions));}
+  }
+  profile.addEventListener('toggle',()=>{if(profile.open)loadSessions();});
+  info.append(sessions);const actions=el('div',undefined,'v49-actions');
+  if(!own){
+   for(const [status,label] of [['approved','Aprovar'],['denied','Recusar'],['blocked','Bloquear']]){
+    if(status===p.status)continue;
+    const b=btn(label,async()=>{b.disabled=true;const update=await client.from('osm_requests').update({status}).eq('user_id',p.user_id).select('status').single();if(update.error){alert('Não foi possível alterar a autorização.');b.disabled=false;return;}await showAdmin();});actions.append(b);
+   }
+   const removeUser=btn('Excluir usuário',async()=>{
+    const confirmation=prompt('Esta ação exclui a conta e a autorização do estudante permanentemente. Para confirmar, digite EXCLUIR.');if(confirmation!=='EXCLUIR')return;
+    removeUser.disabled=true;
+    try{const out=await bounded(client.rpc('osm_delete_student',{p_user:p.user_id,p_confirmation:confirmation}));if(out.error||out.data!==true)throw out.error||new Error('Conta não encontrada');await showAdmin();}
+    catch(e){alert('Não foi possível excluir esta conta. Contas administrativas estão protegidas.');removeUser.disabled=false;}
+   },'btn secondary v49-danger');actions.append(removeUser);
+  }
+  info.append(actions);profile.append(summary,info);row.append(profile);list.append(row);
+ }
+}
 adminBtn.onclick=showAdmin;
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function countQs(p){return [...p.modules,...p.simulations].reduce((n,m)=>n+m.questions.length,0);}
@@ -470,7 +530,7 @@ function selectedKey(){try{return sessionStorage.getItem(selectionKey());}catch{
 function storeSelection(key){try{sessionStorage.setItem(selectionKey(),key);return true;}catch{return false;}}
 function updateSelector(list){window.OSM_DISCIPLINES=list;const sel=$('discipline-select');if(!sel)return;const selected=window.OSM_CONTENT_KEY;sel.replaceChildren(...list.map(d=>{const opt=el('option',d.discipline);opt.value=d.content_key;opt.selected=d.content_key===selected;return opt;}));}
 window.OSM_SWITCH_DISCIPLINE=function(key){if(!launched||reloading||key===window.OSM_CONTENT_KEY)return;if(!(window.OSM_DISCIPLINES||[]).some(d=>d.content_key===key))return;if(!storeSelection(key)){alert('Não foi possível guardar a seleção neste navegador.');updateSelector(window.OSM_DISCIPLINES);return;}window.OSM_SAVE_READER?.();if(typeof window.save==='function')window.save();invalidate();};
-async function check(silent=false){if(checking||reloading)return;checking=true;try{const u=await bounded(client.auth.getUser());if(reloading)return;if(u.error||!u.data?.user){if(launched){if(isSessionRejected(u.error)||!u.error)invalidate(true);else retryConnection();}else{exit.hidden=true;adminBtn.hidden=true;contentBtn.hidden=true;if(!silent)login();}return;}if(launched&&user?.id!==u.data.user.id){invalidate(true);return;}user=u.data.user;exit.hidden=false;const [req,role]=await bounded(Promise.all([client.rpc('osm_request_access'),client.from('osm_admins').select('user_id').eq('user_id',user.id).maybeSingle()]));if(reloading)return;if(req.error||role.error)throw (req.error||role.error);admin=!!role.data;adminBtn.hidden=!admin;const r=await bounded(client.from('osm_requests').select('status,name').eq('user_id',user.id).single());if(reloading)return;if(r.error)throw r.error;approved=r.data.status==='approved';contentBtn.hidden=!(admin&&approved);if(r.data.status!=='approved'){if(launched){invalidate(true);return;}if(!silent)message(labels[r.data.status],r.data.status==='pending'?'Seu cadastro foi recebido. Aguarde a autorização do administrador.':'Seu acesso não está liberado. Entre em contato com o administrador.',true);return;}const catalog=await bounded(client.from('osm_disciplines').select('content_key,discipline,revision,available').eq('available',true).order('discipline'));
+async function check(silent=false){if(checking||reloading)return;checking=true;try{const u=await bounded(client.auth.getUser());if(reloading)return;if(u.error||!u.data?.user){if(launched){if(isSessionRejected(u.error)||!u.error)invalidate(true);else retryConnection();}else{exit.hidden=true;adminBtn.hidden=true;contentBtn.hidden=true;if(!silent)login();}return;}if(launched&&user?.id!==u.data.user.id){invalidate(true);return;}user=u.data.user;exit.hidden=false;const validSession=await bounded(client.rpc('osm_session_allowed'));if(reloading)return;if(validSession.error)throw validSession.error;if(validSession.data!==true){admin=false;approved=false;adminBtn.hidden=true;contentBtn.hidden=true;window.OSM_CLEAR_READER?.();window.OSM_DATA=null;app.replaceChildren();await client.auth.signOut({scope:'local'});if(!reloading)invalidate(true);return;}const req=await bounded(client.rpc('osm_request_access'));if(reloading)return;if(req.error)throw req.error;const role=await bounded(client.from('osm_admins').select('user_id').eq('user_id',user.id).maybeSingle());if(reloading)return;if(role.error)throw role.error;admin=!!role.data;adminBtn.hidden=!admin;const r=await bounded(client.from('osm_requests').select('status,name').eq('user_id',user.id).single());if(reloading)return;if(r.error)throw r.error;approved=r.data.status==='approved';contentBtn.hidden=!(admin&&approved);if(r.data.status!=='approved'){if(launched){invalidate(true);return;}if(!silent)message(labels[r.data.status],r.data.status==='pending'?'Seu cadastro foi recebido. Aguarde a autorização do administrador.':'Seu acesso não está liberado. Entre em contato com o administrador.',true);return;}const catalog=await bounded(client.from('osm_disciplines').select('content_key,discipline,revision,available').eq('available',true).order('discipline'));
 if(reloading)return;if(catalog.error)throw catalog.error;
 const list=catalog.data||[];
 if(launched){const current=list.find(d=>d.content_key===window.OSM_CONTENT_KEY);if(!current||current.revision!==activeRevision){invalidate();return;}updateSelector(list);clearRetry();return;}
