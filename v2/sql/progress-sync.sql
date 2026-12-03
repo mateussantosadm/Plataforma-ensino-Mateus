@@ -54,9 +54,20 @@ begin
     if jsonb_typeof(p_document) <> 'object' or size_bytes > 131072 then
       raise exception 'A cópia desta disciplina excede 128 KiB ou tem formato inválido.' using errcode = '22023';
     end if;
-    if exists (select 1 from jsonb_object_keys(p_document) as keys(key)
-      where char_length(keys.key) > 815 or keys.key !~ '^(fav|note|done|err|flash|history|draft|reader):[A-Za-z0-9_:.~%+-]+$') then
-      raise exception 'Identificador de progresso inválido.' using errcode = '22023';
+    if exists (
+      select 1 from jsonb_each(p_document) as records(key,value)
+      where (records.key !~ '^(fav:[cmq]:|note:|done:|err:|flash:|history:)[A-Za-z0-9_-]{1,80}$'
+          and records.key not in ('draft:active','reader:last'))
+       or (records.value <> 'null'::jsonb and not case split_part(records.key,':',1)
+         when 'fav' then records.value = 'true'::jsonb
+         when 'done' then records.value = 'true'::jsonb
+         when 'note' then jsonb_typeof(records.value) = 'string' and char_length(records.value #>> '{}') <= 4000
+         when 'err' then records.value in ('"pending"'::jsonb,'"done"'::jsonb)
+         when 'flash' then records.value in ('"hard"'::jsonb,'"known"'::jsonb)
+         else jsonb_typeof(records.value) = 'object'
+       end)
+    ) then
+      raise exception 'Registro de progresso incompatível.' using errcode = '22023';
     end if;
     perform pg_advisory_xact_lock(hashtextextended(owner_id::text, 618759));
   end if;
@@ -72,6 +83,10 @@ begin
       'accepted', p_document is not null and old.document is not distinct from p_document);
   end if;
 
+  if exists (select 1 from jsonb_object_keys(old.document) as previous(key)
+             where not (p_document ? previous.key)) then
+    raise exception 'Remoções devem ser registradas explicitamente.' using errcode = '22023';
+  end if;
   stamp := clock_timestamp();
   if old.changed_at > stamp - interval '2 seconds' then
     raise exception 'Aguarde antes da próxima gravação.' using errcode = '55000';

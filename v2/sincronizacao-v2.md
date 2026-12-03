@@ -45,3 +45,5 @@ Base `842a8da`, na branch local `missao-004-consolidacao-v2`. O recurso utiliza 
 - 51 testes aprovados em Node, Chromium e PostgreSQL 17 isolado. O teste de dois perfis verificou edição offline, reconexão, nota, posição de leitura e resposta em avaliação. O SQL foi exercitado com duas contas, sessão revogada, conta pendente, escrita concorrente, pausa e retomada.
 - A medição sintética agrupou 30 alterações, cerca de 90 KiB, em uma gravação. O ciclo ocioso subsequente consultou somente a geração. O tempo local observado foi de 72 ms, sem estimar a latência do serviço hospedado.
 - Os dois catálogos reais, mantidos fora do Git, renderizaram 1.600 questões, 360 flashcards, 25 mapas, 50 capítulos, 107 dicas, 12 quadros e 94 seções sem erros JavaScript nem requisições externas. Foram conferidos os identificadores de questões, cartões, capítulos e mapas.
+
+A revisão de entrega está em `validacao-missoes-004.md`. Ela documenta o ID compartilhado do rascunho, a validação reforçada de projeções e o uso opcional de frase-senha nos arquivos exportados.

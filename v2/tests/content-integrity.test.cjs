@@ -343,6 +343,21 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     await visible(page.getByText('Nota preservada', {exact:true}));
     await page.locator('#progress-file').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from('{')});
     await visible(page.getByText('Selecione uma cópia de progresso em formato JSON válido.'));
+    await page.getByLabel('Frase-senha da cópia').fill('Frase longa de ensaio 0042');
+    const protectedDownload = page.waitForEvent('download');
+    await page.getByRole('button', {name:'Baixar cópia'}).click();
+    const protectedBytes = readFileSync(await (await protectedDownload).path());
+    assert.equal(JSON.parse(protectedBytes).version,1);
+    assert.doesNotMatch(protectedBytes.toString(),/Nota preservada|synthetic-user/);
+    await page.evaluate(key => localStorage.removeItem(key), record[0]);
+    await page.getByLabel('Frase-senha da cópia').fill('Frase longa de ensaio 0042');
+    await Promise.all([
+      page.waitForEvent('dialog').then(dialog => dialog.accept()),
+      page.locator('#progress-file').setInputFiles({name:'copia-cifrada.json',mimeType:'application/json',buffer:protectedBytes})
+    ]);
+    await visible(heading(/Olá/));
+    await invoke('personalGroup');
+    await visible(page.getByText('Nota preservada',{exact:true}));
   });
 
   await t.test('a anotação indica falha quando o navegador não consegue gravar', async () => {
@@ -445,7 +460,9 @@ test('Chromium isolado — importação, renderização, navegação e progresso
       remote=p_document;generation++;
       return {generation,document:null,at,accepted:true};
     };
-    const profiles=await Promise.all([browser.newContext(),browser.newContext()]);
+    const profiles=await Promise.all([browser.newContext(),browser.newContext({
+      viewport:{width:320,height:720},isMobile:true,hasTouch:true
+    })]);
     try{
       const [a,b]=await Promise.all(profiles.map(async context=>{
         await context.route('**/*',routeFixture);
@@ -482,6 +499,26 @@ test('Chromium isolado — importação, renderização, navegação e progresso
       await b.getByRole('button',{name:'Continuar',exact:true}).click();
       await b.locator('#current-question').waitFor();
       assert.equal(await b.locator('.option.selected').count(),1);
+      const complete = page => page.evaluate(()=>{
+        for(let i=0;i<S.questions.length;i++){jump(i);selectOption(0);lock();}
+        const id=S.attemptId;
+        finish();
+        return {id,history:perfHistory.find(entry=>entry.syncId===id)?.syncId};
+      });
+      const [aResult,bResult]=await Promise.all([complete(a),complete(b)]);
+      assert.deepEqual(aResult,bResult);
+      assert.equal(aResult.id,remote['draft:active'].attemptId);
+      assert.equal(aResult.id,aResult.history);
+      await b.evaluate(()=>{
+        personalGroup();
+        const key='note:synthetic';
+        syncView={...syncView,conflicts:{[key]:{local:'W'.repeat(4000),remote:'Outro conteúdo'}}};
+        progressDetails();
+      });
+      await b.getByText('Anotação · versões diferentes').click();
+      assert.equal(await b.evaluate(()=>document.documentElement.scrollWidth),320);
+      const control=await b.getByRole('button',{name:'Usar versão da nuvem'}).boundingBox();
+      assert.ok(control.x>=0&&control.x+control.width<=320);
       await b.evaluate(()=>personalGroup());
       await b.getByText('Notas vindas de outro navegador',{exact:true}).waitFor();
       await b.getByRole('button',{name:'Retomar leitura salva'}).click();

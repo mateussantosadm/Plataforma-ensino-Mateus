@@ -17,7 +17,8 @@ function localStore() {
   const cache = new Map();
   return {
     getItem: key => cache.get(key) ?? null,
-    setItem: (key,value) => cache.set(key,value)
+    setItem: (key,value) => cache.set(key,value),
+    removeItem: key => cache.delete(key)
   };
 }
 function replica(exchange, data = {}, storage = localStore(), revision = 'a') {
@@ -122,11 +123,12 @@ test('rascunho omite material e recupera resposta apenas contra o mesmo catálog
   const q={id:'q1',stem:'enunciado',correct:'certa',options:['certa','errada'],module:0};
   const ids={chapters:new Map(),maps:new Map(),flash:new Map(),questions:new Map([['q1',q]]),questionIds:new Map([['q1','stable-question']])};
   const state=adapter.connect(ids,'r1');
-  const sample={type:'quiz',title:'Teste',origin:0,bankType:'quiz',bankOrigin:0,timed:false,mix:true,
+  const sample={attemptId:'tentativa-1',type:'quiz',title:'Teste',origin:0,bankType:'quiz',bankOrigin:0,timed:false,mix:true,
     index:0,elapsed:10,questions:[{...q,options:['errada','certa']}],answers:{q1:'errada'},locked:{},flags:{}};
   const encoded=plain(state.stripDraft(sample));
   assert.doesNotMatch(JSON.stringify(encoded),/enunciado|certa|errada/);
   assert.equal(state.resumeDraft(encoded,1).answers.q1,'errada');
+  assert.equal(state.resumeDraft(encoded,1).attemptId,'tentativa-1');
   assert.equal(adapter.connect(ids,'r2').resumeDraft(encoded,1),null);
   encoded.positions[0][1]=[0,0];
   assert.equal(state.resumeDraft(encoded,1),null);
@@ -169,6 +171,9 @@ test('PostgreSQL isolado aplica RLS, CAS, cota, sessão aprovada e pausa revers�
   assert.equal((await send(0,{'note:chapter':'local'})).accepted,true);
   await assert.rejects(send(1,{'note:chapter':'rápido'}),{code:'55000'});
   await assert.rejects(send(1,{'note:chapter':'x'.repeat(131072)}),{code:'22023'});
+  await assert.rejects(send(1,{'note:chapter':{wrong:'type'}}),{code:'22023'});
+  await assert.rejects(send(1,{'reader:unknown':{}}),{code:'22023'});
+  await assert.rejects(send(1,{}),/Remoções devem ser registradas/);
   await assert.rejects(send(0,{},'archived'),{code:'22023'});
   await assert.rejects(db.exec("update public.osm_study_progress set document='{}'"),{code:'42501'});
   await auth(id2);
@@ -219,4 +224,31 @@ test('rajada agrupa gravações e ciclo ocioso consulta só a geração', async 
   assert.equal(sends[2],null);
   client.stop();
   t.diagnostic('Rajada de 30 alterações e 90 KiB em '+elapsed+' ms localmente, uma gravação; o ciclo ocioso enviou apenas a geração.');
+});
+
+test('resposta inválida e projeção interrompida preservam a cópia pendente e sua geração', async () => {
+  const storage=localStore();
+  let working={'note:chapter':'nota original'};
+  let state={generation:1,document:{'note:chapter':{wrong:true}},accepted:false,at:null};
+  let fail=true, label;
+  const identities={chapters:new Map(),maps:new Map(),flash:new Map(),questions:new Map(),questionIds:new Map()};
+  const validator=adapter.connect(identities,'a');
+  const client=sync.make({storage,key:'study',revision:'a',suspend:true,online:()=>true,visible:()=>true,
+    validate:data=>validator.validIncoming(data,0),exchange:async()=>state,snapshot:()=>working,
+    project:value=>{if(fail)throw Error('quota');working=plain(value);},paint:text=>{label=text;}});
+  await client.run();
+  assert.equal(JSON.parse(storage.getItem('study')).generation,0);
+  assert.equal(working['note:chapter'],'nota original');
+  assert.match(label,/Não foi possível/);
+  state={generation:1,document:{'done:chapter':true},accepted:false,at:null};
+  await client.run();
+  assert.equal(JSON.parse(storage.getItem('study')).generation,0);
+  fail=false;
+  await client.run();
+  assert.equal(JSON.parse(storage.getItem('study')).generation,1);
+  assert.deepEqual(working,{'note:chapter':'nota original','done:chapter':true});
+  state={generation:2,document:{},accepted:false,at:null};
+  await client.run();
+  assert.equal(JSON.parse(storage.getItem('study')).generation,1);
+  assert.deepEqual(working,{'note:chapter':'nota original','done:chapter':true});
 });

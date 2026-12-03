@@ -27,7 +27,7 @@ const OsmProgressState = (() => {
     }
 
     function stripDraft(value) {
-      if (!object(value) || value.finished || !Array.isArray(value.questions)) return null;
+      if (!object(value) || value.finished || !token(value.attemptId) || !Array.isArray(value.questions)) return null;
       const positions = value.questions.map(q => {
         const id = String(q.id), source = ids.questions.get(id);
         if (!source || !Array.isArray(q.options) || source.correct !== q.correct || source.stem !== q.stem) return null;
@@ -37,12 +37,12 @@ const OsmProgressState = (() => {
         return [id,options,source.options.indexOf(value.answers?.[id]),!!value.locked?.[id],!!value.flags?.[id]];
       });
       if (positions.some(item => !item)) return null;
-      const {type,title,origin,bankType,bankOrigin,timed,mix,index,elapsed} = value;
-      return {revision,type,title,origin,bankType,bankOrigin,timed,mix,index,elapsed,positions};
+      const {attemptId,type,title,origin,bankType,bankOrigin,timed,mix,index,elapsed} = value;
+      return {revision,attemptId,type,title,origin,bankType,bankOrigin,timed,mix,index,elapsed,positions};
     }
 
     function resumeDraft(value, moduleCount) {
-      if (!object(value) || value.revision !== revision || !oneOf(value.type,['sim','quiz']) ||
+      if (!object(value) || value.revision !== revision || !token(value.attemptId) || !oneOf(value.type,['sim','quiz']) ||
           !name(value.title) || !integer(value.origin) || !integer(value.elapsed) ||
           typeof value.timed !== 'boolean' || typeof value.mix !== 'boolean' ||
           !integer(value.index) || !Array.isArray(value.positions) ||
@@ -70,7 +70,7 @@ const OsmProgressState = (() => {
         if (flag) flags[id] = true;
       }
       const {type,title,timed,mix,index,elapsed} = value;
-      return {type,title,origin:value.origin,bankType:value.bankType, bankOrigin:origin,timed,mix,index,elapsed,
+      return {attemptId:value.attemptId,type,title,origin:value.origin,bankType:value.bankType, bankOrigin:origin,timed,mix,index,elapsed,
         questions,answers,locked,flags,finished:false,lastTick:Date.now()};
     }
 
@@ -109,7 +109,7 @@ const OsmProgressState = (() => {
       return object(item) && Object.keys(item).length === 7 && token(item.syncId) && integer(item.at) &&
         integer(item.elapsed) && name(item.title) && oneOf(item.type,['quiz','sim']) && name(item.kind) &&
         Array.isArray(item.items) && item.items.every(row =>
-          object(row) && typeof row.id === 'string' && name(row.topic) && integer(row.module) && typeof row.correct === 'boolean');
+          object(row) && Object.keys(row).length === 4 && typeof row.id === 'string' && name(row.topic) && integer(row.module) && typeof row.correct === 'boolean');
     }
 
     function learned(data, original) {
@@ -143,7 +143,31 @@ const OsmProgressState = (() => {
       return [...incomplete,...merged];
     }
 
-    return {snapshot, learned, history, tagHistory, stripDraft, resumeDraft, readPosition};
+    function validIncoming(data, moduleCount) {
+      return Object.entries(data).every(([key,value]) => {
+        const [kind,id,extra,...rest] = key.split(':');
+        if (rest.length || !token(id)) return false;
+        if (kind === 'fav') return ['c','m','q'].includes(id) && token(extra) && (value === null || value === true);
+        if (extra !== undefined) return false;
+        if (key === 'draft:active') {
+          return value === null || (object(value) && token(value.attemptId) && name(value.revision) &&
+            (value.revision !== revision || Boolean(resumeDraft(value,moduleCount))));
+        }
+        if (key === 'reader:last') {
+          return value === null || (object(value) && Object.keys(value).length === 4 && token(value.chapter) &&
+            (value.map === null || token(value.map)) && integer(value.scrollY) && value.scrollY <= 10000000 &&
+            oneOf(value.tab,['theory','compare','map','tips','summary','flash']));
+        }
+        if (kind === 'note') return value === null || name(value);
+        if (kind === 'done') return value === null || value === true;
+        if (kind === 'err') return value === null || oneOf(value,['done','pending']);
+        if (kind === 'flash') return value === null || oneOf(value,['known','hard']);
+        if (kind === 'history') return value === null || (validHistory(value) && id === value.syncId);
+        return false;
+      });
+    }
+
+    return {snapshot, learned, history, tagHistory, stripDraft, resumeDraft, readPosition, validIncoming};
   }
   return {connect};
 })();

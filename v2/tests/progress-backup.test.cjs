@@ -7,7 +7,7 @@ const {test} = require('node:test');
 const vm = require('node:vm');
 
 const source = readFileSync(path.join(__dirname, '../progress-backup.js'), 'utf8');
-const backup = vm.runInNewContext(source + '\nOsmProgressBackup', {TextEncoder});
+const backup = vm.runInNewContext(source + '\nOsmProgressBackup', {TextEncoder,TextDecoder,crypto,btoa,atob});
 const personal = 'mateus-disciplina:primeira:estudante:learning-v1';
 const history = 'mateus-disciplina:segunda:estudante:performance-v1';
 const theme = 'mateus-theme-465:estudante';
@@ -76,4 +76,29 @@ test('remove somente as novas gravações quando uma restauração ultrapassa a 
   assert.throws(() => backup.restore(target,'estudante',text),/espaço disponível/);
   assert.equal(target.length,1);
   assert.equal(target.getItem(theme),'"dark"');
+});
+
+test('cifragem não revela dados, rejeita alteração e preserva a verificação de conta', async () => {
+  const phrase='frase de ensaio com mais de doze caracteres';
+  const text=backup.create(browser([[personal,notes]]),'estudante');
+  const cipher=await backup.seal(text,phrase);
+  assert.doesNotMatch(cipher,/Anotação|estudante/);
+  assert.equal(await backup.unseal(cipher,phrase),text);
+  assert.equal(await backup.unseal(text,''),text);
+  await assert.rejects(backup.unseal(cipher,''),/Informe a frase/);
+  await assert.rejects(backup.unseal(cipher,'senha diferente'),/incorreta ou arquivo/);
+  const corrupted=JSON.parse(cipher);
+  corrupted.cipher=(corrupted.cipher[0]==='A'?'B':'A')+corrupted.cipher.slice(1);
+  await assert.rejects(backup.unseal(JSON.stringify(corrupted),phrase),/incorreta ou arquivo/);
+  const target=browser();
+  assert.throws(()=>backup.restore(target,'outra-conta',text),/outra conta/);
+  assert.equal(target.length,0);
+});
+
+test('falha no segundo registro desfaz a primeira gravação sem apagar o anterior', () => {
+  const target=browser([[personal,notes]],history);
+  const previous=target.getItem(personal);
+  assert.throws(()=>backup.writeRecords(target,[[personal,JSON.stringify({notes:{}})],[history,'[]']]),/quota/);
+  assert.equal(target.getItem(personal),previous);
+  assert.equal(target.getItem(history),null);
 });

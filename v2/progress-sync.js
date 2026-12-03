@@ -30,7 +30,7 @@ const OsmProgressSync = (() => {
 
   function make({storage, key, revision, snapshot, project, exchange, paint,
     online = () => navigator.onLine, visible = () => !document.hidden,
-    now = Date.now, delay = setTimeout, cancel = clearTimeout, protect = () => [], suspend = false}) {
+    now = Date.now, delay = setTimeout, cancel = clearTimeout, protect = () => [], validate = () => true, suspend = false}) {
     let previous = {}, timer, due, running = false, stopped = false, failures = 0;
     const empty = () => ({generation:0, base:{}, data:{}, conflicts:{}, at:null, revision, previous:{}});
     const load = () => JSON.parse(storage.getItem(key)) || empty();
@@ -79,8 +79,17 @@ const OsmProgressSync = (() => {
     }
 
     function apply(state) {
+      const stored = storage.getItem(key);
       keep(state);
-      project(state.data);
+      try {
+        project(state.data);
+      } catch (error) {
+        if (storage.getItem(key) === JSON.stringify(state)) {
+          if (stored === null) storage.removeItem(key);
+          else storage.setItem(key,stored);
+        }
+        throw error;
+      }
       state.previous = snapshot();
       previous = state.previous;
       keep(state);
@@ -109,7 +118,8 @@ const OsmProgressSync = (() => {
         if (stopped) return;
         if (!isRecord(result) || !Number.isSafeInteger(result.generation) || result.generation < 0 ||
             (result.document !== null && (!isRecord(result.document) ||
-              !Object.keys(result.document).every(id => /^(?:fav|note|done|err|flash|history|draft|reader):[A-Za-z0-9_:.~%+-]{1,800}$/.test(id))))) {
+              !Object.keys(result.document).every(id => /^(?:fav|note|done|err|flash|history|draft|reader):[A-Za-z0-9_:.~%+-]{1,800}$/.test(id)) ||
+              !validate(result.document)))) {
           throw new Error('Resposta de sincronização inválida.');
         }
         const latest = capture(false);
@@ -123,6 +133,9 @@ const OsmProgressSync = (() => {
           latest.base = sent;
         } else if (result.document !== null) {
           const remote = result.document;
+          if (Object.keys(latest.base).some(id => !own(remote,id))) {
+            throw new Error('A cópia da nuvem omitiu registros anteriores.');
+          }
           const merged = merge(latest.base,latest.data,remote,latest.conflicts,protect());
           latest.base = remote;
           latest.data = merged.data;
@@ -165,6 +178,8 @@ const OsmProgressSync = (() => {
         if (takeRemote) {
           if (own(state.base,id)) state.data[id] = state.base[id];
           else delete state.data[id];
+        } else if (!own(state.data,id) && own(state.base,id)) {
+          state.data[id] = null;
         }
         delete state.conflicts[id];
         apply(state);

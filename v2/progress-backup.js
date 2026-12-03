@@ -3,6 +3,8 @@ const OsmProgressBackup = (() => {
 
   const format = 'central-estudos-v2-progresso';
   const maxBytes = 10 * 1024 * 1024;
+  const maxFileBytes = 4 * Math.ceil((maxBytes + 16) / 3) + 512;
+  const encryptedFormat = format + '-cifrado';
   const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const bounded = (value, limit) => typeof value === 'string' && value.length <= limit;
   const count = value => Number.isSafeInteger(value) && value >= 0;
@@ -135,5 +137,79 @@ const OsmProgressBackup = (() => {
     return {restored: inserted.length, conflicts: conflicts.length};
   }
 
-  return {create, restore, maxBytes};
+  // Restaura as chaves anteriores se uma projeção do servidor parar no meio.
+  function writeRecords(storage, edits) {
+    const previous = [];
+    try {
+      for (const [key,raw] of edits) {
+        const before = storage.getItem(key);
+        if (before === raw) continue;
+        if (raw === null) storage.removeItem(key);
+        else storage.setItem(key,raw);
+        previous.push([key,before,raw]);
+      }
+    } catch (error) {
+      for (const [key,before,raw] of previous.reverse()) {
+        if (storage.getItem(key) !== raw) continue;
+        if (before === null) storage.removeItem(key);
+        else storage.setItem(key,before);
+      }
+      throw error;
+    }
+  }
+
+  function toBase64(bytes) {
+    let binary = '';
+    for (let offset = 0; offset < bytes.length; offset += 8192) {
+      binary += String.fromCharCode(...bytes.subarray(offset,offset+8192));
+    }
+    return btoa(binary);
+  }
+
+  function fromBase64(value, limit) {
+    if (typeof value !== 'string' || value.length > 4 * Math.ceil(limit / 3)) throw Error();
+    const bytes = Uint8Array.from(atob(value),character => character.charCodeAt(0));
+    if (bytes.length > limit) throw Error();
+    return bytes;
+  }
+
+  async function backupKey(phrase, salt) {
+    const raw = await crypto.subtle.importKey('raw',new TextEncoder().encode(phrase),'PBKDF2',false,['deriveKey']);
+    return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},raw,
+      {name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+  }
+
+  async function seal(text, phrase) {
+    if (!phrase) return sizeChecked(text);
+    if (phrase.length < 12 || phrase.length > 256) throw new Error('Use uma frase-senha de 12 a 256 caracteres.');
+    const bytes = new TextEncoder().encode(sizeChecked(text));
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const key = await backupKey(phrase,salt);
+    const cipher = new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,bytes));
+    return JSON.stringify({format:encryptedFormat,version:1,salt:toBase64(salt),iv:toBase64(iv),cipher:toBase64(cipher)});
+  }
+
+  async function unseal(text, phrase) {
+    if (new TextEncoder().encode(text).length > maxFileBytes) throw new Error('O arquivo de cópia excede o limite permitido.');
+    let envelope;
+    try { envelope = JSON.parse(text); }
+    catch { throw new Error('Selecione uma cópia de progresso em formato JSON válido.'); }
+    if (envelope?.format !== encryptedFormat) return sizeChecked(text);
+    if (envelope.version !== 1) throw new Error('Versão da cópia cifrada incompatível.');
+    if (!phrase) throw new Error('Informe a frase-senha da cópia cifrada.');
+    if (phrase.length > 256) throw new Error('Frase-senha inválida.');
+    try {
+      const salt = fromBase64(envelope.salt,16), iv = fromBase64(envelope.iv,12);
+      if (salt.length !== 16 || iv.length !== 12) throw Error();
+      const bytes = fromBase64(envelope.cipher,maxBytes+16);
+      const key = await backupKey(phrase,salt);
+      const plaintext = await crypto.subtle.decrypt({name:'AES-GCM',iv},key,bytes);
+      return new TextDecoder('utf-8',{fatal:true}).decode(plaintext);
+    } catch {
+      throw new Error('Frase-senha incorreta ou arquivo cifrado alterado.');
+    }
+  }
+
+  return {create, restore, writeRecords, seal, unseal, maxBytes, maxFileBytes};
 })();
