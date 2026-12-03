@@ -208,6 +208,10 @@ function backend(payloads) {
     window.supabase={createClient(){return {
       auth:{async getUser(){return ok({user});},onAuthStateChange(){}},
       async rpc(name,args){
+        if(name==='osm_sync_study_progress'){
+          if(window.testProgressExchange)return ok(await window.testProgressExchange(args));
+          return {data:null,error:{code:'PGRST202'}};
+        }
         if(name==='osm_add_discipline'){
           window.testImports.push(args);
           if(window.testServerValidation)return {data:null,error:{code:'22023',message:'Conteúdo inválido. modules[1].id — erro de teste.'}};
@@ -246,7 +250,7 @@ test('Chromium isolado — importação, renderização, navegação e progresso
   const unusable = changed(p => {p.modules[0].questions = [];});
   let mock = backend({alfa:first,beta:second});
   const blocked = [];
-  await ctx.route('**/*', route => {
+  const routeFixture = route => {
     const url = new URL(route.request().url());
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/') {
       return route.fulfill({contentType: 'text/html', body: html});
@@ -254,15 +258,16 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/content-validation.js') {
       return route.fulfill({contentType: 'application/javascript', body: validator});
     }
-    if (url.hostname === 'study.invalid' && url.pathname === '/v2/progress-backup.js') {
-      return route.fulfill({contentType: 'application/javascript', body: readFileSync(path.join(root, 'progress-backup.js'))});
+    if (url.hostname === 'study.invalid' && /^\/v2\/progress-(?:backup|identity|state|sync)[.]js$/.test(url.pathname)) {
+      return route.fulfill({contentType: 'application/javascript', body: readFileSync(path.join(root, path.basename(url.pathname)))});
     }
     if (url.hostname === 'cdn.jsdelivr.net') {
       return route.fulfill({contentType: 'application/javascript', body: mock});
     }
     blocked.push(url.origin);
     return route.abort();
-  });
+  };
+  await ctx.route('**/*',routeFixture);
   const page = await ctx.newPage();
   page.setDefaultTimeout(4000);
   const pageErrors = [];
@@ -428,6 +433,62 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     const imports = await page.evaluate(() => window.testImports);
     assert.equal(imports.length, 2);
     assert.deepEqual(imports.at(-1), {p_discipline:'Disciplina sintética',p_payload:second});
+  });
+
+  await t.test('dois perfis sincronizam notas, rascunho e leitura após reconexão', async () => {
+    let generation=0, remote={}, calls=0;
+    const exchange=({p_generation,p_document})=>{
+      calls++;
+      const at='2026-12-03T12:00:00Z';
+      if(generation!==p_generation)return {generation,document:remote,at,accepted:false};
+      if(!p_document)return {generation,document:null,at,accepted:false};
+      remote=p_document;generation++;
+      return {generation,document:null,at,accepted:true};
+    };
+    const profiles=await Promise.all([browser.newContext(),browser.newContext()]);
+    try{
+      const [a,b]=await Promise.all(profiles.map(async context=>{
+        await context.route('**/*',routeFixture);
+        const p=await context.newPage();
+        await p.exposeFunction('testProgressExchange',exchange);
+        await p.clock.install();
+        await p.goto('https://study.invalid/v2/?state=student');
+        await p.waitForFunction(()=>typeof progress==='object');
+        await p.clock.runFor(1100);
+        await p.getByText('Progresso atualizado.', {exact:true}).waitFor();
+        return p;
+      }));
+      await profiles[0].setOffline(true);
+      await a.evaluate(()=>{
+        review(0);
+        document.querySelector('#chapter-note').value='Notas vindas de outro navegador';
+        saveChapterNote();
+        chapterDone();
+        start(D.modules[0].questions.slice(0,20),'quiz',D.modules[0].title,0,false,false);
+        selectOption(1);
+      });
+      const before=calls;
+      await a.clock.runFor(16000);
+      assert.equal(calls,before);
+      await profiles[0].setOffline(false);
+      await a.clock.runFor(1100);
+      await a.getByText('Progresso atualizado.', {exact:true}).waitFor();
+      assert.ok(Object.keys(remote).some(key=>key.startsWith('note:')));
+      assert.ok(remote['draft:active']);
+      assert.ok(remote['reader:last']);
+      assert.ok(!JSON.stringify(remote['draft:active']).includes('Questão quiz'));
+      await b.clock.runFor(120000);
+      await b.getByRole('button',{name:'Continuar',exact:true}).waitFor();
+      await b.getByRole('button',{name:'Continuar',exact:true}).click();
+      await b.locator('#current-question').waitFor();
+      assert.equal(await b.locator('.option.selected').count(),1);
+      await b.evaluate(()=>personalGroup());
+      await b.getByText('Notas vindas de outro navegador',{exact:true}).waitFor();
+      await b.getByRole('button',{name:'Retomar leitura salva'}).click();
+      await b.locator('#reader-article').waitFor();
+    }finally{
+      await Promise.all(profiles.map(profile=>profile.close()));
+    }
   });
 
   await t.test('material incompleto mantém partes válidas e oferece recuperação', async () => {

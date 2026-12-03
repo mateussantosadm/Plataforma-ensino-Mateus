@@ -51,10 +51,10 @@ async function openIsolated(t) {
         body: readFileSync(path.join(root, 'v2/content-validation.js')),
       });
     }
-    if (url.href === base + 'v2/progress-backup.js') {
+    if (url.href.startsWith(base + 'v2/') && /^progress-(?:backup|identity|state|sync)[.]js$/.test(path.basename(url.pathname))) {
       return request.fulfill({
         contentType: 'application/javascript',
-        body: readFileSync(path.join(root, 'v2/progress-backup.js')),
+        body: readFileSync(path.join(root, 'v2', path.basename(url.pathname))),
       });
     }
     if (url.href === sdk) {
@@ -100,7 +100,7 @@ test('o link abre a V2 no prefixo do Pages sem repassar consulta, fragmento ou r
   await page.waitForURL(base + 'v2/');
   await page.getByRole('heading', {name: 'Entrar na plataforma'}).waitFor();
   assert.equal(await page.evaluate(() => document.referrer), '');
-  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', base + 'v2/progress-backup.js', sdk]));
+  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', base + 'v2/progress-backup.js', base + 'v2/progress-identity.js', base + 'v2/progress-state.js', base + 'v2/progress-sync.js', sdk]));
 });
 
 test('a V1 abre diretamente e o aviso preserva o armazenamento do navegador', async t => {

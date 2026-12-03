@@ -43,7 +43,9 @@ const OsmProgressBackup = (() => {
     if (type === 'draw') return record(value) && Object.keys(value).length === 1 &&
       Array.isArray(value.used) && value.used.every(id => Number.isSafeInteger(id) || typeof id === 'string');
     return Array.isArray(value) && value.every(attempt =>
-      record(attempt) && Object.keys(attempt).length === 6 &&
+      record(attempt) && (Object.keys(attempt).length === 6 ||
+        (Object.keys(attempt).length === 7 && typeof attempt.syncId === 'string' &&
+          /^[A-Za-z0-9_-]{1,80}$/.test(attempt.syncId))) &&
       count(attempt.at) && typeof attempt.title === 'string' &&
       ['sim','quiz'].includes(attempt.type) && typeof attempt.kind === 'string' &&
       count(attempt.elapsed) && Array.isArray(attempt.items) && attempt.items.every(item =>
