@@ -1,0 +1,137 @@
+MISSÃO 003.1 — HOMOLOGAÇÃO DO AUTH E BACKUP CRIPTOGRAFADO
+
+A homologação hospedada ainda precisa de autorização e de um ambiente
+descartável. A conta principal e o projeto de produção ficam fora do ensaio.
+A etapa desta entrega mantém a exigência administrativa de MFA desativada.
+
+AMBIENTE DESCARTÁVEL
+
+1. Reserve um projeto Supabase separado, já autorizado e dentro da franquia
+   gratuita. Se não houver uma vaga disponível, a homologação fica pendente.
+   Mantenha somente registros sintéticos. Prepare a base compatível com V2,
+   a validação da Missão 002 e a migração desta PR. A tabela privada
+   admin_mfa_rollout deve permanecer vazia durante todo o ensaio.
+2. Sirva uma cópia descartável da V2 em loopback no mesmo navegador que
+   receberá o e-mail. Por exemplo, com uma cópia em /CAMINHO/ISOLADO:
+     python3 -m http.server 4173 --bind 127.0.0.1 --directory /CAMINHO/ISOLADO
+   Nessa cópia, associe o URL e a chave publicável do projeto descartável.
+   Antes de abrir o login, confirme que o navegador está no caminho /v2/
+   e que as requisições do Auth sairão apenas para esse projeto isolado.
+   Deixe a chave secreta e a estação do operador fora do navegador.
+3. No Auth descartável, configure a Site URL e autorize as duas URLs exatas:
+     http://127.0.0.1:4173/v2/
+     http://127.0.0.1:4173/v2/?recuperar=1
+   Confira o provedor de e-mail, a confirmação de e-mail, o cadastro TOTP
+   e os modelos de mensagem. O modelo de recuperação deve usar a
+   ConfirmationURL do Supabase e preservar o destino indicado. Verifique
+   se o projeto exige CAPTCHA, pois a V2 não envia um token de CAPTCHA.
+   Use o SMTP já autorizado. O SMTP padrão tem destinatários restritos aos
+   membros da equipe e limites baixos. Não desative confirmação ou controles
+   do Auth para fazer o teste passar.
+4. Crie uma conta administrativa descartável, um estudante aprovado e um
+   estudante pendente. Use perfis de navegador separados. A conta de
+   administração do painel do Supabase e seus métodos de recuperação
+   devem ser independentes da conta administrativa descartável da V2.
+
+MATRIZ DE ACEITE DO AUTH HOSPEDADO
+
+[ ] Conta administrativa descartável sem TOTP. Com a tabela de exigência
+    vazia, entra e abre a gestão. Estudante aprovado acessa seu catálogo
+    e suas sessões. Estudante pendente recebe a indicação de aprovação
+    pendente e fica fora do conteúdo. Operações de gestão são recusadas
+    pelo banco para usuários comuns.
+[ ] Cadastre o fator principal e o de reserva em aparelhos independentes.
+    Faça dois logins novos, usando um fator diferente em cada login.
+    Confira que um código inválido não conclui o desafio. Não registre
+    códigos ou segredos no relatório de teste.
+[ ] Simule a perda de um aparelho desligando-o. Use o fator de reserva,
+    cadastre e teste um substituto e só então remova o fator simulado
+    como perdido. Mantenha o canal administrativo do Supabase disponível.
+[ ] Ensaie a perda de todos os fatores com uma conta descartável. Confira
+    a identificação pelo canal acordado, o acesso independente do
+    operador, a revogação das sessões afetadas e a recuperação pelo
+    canal oficial do Auth. Recadastre e confira os dois fatores.
+[ ] Solicite a redefinição de senha do e-mail de teste. O link deve chegar
+    e voltar a /v2/?recuperar=1 com código PKCE de uso único. Abra no
+    mesmo navegador e perfil. Confira que outro perfil não conclui
+    a troca e que um retorno expirado ou já usado oferece novo pedido.
+[ ] Faça a troca com o TOTP de reserva e confirme que o frontend
+    encerra as sessões globais. Teste novo login com a senha nova e
+    confira o fim do acesso efetivo das sessões antigas. Um JWT já
+    emitido pode permanecer válido em outros serviços até expirar.
+[ ] Confira a revogação na V2 com duas sessões descartáveis. A sessão
+    atual deve continuar aberta. A outra deve perder acesso na próxima
+    checagem e a RLS deve recusar novas leituras dessa sessão.
+[ ] Ao final, confirme novamente que admin_mfa_rollout tem zero inscrições.
+    Registre só resultados, horário e evidências redigidas. A etapa de
+    ativação de AAL2 exige autorização e aceitação separadas.
+
+Na implantação autorizada do site, confira os destinos equivalentes:
+
+  https://mateussantosadm.github.io/Plataforma-ensino-Mateus/v2/
+  https://mateussantosadm.github.io/Plataforma-ensino-Mateus/v2/?recuperar=1
+
+Confira o domínio e a barra final. Conserve os redirecionamentos anteriores
+até a transição. Se houver links de confirmação emitidos no fluxo implícito,
+combine a reemissão autorizada.
+A disponibilidade do SMTP e a configuração de URLs no Auth hospedado
+permanecem pendentes. A verificação local da requisição PKCE não envia e-mail.
+
+BACKUP EXTERNO CIFRADO — PLANO GRATUITO
+
+1. Use pg_dump/pg_restore compatíveis com o PostgreSQL da V2 e GnuPG em
+   uma estação autorizada. Confirme a conexão PostgreSQL SSL na V2.
+   Um dump lógico pode usar uma conexão direta ou o pooler em modo sessão.
+   Confira a identidade do destinatário GPG por um canal separado. Mantenha
+   a chave privada de recuperação fora da máquina que gera a cópia.
+2. Em Bash, a partir do repositório, configure V2_BACKUP_DIR como diretório
+   privado fora do Git e V2_BACKUP_RECIPIENT como a impressão digital da
+   chave pública verificada. Configure a conexão fora da linha de comando,
+   por exemplo em um serviço libpq com permissões restritas. Os comandos
+   abaixo derivam um nome novo e cifram o dump sem gerar um dump em claro.
+
+   set -euo pipefail
+   umask 077
+   install -d -m 700 "$V2_BACKUP_DIR"
+   stamp=$(date -u +%Y%m%dT%H%M%SZ)
+   (
+     cd "$V2_BACKUP_DIR"
+     target="v2-public-private-$stamp.dump.gpg"
+     part=$(mktemp ".v2-dump.XXXXXX")
+     trap 'rm -f -- "$part"' EXIT
+     pg_dump --format=custom --schema=public --schema=osm_private \
+       | gpg --batch --yes --encrypt --recipient "$V2_BACKUP_RECIPIENT" --output "$part"
+     test -s "$part"
+     ln -- "$part" "$target"
+     sha256sum "$target" > "$target.sha256"
+   )
+
+3. Guarde a cópia cifrada e o checksum em armazenamento externo
+   autorizado que já esteja disponível. Guarde também o SHA publicado,
+   as migrações, as referências de configuração e a captura de reversão
+   da PR em armazenamento privado cifrado. Se houver objetos do Storage,
+   copie-os separadamente. O procedimento usa recursos locais gratuitos
+   e independe de snapshots do plano pago.
+4. Na estação de recuperação, confira o checksum do arquivo cifrado,
+   verifique se a chave recupera o dump e inspecione seu inventário.
+
+   sha256sum -c "$target.sha256"
+   gpg --decrypt "$target" | pg_restore --list
+
+   Ensaie a restauração em instância descartável, com a conexão de destino
+   explicitamente conferida. Restaure primeiro as dependências de esquema,
+   funções, identidade de teste e permissões exigidas pelo dump. Confira
+   novamente as RLS, os hashes, os 1.600 itens e o vínculo administrativo.
+5. O dump de public/osm_private preserva dados e dependências da aplicação.
+   Auth e Storage gerenciados requerem procedimentos próprios. O dump
+   mostrado não inclui as tabelas de usuários do Auth, fatores, sessões,
+   segredos ou objetos do Storage. Planeje restaurar as identidades pelos
+   meios suportados, verificar o mapeamento de UUIDs e revalidar fatores.
+   O progresso em localStorage permanece em cada navegador.
+
+Referências oficiais
+https://supabase.com/docs/guides/auth/redirect-urls
+https://supabase.com/docs/guides/auth/sessions/pkce-flow
+https://supabase.com/docs/guides/auth/auth-smtp
+https://supabase.com/docs/reference/javascript/auth-admin-deletefactor
+https://supabase.com/docs/guides/platform/backups

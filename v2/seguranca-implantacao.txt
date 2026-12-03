@@ -3,6 +3,8 @@ MISSÃO 003 — OPERAÇÃO E RECUPERAÇÃO DA V2
 Base 16e270b. Projeto de destino da V2 oyxqdojapxtxvnctpwcc.
 O SQL desta missão é independente do validador de conteúdo da Missão 002.
 Aplicar somente depois de homologação e autorização específicas.
+Leia v2/homologacao-seguranca.txt para o ensaio hospedado com contas
+descartáveis e para a cópia externa cifrada.
 
 ESTADO E LIMITES
 
@@ -36,11 +38,18 @@ ENSAIO E IMPLANTAÇÃO POR ETAPAS
    vigentes de osm_private.is_approved_admin(), osm_private.require_admin()
    e osm_private.access_details(uuid), além das políticas archive_admin_read
    e disciplines_approved_read e seus privilégios. Guardar tudo em local privado.
+   Em psql, com a conexão V2 conferida e o destino privado:
+     psql -X -qAt -v ON_ERROR_STOP=1 -f v2/sql/backup-admin-security.sql \
+       > "$V2_BACKUP_DIR/reverter-admin-security.sql"
+     psql -X -q -P pager=off -v ON_ERROR_STOP=1 -f v2/sql/verify-admin-security.sql \
+       > "$V2_BACKUP_DIR/admin-security-antes.txt" 2>&1
+   Confira se o arquivo de reversão está completo antes de atualizar.
 2. Em um Supabase isolado, testar login com e sem fator, códigos inválidos,
    cadastro e retirada de um TOTP, e-mail de redefinição, sessão revogada e
    estudante pendente. Usar contas descartáveis. Conferir que a chamada ao
    servidor de listagem, atualização e exclusão administrativa é recusada
-   para estudante, sessão revogada e AAL1 quando o requisito está ativado.
+   para estudante e sessão revogada. O bloqueio de AAL1 com a exigência
+   ativa já foi ensaiado localmente. Mantenha a tabela vazia no Auth hospedado.
 3. Conferir no Auth o endereço autorizado de recuperação /v2/?recuperar=1,
    o destino de confirmação /v2/ e o serviço de e-mail já disponível. Abrir
    o link no mesmo navegador que solicitou a redefinição, por causa do
@@ -52,6 +61,10 @@ ENSAIO E IMPLANTAÇÃO POR ETAPAS
    da exigência administrativa. Links antigos de confirmação podem
    precisar ser reemitidos após a mudança para PKCE.
 4. Após autorização, executar v2/sql/admin-security.sql somente na V2.
+   Use psql -X -v ON_ERROR_STOP=1 -f v2/sql/admin-security.sql.
+   Capture a verificação após a atualização e compare com o arquivo anterior:
+     psql -X -q -P pager=off -v ON_ERROR_STOP=1 -f v2/sql/verify-admin-security.sql \
+       > "$V2_BACKUP_DIR/admin-security-depois.txt" 2>&1
    Conferir que a tabela de ativação ainda está vazia e que o acesso
    administrativo existente funciona. Publicar em conjunto index.html
    da V2 e auth-security.js. Conferir a V1, o aviso de rota legada e as
@@ -103,14 +116,7 @@ BACKUP EXTERNO E RECUPERAÇÃO DA PLATAFORMA
    quais objetos da plataforma gerenciada o dump consegue restaurar.
    Se houver arquivos no Storage, exportá-los separadamente do dump.
 
-   Com a conexão V2 já conferida e V2_BACKUP_DIR em armazenamento privado
-   cifrado, o operador pode gerar e verificar o arquivo de dump.
-
-   umask 077
-   pg_dump --format=custom --schema=public --schema=osm_private \
-     --file="$V2_BACKUP_DIR/v2.dump"
-   pg_restore --list "$V2_BACKUP_DIR/v2.dump" > "$V2_BACKUP_DIR/v2-inventario.txt"
-   sha256sum "$V2_BACKUP_DIR/v2.dump" > "$V2_BACKUP_DIR/v2.dump.sha256"
+   Use a rotina cifrada de v2/homologacao-seguranca.txt.
 3. Tratar o Auth como parte separada da restauração. O dump de public e
    osm_private não restaura usuários, sessões, fatores MFA nem segredos
    gerenciados pelo provedor. Conferir o procedimento suportado pelo
@@ -125,11 +131,14 @@ BACKUP EXTERNO E RECUPERAÇÃO DA PLATAFORMA
 5. Em caso de problema na implantação, primeiro pausar a ativação de MFA.
    Para voltar ao frontend anterior, reverter somente a V2, mantendo a
    página de migração desativada e a correção da Missão 002. Se precisar
-   reverter o SQL, restaurar as três definições e as duas políticas a
-   partir da captura, em transação. Rever os grants com a captura em mãos.
-   Preservar registros de catálogo e revogações. Só retirar as novas
-   RPCs após confirmar ausência de consumidores. Não restaurar o banco
-   inteiro para corrigir a definição de uma função ou política.
+   reverter o SQL, usar a saída gerada por backup-admin-security.sql
+   antes da instalação, depois de confirmar que nenhum frontend depende
+   das novas RPCs. O script exige a tabela de ativação vazia e preserva
+   as revogações, os catálogos e as contas existentes. Execute com
+   psql -X -v ON_ERROR_STOP=1 -f "$V2_BACKUP_DIR/reverter-admin-security.sql".
+   Torne a rodar verify-admin-security.sql e confira as permissões, RLS,
+   revisões e hashes contra a captura. Não restaurar o banco inteiro
+   para corrigir a definição de uma função ou política.
 
 REFERÊNCIAS
 
