@@ -10,6 +10,7 @@ const root = path.resolve(__dirname, '../..');
 const base = 'https://pages.invalid/Plataforma-ensino-Mateus/';
 const route = base + 'teste-migracao.html';
 const sdk = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';
+const sdkV2 = sdk.replace('@2/', '@2.120.0/');
 const guestClient = `window.supabase = {createClient: () => ({auth: {
   getUser: async () => ({data: {user: null}, error: null}),
   onAuthStateChange() {}
@@ -42,13 +43,13 @@ async function openIsolated(t) {
     if (Object.hasOwn(pages, url.href)) {
       return request.fulfill({
         contentType: 'text/html; charset=utf-8',
-        body: readFileSync(path.join(root, pages[url.href])),
+        body: readFileSync(path.join(root, pages[url.href]), 'utf8').replace(/ integrity="[^"]+"/, ''),
       });
     }
-    if (url.href === base + 'v2/content-validation.js') {
+    if ([base + 'v2/content-validation.js', base + 'v2/auth-security.js'].includes(url.href)) {
       return request.fulfill({
         contentType: 'application/javascript',
-        body: readFileSync(path.join(root, 'v2/content-validation.js')),
+        body: readFileSync(path.join(root, 'v2', path.basename(url.pathname))),
       });
     }
     if (url.href.startsWith(base + 'v2/') && /^progress-(?:backup|identity|state|sync)[.]js$/.test(path.basename(url.pathname))) {
@@ -57,7 +58,7 @@ async function openIsolated(t) {
         body: readFileSync(path.join(root, 'v2', path.basename(url.pathname))),
       });
     }
-    if (url.href === sdk) {
+    if (url.href === sdk || url.href === sdkV2) {
       return request.fulfill({contentType: 'application/javascript', body: guestClient});
     }
     unexpected.push(url.href);
@@ -100,7 +101,7 @@ test('o link abre a V2 no prefixo do Pages sem repassar consulta, fragmento ou r
   await page.waitForURL(base + 'v2/');
   await page.getByRole('heading', {name: 'Entrar na plataforma'}).waitFor();
   assert.equal(await page.evaluate(() => document.referrer), '');
-  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', base + 'v2/progress-backup.js', base + 'v2/progress-identity.js', base + 'v2/progress-state.js', base + 'v2/progress-sync.js', sdk]));
+  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', base + 'v2/progress-backup.js', base + 'v2/progress-identity.js', base + 'v2/progress-state.js', base + 'v2/progress-sync.js', base + 'v2/auth-security.js', sdkV2]));
 });
 
 test('a V1 abre diretamente e o aviso preserva o armazenamento do navegador', async t => {

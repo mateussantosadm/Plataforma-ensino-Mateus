@@ -11,6 +11,7 @@ const {chromium} = require('playwright');
 const root = path.resolve(__dirname, '..');
 const html = readFileSync(path.join(root, 'index.html'), 'utf8');
 const validator = readFileSync(path.join(root, 'content-validation.js'), 'utf8');
+const authSecurity = readFileSync(path.join(root, 'auth-security.js'), 'utf8');
 const sql = readFileSync(path.join(root, 'sql/validate-imported-content.sql'), 'utf8');
 const content = vm.runInNewContext(validator + '\nOsmContent', {TextEncoder});
 const topic = "Preço 25% | 'análise' <em>como texto</em>";
@@ -206,7 +207,7 @@ function backend(payloads) {
       return ok(null);
     };
     window.supabase={createClient(){return {
-      auth:{async getUser(){return ok({user});},onAuthStateChange(){}},
+      auth:{async getUser(){return ok({user});},onAuthStateChange(){},mfa:{async getAuthenticatorAssuranceLevel(){return ok({currentLevel:'aal1',nextLevel:'aal1'});}}},
       async rpc(name,args){
         if(name==='osm_sync_study_progress'){
           if(window.testProgressExchange)return ok(await window.testProgressExchange(args));
@@ -253,13 +254,16 @@ test('Chromium isolado — importação, renderização, navegação e progresso
   const routeFixture = route => {
     const url = new URL(route.request().url());
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/') {
-      return route.fulfill({contentType: 'text/html', body: html});
+      return route.fulfill({contentType: 'text/html', body: html.replace(/ integrity="[^"]+"/, '')});
     }
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/content-validation.js') {
       return route.fulfill({contentType: 'application/javascript', body: validator});
     }
     if (url.hostname === 'study.invalid' && /^\/v2\/progress-(?:backup|identity|state|sync)[.]js$/.test(url.pathname)) {
       return route.fulfill({contentType: 'application/javascript', body: readFileSync(path.join(root, path.basename(url.pathname)))});
+    }
+    if (url.hostname === 'study.invalid' && url.pathname === '/v2/auth-security.js') {
+      return route.fulfill({contentType: 'application/javascript', body: authSecurity});
     }
     if (url.hostname === 'cdn.jsdelivr.net') {
       return route.fulfill({contentType: 'application/javascript', body: mock});
