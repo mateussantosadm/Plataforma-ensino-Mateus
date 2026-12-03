@@ -47,6 +47,8 @@ const baseline = `
         and not exists(select 1 from osm_private.revoked_sessions r where r.session_id=s.id)
     )
   $$;
+  create function public.osm_session_allowed() returns boolean language sql stable security definer
+    set search_path='' as $$ select osm_private.session_allowed() $$;
   create function osm_private.is_approved_admin() returns boolean
   language sql stable security definer set search_path='' as $$
     select exists(select 1 from public.osm_admins a join public.osm_requests r using(user_id)
@@ -179,4 +181,48 @@ test('PostgreSQL 17 — controle de sessão e MFA administrativo preparado sem a
     assert.equal((await rows('select * from public.osm_disciplines')).length,0);
     await db.exec('reset role');
   });
+});
+
+
+test('PostgreSQL 17 integrado protege sincronização e leitura quando a conta já tem TOTP',async t=>{
+  const db=new PGlite();
+  t.after(()=>db.close());
+  const sql=name=>readFileSync(path.join(__dirname,'../sql',name),'utf8');
+  for(const script of [baseline,migration,sql('progress-sync.sql'),sql('progress-sync-auth.sql')])await db.exec(script);
+  const rows=async(statement,params=[])=>(await db.query(statement,params)).rows;
+  const auth=(user,session,aal='aal1')=>rows("select set_config('test.jwt',$1,false)",
+    [JSON.stringify({sub:user,session_id:session,aal})]);
+  const pull=async ()=>(await rows("select osm_sync_study_progress('ativa',0) as progress"))[0].progress;
+  await db.exec('set role authenticated');
+  await auth(student,studentSession);
+  await rows("select osm_sync_study_progress('ativa',0,$1)",[{'note:chapter':'nota de teste'}]);
+  assert.equal((await pull()).generation,1);
+  await db.exec('reset role;revoke usage on schema osm_private from authenticated');
+  await rows("insert into auth.mfa_factors values ($1,'totp','verified')",[student]);
+  await db.exec('set role authenticated');
+  await auth(student,studentSession);
+  await assert.rejects(pull,{code:'42501'});
+  assert.equal((await rows('select * from osm_study_progress')).length,0);
+  await assert.rejects(rows("select osm_private.osm_sync_study_progress('ativa',0)"),{code:'42501'});
+  // O esquema privado existe e a política pode chamar o helper sem expô-lo na API.
+  await auth(student,studentSession,'aal2');
+  assert.equal((await pull()).document['note:chapter'],'nota de teste');
+  assert.equal((await rows('select * from osm_study_progress')).length,1);
+  await auth(admin,adminSession,'aal1');
+  assert.equal((await pull()).generation,0);
+  await auth(pending,pendingSession,'aal2');
+  await assert.rejects(pull,{code:'42501'});
+  await db.exec('reset role');
+  await rows('insert into osm_private.revoked_sessions values ($1)',[studentSession]);
+  await db.exec('set role authenticated');
+  await auth(student,studentSession,'aal2');
+  await assert.rejects(pull,{code:'42501'});
+  assert.equal((await rows('select * from osm_study_progress')).length,0);
+  await db.exec('reset role;'+sql('progress-sync-pause.sql'));
+  await db.exec('set role authenticated');
+  await auth(admin,adminSession);
+  await assert.rejects(pull,{code:'42501'});
+  await db.exec('reset role;'+sql('progress-sync-resume.sql'));
+  await db.exec('set role authenticated');
+  assert.equal((await pull()).generation,0);
 });

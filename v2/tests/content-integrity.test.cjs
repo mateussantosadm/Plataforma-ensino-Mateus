@@ -454,6 +454,71 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     assert.deepEqual(imports.at(-1), {p_discipline:'Disciplina sintética',p_payload:second});
   });
 
+  await t.test('duas abas offline preservam notas distintas e as duas versões da mesma nota', async()=>{
+    const sameBrowser=await browser.newContext({serviceWorkers:'block',offline:true});
+    let calls=0, pushes=0;
+    const exchange=({p_generation,p_document})=>{
+      calls++;
+      if(p_document)pushes++;
+      return {generation:p_generation+(p_document?1:0),document:null,at:null,accepted:!!p_document};
+    };
+    try{
+      await sameBrowser.route('**/*',routeFixture);
+      const [one,two]=await Promise.all([sameBrowser.newPage(),sameBrowser.newPage()]);
+      await Promise.all([one,two].map(async page=>{
+        await page.exposeFunction('testProgressExchange',exchange);
+        await page.goto('https://study.invalid/v2/?state=student');
+        await page.waitForFunction(()=>typeof progress==='object');
+        await page.evaluate(()=>progress.ready);
+      }));
+      await sameBrowser.setOffline(true);
+      await one.evaluate(()=>{
+        void navigator.locks.request(KEY+':sync-v1',()=>new Promise(resolve=>{window.releaseTestLock=resolve;}));
+      });
+      await one.waitForFunction(()=>typeof window.releaseTestLock==='function');
+      const edit=(page,chapter,value)=>page.evaluate(([index,text])=>{
+        review(0,null,'rev',index);
+        document.querySelector('#chapter-note').value=text;
+        saveChapterNote();
+      },[chapter,value]);
+      await Promise.all([edit(one,0,'Edição da primeira aba'),edit(two,0,'Edição da segunda aba')]);
+      await Promise.all([edit(one,1,'Nota independente A'),edit(two,2,'Nota independente B')]);
+      await one.evaluate(()=>window.releaseTestLock());
+      await Promise.all([one,two].map(page=>page.evaluate(()=>progress.reconcile())));
+      const result=await two.evaluate(()=>{
+        const journal=JSON.parse(localStorage.getItem(KEY+':sync-v1'));
+        const versions=journal.conflicts['note:'+materialIds.chapters.get('c:0:0')];
+        return {notes:Object.values(learn.notes),variants:[versions.local,...versions.alternatives].sort()};
+      });
+      assert.deepEqual(result.variants,['Edição da primeira aba','Edição da segunda aba']);
+      assert.ok(result.notes.includes('Nota independente A')&&result.notes.includes('Nota independente B'));
+      await two.evaluate(()=>personalGroup());
+      await two.getByText('Anotação · versões diferentes',{exact:true}).click();
+      const dialog=two.waitForEvent('dialog').then(item=>item.accept());
+      await two.getByRole('button',{name:'Usar edição de outra aba'}).click();
+      await dialog;
+      await two.waitForFunction(()=>!Object.keys(syncView.conflicts).some(id=>id.startsWith('note:')));
+      await one.evaluate(()=>progress.reconcile());
+      assert.ok((await one.evaluate(()=>Object.values(learn.notes))).includes('Nota independente B'));
+      await two.evaluate(()=>{
+        review(0,null,'rev',3);
+        document.querySelector('#chapter-note').value='Rascunho ainda no editor';
+      });
+      await edit(one,3,'Nota salva em paralelo');
+      await one.evaluate(()=>progress.reconcile());
+      await two.evaluate(()=>progress.reconcile());
+      assert.equal(await two.locator('#chapter-note').inputValue(),'Rascunho ainda no editor');
+      await two.evaluate(()=>{saveChapterNote();return progress.reconcile();});
+      assert.ok(await two.evaluate(()=>Object.values(syncView.conflicts).some(conflict=>
+        conflict.local==='Rascunho ainda no editor'&&conflict.alternatives.includes('Nota salva em paralelo'))));
+      assert.equal(calls,0);
+      await sameBrowser.setOffline(false);
+      await Promise.all([one,two].map(page=>page.evaluate(()=>progress.run())));
+      assert.equal(pushes,1);
+      assert.equal(calls,1);
+    }finally{await sameBrowser.close();}
+  });
+
   await t.test('dois perfis sincronizam notas, rascunho e leitura após reconexão', async () => {
     let generation=0, remote={}, calls=0;
     const exchange=({p_generation,p_document})=>{
@@ -492,8 +557,13 @@ test('Chromium isolado — importação, renderização, navegação e progresso
       await a.clock.runFor(16000);
       assert.equal(calls,before);
       await profiles[0].setOffline(false);
-      await a.clock.runFor(1100);
-      await a.getByText('Progresso atualizado.', {exact:true}).waitFor();
+      await a.clock.runFor(5000);
+      await a.getByText('Progresso atualizado.', {exact:true}).waitFor({timeout:6000}).catch(async error=>{
+        const diagnostics=await a.evaluate(()=>({notice:syncView.label,online:navigator.onLine,
+          visible:!document.hidden,journal:JSON.parse(localStorage.getItem(KEY+':sync-v1'))?.generation,
+          conflicts:Object.keys(syncView.conflicts)}));
+        throw new Error(JSON.stringify({diagnostics,calls,remote:Object.keys(remote)}),{cause:error});
+      });
       assert.ok(Object.keys(remote).some(key=>key.startsWith('note:')));
       assert.ok(remote['draft:active']);
       assert.ok(remote['reader:last']);

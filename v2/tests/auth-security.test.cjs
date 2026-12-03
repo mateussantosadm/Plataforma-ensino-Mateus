@@ -40,6 +40,7 @@ function mock(config) {
         async signInWithPassword(){signedIn=true;events('sign-in');return ok({session:{user}});},
         async signOut({scope}){
           events('sign-out',scope);
+          if(window.mockLogoutFailure)return {data:null,error:{code:'test_failure'}};
           signedIn=false;
           sessionStorage.setItem('mockSignedOut','1');
           callback?.('SIGNED_OUT');
@@ -80,7 +81,11 @@ function mock(config) {
       },
       async rpc(name,args){
         events(name,args||null);
-        if(name==='osm_session_allowed') return ok(!config.revoked);
+        if(name==='osm_session_allowed') return ok(!config.revoked&&!sessionStorage.getItem('mockRevoked'));
+        if(name==='osm_sync_study_progress'){
+          if(window.mockProgressHold)await new Promise(resolve=>{window.releaseMockProgress=resolve;});
+          return ok({generation:0,at:null,document:null,accepted:false});
+        }
         if(name==='osm_admin_access_allowed'){
           if(config.adminError)return {data:null,error:{code:config.adminError}};
           return ok(config.role==='admin' && config.serverAdmin!==false);
@@ -183,7 +188,7 @@ test('login com TOTP impede inicialização até verificar o fator de reserva', 
   await page.getByRole('button',{name:'Entrar',exact:true}).click();
   await heading(page,'Confirme o segundo fator').waitFor();
   assert.equal(await page.evaluate(()=>!!window.OSM_DATA),false);
-  assert.ok(!(await trace(page)).some(([name])=>name==='osm_request_access'));
+  assert.ok(!(await trace(page)).some(([name])=>name==='osm_request_access'||name==='osm_sync_study_progress'));
   await page.locator('#totp-factor').selectOption('backup');
   await page.locator('#totp-code').fill('654321');
   await page.getByRole('button',{name:'Confirmar código'}).click();
@@ -192,6 +197,10 @@ test('login com TOTP impede inicialização até verificar o fator de reserva', 
   await page.getByRole('button',{name:'Confirmar código'}).click();
   await heading(page,'Olá, Conta!').waitFor();
   assert.ok((await trace(page)).some(([name,value])=>name==='verify'&&value==='backup'));
+  await page.context().setOffline(false);
+  await page.waitForFunction(()=>typeof progress==='object');
+  await page.evaluate(()=>progress.run());
+  await page.waitForFunction(()=>JSON.parse(sessionStorage.getItem('mockEvents')).some(([name])=>name==='osm_sync_study_progress'));
 });
 
 test('cadastro voluntário remove a chave do DOM após confirmar e preserva o último fator', async t=>{
@@ -276,4 +285,25 @@ test('sessão já revogada encerra acesso e não busca o catálogo', async t=>{
   const events=await trace(page);
   assert.ok(events.some(([name,value])=>name==='sign-out'&&value==='local'));
   assert.ok(!events.some(([name])=>name==='select:osm_disciplines'));
+});
+
+
+test('uma revogação fecha a sincronização aberta mesmo com erro no logout do Auth',async t=>{
+  const page=await launch(t,{role:'student',signedIn:true});
+  await heading(page,'Olá, Conta!').waitFor();
+  await page.waitForFunction(()=>typeof progress==='object');
+  await page.context().setOffline(false);
+  await page.evaluate(()=>{window.mockProgressHold=true;void progress.run();});
+  await page.waitForFunction(()=>typeof window.releaseMockProgress==='function');
+  const navigated=page.waitForEvent('framenavigated');
+  await page.evaluate(()=>{
+    sessionStorage.setItem('mockRevoked','1');
+    window.mockLogoutFailure=true;
+    window.dispatchEvent(new Event('online'));
+  });
+  await navigated;
+  await heading(page,'Entrar na plataforma').waitFor();
+  const records=await trace(page);
+  assert.equal(records.filter(([name])=>name==='osm_sync_study_progress').length,1);
+  assert.equal(await page.evaluate(()=>Boolean(window.OSM_DATA)),false);
 });
