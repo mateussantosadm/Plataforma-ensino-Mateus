@@ -254,6 +254,9 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/content-validation.js') {
       return route.fulfill({contentType: 'application/javascript', body: validator});
     }
+    if (url.hostname === 'study.invalid' && url.pathname === '/v2/progress-backup.js') {
+      return route.fulfill({contentType: 'application/javascript', body: readFileSync(path.join(root, 'progress-backup.js'))});
+    }
     if (url.hostname === 'cdn.jsdelivr.net') {
       return route.fulfill({contentType: 'application/javascript', body: mock});
     }
@@ -313,6 +316,49 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     const oldTheme = await page.locator('html').getAttribute('data-theme');
     await invoke('toggleTheme');
     assert.notEqual(await page.locator('html').getAttribute('data-theme'), oldTheme);
+  });
+
+  await t.test('cópia em Meu espaço é baixada e restaura notas em armazenamento vazio', async () => {
+    await invoke('personalGroup');
+    const downloaded = page.waitForEvent('download');
+    await page.getByRole('button', {name:'Baixar cópia'}).click();
+    const download = await downloaded;
+    assert.match(download.suggestedFilename(), /^progresso-v2-.*[.]json$/);
+    const contents = readFileSync(await download.path());
+    const transfer = JSON.parse(contents);
+    const record = transfer.records.find(([name]) => name.endsWith(':learning-v1'));
+    assert.ok(record);
+    await page.evaluate(key => localStorage.removeItem(key), record[0]);
+    await Promise.all([
+      page.waitForEvent('dialog').then(dialog => dialog.accept()),
+      page.locator('#progress-file').setInputFiles({name:'copia.json',mimeType:'application/json',buffer:contents})
+    ]);
+    await visible(heading(/Olá/));
+    await invoke('personalGroup');
+    await visible(page.getByText('Nota preservada', {exact:true}));
+    await page.locator('#progress-file').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from('{')});
+    await visible(page.getByText('Selecione uma cópia de progresso em formato JSON válido.'));
+  });
+
+  await t.test('a anotação indica falha quando o navegador não consegue gravar', async () => {
+    await invoke('review', 0);
+    await page.locator('#chapter-note').fill('Alteração simulada sem espaço');
+    await page.evaluate(() => {
+      const setItem = Storage.prototype.setItem;
+      Storage.prototype.setItem = function(key, value){
+        if(key.endsWith(':learning-v1'))throw new DOMException('Armazenamento cheio','QuotaExceededError');
+        return setItem.call(this,key,value);
+      };
+      window.addEventListener('restore-test-storage',()=>{Storage.prototype.setItem=setItem;},{once:true});
+    });
+    try {
+      await Promise.all([page.waitForEvent('dialog').then(dialog => dialog.accept()),invoke('saveChapterNote')]);
+      await visible(page.getByText('Anotação não gravada.', {exact:false}));
+      assert.ok((await page.evaluate(() => localStorage.getItem(learnKey))).includes('Nota preservada'));
+    } finally {
+      await page.evaluate(() => window.dispatchEvent(new Event('restore-test-storage')));
+    }
+    await invoke('home');
   });
 
   await t.test('quiz e resultado abrem o tópico inteiro como texto', async () => {
