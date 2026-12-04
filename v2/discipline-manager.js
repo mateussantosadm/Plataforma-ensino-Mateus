@@ -67,7 +67,7 @@ const OsmDisciplineManager=(()=>{
   return {...result,patched};
  }
 
- function open({app,rpc,back,changed}){
+ function open({app,rpc,back,changed,initialKey=null}){
   const element=(tag,label,cls)=>{
    const node=document.createElement(tag);
    if(label!==undefined)node.textContent=label;
@@ -237,8 +237,13 @@ const OsmDisciplineManager=(()=>{
     const data=await call('list');
     if(!page.isConnected)return;
     const items=data.disciplines;
-    summary.textContent=items.length+' disciplinas · '+items.filter(item=>item.available===true).length+
-     ' ativas · '+items.filter(item=>item.available===false).length+' arquivadas · '+items.filter(item=>item.draft_revision).length+' rascunhos abertos';
+    const count=(n,singular,plural)=>n+' '+(n===1?singular:plural);
+    summary.textContent=[
+     count(items.length,'disciplina','disciplinas'),
+     count(items.filter(item=>item.available===true).length,'ativa','ativas'),
+     count(items.filter(item=>item.available===false).length,'arquivada','arquivadas'),
+     count(items.filter(item=>item.draft_revision).length,'rascunho aberto','rascunhos abertos'),
+    ].join(' · ');
     list.replaceChildren(button('Nova disciplina',()=>void display(null),'btn'));
     for(const item of items){
      const row=element('section',undefined,'adminline');
@@ -255,7 +260,7 @@ const OsmDisciplineManager=(()=>{
     await display(key);
    }catch(error){report(error);}
   }
-  void refresh(null);
+  void refresh(initialKey);
  }
  return {parse,open};
 })();

@@ -1,5 +1,5 @@
 .discipline-manager{max-width:1180px;margin:0 auto;overflow-wrap:anywhere}
-.discipline-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem;margin-top:1rem}
+.discipline-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start;gap:1rem;margin-top:1rem}
 .discipline-list,.discipline-detail{min-width:0;border:1px solid var(--line);border-radius:12px;padding:1rem}
 .discipline-detail input{display:block;max-width:100%;width:100%;padding:.65rem;margin:.25rem 0 .75rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
 .discipline-detail label,.discipline-detail summary{font-weight:650}

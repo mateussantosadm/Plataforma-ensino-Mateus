@@ -524,14 +524,28 @@ async function showAdmin(){
 }
 adminBtn.onclick=showAdmin;
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
-function showContents(){
+function managerResumeKey(){return 'mateus-v2-manager:'+user.id;}
+function resumeContents(){
  if(!admin||!approved)return;
- OsmDisciplineManager.open({app,rpc:client.rpc.bind(client),
+ let key;
+ try{key=sessionStorage.getItem(managerResumeKey());if(key)sessionStorage.removeItem(managerResumeKey());}
+ catch{return;}
+ if(key)showContents(key);
+}
+function showContents(initialKey=null){
+ if(!admin||!approved)return;
+ OsmDisciplineManager.open({app,rpc:client.rpc.bind(client),initialKey,
   back:()=>launched?window.home():location.reload(),
-  changed:(action,key)=>{if(key===window.OSM_CONTENT_KEY&&['archive','publish'].includes(action))invalidate();}
+  changed:(action,key)=>{
+   if(!['archive','publish','restore'].includes(action))return;
+   const reload=key===window.OSM_CONTENT_KEY&&action!=='restore';
+   if(reload||!launched){try{sessionStorage.setItem(managerResumeKey(),key);}catch{}}
+   if(reload)invalidate();
+   else void check();
+  }
  });
 }
-contentBtn.onclick=showContents;
+contentBtn.onclick=()=>showContents();
 function selectionKey(){return 'mateus-selected-discipline-v48:'+user.id;}
 function selectedKey(){try{return sessionStorage.getItem(selectionKey());}catch{return null;}}
 function storeSelection(key){try{sessionStorage.setItem(selectionKey(),key);return true;}catch{return false;}}
@@ -542,7 +556,7 @@ async function check(silent=false){if(checking||reloading)return;checking=true;t
 if(reloading)return;if(catalog.error)throw catalog.error;
 const list=catalog.data||[];
 if(launched){const current=list.find(d=>d.content_key===window.OSM_CONTENT_KEY);if(!current||current.revision!==activeRevision){invalidate();return;}updateSelector(list);clearRetry();return;}
-if(!list.length){if(!app.querySelector('#no-discipline')){message('Nenhuma disciplina disponível','Aguarde a liberação de conteúdo pelo administrador.');app.firstElementChild.id='no-discipline';}return;}
+if(!list.length){if(!app.querySelector('#no-discipline')){message('Nenhuma disciplina disponível','Aguarde a liberação de conteúdo pelo administrador.');app.firstElementChild.id='no-discipline';}resumeContents();return;}
 const chosen=list.find(d=>d.content_key===selectedKey())||list.find(d=>d.content_key==='ca5d46a5-f1b3-49cb-8c44-9bf5a8b4dccf')||list[0];
 const content=await bounded(client.from('osm_disciplines').select('payload,discipline,content_key,revision').eq('content_key',chosen.content_key).eq('available',true).single());
 if(reloading)return;if(content.error)throw content.error;
@@ -562,7 +576,7 @@ catch(error){
  }
  return;
 }
-storeSelection(content.data.content_key);window.OSM_DISCIPLINES=list;window.OSM_DATA=readablePayload;window.OSM_USER_ID=user.id;window.OSM_USER_NAME=r.data.name;window.OSM_DISCIPLINE=content.data.discipline;window.OSM_CONTENT_KEY=content.data.content_key;activeRevision=content.data.revision;const disciplineLabel=window.OSM_DISCIPLINE==='Organização, Sistemas e Métodos'?'OSM':window.OSM_DISCIPLINE;updateRoleLabel();document.title='Plataforma de Ensino Mateus | '+disciplineLabel;$('discipline-footer').textContent='Material de apoio independente. Não é uma avaliação oficial da instituição.';const script=document.createElement('script');script.textContent=$('osm-app-code').textContent;document.body.append(script);$('theme').hidden=false;launched=true;clearRetry();}catch(e){if(launched){if(isSessionRejected(e))invalidate(true);else retryConnection();}else if(!silent)message('Não foi possível verificar o acesso','Confira sua conexão ou tente novamente.',true);}finally{checking=false;}}
+storeSelection(content.data.content_key);window.OSM_DISCIPLINES=list;window.OSM_DATA=readablePayload;window.OSM_USER_ID=user.id;window.OSM_USER_NAME=r.data.name;window.OSM_DISCIPLINE=content.data.discipline;window.OSM_CONTENT_KEY=content.data.content_key;activeRevision=content.data.revision;const disciplineLabel=window.OSM_DISCIPLINE==='Organização, Sistemas e Métodos'?'OSM':window.OSM_DISCIPLINE;updateRoleLabel();document.title='Plataforma de Ensino Mateus | '+disciplineLabel;$('discipline-footer').textContent='Material de apoio independente. Não é uma avaliação oficial da instituição.';const script=document.createElement('script');script.textContent=$('osm-app-code').textContent;document.body.append(script);$('theme').hidden=false;launched=true;clearRetry();resumeContents();}catch(e){if(launched){if(isSessionRejected(e))invalidate(true);else retryConnection();}else if(!silent)message('Não foi possível verificar o acesso','Confira sua conexão ou tente novamente.',true);}finally{checking=false;}}
 client.auth.onAuthStateChange((event)=>{if(event==='SIGNED_OUT'&&launched){invalidate(true);return;}if(['INITIAL_SESSION','SIGNED_IN','USER_UPDATED'].includes(event))setTimeout(()=>check(),0);});tick=setInterval(()=>{if(user&&!retryTimer)check(true);},30000);window.addEventListener('online',()=>{if(launched&&!reloading){clearTimeout(retryTimer);retryTimer=0;check(true)}});check();
 })();
 </script><script>document.addEventListener('click',function(e){const m=document.querySelector('.site-menu');if(m?.open&&(!m.contains(e.target)||e.target.closest('.site-menu-panel button')))m.open=false;});</script></body></html>
