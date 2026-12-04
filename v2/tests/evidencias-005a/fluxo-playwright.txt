@@ -1,0 +1,9 @@
+PASS Conta pendente autenticada no Auth real, sem catálogo via RLS.
+PASS Auth real: login administrativo e estudantil, senha incorreta e RPC protegida.
+PASS Arquivo inválido bloqueado, importação integral, prévia, rascunho invisível, exportação e aprovação.
+PASS Estudante acessou após aprovação e sincronizou anotação, capítulo e favorito no PostgreSQL.
+PASS Atualização parcial, exportação, arquivamento, bloqueio direto, reativação e progresso preservado.
+PASS Histórico exportado e restauração de revisão com aprovação explícita, conferência JSON integral.
+PASS Regressão real: leitor, mapa, resumo, flashcards e quiz com resultado.
+PASS MFA real: cadastro de TOTP, novo login, desafio e acesso administrativo.
+PASS Console: zero exceções JavaScript e zero falhas de rede inesperadas.

@@ -208,10 +208,24 @@ function backend(payloads) {
     window.supabase={createClient(){return {
       auth:{async getUser(){return ok({user});},onAuthStateChange(){}},
       async rpc(name,args){
-        if(name==='osm_add_discipline'){
-          window.testImports.push(args);
-          if(window.testServerValidation)return {data:null,error:{code:'22023',message:'Conteúdo inválido. modules[1].id — erro de teste.'}};
-          return ok('nova');
+        if(name==='osm_manage_disciplines'){
+          if(state!=='admin')return {data:null,error:{code:'42501'}};
+          const items=[{content_key:'alfa',discipline:'Disciplina Alfa',available:true,revision:'a'}];
+          if(window.testDraft)items.push({content_key:'nova',discipline:window.testDraft.discipline,available:null,draft_revision:'d'});
+          if(args.p_action==='list')return ok({disciplines:items,legacy:[]});
+          if(args.p_action==='detail')return ok(args.p_key==='nova'
+            ?{draft:window.testDraft,published:null,versions:[]}
+            :{published:{...items[0],payload:data.alfa},draft:null,versions:[]});
+          if(args.p_action==='save'){
+            window.testImports.push(args);
+            if(window.testServerValidation)return {data:null,error:{code:'22023',message:'Conteúdo inválido. modules[1].id — erro de teste.'}};
+            window.testDraft={discipline:args.p_name,payload:args.p_payload,revision:'d'};
+            return ok({content_key:'nova'});
+          }
+          if(args.p_action==='publish'){
+            window.testPublished=true;
+            return ok({content_key:'nova'});
+          }
         }
         return ok(true);
       },
@@ -253,6 +267,10 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     }
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/content-validation.js') {
       return route.fulfill({contentType: 'application/javascript', body: validator});
+    }
+    if (url.hostname === 'study.invalid' && /^\/v2\/(?:study-materials[.]js|discipline-manager[.](?:js|css))$/.test(url.pathname)) {
+      return route.fulfill({contentType:url.pathname.endsWith('css')?'text/css':'application/javascript',
+        body:readFileSync(path.join(root,path.basename(url.pathname)))});
     }
     if (url.hostname === 'cdn.jsdelivr.net') {
       return route.fulfill({contentType: 'application/javascript', body: mock});
@@ -356,16 +374,16 @@ test('Chromium isolado — importação, renderização, navegação e progresso
   await t.test('painel rejeita conteúdo inválido, mostra erros e envia o JSON original', async () => {
     await page.locator('.site-menu summary').click();
     await page.locator('#content-open').click();
-    await visible(heading('Gerenciar conteúdos'));
+    await visible(heading('Gerenciar disciplinas'));
     const file = page.locator('input[type=file]');
-    const importButton = page.getByRole('button', {name:'Adicionar disciplina'});
+    const importButton = page.getByRole('button', {name:'Salvar rascunho'});
     const input = value => ({name:'disciplina.json',mimeType:'application/json',buffer:Buffer.from(value)});
     await file.setInputFiles(input(packageJson(damaged)));
     await visible(page.getByText('Arquivo inválido.', {exact:false}));
     assert.equal(await importButton.isDisabled(), true);
     assert.equal(await page.evaluate(() => window.testImports.length), 0);
     await file.setInputFiles(input(packageJson(second)));
-    await visible(page.getByText(/Validação local concluída. 800 questões/));
+    await visible(page.getByText(/Validação local concluída/));
     await page.evaluate(() => {window.testServerValidation = true;});
     const accept = dialog => dialog.accept();
     page.on('dialog', accept);
@@ -375,13 +393,24 @@ test('Chromium isolado — importação, renderização, navegação e progresso
       assert.equal(await importButton.isEnabled(), true);
       await page.evaluate(() => {window.testServerValidation = false;});
       await importButton.click();
-      await visible(page.getByText('Nenhum arquivo selecionado.'));
+      await visible(page.getByText('Rascunho salvo e validado no servidor.'));
+      const downloadPromise=page.waitForEvent('download');
+      await page.getByRole('button',{name:'Exportar rascunho'}).click();
+      const downloaded=await downloadPromise;
+      const exported=JSON.parse(readFileSync(await downloaded.path(),'utf8'));
+      assert.deepEqual(exported.payload,second);
+      await page.getByRole('button',{name:'Aprovar e publicar'}).click();
+      await page.waitForFunction(()=>window.testPublished===true);
     } finally {
       page.off('dialog', accept);
     }
     const imports = await page.evaluate(() => window.testImports);
     assert.equal(imports.length, 2);
-    assert.deepEqual(imports.at(-1), {p_discipline:'Disciplina sintética',p_payload:second});
+    assert.deepEqual(imports.at(-1), {p_action:'save',p_key:null,p_expected:null,p_name:'Disciplina sintética',p_payload:second});
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),390);
+    await page.setViewportSize({width:1280,height:850});
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),1280);
+    await page.setViewportSize({width:390,height:844});
   });
 
   await t.test('material incompleto mantém partes válidas e oferece recuperação', async () => {
@@ -407,4 +436,103 @@ test('Chromium isolado — importação, renderização, navegação e progresso
   });
   assert.deepEqual(pageErrors, []);
   assert.deepEqual(blocked, []);
+});
+
+test('importação parcial mantém demais módulos, aceita cartões e recusa grupos inexistentes',()=>{
+ const manager=vm.runInNewContext([validator,readFileSync(path.join(root,'study-materials.js'),'utf8'),
+  readFileSync(path.join(root,'discipline-manager.js'),'utf8'),'({manager:OsmDisciplineManager,materials:OsmStudyMaterials})']
+  .join('\n'),{TextEncoder,structuredClone});
+ const patch={patch:{modules:[{id:0,study:{recap:'Resumo novo',
+  flashcards:[{id:'cartao-marketing',front:'Conceito de marketing?',points:['Resposta sintética']}]}}]}};
+ const parsed=manager.manager.parse(JSON.stringify(patch),first);
+ assert.equal(parsed.payload.modules[0].study.recap,'Resumo novo');
+ assert.equal(JSON.stringify(parsed.payload.modules[1]),JSON.stringify(first.modules[1]));
+ assert.equal(manager.materials.metrics(parsed.payload).flashcards,181);
+ patch.patch.modules[0].id=200;
+ assert.throws(()=>manager.manager.parse(JSON.stringify(patch),first),/inválida ou duplicada/);
+});
+
+test('PostgreSQL 17 — edição editorial, permissões, backups, arquivo e reversão',async t=>{
+ const db=new PGlite();
+ t.after(()=>db.close());
+ await db.exec(`
+  create role anon; create role authenticated;
+  create schema auth;create schema osm_private;
+  grant usage on schema auth,osm_private to authenticated;
+  create function auth.uid() returns uuid language sql stable
+   as $$ select nullif(current_setting('test.uid',true),'')::uuid $$;
+  create function osm_private.require_admin() returns void language plpgsql
+   as $$ begin
+     if auth.uid() is distinct from '00000000-0000-0000-0000-000000000001'::uuid then
+      raise exception 'administrador obrigatório' using errcode='42501';
+     end if;
+    end $$;
+  create function osm_private.validate_payload(p_discipline text,p_payload jsonb) returns void language plpgsql
+   as $$ begin return;end $$;
+  create table public.osm_disciplines(content_key text primary key,discipline text,payload jsonb,
+   revision uuid default gen_random_uuid(),available boolean default true,created_at timestamptz default now(),updated_at timestamptz default now());
+  create table public.osm_archive(archive_id uuid primary key,discipline text,content_key text,payload jsonb,archived_at timestamptz);
+  create table public.osm_study_progress(content_key text, document jsonb);
+  create function public.osm_add_discipline(text,jsonb) returns text language sql as $$ select 'old'::text $$;
+  create function public.osm_set_discipline_available(text,boolean) returns boolean language sql as $$ select true $$;
+  revoke all on function public.osm_add_discipline(text,jsonb),public.osm_set_discipline_available(text,boolean) from public;
+  grant execute on function public.osm_add_discipline(text,jsonb),public.osm_set_discipline_available(text,boolean) to authenticated;
+  alter table osm_disciplines enable row level security;
+  grant select on osm_disciplines to authenticated;
+  create policy study_read on osm_disciplines for select to authenticated using (available);
+  insert into osm_study_progress values ('alfa','{"note":"Progresso preservado"}');
+ `);
+ await db.exec(sql);
+ const file=name=>readFileSync(path.join(root,'sql',name),'utf8');
+ await db.exec(file('discipline-manager.sql'));
+ await db.query("insert into osm_disciplines(content_key,discipline,payload) values ('alfa','Original',$1)",[first]);
+ const before=(await db.query("select revision,payload from osm_disciplines where content_key='alfa'")).rows[0];
+ const rpc=async(action,key=null,expected=null,name=null,payload=null,version=null)=>
+  (await db.query('select public.osm_manage_disciplines($1,$2,$3,$4,$5,$6) as data',[action,key,expected,name,payload,version])).rows[0].data;
+ const identify=id=>db.query("select set_config('test.uid',$1,false)",[id]);
+ const admin='00000000-0000-0000-0000-000000000001',student='00000000-0000-0000-0000-000000000002';
+ await db.exec('set role authenticated');
+ await identify(admin);
+ const created=await rpc('save',null,null,'Marketing sintético',second);
+ assert.ok(created.content_key);
+ assert.equal((await rpc('list')).disciplines.length,2);
+ await identify(student);
+ await assert.rejects(rpc('list'),{code:'42501'});
+ await assert.rejects(db.query('select * from osm_private.discipline_drafts'),{code:'42501'});
+ assert.equal((await db.query("select count(*) as n from osm_disciplines")).rows[0].n,1);
+ await identify(admin);
+ await assert.rejects(rpc('publish',created.content_key,before.revision),{code:'40001'});
+ await rpc('publish',created.content_key,created.revision);
+ assert.equal((await rpc('detail',created.content_key)).published.available,true);
+ const invalid=structuredClone(first);
+ invalid.modules[0].questions[0].id='perde-id-original';
+ await assert.rejects(rpc('save','alfa',before.revision,'Inválida',invalid),{code:'22023'});
+ const revised=structuredClone(first);
+ revised.modules[0].study.recap='Revisão do resumo';
+ revised.modules[0].study.flashcards=[{id:'novo-cartao',front:'Pergunta',points:['Resposta']}];
+ const draft=await rpc('save','alfa',before.revision,'Original',revised);
+ assert.deepEqual((await rpc('detail','alfa')).published.payload,before.payload);
+ await rpc('publish','alfa',draft.revision);
+ const update=await rpc('detail','alfa');
+ assert.equal(update.published.payload.modules[0].study.recap,'Revisão do resumo');
+ assert.ok(update.versions.some(item=>item.revision===before.revision));
+ assert.deepEqual((await rpc('detail','alfa',null,null,null,before.revision)).payload,before.payload);
+ await rpc('archive','alfa',update.published.revision);
+ await identify(student);
+ assert.equal((await db.query("select content_key from osm_disciplines where content_key='alfa'")).rows.length,0);
+ await identify(admin);
+ await rpc('restore','alfa',update.published.revision);
+ assert.equal((await rpc('detail','alfa')).published.revision,update.published.revision);
+ const previous=await rpc('restore_version','alfa',update.published.revision,null,null,before.revision);
+ await rpc('publish','alfa',previous.revision);
+ assert.deepEqual((await rpc('detail','alfa')).published.payload,before.payload);
+ await assert.rejects(db.query("select public.osm_add_discipline('entrada','{}')"),{code:'42501'});
+ await db.exec('reset role;'+file('discipline-manager-pause.sql'));
+ assert.equal((await db.query('select document from osm_study_progress')).rows[0].document.note,'Progresso preservado');
+ assert.ok((await db.query('select count(*) as n from osm_private.discipline_versions')).rows[0].n>=3);
+ await db.exec('set role authenticated');
+ await assert.rejects(rpc('list'),{code:'42501'});
+ await db.exec('reset role;'+file('discipline-manager-resume.sql'));
+ await db.exec('set role authenticated');
+ assert.equal((await rpc('list')).disciplines.length,2);
 });

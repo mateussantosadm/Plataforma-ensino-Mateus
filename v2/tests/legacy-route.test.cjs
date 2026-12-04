@@ -51,6 +51,10 @@ async function openIsolated(t) {
         body: readFileSync(path.join(root, 'v2/content-validation.js')),
       });
     }
+    if(url.href.startsWith(base+'v2/')&&['study-materials.js','discipline-manager.js','discipline-manager.css'].includes(path.basename(url.pathname))){
+      return request.fulfill({contentType:url.pathname.endsWith('css')?'text/css':'application/javascript',
+        body:readFileSync(path.join(root,'v2',path.basename(url.pathname)))});
+    }
     if (url.href === sdk) {
       return request.fulfill({contentType: 'application/javascript', body: guestClient});
     }
@@ -94,7 +98,7 @@ test('o link abre a V2 no prefixo do Pages sem repassar consulta, fragmento ou r
   await page.waitForURL(base + 'v2/');
   await page.getByRole('heading', {name: 'Entrar na plataforma'}).waitFor();
   assert.equal(await page.evaluate(() => document.referrer), '');
-  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', sdk]));
+  assert.deepEqual(new Set(seen.slice(1)), new Set([base + 'v2/', base + 'v2/content-validation.js', base + 'v2/discipline-manager.js', base + 'v2/discipline-manager.css', base + 'v2/study-materials.js', sdk]));
 });
 
 test('a V1 abre diretamente e o aviso preserva o armazenamento do navegador', async t => {

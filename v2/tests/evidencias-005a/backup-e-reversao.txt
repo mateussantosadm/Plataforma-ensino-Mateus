@@ -1,0 +1,2 @@
+PASS Backup cifrado restaurado integralmente. Catálogos, versões, rascunhos, progresso e total de contas coincidiram.
+PASS Pausa e retomada alteraram os privilégios esperados sem mudar os dados restaurados.

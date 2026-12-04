@@ -1,0 +1,20 @@
+{
+  "results": "PASS",
+  "requests": 280,
+  "consoleErrors": [
+    {
+      "message": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "path": "/auth/v1/token"
+    },
+    {
+      "message": "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "path": "/rest/v1/rpc/osm_manage_disciplines"
+    },
+    {
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "path": "/rest/v1/rpc/osm_add_discipline"
+    }
+  ],
+  "fatal": [],
+  "failures": []
+}
