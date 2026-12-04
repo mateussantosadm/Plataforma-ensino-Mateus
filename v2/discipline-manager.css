@@ -1,0 +1,12 @@
+.discipline-manager{max-width:1180px;margin:0 auto;overflow-wrap:anywhere}
+.discipline-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem;margin-top:1rem}
+.discipline-list,.discipline-detail{min-width:0;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.discipline-detail input{display:block;max-width:100%;width:100%;padding:.65rem;margin:.25rem 0 .75rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.discipline-detail label,.discipline-detail summary{font-weight:650}
+.discipline-manager .btn{max-width:100%;white-space:normal;text-align:left;margin:.2rem .3rem .2rem 0;min-height:44px}
+.discipline-preview,.discipline-history{margin:1rem 0}
+.discipline-preview details{padding:.5rem;margin:.35rem 0;border:1px solid var(--line);border-radius:8px}
+.discipline-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:.45rem}
+.discipline-metrics div{background:var(--soft);border-radius:8px;padding:.5rem}
+.discipline-metrics dt{font-size:.8rem}.discipline-metrics dd{margin:0;font-weight:700;font-size:1.15rem}
+@media(max-width:700px){.discipline-layout{grid-template-columns:1fr}.discipline-list,.discipline-detail{padding:.7rem}}
