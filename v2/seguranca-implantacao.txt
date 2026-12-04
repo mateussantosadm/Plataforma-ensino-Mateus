@@ -1,0 +1,149 @@
+MISSÃO 003 — OPERAÇÃO E RECUPERAÇÃO DA V2
+
+Base 16e270b. Projeto de destino da V2 oyxqdojapxtxvnctpwcc.
+O SQL desta missão é independente do validador de conteúdo da Missão 002.
+Aplicar somente depois de homologação e autorização específicas.
+Leia v2/homologacao-seguranca.txt para o ensaio hospedado com contas
+descartáveis e para a cópia externa cifrada.
+
+ESTADO E LIMITES
+
+- A aprovação manual exige sessão válida e solicitação aprovada. A V2
+  verifica as operações administrativas na base de dados. As RPCs e as
+  políticas de linhas usam a autorização efetiva, inclusive para ler
+  arquivos históricos, alterar solicitações e realizar operações de conteúdo.
+- O cadastro de TOTP é voluntário. admin-security.sql cria a tabela
+  privada de ativação vazia e não modifica contas, sessões ou fatores.
+  Um administrador sem inscrição continua com a regra anterior de acesso.
+  Uma conta com fator verificado recebe o desafio normal do Auth no frontend.
+  A exigência de AAL2 no servidor para gestão só vale para contas inscritas.
+- Sessões pessoais são limitadas à própria conta aprovada. O encerramento
+  é aplicado pela V2 em sua tabela interna de revogações. A tela distingue
+  a sessão atual, mostra o valor de renovação do Auth e não expõe IP na
+  lista pessoal. Identificadores do navegador são indicativos. Limpar o
+  armazenamento ou usar outro perfil cria outra identidade de navegador.
+- A contagem de sessões é informativa. Não há limite fixo de aparelhos
+  ou de acessos simultâneos. O limite nativo de sessões e a proteção nativa
+  contra senhas vazadas dependem de recursos pagos do provedor. A Missão 003
+  não habilita gastos e não consulta terceiros com a senha da pessoa.
+- O frontend exige, para senhas novas, pelo menos 12 caracteres e no máximo
+  72 bytes. A política aplicada a clientes que chamam o Auth diretamente é
+  a configurada no Supabase. TOTP reduz o impacto de uma senha roubada e
+  continua suscetível a phishing. A V2 ainda usa sessão no navegador.
+
+ENSAIO E IMPLANTAÇÃO POR ETAPAS
+
+1. Antes de qualquer mudança, conferir o projeto e registrar o build da V2.
+   Guardar a cópia externa descrita abaixo. Capturar também as definições
+   vigentes de osm_private.is_approved_admin(), osm_private.require_admin()
+   e osm_private.access_details(uuid), além das políticas archive_admin_read
+   e disciplines_approved_read e seus privilégios. Guardar tudo em local privado.
+   Em psql, com a conexão V2 conferida e o destino privado:
+     psql -X -qAt -v ON_ERROR_STOP=1 -f v2/sql/backup-admin-security.sql \
+       > "$V2_BACKUP_DIR/reverter-admin-security.sql"
+     psql -X -q -P pager=off -v ON_ERROR_STOP=1 -f v2/sql/verify-admin-security.sql \
+       > "$V2_BACKUP_DIR/admin-security-antes.txt" 2>&1
+   Confira se o arquivo de reversão está completo antes de atualizar.
+2. Em um Supabase isolado, testar login com e sem fator, códigos inválidos,
+   cadastro e retirada de um TOTP, e-mail de redefinição, sessão revogada e
+   estudante pendente. Usar contas descartáveis. Conferir que a chamada ao
+   servidor de listagem, atualização e exclusão administrativa é recusada
+   para estudante e sessão revogada. O bloqueio de AAL1 com a exigência
+   ativa já foi ensaiado localmente. Mantenha a tabela vazia no Auth hospedado.
+3. Conferir no Auth o endereço autorizado de recuperação /v2/?recuperar=1,
+   o destino de confirmação /v2/ e o serviço de e-mail já disponível. Abrir
+   o link no mesmo navegador que solicitou a redefinição, por causa do
+   verificador PKCE. Conferir e-mail recebido, link expirado, senha nova
+   e encerramento global das sessões. Usar as regras e limites do
+   provedor existentes. O SMTP padrão do Supabase só entrega para
+   membros autorizados da organização e tem um limite baixo de envio.
+   Se o envio não funcionar no ambiente autorizado, adiar a ativação
+   da exigência administrativa. Links antigos de confirmação podem
+   precisar ser reemitidos após a mudança para PKCE.
+4. Após autorização, executar v2/sql/admin-security.sql somente na V2.
+   Use psql -X -v ON_ERROR_STOP=1 -f v2/sql/admin-security.sql.
+   Capture a verificação após a atualização e compare com o arquivo anterior:
+     psql -X -q -P pager=off -v ON_ERROR_STOP=1 -f v2/sql/verify-admin-security.sql \
+       > "$V2_BACKUP_DIR/admin-security-depois.txt" 2>&1
+   Conferir que a tabela de ativação ainda está vazia e que o acesso
+   administrativo existente funciona. Publicar em conjunto index.html
+   da V2 e auth-security.js. Conferir a V1, o aviso de rota legada e as
+   contagens dos catálogos a partir do mesmo build.
+5. Na sessão de implantação autorizada, validar o cadastramento de dois
+   autenticadores independentes para cada administrador piloto. Em dois
+   logins novos, desafiar o principal e o de reserva separadamente e
+   confirmar o funcionamento de ambos. Ensaiar também o acesso ao painel
+   do Supabase por um responsável autorizado e distinto da sessão da V2.
+6. Somente após o ensaio e nova autorização, o operador do banco pode
+   registrar o administrador aprovado em osm_private.admin_mfa_rollout.
+   Confirme antes as duas entradas TOTP verificadas em auth.mfa_factors
+   e registre a data de homologação da recuperação. Faça a mudança por
+   conta, mantenha uma sessão AAL2 validada durante a janela e confira
+   o bloqueio de AAL1 nos recursos administrativos. Se o resultado
+   inesperado ameaçar o acesso, interrompa a etapa e reverta a inscrição.
+   Nenhum cliente da V2 tem privilégio de escrita nessa tabela.
+
+RECUPERAÇÃO ADMINISTRATIVA
+
+- Perda do autenticador principal. Use o fator de reserva e entre com AAL2.
+  Cadastre e teste o substituto enquanto o fator de reserva funciona. Depois
+  retire o fator perdido e encerre acessos antigos pela V2. Mantenha dois
+  fatores independentes antes de depender da exigência no servidor.
+- Perda de todos os fatores. Confirme a identidade por um canal previamente
+  acordado com o responsável. Use o painel ou a API administrativa oficial
+  do Supabase em uma estação autorizada, com aprovação e registro da
+  intervenção. O procedimento envolve revogar as sessões afetadas e, se
+  necessário, remover apenas os fatores perdidos pelo canal administrativo.
+  A retirada da inscrição de MFA no banco pode ser necessária para evitar
+  bloqueio durante o incidente. Ela não contorna o desafio de um fator ainda
+  ativo no Auth. Nenhuma credencial administrativa deve chegar ao cliente.
+  Recadastre e teste os dois fatores e a recuperação antes de reinscrever.
+- Se ninguém conseguir acessar o painel do Supabase ou confirmar a
+  identidade, pausar o processo e usar a recuperação oficial da organização
+  Supabase. Preservar a conta e seu histórico. Não conceder uma permissão
+  alternativa pela aplicação só para recuperar o acesso.
+
+BACKUP EXTERNO E RECUPERAÇÃO DA PLATAFORMA
+
+1. Registrar em um manifesto privado o SHA da aplicação, o projeto, a
+   versão do PostgreSQL e as migrações instaladas. Guardar uma cópia do
+   código publicado e uma exportação consistente dos catálogos e arquivos
+   históricos, com revisões, hashes e os 1.600 itens esperados.
+2. Em máquina autorizada, preparar um dump lógico de public e osm_private
+   com ferramenta compatível com a versão do PostgreSQL. Guardar também
+   as definições de RPCs e políticas, funções de sessão, grants e
+   configurações relevantes de Auth, redirecionamento e Storage. Registrar
+   quais objetos da plataforma gerenciada o dump consegue restaurar.
+   Se houver arquivos no Storage, exportá-los separadamente do dump.
+
+   Use a rotina cifrada de v2/homologacao-seguranca.txt.
+3. Tratar o Auth como parte separada da restauração. O dump de public e
+   osm_private não restaura usuários, sessões, fatores MFA nem segredos
+   gerenciados pelo provedor. Conferir o procedimento suportado pelo
+   Supabase para migração do Auth. Se o plano não permitir transportar
+   fatores ou credenciais, planejar redefinição e reenrolamento com
+   autorização. O progresso em localStorage permanece por navegador.
+4. Cifrar as cópias e guardá-las fora do projeto e do Git, com acesso
+   restrito. Manter o material de recuperação da chave separado do backup.
+   Verificar hashes e ensaiar a restauração em um ambiente descartável.
+   Conferir os catálogos, vinculação autorizada, RLS, login, capacidade
+   de recuperação e fluxos administrativos antes de qualquer retorno.
+5. Em caso de problema na implantação, primeiro pausar a ativação de MFA.
+   Para voltar ao frontend anterior, reverter somente a V2, mantendo a
+   página de migração desativada e a correção da Missão 002. Se precisar
+   reverter o SQL, usar a saída gerada por backup-admin-security.sql
+   antes da instalação, depois de confirmar que nenhum frontend depende
+   das novas RPCs. O script exige a tabela de ativação vazia e preserva
+   as revogações, os catálogos e as contas existentes. Execute com
+   psql -X -v ON_ERROR_STOP=1 -f "$V2_BACKUP_DIR/reverter-admin-security.sql".
+   Torne a rodar verify-admin-security.sql e confira as permissões, RLS,
+   revisões e hashes contra a captura. Não restaurar o banco inteiro
+   para corrigir a definição de uma função ou política.
+
+REFERÊNCIAS
+
+https://supabase.com/docs/guides/auth/auth-mfa/totp
+https://supabase.com/docs/guides/auth/auth-smtp
+https://supabase.com/docs/guides/auth/sessions
+https://supabase.com/docs/guides/auth/password-security
+https://supabase.com/docs/guides/platform/backups
