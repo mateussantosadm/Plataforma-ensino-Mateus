@@ -1,0 +1,1933 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "chapters": [
+    {
+      "chapter": 1,
+      "pages": "3–5, 13–15",
+      "propositions": [
+        {
+          "text": "A abertura precisa sintetizar dados, metas e ações que de fato constam do documento terminado.",
+          "truth": "V"
+        },
+        {
+          "text": "A avaliação dos resultados pode usar registros de vendas do período.",
+          "truth": "V"
+        },
+        {
+          "text": "A contextualização no início do plano situa o problema da empresa no segmento em que ela atua.",
+          "truth": "V"
+        },
+        {
+          "text": "A introdução pode usar tendências do setor para delimitar o problema em estudo.",
+          "truth": "V"
+        },
+        {
+          "text": "A revisão do sumário executivo deve ocorrer depois que as decisões do plano tiverem sido consolidadas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento.",
+          "truth": "V"
+        },
+        {
+          "text": "O breve histórico seleciona acontecimentos com influência no negócio.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo de contatos ajuda a identificar a empresa na sua apresentação.",
+          "truth": "V"
+        },
+        {
+          "text": "O sumário executivo deve retomar a direção estratégica escolhida.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0083",
+          "ss": [
+            "O breve histórico seleciona acontecimentos com influência no negócio.",
+            "A avaliação dos resultados pode usar registros de vendas do período."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0283",
+          "ss": [
+            "O sumário executivo deve retomar a direção estratégica escolhida.",
+            "O campo de contatos ajuda a identificar a empresa na sua apresentação."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0373",
+          "ss": [
+            "A introdução pode usar tendências do setor para delimitar o problema em estudo.",
+            "A contextualização no início do plano situa o problema da empresa no segmento em que ela atua."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0412",
+          "ss": [
+            "A revisão do sumário executivo deve ocorrer depois que as decisões do plano tiverem sido consolidadas.",
+            "A abertura precisa sintetizar dados, metas e ações que de fato constam do documento terminado."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0467",
+          "ss": [
+            "Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.",
+            "Aplicação de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0531",
+          "ss": [
+            "Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.",
+            "Aplicação de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0569",
+          "ss": [
+            "Linha do tempo — Comprova a causa de cada mudança pela simples proximidade entre datas.",
+            "Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0601",
+          "ss": [
+            "Planejamento de marketing — Limita-se a reduzir as diferenças já observadas depois da execução.",
+            "Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "pages": "5, 7",
+      "propositions": [
+        {
+          "text": "Aplicação de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fraqueza — O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+          "truth": "V"
+        },
+        {
+          "text": "Condições ambientais podem afetar a disponibilidade de insumos do setor.",
+          "truth": "V"
+        },
+        {
+          "text": "O problema do sistema é uma condição interna desfavorável ao atendimento.",
+          "truth": "U"
+        },
+        {
+          "text": "Um sistema interno desatualizado que atrasa pedidos deve constar entre as fraquezas, mesmo que os efeitos sejam percebidos fora da empresa.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma ameaça externa pede ação que reduza a exposição do negócio ao efeito desfavorável.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma condição externa favorável só é aproveitada quando a empresa dispõe de condições para atendê-la de forma viável.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa deve verificar seus recursos antes de incluir uma ação para atender à nova procura de seu setor.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma equipe própria capaz de atender pedidos complexos no prazo pode ser uma força.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma ferramenta de agendamento que se difunde no setor constitui evidência tecnológica.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma interrupção externa de abastecimento pode ser uma ameaça.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma nova exigência aplicável à atividade integra o exame de fatores legais.",
+          "truth": "V"
+        },
+        {
+          "text": "É adequado procurar evidências para justificar os pontos fortes do negócio.",
+          "truth": "V"
+        },
+        {
+          "text": "É coerente preparar fornecedor alternativo quando uma interrupção externa ameaça o abastecimento da operação.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0008",
+          "ss": [
+            "Uma empresa deve verificar seus recursos antes de incluir uma ação para atender à nova procura de seu setor.",
+            "Uma condição externa favorável só é aproveitada quando a empresa dispõe de condições para atendê-la de forma viável."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0010",
+          "ss": [
+            "É adequado procurar evidências para justificar os pontos fortes do negócio.",
+            "Condições ambientais podem afetar a disponibilidade de insumos do setor."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0067",
+          "ss": [
+            "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.",
+            "Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0114",
+          "ss": [
+            "Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.",
+            "Aplicação de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0223",
+          "ss": [
+            "Fator político-econômico — É definido pela quantidade de modelos disponíveis no estoque próprio.",
+            "Aplicação de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0262",
+          "ss": [
+            "É coerente preparar fornecedor alternativo quando uma interrupção externa ameaça o abastecimento da operação.",
+            "Uma ameaça externa pede ação que reduza a exposição do negócio ao efeito desfavorável."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0281",
+          "ss": [
+            "Uma equipe própria capaz de atender pedidos complexos no prazo pode ser uma força.",
+            "Uma interrupção externa de abastecimento pode ser uma ameaça."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0325",
+          "ss": [
+            "Uma nova exigência aplicável à atividade integra o exame de fatores legais.",
+            "Uma ferramenta de agendamento que se difunde no setor constitui evidência tecnológica."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0353",
+          "ss": [
+            "Fator ecológico — É medido pela legibilidade das letras na logomarca.",
+            "Fator legal — É registrado como ação promocional porque afeta igualmente o mercado."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0488",
+          "ss": [
+            "Fator ecológico — É medido pela legibilidade das letras na logomarca.",
+            "Fator tecnológico — Se restringe ao resultado de vendas do último mês."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0548",
+          "ss": [
+            "Um sistema interno desatualizado que atrasa pedidos deve constar entre as fraquezas, mesmo que os efeitos sejam percebidos fora da empresa.",
+            "O problema do sistema é uma condição interna desfavorável ao atendimento."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0549",
+          "ss": [
+            "Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+            "Ambiente interno — Abrange exclusivamente leis, tendências e decisões de outras empresas."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0723",
+          "ss": [
+            "Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.",
+            "Aplicação de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0728",
+          "ss": [
+            "Aplicação de fraqueza — O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+            "Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0788",
+          "ss": [
+            "Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.",
+            "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco."
+          ],
+          "vector": "FV"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "pages": "5–6",
+      "propositions": [
+        {
+          "text": "A escala só permite uma comparação consistente quando as notas expressam o mesmo significado em todas as linhas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de diferencial competitivo — A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de interpretação de um resultado — A equipe usa a preferência por retirada à noite para propor um teste de horário.",
+          "truth": "V"
+        },
+        {
+          "text": "Lojas físicas e digitais podem disputar o mesmo público.",
+          "truth": "V"
+        },
+        {
+          "text": "O prazo de entrega pode influenciar a escolha da oferta.",
+          "truth": "V"
+        },
+        {
+          "text": "O tamanho do mercado interessa à análise da demanda potencial.",
+          "truth": "V"
+        },
+        {
+          "text": "Um prestador de manutenção pode ser analisado como fornecedor de uma empresa.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa deve manter o mesmo critério quando atribui notas aos próprios serviços e aos da concorrência.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0108",
+          "ss": [
+            "Aplicação de diferencial competitivo — A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.",
+            "Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0116",
+          "ss": [
+            "Um prestador de manutenção pode ser analisado como fornecedor de uma empresa.",
+            "Lojas físicas e digitais podem disputar o mesmo público."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0229",
+          "ss": [
+            "Uma empresa deve manter o mesmo critério quando atribui notas aos próprios serviços e aos da concorrência.",
+            "A escala só permite uma comparação consistente quando as notas expressam o mesmo significado em todas as linhas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0264",
+          "ss": [
+            "Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.",
+            "Pesquisa de mercado — Levanta e interpreta evidências para orientar decisões sobre o mercado."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0349",
+          "ss": [
+            "Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.",
+            "Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0415",
+          "ss": [
+            "Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.",
+            "Aplicação de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0652",
+          "ss": [
+            "Localização do fornecedor — Determina por si só a qualidade do material fornecido.",
+            "Mercado fornecedor — Reúne quem disponibiliza os insumos e serviços necessários à atividade."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0717",
+          "ss": [
+            "O tamanho do mercado interessa à análise da demanda potencial.",
+            "O prazo de entrega pode influenciar a escolha da oferta."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0760",
+          "ss": [
+            "Aplicação de interpretação de um resultado — A equipe usa a preferência por retirada à noite para propor um teste de horário.",
+            "Intenção declarada — Registra compras já concluídas e pode ser somada ao faturamento."
+          ],
+          "vector": "VF"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "pages": "7–8",
+      "propositions": [
+        {
+          "text": "A faixa de renda, isolada, é insuficiente para conhecer a reação do público a um aumento de preço.",
+          "truth": "V"
+        },
+        {
+          "text": "A persona representa um cliente ideal de forma fictícia apoiando suas características relevantes em dados reais.",
+          "truth": "V"
+        },
+        {
+          "text": "Ao escrever que sua persona teme atrasos, a empresa deve vincular a preocupação às evidências coletadas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de persona — Uma personagem tem rotina e desafios que correspondem aos relatos coletados.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de recorte demográfico — Os questionários mostram uma concentração de profissionais de determinada faixa etária.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de recorte psicográfico — O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+          "truth": "V"
+        },
+        {
+          "text": "Atitudes e estilos de vida podem integrar um recorte psicográfico de pessoas físicas.",
+          "truth": "V"
+        },
+        {
+          "text": "Escolaridade e profissão podem descrever o perfil demográfico de pessoas físicas.",
+          "truth": "V"
+        },
+        {
+          "text": "Frequência de compra é uma variável de natureza comportamental.",
+          "truth": "V"
+        },
+        {
+          "text": "Nome e história podem tornar uma persona mais concreta.",
+          "truth": "V"
+        },
+        {
+          "text": "Número de filiais é um dado pertinente no recorte de pessoas jurídicas.",
+          "truth": "V"
+        },
+        {
+          "text": "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra.",
+          "truth": "U"
+        },
+        {
+          "text": "Renda descreve perfil demográfico, enquanto sensibilidade expressa como o preço influencia a decisão de compra.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa pode escolher mais de um segmento como público-alvo.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma pesquisa deve registrar separadamente onde seus participantes moram e por onde costumam comprar.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0097",
+          "ss": [
+            "Nome e história podem tornar uma persona mais concreta.",
+            "Frequência de compra é uma variável de natureza comportamental."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0112",
+          "ss": [
+            "Frequência de compra — Indica necessariamente onde o comprador mora.",
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0123",
+          "ss": [
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.",
+            "Ocasião de compra — Trata apenas do número de vezes que o produto é comprado."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0191",
+          "ss": [
+            "Aplicação de recorte psicográfico — O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+            "Frequência de compra — Indica necessariamente onde o comprador mora."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0290",
+          "ss": [
+            "Benefício procurado — É o custo estimado da ação de distribuição.",
+            "Recorte psicográfico — Considera estilo de vida e atitudes do consumidor."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0375",
+          "ss": [
+            "Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.",
+            "Aplicação de recorte demográfico — Os questionários mostram uma concentração de profissionais de determinada faixa etária."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0393",
+          "ss": [
+            "Número de filiais é um dado pertinente no recorte de pessoas jurídicas.",
+            "Atitudes e estilos de vida podem integrar um recorte psicográfico de pessoas físicas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0438",
+          "ss": [
+            "Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.",
+            "Aplicação de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0483",
+          "ss": [
+            "Uma empresa pode escolher mais de um segmento como público-alvo.",
+            "Escolaridade e profissão podem descrever o perfil demográfico de pessoas físicas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0542",
+          "ss": [
+            "Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.",
+            "Aplicação de persona — Uma personagem tem rotina e desafios que correspondem aos relatos coletados."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0603",
+          "ss": [
+            "A faixa de renda, isolada, é insuficiente para conhecer a reação do público a um aumento de preço.",
+            "Renda descreve perfil demográfico, enquanto sensibilidade expressa como o preço influencia a decisão de compra."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0672",
+          "ss": [
+            "Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.",
+            "Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0722",
+          "ss": [
+            "Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.",
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0749",
+          "ss": [
+            "Uma pesquisa deve registrar separadamente onde seus participantes moram e por onde costumam comprar.",
+            "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0758",
+          "ss": [
+            "Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.",
+            "Aplicação de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0773",
+          "ss": [
+            "Ao escrever que sua persona teme atrasos, a empresa deve vincular a preocupação às evidências coletadas.",
+            "A persona representa um cliente ideal de forma fictícia apoiando suas características relevantes em dados reais."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0793",
+          "ss": [
+            "Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.",
+            "Benefício procurado — É o custo estimado da ação de distribuição."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "pages": "8–10",
+      "propositions": [
+        {
+          "text": "A avaliação de posicionamento qualifica o atributo distintivo ao compará-lo com as ofertas disponíveis para o mesmo público.",
+          "truth": "V"
+        },
+        {
+          "text": "A identidade pela qual o negócio é conhecido precisa ser reconhecível em suas aplicações.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de registro de domínio — A empresa registra o endereço para publicar seu site.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de revisão da marca — O negócio corrige contraste e proporção do símbolo em fundos diferentes.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de slogan — Uma frase comunica facilidade de retirada de forma coerente com a proposta da loja.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicações em fundo escuro devem ser verificadas para manter a visualização da logomarca.",
+          "truth": "V"
+        },
+        {
+          "text": "O mercado pode reconhecer uma empresa por sua tradição.",
+          "truth": "V"
+        },
+        {
+          "text": "O roteiro identifica o registro de marca no INPI como medida de proteção.",
+          "truth": "V"
+        },
+        {
+          "text": "O slogan pode reforçar o posicionamento com uma frase fácil de lembrar.",
+          "truth": "V"
+        },
+        {
+          "text": "Posicionamento — É o local físico que a empresa escolhe para estabelecer seu estoque.",
+          "truth": "F"
+        },
+        {
+          "text": "Uma empresa deve consultar ofertas concorrentes antes de prometer ser lembrada como a única a realizar uma entrega específica.",
+          "truth": "V"
+        },
+        {
+          "text": "É adequado alinhar a apresentação da empresa no uniforme, no site e no material impresso.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0001",
+          "ss": [
+            "Ativação da marca — É realizada por registrar um domínio, mesmo sem qualquer ação de comunicação.",
+            "Aplicação de revisão da marca — O negócio corrige contraste e proporção do símbolo em fundos diferentes."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0015",
+          "ss": [
+            "Imagem desejada — Equivale a qualquer associação que os gestores imaginem, mesmo sem relação com a oferta.",
+            "Posicionamento — É o local físico que a empresa escolhe para estabelecer seu estoque."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0077",
+          "ss": [
+            "Logomarca — É a frase curta que verbaliza o posicionamento.",
+            "Aplicação de slogan — Uma frase comunica facilidade de retirada de forma coerente com a proposta da loja."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0143",
+          "ss": [
+            "Aplicação de registro de domínio — A empresa registra o endereço para publicar seu site.",
+            "Legibilidade da identidade — É assegurada apenas pelo registro da marca."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0243",
+          "ss": [
+            "Aplicações em fundo escuro devem ser verificadas para manter a visualização da logomarca.",
+            "O mercado pode reconhecer uma empresa por sua tradição."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0350",
+          "ss": [
+            "O roteiro identifica o registro de marca no INPI como medida de proteção.",
+            "O slogan pode reforçar o posicionamento com uma frase fácil de lembrar."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0390",
+          "ss": [
+            "Uma empresa deve consultar ofertas concorrentes antes de prometer ser lembrada como a única a realizar uma entrega específica.",
+            "A avaliação de posicionamento qualifica o atributo distintivo ao compará-lo com as ofertas disponíveis para o mesmo público."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0598",
+          "ss": [
+            "Marca — Corresponde exclusivamente ao endereço usado para acessar o site.",
+            "Concorrente com sobreposição de público — Só deve ser considerado quando tem o mesmo CNPJ e a mesma forma de atendimento."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0753",
+          "ss": [
+            "É adequado alinhar a apresentação da empresa no uniforme, no site e no material impresso.",
+            "A identidade pela qual o negócio é conhecido precisa ser reconhecível em suas aplicações."
+          ],
+          "vector": "VV"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "pages": "10–11, 15",
+      "propositions": [
+        {
+          "text": "A equipe deve distinguir protótipos produzidos de ofertas disponíveis ao controlar uma meta de lançamento.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de especificidade da meta — Uma redação indica qual linha terá os pedidos acompanhados.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de temporalidade da meta — O plano fixa a data até a qual a coleção deve ser oferecida.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de vínculo entre meta e controle — O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados.",
+          "truth": "V"
+        },
+        {
+          "text": "Um resultado especificado na meta precisa ser viável nos recursos e nas condições em que será executado.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma estratégia de marketing pode incluir mudança do canal de entrega.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma meta de expansão com número e prazo ainda demanda análise de capacidade.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma meta de faturamento pode ser expressa em reais.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma meta de vendas deve deixar claro qual produto ou resultado será acompanhado.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma meta deve ser mensurada pelo resultado específico que foi definido no plano.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma meta pode fixar o último dia do trimestre como limite de verificação.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0146",
+          "ss": [
+            "Meta de faturamento — É verificada apenas pela contagem de peças desenvolvidas.",
+            "Aplicação de temporalidade da meta — O plano fixa a data até a qual a coleção deve ser oferecida."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0161",
+          "ss": [
+            "Meta de marketing — Pode ser considerada completa por usar somente a palavra melhorar.",
+            "Aplicação de especificidade da meta — Uma redação indica qual linha terá os pedidos acompanhados."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0228",
+          "ss": [
+            "A equipe deve distinguir protótipos produzidos de ofertas disponíveis ao controlar uma meta de lançamento.",
+            "Uma meta deve ser mensurada pelo resultado específico que foi definido no plano."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0240",
+          "ss": [
+            "Uma meta de vendas deve deixar claro qual produto ou resultado será acompanhado.",
+            "Uma meta de faturamento pode ser expressa em reais."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0306",
+          "ss": [
+            "Meta de faturamento — É verificada apenas pela contagem de peças desenvolvidas.",
+            "Ação de marketing — É a declaração ampla de que a empresa espera crescer."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0403",
+          "ss": [
+            "Uma meta pode fixar o último dia do trimestre como limite de verificação.",
+            "Uma estratégia de marketing pode incluir mudança do canal de entrega."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0470",
+          "ss": [
+            "Mensurabilidade da meta — Consiste em sugerir uma direção sem indicar como verificar seu avanço.",
+            "Aplicação de vínculo entre meta e controle — O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0496",
+          "ss": [
+            "Uma meta de expansão com número e prazo ainda demanda análise de capacidade.",
+            "Um resultado especificado na meta precisa ser viável nos recursos e nas condições em que será executado."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0619",
+          "ss": [
+            "Meta de lançamento — É atingida assim que os esboços são aprovados, mesmo sem oferta ao público.",
+            "Meta de marketing — Pode ser considerada completa por usar somente a palavra melhorar."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0673",
+          "ss": [
+            "Ação de marketing — Traduz a estratégia em tarefa que pode ser atribuída e executada.",
+            "Meta de lançamento — É atingida assim que os esboços são aprovados, mesmo sem oferta ao público."
+          ],
+          "vector": "VF"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "pages": "11–12",
+      "propositions": [
+        {
+          "text": "A equipe deve relacionar o tamanho de uma embalagem à necessidade a que ela atende quando apresenta a proposta de produto.",
+          "truth": "V"
+        },
+        {
+          "text": "A mochila oferecida ao público é um produto tangível.",
+          "truth": "V"
+        },
+        {
+          "text": "A política comercial pode prever preços diferentes entre regiões.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de design da embalagem — A empresa adota uma embalagem que protege o conteúdo durante a retirada.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de forma de pagamento — A loja permite pagar por cartão ou dinheiro.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de modelo de cobrança — O laboratório cobra por sessão de orientação contratada.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de variação regional de preço — A empresa avalia valores distintos para dois mercados em que atua.",
+          "truth": "V"
+        },
+        {
+          "text": "Cartão é uma forma de pagamento.",
+          "truth": "U"
+        },
+        {
+          "text": "O parcelamento define os termos comerciais de uma compra, e o cartão identifica como ela é liquidada.",
+          "truth": "U"
+        },
+        {
+          "text": "O tamanho é uma característica e seu benefício decorre do valor que essa característica entrega ao cliente.",
+          "truth": "V"
+        },
+        {
+          "text": "Parcelar um pagamento em cartão mantém o cartão classificado como meio de pagamento.",
+          "truth": "U"
+        },
+        {
+          "text": "Uma coleção pode reunir modelos relacionados de um produto.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0182",
+          "ss": [
+            "Serviço no composto de marketing — Fica fora do composto por não possuir embalagem própria.",
+            "Conferência de qualidade da oferta — Substitui a avaliação das necessidades do cliente no planejamento de produto."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0217",
+          "ss": [
+            "Aplicação de design da embalagem — A empresa adota uma embalagem que protege o conteúdo durante a retirada.",
+            "Serviço no composto de marketing — Fica fora do composto por não possuir embalagem própria."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0260",
+          "ss": [
+            "A equipe deve relacionar o tamanho de uma embalagem à necessidade a que ela atende quando apresenta a proposta de produto.",
+            "O tamanho é uma característica e seu benefício decorre do valor que essa característica entrega ao cliente."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0284",
+          "ss": [
+            "Aplicação de variação regional de preço — A empresa avalia valores distintos para dois mercados em que atua.",
+            "Conferência de qualidade da oferta — Substitui a avaliação das necessidades do cliente no planejamento de produto."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0320",
+          "ss": [
+            "Aplicação de modelo de cobrança — O laboratório cobra por sessão de orientação contratada.",
+            "Preço de venda — É o meio escolhido pelo cliente para quitar a compra."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0329",
+          "ss": [
+            "Análise de custos para precificação — Garante conhecer a disposição de pagar apenas com informações internas.",
+            "Aplicação de modelo de cobrança — O laboratório cobra por sessão de orientação contratada."
+          ],
+          "vector": "FU"
+        },
+        {
+          "id": "mkt26-0386",
+          "ss": [
+            "Variação regional de preço — É uma decisão exclusiva de praça, ainda que se trate de valores ofertados.",
+            "Aplicação de forma de pagamento — A loja permite pagar por cartão ou dinheiro."
+          ],
+          "vector": "FU"
+        },
+        {
+          "id": "mkt26-0422",
+          "ss": [
+            "Parcelar um pagamento em cartão mantém o cartão classificado como meio de pagamento.",
+            "O parcelamento define os termos comerciais de uma compra, e o cartão identifica como ela é liquidada."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0423",
+          "ss": [
+            "Uma coleção pode reunir modelos relacionados de um produto.",
+            "A política comercial pode prever preços diferentes entre regiões."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0454",
+          "ss": [
+            "Preço de venda — É o meio escolhido pelo cliente para quitar a compra.",
+            "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+          ],
+          "vector": "FU"
+        },
+        {
+          "id": "mkt26-0657",
+          "ss": [
+            "A mochila oferecida ao público é um produto tangível.",
+            "Cartão é uma forma de pagamento."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0700",
+          "ss": [
+            "Produto tangível — É definido pela ausência de atributos físicos visíveis.",
+            "Linha de produtos — Designa a sequência de visitas programadas para a equipe comercial."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "pages": "11–13",
+      "propositions": [
+        {
+          "text": "A comunicação de entrega no mesmo dia precisa ser revisada quando a logística só consegue cumprir o prazo no dia seguinte.",
+          "truth": "V"
+        },
+        {
+          "text": "A demonstração interativa conduzida por um representante integra a venda pessoal.",
+          "truth": "U"
+        },
+        {
+          "text": "A forma de expor um item no contexto de compra pode favorecer sua visibilidade.",
+          "truth": "U"
+        },
+        {
+          "text": "A praça inclui os canais por meio dos quais a oferta é disponibilizada e chega ao comprador.",
+          "truth": "V"
+        },
+        {
+          "text": "A região de venda delimita a área em que a empresa comercializa a oferta.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de alinhamento do composto — A empresa anuncia atendimento noturno e disponibiliza vagas nesse período.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de assessoria de imprensa — O negócio prepara material para canais de notícias compatíveis com seu público.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de cobertura de distribuição — A rede mapeia os bairros a que consegue entregar dentro do prazo.",
+          "truth": "V"
+        },
+        {
+          "text": "O alinhamento do composto exige compatibilidade entre o prazo anunciado e a possibilidade efetiva de distribuição.",
+          "truth": "V"
+        },
+        {
+          "text": "Um depósito é um ponto de estoque usado na distribuição.",
+          "truth": "V"
+        },
+        {
+          "text": "Um formulário digital que recebe e confirma encomendas pode constituir um canal de praça.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0032",
+          "ss": [
+            "Propaganda — É o procedimento de armazenar produtos até a data da retirada.",
+            "Aplicação de alinhamento do composto — A empresa anuncia atendimento noturno e disponibiliza vagas nesse período."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0035",
+          "ss": [
+            "Local de estoque — É definido pelo slogan com que os consumidores reconhecem a marca.",
+            "Região de venda — Indica quem é o responsável por publicar as ações de promoção."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0062",
+          "ss": [
+            "Local de estoque — É definido pelo slogan com que os consumidores reconhecem a marca.",
+            "Cobertura de distribuição — Equivale ao número de unidades de um produto separado para estoque."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0167",
+          "ss": [
+            "Promoção de vendas — É o processo de escolher as regiões de atendimento permanente.",
+            "Aplicação de cobertura de distribuição — A rede mapeia os bairros a que consegue entregar dentro do prazo."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0201",
+          "ss": [
+            "Ponto de venda — É todo ponto de estoque, ainda que o comprador não possa fazer o pedido nele.",
+            "Cobertura de distribuição — Equivale ao número de unidades de um produto separado para estoque."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0295",
+          "ss": [
+            "Região de venda — Indica quem é o responsável por publicar as ações de promoção.",
+            "Canal de distribuição — É definido apenas por quem aparece num anúncio de mídia social."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0402",
+          "ss": [
+            "Região de venda — Indica quem é o responsável por publicar as ações de promoção.",
+            "Frete e logística — Se limitam à escolha da condição de parcelamento."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0482",
+          "ss": [
+            "A forma de expor um item no contexto de compra pode favorecer sua visibilidade.",
+            "A região de venda delimita a área em que a empresa comercializa a oferta."
+          ],
+          "vector": "UV"
+        },
+        {
+          "id": "mkt26-0527",
+          "ss": [
+            "Relações públicas e publicidade — São critérios de classificação do porte dos clientes empresariais.",
+            "Alinhamento do composto — É demonstrado quando cada área decide isoladamente e todas gastam o mesmo valor."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0640",
+          "ss": [
+            "Aplicação de assessoria de imprensa — O negócio prepara material para canais de notícias compatíveis com seu público.",
+            "Venda pessoal — Ocorre pela simples inclusão do valor no catálogo, sem interação de venda."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0692",
+          "ss": [
+            "A comunicação de entrega no mesmo dia precisa ser revisada quando a logística só consegue cumprir o prazo no dia seguinte.",
+            "O alinhamento do composto exige compatibilidade entre o prazo anunciado e a possibilidade efetiva de distribuição."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0733",
+          "ss": [
+            "Um formulário digital que recebe e confirma encomendas pode constituir um canal de praça.",
+            "A praça inclui os canais por meio dos quais a oferta é disponibilizada e chega ao comprador."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0774",
+          "ss": [
+            "A demonstração interativa conduzida por um representante integra a venda pessoal.",
+            "Um depósito é um ponto de estoque usado na distribuição."
+          ],
+          "vector": "UV"
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "pages": "13–14, quadros de ação",
+      "propositions": [
+        {
+          "text": "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+          "truth": "U"
+        },
+        {
+          "text": "A baixa participação em uma região pode motivar a contratação de um vendedor regional.",
+          "truth": "V"
+        },
+        {
+          "text": "A entrega de uma peça-piloto permite verificar uma tarefa da implantação.",
+          "truth": "V"
+        },
+        {
+          "text": "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ação de lançamento da coleção — O plano desdobra uma meta de coleção em tarefas com sequência observável.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ação de reunião com clientes do quadro 5w2h — A área elabora a lista de clientes a visitar e agenda os encontros.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de data-limite da ação — A equipe corrige um prazo inválido após confirmar a data com o responsável.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de when, quando — A seleção de modelos tem prazo até o final do mês.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de where, onde — A revisão de disponibilidade será feita no canal de pedidos online.",
+          "truth": "V"
+        },
+        {
+          "text": "As parcelas informam quando os recursos precisarão estar disponíveis para realizar os compromissos assumidos.",
+          "truth": "V"
+        },
+        {
+          "text": "How much estima o custo da tarefa indicada no quadro.",
+          "truth": "V"
+        },
+        {
+          "text": "Indicar uma área de implantação é insuficiente para deixar clara a responsabilidade se várias equipes trabalham nela.",
+          "truth": "V"
+        },
+        {
+          "text": "Levantar empresas com potencial de crescimento pode fazer parte do método de agendamento de visitas.",
+          "truth": "V"
+        },
+        {
+          "text": "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos.",
+          "truth": "U"
+        },
+        {
+          "text": "No 5W2H, When indica data ou período da ação.",
+          "truth": "V"
+        },
+        {
+          "text": "No quadro de ação, é adequado separar a necessidade de melhorar argumentação da sequência de selecionar um curso.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo What registra a ação a executar.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo de responsável identifica quem responde pela ação, enquanto a área indica onde ela ocorre.",
+          "truth": "V"
+        },
+        {
+          "text": "O quadro de implementação pode reservar uma coluna para o gasto total estimado de uma contratação.",
+          "truth": "V"
+        },
+        {
+          "text": "Um gasto com contratação pode ser distribuído em mais de um mês.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma planilha pode precisar de programação mensal mesmo quando já traz o custo total estimado da ação.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0038",
+          "ss": [
+            "Aplicação de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+            "Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0100",
+          "ss": [
+            "No quadro de ação, é adequado separar a necessidade de melhorar argumentação da sequência de selecionar um curso.",
+            "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0158",
+          "ss": [
+            "O quadro de implementação pode reservar uma coluna para o gasto total estimado de uma contratação.",
+            "No 5W2H, When indica data ou período da ação."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0198",
+          "ss": [
+            "Indicar uma área de implantação é insuficiente para deixar clara a responsabilidade se várias equipes trabalham nela.",
+            "O campo de responsável identifica quem responde pela ação, enquanto a área indica onde ela ocorre."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0227",
+          "ss": [
+            "Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.",
+            "Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0247",
+          "ss": [
+            "O campo How much mede o índice de satisfação do público após o lançamento.",
+            "Aplicação de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0333",
+          "ss": [
+            "Aplicação de where, onde — A revisão de disponibilidade será feita no canal de pedidos online.",
+            "O campo How much mede o índice de satisfação do público após o lançamento."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0358",
+          "ss": [
+            "A baixa participação em uma região pode motivar a contratação de um vendedor regional.",
+            "Um gasto com contratação pode ser distribuído em mais de um mês."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0414",
+          "ss": [
+            "Aplicação de data-limite da ação — A equipe corrige um prazo inválido após confirmar a data com o responsável.",
+            "Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0451",
+          "ss": [
+            "O campo What nomeia a tarefa que deve ser executada.",
+            "O campo How registra o valor a pagar pelo procedimento."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0455",
+          "ss": [
+            "Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.",
+            "Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0503",
+          "ss": [
+            "Aplicação de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.",
+            "O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0554",
+          "ss": [
+            "Uma planilha pode precisar de programação mensal mesmo quando já traz o custo total estimado da ação.",
+            "As parcelas informam quando os recursos precisarão estar disponíveis para realizar os compromissos assumidos."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0599",
+          "ss": [
+            "Aplicação de when, quando — A seleção de modelos tem prazo até o final do mês.",
+            "O campo Why indica quem recebeu a incumbência de realizar a ação."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0620",
+          "ss": [
+            "O campo How registra o valor a pagar pelo procedimento.",
+            "Aplicação de ação de reunião com clientes do quadro 5w2h — A área elabora a lista de clientes a visitar e agenda os encontros."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0636",
+          "ss": [
+            "Aplicação de ação de lançamento da coleção — O plano desdobra uma meta de coleção em tarefas com sequência observável.",
+            "Ação de capacitação no quadro 5W2H — Tem por objetivo principal comparar a qualidade dos produtos antes do envio."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0645",
+          "ss": [
+            "A entrega de uma peça-piloto permite verificar uma tarefa da implantação.",
+            "How much estima o custo da tarefa indicada no quadro."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0668",
+          "ss": [
+            "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+            "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0703",
+          "ss": [
+            "Levantar empresas com potencial de crescimento pode fazer parte do método de agendamento de visitas.",
+            "O campo What registra a ação a executar."
+          ],
+          "vector": "VV"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "pages": "14–15",
+      "propositions": [
+        {
+          "text": "A análise de reclamações pode registrar o encaminhamento de uma solução ao cliente.",
+          "truth": "V"
+        },
+        {
+          "text": "A comparação planejado e realizado perde clareza se os períodos medidos não são equivalentes.",
+          "truth": "V"
+        },
+        {
+          "text": "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+          "truth": "U"
+        },
+        {
+          "text": "A lucratividade é uma medida relativa ao resultado econômico e à receita.",
+          "truth": "U"
+        },
+        {
+          "text": "A periodicidade deve ser escolhida considerando quando será possível agir sobre os desvios.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de qualidade antes da entrega — A empresa descobre defeitos em produtos retidos antes que clientes os recebam.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+          "truth": "U"
+        },
+        {
+          "text": "As vendas podem ser examinadas por representante.",
+          "truth": "U"
+        },
+        {
+          "text": "Na avaliação de vendas, a equipe deve investigar causas antes de mudar todas as ações de uma região.",
+          "truth": "V"
+        },
+        {
+          "text": "O faturamento acompanha o valor das vendas em determinado período.",
+          "truth": "V"
+        },
+        {
+          "text": "Os responsáveis por um relatório devem estar explicitados no quadro de controle.",
+          "truth": "U"
+        },
+        {
+          "text": "Um relatório por região identifica onde apareceu o desvio, mas o contexto da execução é necessário para explicar sua origem.",
+          "truth": "U"
+        },
+        {
+          "text": "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação.",
+          "truth": "U"
+        },
+        {
+          "text": "Uma meta de vendas semanal precisa de relatório apurado em base temporal compatível.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0129",
+          "ss": [
+            "Os responsáveis por um relatório devem estar explicitados no quadro de controle.",
+            "O faturamento acompanha o valor das vendas em determinado período."
+          ],
+          "vector": "UV"
+        },
+        {
+          "id": "mkt26-0144",
+          "ss": [
+            "Na avaliação de vendas, a equipe deve investigar causas antes de mudar todas as ações de uma região.",
+            "Um relatório por região identifica onde apareceu o desvio, mas o contexto da execução é necessário para explicar sua origem."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0147",
+          "ss": [
+            "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+            "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0165",
+          "ss": [
+            "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+            "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0298",
+          "ss": [
+            "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes.",
+            "Qualidade antes da entrega — É conhecida integralmente pela análise de reclamações do mês."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0318",
+          "ss": [
+            "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+            "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0505",
+          "ss": [
+            "A periodicidade deve ser escolhida considerando quando será possível agir sobre os desvios.",
+            "As vendas podem ser examinadas por representante."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0571",
+          "ss": [
+            "Relatório de vendas — É a ferramenta que identifica somente defeitos do produto antes do envio.",
+            "Reunião periódica com a equipe — É usada exclusivamente para somar os valores de desembolso da campanha."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0589",
+          "ss": [
+            "Aplicação de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+            "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0596",
+          "ss": [
+            "Uma meta de vendas semanal precisa de relatório apurado em base temporal compatível.",
+            "A comparação planejado e realizado perde clareza se os períodos medidos não são equivalentes."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0610",
+          "ss": [
+            "A análise de reclamações pode registrar o encaminhamento de uma solução ao cliente.",
+            "A lucratividade é uma medida relativa ao resultado econômico e à receita."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0662",
+          "ss": [
+            "Ação corretiva — É qualquer anotação em relatório, ainda que não gere mudança no procedimento.",
+            "Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0677",
+          "ss": [
+            "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0708",
+          "ss": [
+            "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0710",
+          "ss": [
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+            "Aplicação de qualidade antes da entrega — A empresa descobre defeitos em produtos retidos antes que clientes os recebam."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0721",
+          "ss": [
+            "Comparação planejado versus realizado — Autoriza avaliar a meta de um mês por meio de vendas de outro mês sem ajuste.",
+            "Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "pages": "14–15, diagrama PDCA",
+      "propositions": [
+        {
+          "text": "A checagem compara os resultados do que foi realmente executado com a referência definida.",
+          "truth": "V"
+        },
+        {
+          "text": "A equipe deve escolher a referência de comparação antes de medir resultados.",
+          "truth": "V"
+        },
+        {
+          "text": "A etapa Do pode consistir em testar um procedimento com a equipe.",
+          "truth": "V"
+        },
+        {
+          "text": "A passagem de Act para Plan usa informações da rodada concluída.",
+          "truth": "V"
+        },
+        {
+          "text": "A solução eficaz pode ser incorporada à rotina depois do teste.",
+          "truth": "V"
+        },
+        {
+          "text": "Act usa a evidência da checagem para adotar a melhor resposta disponível e corrigir o que ainda precisa de ajuste.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+          "truth": "V"
+        },
+        {
+          "text": "O 5W2H pode indicar quem será responsável por uma ação de correção.",
+          "truth": "U"
+        },
+        {
+          "text": "O PDCA é contínuo e utiliza a informação produzida em uma rodada para revisar suas ações.",
+          "truth": "V"
+        },
+        {
+          "text": "O desvio residual identificado após aplicar uma correção pode orientar um novo Plan.",
+          "truth": "V"
+        },
+        {
+          "text": "Planejar no PDCA inclui estabelecer objetivos para um problema.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma solução que apresentou melhora pode ser incorporada em Act após a equipe verificar seus resultados.",
+          "truth": "V"
+        },
+        {
+          "text": "É pertinente manter registros da aplicação do teste para a passagem de Do a Check.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0012",
+          "ss": [
+            "Planejar no PDCA inclui estabelecer objetivos para um problema.",
+            "O 5W2H pode indicar quem será responsável por uma ação de correção."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0019",
+          "ss": [
+            "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0030",
+          "ss": [
+            "É pertinente manter registros da aplicação do teste para a passagem de Do a Check.",
+            "A checagem compara os resultados do que foi realmente executado com a referência definida."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0203",
+          "ss": [
+            "Aplicação de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+            "A etapa Plan implementa a solução escolhida depois que o teste já foi checado."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0253",
+          "ss": [
+            "Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0382",
+          "ss": [
+            "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+            "5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0384",
+          "ss": [
+            "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0429",
+          "ss": [
+            "Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+            "Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0517",
+          "ss": [
+            "A etapa Do pode consistir em testar um procedimento com a equipe.",
+            "A passagem de Act para Plan usa informações da rodada concluída."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0536",
+          "ss": [
+            "Uma solução que apresentou melhora pode ser incorporada em Act após a equipe verificar seus resultados.",
+            "Act usa a evidência da checagem para adotar a melhor resposta disponível e corrigir o que ainda precisa de ajuste."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0566",
+          "ss": [
+            "A equipe deve escolher a referência de comparação antes de medir resultados.",
+            "A solução eficaz pode ser incorporada à rotina depois do teste."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0593",
+          "ss": [
+            "A etapa Plan implementa a solução escolhida depois que o teste já foi checado.",
+            "Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0622",
+          "ss": [
+            "O desvio residual identificado após aplicar uma correção pode orientar um novo Plan.",
+            "O PDCA é contínuo e utiliza a informação produzida em uma rodada para revisar suas ações."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0637",
+          "ss": [
+            "PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.",
+            "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0767",
+          "ss": [
+            "PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.",
+            "A etapa Check aprova e implementa a solução definitiva antes de estudar os dados."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0784",
+          "ss": [
+            "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+            "Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la."
+          ],
+          "vector": "VF"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "pages": "5, 16",
+      "propositions": [
+        {
+          "text": "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+          "truth": "U"
+        },
+        {
+          "text": "A pesquisa bibliográfica usa materiais já publicados.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados.",
+          "truth": "U"
+        },
+        {
+          "text": "O registro da observação descreve ocorrências de um contexto definido.",
+          "truth": "U"
+        },
+        {
+          "text": "Observação científica — Pode ser substituída por suposição prévia sem registro do que aconteceu.",
+          "truth": "F"
+        },
+        {
+          "text": "Pesquisa bibliográfica — É definida pela coleta direta de depoimentos novos junto ao público.",
+          "truth": "F"
+        },
+        {
+          "text": "Um questionário pode registrar preferências entre horários de compra.",
+          "truth": "U"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0054",
+          "ss": [
+            "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados.",
+            "Observação científica — Pode ser substituída por suposição prévia sem registro do que aconteceu."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0171",
+          "ss": [
+            "Um questionário pode registrar preferências entre horários de compra.",
+            "A pesquisa bibliográfica usa materiais já publicados."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0338",
+          "ss": [
+            "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+            "O registro da observação descreve ocorrências de um contexto definido."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0391",
+          "ss": [
+            "Pesquisa bibliográfica — É definida pela coleta direta de depoimentos novos junto ao público.",
+            "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta."
+          ],
+          "vector": "FU"
+        }
+      ]
+    }
+  ]
+}
