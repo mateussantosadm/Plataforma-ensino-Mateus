@@ -1,0 +1,1075 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "128 itens do catálogo ativo, enunciados e opções inspecionados individualmente antes do limite de ferramentas; registro consolidado dos pareceres, sem nova consulta. A letra é o gabarito observado; U e X não significam aprovação.",
+  "counts": {
+    "GABARITO_CONFERIDO_PELA_LEITURA": 67,
+    "GABARITO_CONFERIDO_MAS_REESCREVER": 45,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 15,
+    "PENDENTE_CORRECAO_ENTREGAVEL": 1
+  },
+  "rounds": [
+    {
+      "round": 12,
+      "total": 44,
+      "counts": {
+        "GABARITO_CONFERIDO_PELA_LEITURA": 25,
+        "GABARITO_CONFERIDO_MAS_REESCREVER": 19
+      }
+    },
+    {
+      "round": 13,
+      "total": 41,
+      "counts": {
+        "GABARITO_CONFERIDO_PELA_LEITURA": 18,
+        "GABARITO_CONFERIDO_MAS_REESCREVER": 12,
+        "PENDENTE_FONTE_OU_AMBIGUIDADE": 11
+      }
+    },
+    {
+      "round": 14,
+      "total": 43,
+      "counts": {
+        "GABARITO_CONFERIDO_MAS_REESCREVER": 14,
+        "PENDENTE_FONTE_OU_AMBIGUIDADE": 4,
+        "GABARITO_CONFERIDO_PELA_LEITURA": 24,
+        "PENDENTE_CORRECAO_ENTREGAVEL": 1
+      }
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0248",
+      "chapter": 1,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "ordem de elaboração do sumário"
+    },
+    {
+      "id": "mkt26-0515",
+      "chapter": 1,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "delimitação do problema e distinção de ação"
+    },
+    {
+      "id": "mkt26-0648",
+      "chapter": 1,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "objetivo geral e síntese executiva"
+    },
+    {
+      "id": "mkt26-0725",
+      "chapter": 1,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "eliminar abertura desconexa; ordem do sumário"
+    },
+    {
+      "id": "mkt26-0053",
+      "chapter": 2,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "desloca foco de SWOT para controle"
+    },
+    {
+      "id": "mkt26-0186",
+      "chapter": 2,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "força interna"
+    },
+    {
+      "id": "mkt26-0302",
+      "chapter": 2,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "perguntar fator legal diretamente"
+    },
+    {
+      "id": "mkt26-0380",
+      "chapter": 2,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "ambiente legal externo e limitação interna"
+    },
+    {
+      "id": "mkt26-0388",
+      "chapter": 2,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "oportunidade tecnológica e concorrência"
+    },
+    {
+      "id": "mkt26-0400",
+      "chapter": 2,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "leitura numérica simples"
+    },
+    {
+      "id": "mkt26-0416",
+      "chapter": 2,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "evidências do diagnóstico"
+    },
+    {
+      "id": "mkt26-0446",
+      "chapter": 2,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "abertura desnecessária"
+    },
+    {
+      "id": "mkt26-0557",
+      "chapter": 2,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "origem interna versus externa"
+    },
+    {
+      "id": "mkt26-0631",
+      "chapter": 2,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "oportunidade e ameaça"
+    },
+    {
+      "id": "mkt26-0646",
+      "chapter": 2,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição direta de força"
+    },
+    {
+      "id": "mkt26-0696",
+      "chapter": 2,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "resposta à ameaça compatível com capacidade"
+    },
+    {
+      "id": "mkt26-0727",
+      "chapter": 2,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "quadro repetido"
+    },
+    {
+      "id": "mkt26-0789",
+      "chapter": 2,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de fator social/cultural"
+    },
+    {
+      "id": "mkt26-0271",
+      "chapter": 3,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "critérios de fornecedor"
+    },
+    {
+      "id": "mkt26-0344",
+      "chapter": 3,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "leitura de máximo pouco conceitual"
+    },
+    {
+      "id": "mkt26-0565",
+      "chapter": 3,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "finalidade do quadro de fornecedores"
+    },
+    {
+      "id": "mkt26-0578",
+      "chapter": 3,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "cenário repetido; fatores de compra"
+    },
+    {
+      "id": "mkt26-0586",
+      "chapter": 3,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "diferencial"
+    },
+    {
+      "id": "mkt26-0597",
+      "chapter": 3,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "distinguir crescimento e dimensão"
+    },
+    {
+      "id": "mkt26-0617",
+      "chapter": 3,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "intenção e compra observada"
+    },
+    {
+      "id": "mkt26-0658",
+      "chapter": 3,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "uniformidade da escala"
+    },
+    {
+      "id": "mkt26-0676",
+      "chapter": 3,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "integração dos três mercados"
+    },
+    {
+      "id": "mkt26-0690",
+      "chapter": 3,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "qualidade e prazo"
+    },
+    {
+      "id": "mkt26-0739",
+      "chapter": 3,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição direta do concorrente"
+    },
+    {
+      "id": "mkt26-0124",
+      "chapter": 4,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de benefício"
+    },
+    {
+      "id": "mkt26-0140",
+      "chapter": 4,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "recortes geográfico e comportamental"
+    },
+    {
+      "id": "mkt26-0154",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "retirar abertura; evidências da persona"
+    },
+    {
+      "id": "mkt26-0210",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "público empresarial"
+    },
+    {
+      "id": "mkt26-0219",
+      "chapter": 4,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "foco em motivação"
+    },
+    {
+      "id": "mkt26-0232",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "hipótese versus evidência"
+    },
+    {
+      "id": "mkt26-0250",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "ramo de atividade"
+    },
+    {
+      "id": "mkt26-0273",
+      "chapter": 4,
+      "round": 12,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "evidências da persona"
+    },
+    {
+      "id": "mkt26-0431",
+      "chapter": 4,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "aplicação da motivação"
+    },
+    {
+      "id": "mkt26-0432",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "trecho repetido"
+    },
+    {
+      "id": "mkt26-0522",
+      "chapter": 4,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "persona fundamentada"
+    },
+    {
+      "id": "mkt26-0533",
+      "chapter": 4,
+      "round": 12,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "benefícios distintos"
+    },
+    {
+      "id": "mkt26-0559",
+      "chapter": 4,
+      "round": 12,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "sensibilidade a preço"
+    },
+    {
+      "id": "mkt26-0654",
+      "chapter": 4,
+      "round": 12,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "diferença entre recortes"
+    },
+    {
+      "id": "mkt26-0762",
+      "chapter": 4,
+      "round": 12,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição demográfica"
+    },
+    {
+      "id": "mkt26-0045",
+      "chapter": 5,
+      "round": 13,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "posicionamento"
+    },
+    {
+      "id": "mkt26-0139",
+      "chapter": 5,
+      "round": 13,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "quadro p.9 não contém coluna separada de serviços"
+    },
+    {
+      "id": "mkt26-0218",
+      "chapter": 5,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "legibilidade"
+    },
+    {
+      "id": "mkt26-0757",
+      "chapter": 5,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "quadro p.9"
+    },
+    {
+      "id": "mkt26-0775",
+      "chapter": 5,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "coerência e posicionamento"
+    },
+    {
+      "id": "mkt26-0207",
+      "chapter": 6,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "mensuração da meta"
+    },
+    {
+      "id": "mkt26-0282",
+      "chapter": 6,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "relevância versus mensurabilidade"
+    },
+    {
+      "id": "mkt26-0294",
+      "chapter": 6,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "base de comparação"
+    },
+    {
+      "id": "mkt26-0334",
+      "chapter": 6,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "alcançabilidade"
+    },
+    {
+      "id": "mkt26-0336",
+      "chapter": 6,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "objetivo e meta"
+    },
+    {
+      "id": "mkt26-0694",
+      "chapter": 6,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "temporalidade"
+    },
+    {
+      "id": "mkt26-0738",
+      "chapter": 6,
+      "round": 13,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "pertinência do indicador"
+    },
+    {
+      "id": "mkt26-0238",
+      "chapter": 7,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "atributo e benefício"
+    },
+    {
+      "id": "mkt26-0339",
+      "chapter": 7,
+      "round": 13,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "serviço agregado"
+    },
+    {
+      "id": "mkt26-0343",
+      "chapter": 7,
+      "round": 13,
+      "letter": "B",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "definição de condição de pagamento não explicitada"
+    },
+    {
+      "id": "mkt26-0355",
+      "chapter": 7,
+      "round": 13,
+      "letter": "E",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "definições complementares de cobrança e pagamento"
+    },
+    {
+      "id": "mkt26-0365",
+      "chapter": 7,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "desconto no preço"
+    },
+    {
+      "id": "mkt26-0378",
+      "chapter": 7,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "custos, mercado e público"
+    },
+    {
+      "id": "mkt26-0381",
+      "chapter": 7,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "serviço agregado"
+    },
+    {
+      "id": "mkt26-0404",
+      "chapter": 7,
+      "round": 13,
+      "letter": "B",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "condição de pagamento não definida"
+    },
+    {
+      "id": "mkt26-0474",
+      "chapter": 7,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "classificação da assistência"
+    },
+    {
+      "id": "mkt26-0475",
+      "chapter": 7,
+      "round": 13,
+      "letter": "B",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "exemplos de condição e forma não explicitados"
+    },
+    {
+      "id": "mkt26-0607",
+      "chapter": 7,
+      "round": 13,
+      "letter": "D",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "modelo de cobrança sem definição detalhada"
+    },
+    {
+      "id": "mkt26-0612",
+      "chapter": 7,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "classificação da embalagem"
+    },
+    {
+      "id": "mkt26-0755",
+      "chapter": 7,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "qualidade e controle"
+    },
+    {
+      "id": "mkt26-0780",
+      "chapter": 7,
+      "round": 13,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "leitura numérica simples"
+    },
+    {
+      "id": "mkt26-0419",
+      "chapter": 8,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "coerência praça e promoção"
+    },
+    {
+      "id": "mkt26-0420",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "alinhar entrega e comunicação"
+    },
+    {
+      "id": "mkt26-0443",
+      "chapter": 8,
+      "round": 13,
+      "letter": "E",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "venda pessoal e merchandising apenas enumerados"
+    },
+    {
+      "id": "mkt26-0462",
+      "chapter": 8,
+      "round": 13,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "tabela repetida"
+    },
+    {
+      "id": "mkt26-0502",
+      "chapter": 8,
+      "round": 13,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "distinguir coberturas diretamente"
+    },
+    {
+      "id": "mkt26-0509",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "conceitos de promoção de vendas e merchandising não desenvolvidos"
+    },
+    {
+      "id": "mkt26-0535",
+      "chapter": 8,
+      "round": 13,
+      "letter": "D",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "venda pessoal e assessoria sem definição detalhada"
+    },
+    {
+      "id": "mkt26-0552",
+      "chapter": 8,
+      "round": 13,
+      "letter": "A",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "venda pessoal apenas listada"
+    },
+    {
+      "id": "mkt26-0558",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "distribuição e comunicação"
+    },
+    {
+      "id": "mkt26-0602",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "integração dos quatro Ps"
+    },
+    {
+      "id": "mkt26-0621",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "merchandising sem definição"
+    },
+    {
+      "id": "mkt26-0625",
+      "chapter": 8,
+      "round": 13,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de canal"
+    },
+    {
+      "id": "mkt26-0684",
+      "chapter": 8,
+      "round": 13,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "cobertura efetiva"
+    },
+    {
+      "id": "mkt26-0709",
+      "chapter": 8,
+      "round": 13,
+      "letter": "E",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "distinção de venda pessoal exige complemento"
+    },
+    {
+      "id": "mkt26-0734",
+      "chapter": 8,
+      "round": 13,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "classificação de feiras no exemplo p.11"
+    },
+    {
+      "id": "mkt26-0199",
+      "chapter": 9,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "finalidade do treinamento p.14"
+    },
+    {
+      "id": "mkt26-0236",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "entregável não definido expressamente"
+    },
+    {
+      "id": "mkt26-0272",
+      "chapter": 9,
+      "round": 14,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "distinguir What/Why/How"
+    },
+    {
+      "id": "mkt26-0304",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "ação e custo"
+    },
+    {
+      "id": "mkt26-0305",
+      "chapter": 9,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "reunião de prospecção versus controle"
+    },
+    {
+      "id": "mkt26-0426",
+      "chapter": 9,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "dependência de atividades"
+    },
+    {
+      "id": "mkt26-0472",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "cronograma repetido"
+    },
+    {
+      "id": "mkt26-0486",
+      "chapter": 9,
+      "round": 14,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "motivo e procedimento"
+    },
+    {
+      "id": "mkt26-0495",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "custo e desembolsos"
+    },
+    {
+      "id": "mkt26-0508",
+      "chapter": 9,
+      "round": 14,
+      "letter": "E",
+      "status": "PENDENTE_CORRECAO_ENTREGAVEL",
+      "note": "fonte diz agendar reunião; corrigir exigência de reuniões realizadas"
+    },
+    {
+      "id": "mkt26-0528",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "When versus How"
+    },
+    {
+      "id": "mkt26-0543",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "simplificar registro de custos"
+    },
+    {
+      "id": "mkt26-0594",
+      "chapter": 9,
+      "round": 14,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "parcelas e total"
+    },
+    {
+      "id": "mkt26-0660",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "treinamento e argumentação"
+    },
+    {
+      "id": "mkt26-0711",
+      "chapter": 9,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "coerência de data e custo"
+    },
+    {
+      "id": "mkt26-0716",
+      "chapter": 9,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "viabilidade"
+    },
+    {
+      "id": "mkt26-0744",
+      "chapter": 9,
+      "round": 14,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "sequência de tarefas"
+    },
+    {
+      "id": "mkt26-0798",
+      "chapter": 9,
+      "round": 14,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de Why"
+    },
+    {
+      "id": "mkt26-0254",
+      "chapter": 10,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "quadro p.16 confirma Paula"
+    },
+    {
+      "id": "mkt26-0435",
+      "chapter": 10,
+      "round": 14,
+      "letter": "D",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "interpretação econômica não desenvolvida no Word"
+    },
+    {
+      "id": "mkt26-0463",
+      "chapter": 10,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "p.16 diferencia defeitos e reclamações"
+    },
+    {
+      "id": "mkt26-0464",
+      "chapter": 10,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "intervalo de controle"
+    },
+    {
+      "id": "mkt26-0514",
+      "chapter": 10,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "quadro p.16"
+    },
+    {
+      "id": "mkt26-0525",
+      "chapter": 10,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "pauta de reunião p.16"
+    },
+    {
+      "id": "mkt26-0575",
+      "chapter": 10,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "distinguir indicadores sem extrapolar"
+    },
+    {
+      "id": "mkt26-0664",
+      "chapter": 10,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "periodicidades p.16"
+    },
+    {
+      "id": "mkt26-0689",
+      "chapter": 10,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "periodicidade"
+    },
+    {
+      "id": "mkt26-0697",
+      "chapter": 10,
+      "round": 14,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "indicador e meta"
+    },
+    {
+      "id": "mkt26-0740",
+      "chapter": 10,
+      "round": 14,
+      "letter": "C",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "definição de lucratividade não explicitada"
+    },
+    {
+      "id": "mkt26-0763",
+      "chapter": 10,
+      "round": 14,
+      "letter": "B",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "note": "definição de lucratividade não explicitada"
+    },
+    {
+      "id": "mkt26-0776",
+      "chapter": 10,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "investigação e correção conforme p.16"
+    },
+    {
+      "id": "mkt26-0778",
+      "chapter": 10,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "leitura numérica repetida"
+    },
+    {
+      "id": "mkt26-0278",
+      "chapter": 11,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "referência e resultado"
+    },
+    {
+      "id": "mkt26-0369",
+      "chapter": 11,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "Check e Act"
+    },
+    {
+      "id": "mkt26-0394",
+      "chapter": 11,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "decisão Act"
+    },
+    {
+      "id": "mkt26-0448",
+      "chapter": 11,
+      "round": 14,
+      "letter": "D",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "continuidade do ciclo"
+    },
+    {
+      "id": "mkt26-0506",
+      "chapter": 11,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "Check"
+    },
+    {
+      "id": "mkt26-0613",
+      "chapter": 11,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "Do após Plan"
+    },
+    {
+      "id": "mkt26-0618",
+      "chapter": 11,
+      "round": 14,
+      "letter": "A",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "interpretar evidência sem causalidade"
+    },
+    {
+      "id": "mkt26-0638",
+      "chapter": 11,
+      "round": 14,
+      "letter": "C",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de Check"
+    },
+    {
+      "id": "mkt26-0661",
+      "chapter": 11,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "note": "definição de Do"
+    },
+    {
+      "id": "mkt26-0751",
+      "chapter": 11,
+      "round": 14,
+      "letter": "E",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "novo Plan"
+    },
+    {
+      "id": "mkt26-0756",
+      "chapter": 11,
+      "round": 14,
+      "letter": "B",
+      "status": "GABARITO_CONFERIDO_PELA_LEITURA",
+      "note": "aplicação parcial"
+    }
+  ],
+  "limitations": [
+    "Não é revisão integral das justificativas.",
+    "Não importar nem substituir itens ativos; conservar histórico.",
+    "Os 79 itens restantes de endomarketing precisam de fonte específica.",
+    "Quadros das páginas 9 e 16 recuperados; reavaliar pendências de capítulos 5 e 10 em rodadas anteriores."
+  ]
+}
