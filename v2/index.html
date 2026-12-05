@@ -563,6 +563,123 @@ html[data-theme=dark][data-visual]:not([data-screen=home]) #app .custom-topic{mi
 html[data-theme=dark][data-visual]:not([data-screen=home]) #app :is(button,input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(min-width:540px){html[data-theme=dark][data-visual]:not([data-screen=home]) #app :is(.grid,.hub-grid){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card{grid-template-columns:34px minmax(0,1fr) 28px;gap:8px;padding:10px}html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) .visual-copy{width:68%;max-width:68%}}
+</style><style id="manual-design-v2">
+/* Manual de Identidade Visual e Design — 2026-12-05.
+ * Preserve existing approved theme tokens, markup, routes and data.
+ * Overrides only the dark appearance variants. */
+html[data-theme=dark][data-visual] {
+  --manual-radius: 16px;
+  --manual-gap: 12px;
+  --manual-card: linear-gradient(150deg,var(--paper),var(--bg));
+  --manual-track: var(--soft);
+  --manual-shadow: 0 6px 20px #00000024;
+}
+html[data-theme=dark][data-visual] body {
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--bg);
+  text-shadow:none;
+}
+html[data-theme=dark][data-visual] body>header {
+  background:var(--bg);border-bottom:1px solid var(--line);
+}
+html[data-theme=dark][data-visual] .top {max-width:1200px;min-height:64px}
+html[data-theme=dark][data-visual] .logo,
+html[data-theme=dark][data-visual] .site-menu summary {background:var(--paper);box-shadow:none;border:1px solid var(--line)}
+html[data-theme=dark][data-visual] .logo {font-style:normal}
+html[data-theme=dark][data-visual] .site-menu summary,
+html[data-theme=dark][data-visual] .iconbtn {min-height:44px;min-width:44px}
+html[data-theme=dark][data-visual] #app {min-width:0}
+html[data-theme=dark][data-visual] #app :is(h1,h2,h3,p) {text-shadow:none;overflow-wrap:anywhere}
+html[data-theme=dark][data-visual] #app .visual-hero {box-shadow:none;border-color:var(--line);border-radius:var(--manual-radius)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy h1 {color:var(--ink);font-weight:700;line-height:1.15}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy p {line-height:1.45;color:var(--ink)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy h1 span {color:var(--ink)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-photo {object-fit:cover;filter:none;opacity:.92}
+html[data-theme=dark][data-visual] #app .visual-hero .scene-motion {display:none}
+html[data-theme=dark][data-visual] #app .visual-hero>.visual-wave-svg {opacity:.35;height:22px}
+html[data-theme=dark][data-visual] #app .visual-hero::before,
+html[data-theme=dark][data-visual] #app .visual-hero::after {display:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {gap:var(--manual-gap);grid-auto-rows:auto;grid-template-rows:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) {
+  display:grid;grid-template-columns:26px minmax(0,1fr);grid-template-rows:auto;gap:8px;align-items:center;
+  min-height:112px;padding:14px 12px 25px;border-radius:var(--manual-radius);background:var(--manual-card);
+  color:var(--ink);border:1px solid var(--line);box-shadow:none;
+}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) h2 {font-size:16px;font-weight:650;line-height:1.3}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) p {font-size:13px;line-height:1.4;padding:0;color:var(--muted)}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) .glyph {width:26px;height:26px;background:none;color:var(--accent);box-shadow:none;align-self:start}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) .group-arrow {right:10px;bottom:6px}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child {border-radius:var(--manual-radius);box-shadow:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child .glyph {box-shadow:none}
+html[data-theme=dark][data-visual] #app .group-card::after {display:none}
+html[data-theme=dark][data-visual] #app .group-card>.visual-wave-svg {opacity:.1}
+html[data-theme=dark][data-visual] #app .group-card .group-arrow {background:none!important;box-shadow:none!important;color:var(--ink)!important;font-size:22px}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child .group-arrow {color:var(--visual-text)!important}
+html[data-theme=dark][data-visual] #app .group-card .glyph svg {stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme=dark][data-visual] #app .group-card:hover {border-color:var(--accent);transform:none}
+html[data-theme=dark][data-visual] #app .sectionhead::after {display:none}
+html[data-theme=dark][data-visual] #app .resume {background:var(--manual-card);color:var(--ink);box-shadow:none;border:1px solid var(--line);border-radius:var(--manual-radius)}
+html[data-theme=dark][data-visual] #app .resume .btn {background:var(--primary);color:#fff;min-height:44px}
+html[data-theme=dark][data-visual=feminino] #app .resume :is(strong,.muted,.small,.btn) {color:#fff}
+html[data-theme=dark][data-visual] #app .visual-ring {color:var(--ink)}
+html[data-theme=dark][data-visual] #app :is(.progress,.slim-progress) {background:var(--manual-track)}
+html[data-theme=dark][data-visual] #app :is(.progress,.slim-progress)>i {background:var(--accent)}
+html[data-theme=dark][data-visual] #app .slim-progress.complete>i {background:var(--green)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid {gap:var(--manual-gap)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child {
+  background:var(--manual-card);color:var(--ink);border:1px solid var(--line);
+  box-shadow:none;border-radius:var(--manual-radius);min-height:84px;
+  grid-template-columns:32px minmax(0,1fr) 24px;gap:12px;padding:16px;
+}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card h2 {font-size:clamp(16px,3.6cqw,20px);font-weight:650;line-height:1.3;color:var(--ink)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card p,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child p {color:var(--muted);font-size:14px;line-height:1.45}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card .glyph,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child .glyph {background:none;color:var(--accent);box-shadow:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card>.visual-wave-svg {display:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero .back {min-height:44px;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) {min-height:240px;aspect-ratio:auto;padding:20px 16px 32px}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) .visual-copy {width:60%;max-width:60%}
+html[data-theme=dark][data-visual][data-screen=study-group] #app .visual-hero[data-visual-art=study] {min-height:0;aspect-ratio:auto;background:var(--paper);padding:18px}
+html[data-theme=dark][data-visual][data-screen=study-group] #app .visual-hero[data-visual-art=study]>.visual-wave-svg {display:none}
+html[data-theme=dark][data-visual] #app :is(.study-reader,.reader-article,.question-card) {background:var(--paper);box-shadow:none;max-width:100%}
+html[data-theme=dark][data-visual] #app :is(.reader-article .study-part p,.question-card .question,.question-card .option .option-text) {font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+html[data-theme=dark][data-visual] #app :is(.btn,.option,.back,.text-action) {min-height:44px}
+html[data-theme=dark][data-visual] #app :is(.btn,.option,.back,.group-card):focus-visible,
+html[data-theme=dark][data-visual] #visual-dialog button:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+html[data-theme=dark][data-visual] #app .timer {font-variant-numeric:tabular-nums}
+html[data-theme=dark][data-visual] body>footer::after {opacity:.18}
+#visual-dialog .visual-choice {min-height:72px;box-shadow:none}
+@media(max-width:350px) {
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-template-columns:minmax(0,1fr)}
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) {min-height:82px}
+}
+@media(min-width:1024px) {
+ html[data-theme=dark][data-visual][data-screen=home] main {max-width:960px}
+ html[data-theme=dark][data-visual]:not([data-screen=home]) main {max-width:960px}
+}
+@media(prefers-reduced-motion:reduce) {
+ html[data-theme=dark][data-visual] *,html[data-theme=dark][data-visual] *::before,html[data-theme=dark][data-visual] *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+
+/* Preview uses the production palette and existing hero assets; no external requests. */
+#visual-dialog .visual-choice {gap:14px;align-items:center;padding:10px 12px;min-height:104px}
+#visual-dialog .visual-theme-preview {--pbg:#041725;--ppaper:#07273c;--paccent:#54d1ed;--pink:#f9fbff;--pline:#22536d;--ppale:#e8eaed;--ptext:#111820;display:grid;flex:0 0 138px;gap:4px;padding:5px;background:var(--pbg);border:1px solid var(--pline);border-radius:8px;color:var(--pink);overflow:hidden}
+#visual-dialog [data-choice=feminino] .visual-theme-preview {--pbg:#270514;--ppaper:#460b23;--paccent:#f889b5;--pink:#fff9fb;--pline:#793049;--ppale:#f9cbd5;--ptext:#281019}
+#visual-dialog .preview-scene {position:relative;display:block;isolation:isolate;min-height:35px;padding:6px;background:var(--ppaper);border-radius:4px;overflow:hidden}
+#visual-dialog .preview-scene img {position:absolute;z-index:-1;right:0;top:0;width:55%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,#000 35%)}
+#visual-dialog .preview-label {display:block;max-width:66%;font-size:8px;font-weight:700;line-height:1.2}
+#visual-dialog .preview-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+#visual-dialog .preview-cards>span {display:block;background:var(--ppaper);border:1px solid var(--pline);border-radius:3px;padding:3px;font-size:7px;line-height:1.2;min-width:0;overflow-wrap:anywhere}
+#visual-dialog .preview-cards .preview-study {grid-column:1/-1;background:var(--ppale);color:var(--ptext)}
+@media(max-width:350px){#visual-dialog .visual-theme-preview{flex-basis:112px}#visual-dialog .visual-choice{gap:8px}}
+
+/* Preserve original primary colors; avoid low-contrast gradient stops. */
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .btn:not(.secondary):not(.outline):not(.finish-ready) {background:var(--primary);color:#fff}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .btn:not(.secondary):not(.outline):not(.finish-ready):hover:not(:disabled),
+html[data-theme=dark][data-visual] #app .resume .btn:hover:not(:disabled) {background:var(--primary);color:#fff;box-shadow:inset 0 0 0 2px var(--accent)}
 </style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
@@ -897,6 +1014,9 @@ function visualInstall(){
   Object.assign(groupIcons,{
     study:'<path d="M12 6C9 3 5 3 2 5v15c4-2 7-2 10 0 3-2 6-2 10 0V5c-3-2-7-2-10 1Zm0 0v14"/>',
     practice:'<circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="m11 13 9-10m-4 1 4-1v4"/>',
+    quizlist:'<rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M8 10l2 2 4-4m-6 8 2 2 4-4M15 11h2m-2 6h2"/>',
+    layers:'<path d="m2 7 10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5"/>',
+    trophy:'<path d="M7 3h10v7a5 5 0 0 1-10 0V3Zm0 2H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4M12 15v5m-4 1h8"/>',
     review:'<path d="M20 7a9 9 0 0 0-15-2L2 8m0-5v5h5M4 17a9 9 0 0 0 15 2l3-3m0 5v-5h-5"/>',
     performance:'<rect x="3" y="14" width="4" height="7" rx=".8" fill="currentColor" stroke="none"/><rect x="10" y="9" width="4" height="12" rx=".8" fill="currentColor" stroke="none"/><rect x="17" y="3" width="4" height="18" rx=".8" fill="currentColor" stroke="none"/>',
     space:'<path d="M3 7V5h7l3 3h8v12H3z"/><path d="M3 20 6 10h16l-3 10"/>',
@@ -906,9 +1026,9 @@ function visualInstall(){
   });
   // Keep the original quiz and custom assessment engines; only organize the menu.
   practiceGroup=function(){groupPage('practice-group','Praticar','Resolva questões, faça quiz e simulados.',[
-    groupCard('Quiz por assunto','Questões rápidas e diretas.','practice',"listing('quiz')"),
-    groupCard('Questões por módulo','Pratique por tema da disciplina.','study','window.OSM_VISUAL_MODULES()'),
-    groupCard('Simulados','Teste seus conhecimentos de forma completa.','sim','window.OSM_VISUAL_SIMULADOS()')
+    groupCard('Quiz por assunto','Questões rápidas e diretas.','quizlist',"listing('quiz')"),
+    groupCard('Questões por módulo','Pratique por tema da disciplina.','layers','window.OSM_VISUAL_MODULES()'),
+    groupCard('Simulados','Teste seus conhecimentos de forma completa.','trophy','window.OSM_VISUAL_SIMULADOS()')
   ])};
   window.OSM_VISUAL_MODULES=function(){customSetup();const form=A.querySelector('.custom-form');if(form){const h=form.querySelector('h1');if(h)h.textContent='Questões por módulo';const intro=form.querySelector('p.muted');if(intro)intro.textContent='Escolha os módulos e a quantidade de questões. A correção aparece ao final.';const b=A.querySelector('.back');if(b){b.textContent='← Praticar';b.onclick=practiceGroup}}};
   window.OSM_VISUAL_SIMULADOS=function(){groupPage('sim-options','Simulados','Escolha como deseja realizar sua avaliação.',[groupCard('Simulados gerais','Questões de diferentes conteúdos.','sim',"listing('sim')"),groupCard('Simulado personalizado','Escolha temas e quantidade de questões.','custom','customSetup()')]);};
@@ -1013,15 +1133,25 @@ function visualInstall(){
     if(!dialog){
       dialog=node('dialog');dialog.id='visual-dialog';dialog.setAttribute('aria-labelledby','visual-dialog-title');
       dialog.innerHTML='<div class="eyebrow" id="visual-dialog-kicker"></div><h2 id="visual-dialog-title">Escolha seu tema</h2><p id="visual-dialog-description">Escolha uma das opções abaixo.</p><button type="button" class="visual-choice" data-choice="masculino"><span class="swatch" aria-hidden="true"></span><span><strong>Tema 1</strong></span></button><button type="button" class="visual-choice" data-choice="feminino"><span class="swatch" aria-hidden="true"></span><span><strong>Tema 2</strong></span></button><button type="button" id="visual-later" class="btn secondary full">Escolher depois</button>';
+      // Miniatura ilustrativa construída com os mesmos recursos e cores do painel.
+      dialog.querySelectorAll('.visual-choice').forEach(b=>{
+        const rose=b.dataset.choice==='feminino', preview=node('span','visual-theme-preview');
+        preview.setAttribute('aria-hidden','true');
+        const scene=node('span','preview-scene'),img=node('img');img.alt='';img.src=visualAssets['home-'+(rose?'rose':'blue')];scene.append(img);
+        const label=node('span','preview-label');label.textContent='Central de Estudos';scene.append(label);
+        const cards=node('span','preview-cards');
+        ['Estudar','Praticar','Revisar','Desempenho','Meu espaço'].forEach((name,i)=>{const tile=node('span');tile.textContent=name;tile.className=i===0?'preview-study':'';cards.append(tile)});
+        preview.append(scene,cards);b.querySelector('.swatch').replaceWith(preview);
+      });
       document.body.append(dialog);
       dialog.querySelectorAll('.visual-choice').forEach(b=>b.addEventListener('click',()=>selectVisual(b.dataset.choice)));
       dialog.addEventListener('cancel',event=>{if(!valid(chosen))event.preventDefault()});
       dialog.querySelector('#visual-later').addEventListener('click',()=>{if(typeof dialog.close==='function'&&dialog.open)dialog.close();else dialog.removeAttribute('open');});
     }
     dialog.querySelector('#visual-dialog-kicker').textContent='';
-    dialog.querySelector('#visual-dialog-title').textContent=first?'Parabéns, seu acesso foi aprovado!':'Escolha seu tema';
+    dialog.querySelector('#visual-dialog-title').textContent=first?'Parabéns, você foi aprovado. Escolha seu tema.':'Escolha seu tema';
     dialog.querySelector('#visual-dialog-description').textContent=first?'Escolha seu tema.':'';
-    dialog.querySelector('#visual-dialog-description').hidden=!first;
+    dialog.querySelector('#visual-dialog-description').hidden=true;
     dialog.querySelector('#visual-later').hidden=first;
     dialog.querySelectorAll('.visual-choice').forEach(b=>b.setAttribute('aria-pressed',String(chosen===b.dataset.choice)));
     document.querySelector('.site-menu')?.removeAttribute('open');
