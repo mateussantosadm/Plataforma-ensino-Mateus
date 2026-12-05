@@ -1,0 +1,2136 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 15,
+  "stage": 2,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 40,
+  "rationaleCount": 200,
+  "limitations": [
+    "Reformulações autorais, conservam formato e posição do gabarito; revisão final de redundância e dificuldade ainda pendente.",
+    "Não importar antes da homologação."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0083",
+      "chapter": 1,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O histórico empresarial deve destacar fatos que influenciaram os negócios.\n\nPORQUE\n\nII. Uma linha do tempo pode complementar a narrativa histórica.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O histórico seleciona acontecimentos relevantes. II é verdadeira: O roteiro prevê a linha do tempo como complemento, mas isso não explica por que os acontecimentos devem ser relevantes."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "4"
+      }
+    },
+    {
+      "id": "mkt26-0283",
+      "chapter": 1,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O sumário executivo apresenta a direção estratégica do plano.\n\nPORQUE\n\nII. A introdução delimita o problema de marketing que motivou o estudo.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A síntese inclui o direcionamento estratégico. II é verdadeira: A delimitação do problema é função da introdução, não a justificativa direta da função do sumário."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "3–4"
+      }
+    },
+    {
+      "id": "mkt26-0467",
+      "chapter": 1,
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A apresentação da empresa deve restringir-se aos resultados da pesquisa de mercado.\n\nPORQUE\n\nII. A apresentação identifica a empresa por elementos como nome, endereço e CNPJ.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Resultados da pesquisa pertencem à análise de mercado, e não substituem a identificação. II é verdadeira: Esses dados são expressamente listados na apresentação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "4"
+      }
+    },
+    {
+      "id": "mkt26-0531",
+      "chapter": 1,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O objetivo geral do trabalho deve enumerar todas as tarefas de coleta e análise de dados.\n\nPORQUE\n\nII. Os objetivos específicos podem incluir identificar o público-alvo e analisar o ambiente.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O objetivo geral expressa a finalidade ampla; os específicos desdobram as tarefas. II é verdadeira: O roteiro fornece exatamente esses exemplos de objetivos específicos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "4"
+      }
+    },
+    {
+      "id": "mkt26-0569",
+      "chapter": 1,
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A linha do tempo substitui a explicação dos fatos que influenciaram os negócios.\n\nPORQUE\n\nII. O breve histórico relata a evolução da empresa.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A linha do tempo é complementar ao texto. II é verdadeira: O histórico contextualiza a evolução da empresa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "4"
+      }
+    },
+    {
+      "id": "mkt26-0601",
+      "chapter": 1,
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A avaliação de resultados constitui a primeira fase de elaboração do plano de marketing.\n\nPORQUE\n\nII. O sumário executivo deve ser redigido antes de se definir a estrutura do plano.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O planejamento precede implementação e avaliação. II é falsa: O sumário é elaborado por último."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "3–5"
+      }
+    },
+    {
+      "id": "mkt26-0010",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A análise ambiental considera as condições próprias da empresa.\n\nPORQUE\n\nII. A avaliação das oportunidades deve considerar se elas são reais e viáveis.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A análise inclui ambiente interno. II é verdadeira: A avaliação de oportunidades é indicada no roteiro, mas não explica por si só a inclusão do ambiente interno."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0067",
+      "chapter": 2,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma interrupção externa de abastecimento pode constituir ameaça ao negócio.\n\nPORQUE\n\nII. A existência de demanda crescente garante que a empresa disponha de capacidade para aproveitá-la.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Uma condição externa desfavorável pode comprometer o negócio. II é falsa: O roteiro exige examinar a viabilidade da oportunidade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0114",
+      "chapter": 2,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Mudanças nos hábitos da população são classificadas como fatores legais.\n\nPORQUE\n\nII. Alterações de leis que incidem sobre a atividade integram o ambiente externo.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Hábitos de consumo são fatores sociais e culturais. II é verdadeira: Fatores legais são exemplos de condições externas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0223",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A quantidade de produtos em estoque próprio caracteriza um fator político-econômico externo.\n\nPORQUE\n\nII. A análise ambiental deve considerar também as condições internas da empresa.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Estoque próprio é uma condição da organização. II é verdadeira: O roteiro exige examinar os ambientes interno e externo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0281",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma equipe própria qualificada pode representar força.\n\nPORQUE\n\nII. Uma mudança externa desfavorável pode representar ameaça.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Competência interna favorável pode ser uma força. II é verdadeira: A classificação de ameaças é distinta e não explica diretamente a força da equipe."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0325",
+      "chapter": 2,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma alteração legislativa aplicável à atividade integra a análise externa.\n\nPORQUE\n\nII. A difusão de uma nova tecnologia no setor também integra a análise externa.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Legislação é fator legal. II é verdadeira: Tecnologia é outro fator externo; sua classificação não justifica a natureza legal da primeira."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0353",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A análise de fatores ecológicos consiste em verificar a legibilidade da logomarca.\n\nPORQUE\n\nII. A análise legal consiste em definir as cores utilizadas nos materiais de comunicação.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Legibilidade pertence às decisões de identidade visual. II é falsa: Cores da marca não caracterizam análise de legislação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5, 9"
+      }
+    },
+    {
+      "id": "mkt26-0488",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Os fatores tecnológicos externos são identificados exclusivamente pelas vendas do último mês.\n\nPORQUE\n\nII. As tendências do ambiente podem ser ignoradas quando a empresa apresenta pontos fortes.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: A análise tecnológica examina condições do setor. II é falsa: O roteiro inclui tendências independentemente dos pontos fortes internos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0549",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O ambiente interno é composto exclusivamente por leis e tendências externas.\n\nPORQUE\n\nII. A identificação de oportunidades dispensa o exame das limitações do empreendimento.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Leis e tendências são condições externas. II é falsa: O roteiro orienta examinar a viabilidade de aproveitar oportunidades."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0723",
+      "chapter": 2,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A presença de uma tendência favorável garante que ela produzirá os resultados esperados.\n\nPORQUE\n\nII. A análise de oportunidades deve examinar como viabilizar o empreendimento para aproveitá-las.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Uma condição favorável não garante resultados. II é verdadeira: O roteiro recomenda verificar como tornar a oportunidade aproveitável."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0728",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma deficiência na capacidade de atendimento da própria empresa pode representar fraqueza.\n\nPORQUE\n\nII. Toda condição desfavorável à empresa deve ser classificada como fraqueza, independentemente da origem.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A limitação é interna. II é falsa: Condições externas desfavoráveis podem ser ameaças."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0788",
+      "chapter": 2,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma ameaça é necessariamente uma deficiência interna do empreendimento.\n\nPORQUE\n\nII. A SWOT deve considerar cenários externos capazes de afetar o negócio.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Deficiência interna caracteriza fraqueza. II é verdadeira: O roteiro orienta identificar ameaças e estratégias de defesa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0108",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A análise da concorrência deve examinar os diferenciais da empresa perante ofertas similares.\n\nPORQUE\n\nII. Um diferencial competitivo só pode ser identificado pela comparação de preços.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro recomenda a comparação estratégica dos diferenciais. II é falsa: A análise também inclui qualidade, serviços e outros critérios."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6"
+      }
+    },
+    {
+      "id": "mkt26-0116",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Um prestador de manutenção pode integrar o mercado fornecedor.\n\nPORQUE\n\nII. Concorrentes podem atuar tanto em canais físicos quanto virtuais.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Serviços necessários à atividade integram o fornecimento. II é verdadeira: A atuação da concorrência não explica a classificação do prestador como fornecedor."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6"
+      }
+    },
+    {
+      "id": "mkt26-0264",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O mercado consumidor é composto pelos estabelecimentos que oferecem produtos similares ao mesmo público.\n\nPORQUE\n\nII. A pesquisa de mercado examina potenciais clientes e seu interesse pela oferta.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Essa definição corresponde ao mercado concorrente. II é verdadeira: A pesquisa de interesse dos potenciais clientes é prevista no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0349",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A pesquisa de mercado consiste em inserir gráficos sem interpretar seus resultados.\n\nPORQUE\n\nII. O tamanho atual do mercado é suficiente para representar suas perspectivas futuras.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O roteiro solicita interpretação dos resultados. II é falsa: Tamanho e perspectivas de crescimento são aspectos distintos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0415",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Os fatores decisivos de compra se restringem à dimensão total do mercado consumidor.\n\nPORQUE\n\nII. O prazo de entrega pode influenciar a escolha do consumidor.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Fatores de compra dizem respeito aos critérios de escolha. II é verdadeira: Prazo de entrega é um dos estímulos indicados."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5, 7"
+      }
+    },
+    {
+      "id": "mkt26-0652",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O fornecedor de menor preço é necessariamente o mais adequado, independentemente de outras condições.\n\nPORQUE\n\nII. A análise de fornecedores considera qualidade, preço e prazo de entrega.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro exige avaliação de múltiplos critérios. II é verdadeira: Esses três critérios estão expressamente previstos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "6"
+      }
+    },
+    {
+      "id": "mkt26-0717",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O tamanho do mercado integra a análise da demanda.\n\nPORQUE\n\nII. A distribuição geográfica dos clientes também deve ser examinada.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Tamanho é um dos aspectos do mercado consumidor. II é verdadeira: Distribuição geográfica é outro aspecto, não a explicação direta da necessidade de conhecer o tamanho."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0760",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A interpretação da pesquisa de mercado pode orientar decisões de marketing.\n\nPORQUE\n\nII. O interesse declarado por um produto equivale necessariamente a uma compra realizada.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro solicita interpretação de dados sobre potenciais clientes. II é falsa: Interesse declarado não comprova transação efetiva."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0097",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma persona pode incluir história, motivações e desafios.\n\nPORQUE\n\nII. A frequência de compra é uma variável comportamental.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Esses elementos integram a descrição da persona. II é verdadeira: Frequência é uma dimensão comportamental, mas não explica sozinha a necessidade de história e motivações."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7–8"
+      }
+    },
+    {
+      "id": "mkt26-0112",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A frequência de compra é uma variável geográfica.\n\nPORQUE\n\nII. A definição do público-alvo consiste em escolher um slogan para atender indistintamente toda a população.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Frequência pertence ao recorte comportamental. II é falsa: Público-alvo identifica segmentos que a empresa deseja atender."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0123",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A ocasião de compra e a frequência de compra são necessariamente o mesmo atributo.\n\nPORQUE\n\nII. A segmentação comportamental se limita à idade e à renda.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Ocasião refere-se à circunstância da compra; frequência, à recorrência. II é falsa: Idade e renda são demográficas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0191",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Atitudes e estilos de vida integram a segmentação psicográfica.\n\nPORQUE\n\nII. A cidade de residência integra exclusivamente a segmentação psicográfica.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro lista atitudes e estilos de vida. II é falsa: Cidade é uma variável geográfica."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0290",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O benefício procurado pelo consumidor corresponde ao custo da ação promocional da empresa.\n\nPORQUE\n\nII. O benefício procurado integra a análise comportamental do público.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Benefício diz respeito ao que o cliente busca na oferta. II é verdadeira: O roteiro inclui benefícios procurados entre os aspectos comportamentais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0375",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O nível de escolaridade é uma variável comportamental.\n\nPORQUE\n\nII. A profissão é uma variável demográfica no roteiro.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Escolaridade é demográfica. II é verdadeira: Profissão é listada no mesmo recorte."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0393",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O número de filiais pode caracterizar o público empresarial.\n\nPORQUE\n\nII. O ramo de atividade também pode caracterizar esse público.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Filiais estão entre os critérios para pessoas jurídicas. II é verdadeira: Ramo é outro critério válido, mas não explica diretamente a escolha de número de filiais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8"
+      }
+    },
+    {
+      "id": "mkt26-0438",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Preço, qualidade e atendimento são exclusivamente características demográficas.\n\nPORQUE\n\nII. Esses atributos podem funcionar como estímulos no momento da compra.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Não são atributos demográficos dos consumidores. II é verdadeira: O roteiro lista esses estímulos na análise comportamental."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0483",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O público-alvo pode abranger mais de um segmento da população.\n\nPORQUE\n\nII. Os critérios geográficos podem incluir bairros e cidades.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A definição admite um segmento ou vários. II é verdadeira: Bairros e cidades são critérios geográficos, mas não justificam diretamente a possibilidade de selecionar vários segmentos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0542",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma persona pode ser construída sem considerar qualquer dado real dos clientes.\n\nPORQUE\n\nII. A persona representa ficticiamente um perfil de cliente ideal.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro exige fundamentação em dados reais. II é verdadeira: A representação é fictícia, não um cadastro de uma pessoa real."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8"
+      }
+    },
+    {
+      "id": "mkt26-0672",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Estilo de vida é uma variável obtida exclusivamente pela contagem de compras.\n\nPORQUE\n\nII. O lugar habitual de compra integra o recorte comportamental.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Estilo de vida é uma característica psicográfica. II é verdadeira: O roteiro inclui o local habitual de compra entre os critérios comportamentais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0722",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Faixa etária é um critério geográfico de segmentação.\n\nPORQUE\n\nII. País e região são critérios demográficos de segmentação.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Faixa etária é demográfica. II é falsa: País e região são geográficos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0758",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O benefício buscado em um produto pertence ao recorte demográfico.\n\nPORQUE\n\nII. A frequência de compra permite distinguir compradores habituais e ocasionais.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Benefício procurado é comportamental. II é verdadeira: Frequência descreve a recorrência das compras."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0793",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Renda e escolaridade são os únicos critérios do recorte comportamental.\n\nPORQUE\n\nII. A sensibilidade ao preço é necessariamente uma variável geográfica.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Renda e escolaridade são demográficas. II é falsa: Sensibilidade ao preço é um estímulo de compra, não uma localização."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    }
+  ]
+}
