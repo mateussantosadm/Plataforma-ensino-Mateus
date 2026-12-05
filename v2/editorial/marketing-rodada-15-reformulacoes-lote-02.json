@@ -1,0 +1,367 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 15,
+  "stage": 2,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 7,
+  "rationaleCount": 35,
+  "limitations": [
+    "Propostas autorais de substituição; quadros originais das páginas 9, 14 e 16 inspecionados visualmente.",
+    "Formatos podem mudar; metadados e duplicidade semântica ainda precisam de validação.",
+    "Não importar; preservar catálogo ativo, demais disciplinas e histórico."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0139",
+      "chapter": 5,
+      "previousRound": 13,
+      "previousNote": "quadro p.9 não contém coluna separada de serviços",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No quadro comparativo de concorrentes do roteiro, quais critérios são apresentados como categorias de comparação?",
+      "format": "Questão objetiva",
+      "correct": "Área de atuação, público-alvo, pontos fortes, pontos fracos e outras informações relevantes.",
+      "originalAnswer": "D",
+      "why": "São as cinco categorias indicadas nas linhas do quadro.",
+      "options": [
+        "Área de atuação, custo previsto, responsável, prazo e desembolso.",
+        "Público-alvo, periodicidade, responsável, faturamento e lucro.",
+        "Preço, serviço, embalagem, garantia e logística como cinco categorias autônomas.",
+        "Área de atuação, público-alvo, pontos fortes, pontos fracos e outras informações relevantes.",
+        "Objetivo geral, metas, indicadores, prazo e custo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Área de atuação, custo previsto, responsável, prazo e desembolso.",
+          "rationale": "Custo, prazo e responsável pertencem ao plano de ação."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Público-alvo, periodicidade, responsável, faturamento e lucro.",
+          "rationale": "Periodicidade e responsável caracterizam o quadro de controle."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Preço, serviço, embalagem, garantia e logística como cinco categorias autônomas.",
+          "rationale": "Não são as cinco categorias do quadro apresentado."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Área de atuação, público-alvo, pontos fortes, pontos fracos e outras informações relevantes.",
+          "rationale": "São as cinco categorias indicadas nas linhas do quadro."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Objetivo geral, metas, indicadores, prazo e custo.",
+          "rationale": "São elementos de planejamento e controle, não as categorias do quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "9"
+      }
+    },
+    {
+      "id": "mkt26-0199",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "finalidade do treinamento p.14",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No exemplo de 5W2H, a ação de treinamento em técnicas de vendas busca aumentar a capacidade de argumentação nas vendas. Qual campo registra essa finalidade?",
+      "format": "Questão objetiva",
+      "correct": "Why (por quê?).",
+      "originalAnswer": "B",
+      "why": "O quadro registra a finalidade do treinamento no campo Why.",
+      "options": [
+        "What (o quê?).",
+        "Why (por quê?).",
+        "Where (onde?).",
+        "Who (quem?).",
+        "How much (quanto?)."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "What (o quê?).",
+          "rationale": "What identifica a ação a ser executada."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Why (por quê?).",
+          "rationale": "O quadro registra a finalidade do treinamento no campo Why."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Where (onde?).",
+          "rationale": "Where registra o local ou setor."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Who (quem?).",
+          "rationale": "Who indica o responsável."
+        },
+        {
+          "originalLetter": "E",
+          "option": "How much (quanto?).",
+          "rationale": "How much indica o custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0305",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "reunião de prospecção versus controle",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No plano de marketing, qual alternativa distingue uma reunião de prospecção com clientes potenciais de uma reunião periódica de avaliação com representantes comerciais?",
+      "format": "Questão objetiva",
+      "correct": "A primeira é ação de implementação voltada à ampliação de vendas; a segunda acompanha o trabalho e os resultados.",
+      "originalAnswer": "E",
+      "why": "O quadro 5W2H prevê reuniões com empresas potenciais; o quadro de avaliação prevê reuniões periódicas com representantes.",
+      "options": [
+        "Ambas são exclusivamente instrumentos de controle financeiro.",
+        "A reunião de prospecção avalia resultados anteriores e a de representantes inicia o diagnóstico externo.",
+        "Ambas substituem o estabelecimento de objetivos e metas.",
+        "A primeira define a marca e a segunda estabelece o preço.",
+        "A primeira é ação de implementação voltada à ampliação de vendas; a segunda acompanha o trabalho e os resultados."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Ambas são exclusivamente instrumentos de controle financeiro.",
+          "rationale": "A primeira visa oportunidades de venda e a segunda acompanha trabalho e resultados."
+        },
+        {
+          "originalLetter": "B",
+          "option": "A reunião de prospecção avalia resultados anteriores e a de representantes inicia o diagnóstico externo.",
+          "rationale": "Não corresponde às finalidades indicadas nos quadros."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Ambas substituem o estabelecimento de objetivos e metas.",
+          "rationale": "Reuniões não substituem objetivos."
+        },
+        {
+          "originalLetter": "D",
+          "option": "A primeira define a marca e a segunda estabelece o preço.",
+          "rationale": "Nenhuma tem essas funções nos exemplos."
+        },
+        {
+          "originalLetter": "E",
+          "option": "A primeira é ação de implementação voltada à ampliação de vendas; a segunda acompanha o trabalho e os resultados.",
+          "rationale": "O quadro 5W2H prevê reuniões com empresas potenciais; o quadro de avaliação prevê reuniões periódicas com representantes."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13–14, 16"
+      }
+    },
+    {
+      "id": "mkt26-0472",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "cronograma repetido",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual é a função do campo período (quando) no quadro de implementação do plano de marketing?",
+      "format": "Questão objetiva",
+      "correct": "Definir o prazo previsto para a realização de cada ação.",
+      "originalAnswer": "A",
+      "why": "O quadro associa ações aos respectivos períodos de realização.",
+      "options": [
+        "Definir o prazo previsto para a realização de cada ação.",
+        "Identificar o profissional responsável pela execução.",
+        "Explicar os procedimentos de execução.",
+        "Estimar o custo total da ação.",
+        "Indicar os critérios para classificar fornecedores."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Definir o prazo previsto para a realização de cada ação.",
+          "rationale": "O quadro associa ações aos respectivos períodos de realização."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Identificar o profissional responsável pela execução.",
+          "rationale": "Essa informação pertence ao campo responsável."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Explicar os procedimentos de execução.",
+          "rationale": "Pertence ao campo como."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Estimar o custo total da ação.",
+          "rationale": "Pertence ao campo custo previsto."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Indicar os critérios para classificar fornecedores.",
+          "rationale": "Não é finalidade do cronograma de implementação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0528",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "When versus How",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No 5W2H, como se distinguem os campos When e How?",
+      "format": "Questão objetiva",
+      "correct": "When indica quando executar; How descreve como executar.",
+      "originalAnswer": "A",
+      "why": "A distinção aparece nas colunas Quando e Como.",
+      "options": [
+        "When indica quando executar; How descreve como executar.",
+        "When define o responsável; How define o prazo.",
+        "When registra o motivo; How registra o custo.",
+        "When descreve o método; How define o local.",
+        "Ambos registram exclusivamente a data de execução."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "When indica quando executar; How descreve como executar.",
+          "rationale": "A distinção aparece nas colunas Quando e Como."
+        },
+        {
+          "originalLetter": "B",
+          "option": "When define o responsável; How define o prazo.",
+          "rationale": "Responsável é Who; prazo é When."
+        },
+        {
+          "originalLetter": "C",
+          "option": "When registra o motivo; How registra o custo.",
+          "rationale": "Motivo é Why; custo é How much."
+        },
+        {
+          "originalLetter": "D",
+          "option": "When descreve o método; How define o local.",
+          "rationale": "Método é How; local é Where."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Ambos registram exclusivamente a data de execução.",
+          "rationale": "How descreve procedimentos, não datas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0543",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "simplificar registro de custos",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual informação deve ser registrada em How much no 5W2H de uma ação de marketing?",
+      "format": "Questão objetiva",
+      "correct": "O custo previsto para executar a ação.",
+      "originalAnswer": "A",
+      "why": "O quadro identifica How much como Quanto, associado aos valores previstos.",
+      "options": [
+        "O custo previsto para executar a ação.",
+        "O método utilizado para contratar prestadores.",
+        "A data limite de execução.",
+        "O nome do responsável pela ação.",
+        "A justificativa estratégica da ação."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "O custo previsto para executar a ação.",
+          "rationale": "O quadro identifica How much como Quanto, associado aos valores previstos."
+        },
+        {
+          "originalLetter": "B",
+          "option": "O método utilizado para contratar prestadores.",
+          "rationale": "Pertence ao campo How."
+        },
+        {
+          "originalLetter": "C",
+          "option": "A data limite de execução.",
+          "rationale": "Pertence a When."
+        },
+        {
+          "originalLetter": "D",
+          "option": "O nome do responsável pela ação.",
+          "rationale": "Pertence a Who."
+        },
+        {
+          "originalLetter": "E",
+          "option": "A justificativa estratégica da ação.",
+          "rationale": "Pertence a Why."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0798",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousNote": "definição de Why",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No plano de ação estruturado pelo 5W2H, qual é a função do campo Why?",
+      "format": "Questão objetiva",
+      "correct": "Explicitar a razão ou finalidade pela qual a ação deve ser realizada.",
+      "originalAnswer": "D",
+      "why": "Why indica o motivo da ação, como demonstrado pelos exemplos do roteiro.",
+      "options": [
+        "Identificar a atividade que será executada.",
+        "Indicar o setor ou local da atividade.",
+        "Determinar o responsável pela atividade.",
+        "Explicitar a razão ou finalidade pela qual a ação deve ser realizada.",
+        "Registrar os procedimentos para executar a atividade."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Identificar a atividade que será executada.",
+          "rationale": "É a função de What."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Indicar o setor ou local da atividade.",
+          "rationale": "É a função de Where."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Determinar o responsável pela atividade.",
+          "rationale": "É a função de Who."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Explicitar a razão ou finalidade pela qual a ação deve ser realizada.",
+          "rationale": "Why indica o motivo da ação, como demonstrado pelos exemplos do roteiro."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Registrar os procedimentos para executar a atividade.",
+          "rationale": "É a função de How."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    }
+  ]
+}
