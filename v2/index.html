@@ -563,7 +563,107 @@ html[data-theme=dark][data-visual]:not([data-screen=home]) #app .custom-topic{mi
 html[data-theme=dark][data-visual]:not([data-screen=home]) #app :is(button,input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(min-width:540px){html[data-theme=dark][data-visual]:not([data-screen=home]) #app :is(.grid,.hub-grid){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card{grid-template-columns:34px minmax(0,1fr) 28px;gap:8px;padding:10px}html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) .visual-copy{width:68%;max-width:68%}}
-</style><link rel="stylesheet" href="./manual-design.css?v=20261205"></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
+</style><style id="manual-design-v2">
+/* Manual de Identidade Visual e Design — 2026-12-05.
+ * Preserve existing approved theme tokens, markup, routes and data.
+ * Overrides only the dark appearance variants. */
+html[data-theme=dark][data-visual] {
+  --manual-radius: 16px;
+  --manual-gap: 12px;
+  --manual-card: linear-gradient(150deg,var(--paper),var(--bg));
+  --manual-track: var(--soft);
+  --manual-shadow: 0 6px 20px #00000024;
+}
+html[data-theme=dark][data-visual] body {
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--bg);
+  text-shadow:none;
+}
+html[data-theme=dark][data-visual] body>header {
+  background:var(--bg);border-bottom:1px solid var(--line);
+}
+html[data-theme=dark][data-visual] .top {max-width:1200px;min-height:64px}
+html[data-theme=dark][data-visual] .logo,
+html[data-theme=dark][data-visual] .site-menu summary {background:var(--paper);box-shadow:none;border:1px solid var(--line)}
+html[data-theme=dark][data-visual] .logo {font-style:normal}
+html[data-theme=dark][data-visual] .site-menu summary,
+html[data-theme=dark][data-visual] .iconbtn {min-height:44px;min-width:44px}
+html[data-theme=dark][data-visual] #app {min-width:0}
+html[data-theme=dark][data-visual] #app :is(h1,h2,h3,p) {text-shadow:none;overflow-wrap:anywhere}
+html[data-theme=dark][data-visual] #app .visual-hero {box-shadow:none;border-color:var(--line);border-radius:var(--manual-radius)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy h1 {color:var(--ink);font-weight:700;line-height:1.15}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy p {line-height:1.45;color:var(--ink)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-copy h1 span {color:var(--ink)}
+html[data-theme=dark][data-visual] #app .visual-hero .visual-photo {object-fit:cover;filter:none;opacity:.92}
+html[data-theme=dark][data-visual] #app .visual-hero .scene-motion {display:none}
+html[data-theme=dark][data-visual] #app .visual-hero>.visual-wave-svg {opacity:.35;height:22px}
+html[data-theme=dark][data-visual] #app .visual-hero::before,
+html[data-theme=dark][data-visual] #app .visual-hero::after {display:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {gap:var(--manual-gap);grid-auto-rows:auto;grid-template-rows:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) {
+  display:grid;grid-template-columns:26px minmax(0,1fr);grid-template-rows:auto;gap:8px;align-items:center;
+  min-height:112px;padding:14px 12px 25px;border-radius:var(--manual-radius);background:var(--manual-card);
+  color:var(--ink);border:1px solid var(--line);box-shadow:none;
+}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) h2 {font-size:16px;font-weight:650;line-height:1.3}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) p {font-size:13px;line-height:1.4;padding:0;color:var(--muted)}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) .glyph {width:26px;height:26px;background:none;color:var(--accent);box-shadow:none;align-self:start}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) .group-arrow {right:10px;bottom:6px}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child {border-radius:var(--manual-radius);box-shadow:none}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child .glyph {box-shadow:none}
+html[data-theme=dark][data-visual] #app .group-card::after {display:none}
+html[data-theme=dark][data-visual] #app .group-card>.visual-wave-svg {opacity:.1}
+html[data-theme=dark][data-visual] #app .group-card .group-arrow {background:none!important;box-shadow:none!important;color:var(--ink)!important;font-size:22px}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-card:first-child .group-arrow {color:var(--visual-text)!important}
+html[data-theme=dark][data-visual] #app .group-card .glyph svg {stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme=dark][data-visual] #app .group-card:hover {border-color:var(--accent);transform:none}
+html[data-theme=dark][data-visual] #app .sectionhead::after {display:none}
+html[data-theme=dark][data-visual] #app .resume {background:var(--manual-card);color:var(--ink);box-shadow:none;border:1px solid var(--line);border-radius:var(--manual-radius)}
+html[data-theme=dark][data-visual] #app .resume .btn {background:var(--primary);color:#fff;min-height:44px}
+html[data-theme=dark][data-visual=feminino] #app .resume :is(strong,.muted,.small,.btn) {color:#fff}
+html[data-theme=dark][data-visual] #app .visual-ring {color:var(--ink)}
+html[data-theme=dark][data-visual] #app :is(.progress,.slim-progress) {background:var(--manual-track)}
+html[data-theme=dark][data-visual] #app :is(.progress,.slim-progress)>i {background:var(--accent)}
+html[data-theme=dark][data-visual] #app .slim-progress.complete>i {background:var(--green)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid {gap:var(--manual-gap)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child {
+  background:var(--manual-card);color:var(--ink);border:1px solid var(--line);
+  box-shadow:none;border-radius:var(--manual-radius);min-height:84px;
+  grid-template-columns:32px minmax(0,1fr) 24px;gap:12px;padding:16px;
+}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card h2 {font-size:clamp(16px,3.6cqw,20px);font-weight:650;line-height:1.3;color:var(--ink)}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card p,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child p {color:var(--muted);font-size:14px;line-height:1.45}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card .glyph,
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card:first-child .glyph {background:none;color:var(--accent);box-shadow:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .group-grid .group-card>.visual-wave-svg {display:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero .back {min-height:44px;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) {min-height:240px;aspect-ratio:auto;padding:20px 16px 32px}
+html[data-theme=dark][data-visual]:not([data-screen=home]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) .visual-copy {width:60%;max-width:60%}
+html[data-theme=dark][data-visual][data-screen=study-group] #app .visual-hero[data-visual-art=study] {min-height:0;aspect-ratio:auto;background:var(--paper);padding:18px}
+html[data-theme=dark][data-visual][data-screen=study-group] #app .visual-hero[data-visual-art=study]>.visual-wave-svg {display:none}
+html[data-theme=dark][data-visual] #app :is(.study-reader,.reader-article,.question-card) {background:var(--paper);box-shadow:none;max-width:100%}
+html[data-theme=dark][data-visual] #app :is(.reader-article .study-part p,.question-card .question,.question-card .option .option-text) {font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+html[data-theme=dark][data-visual] #app :is(.btn,.option,.back,.text-action) {min-height:44px}
+html[data-theme=dark][data-visual] #app :is(.btn,.option,.back,.group-card):focus-visible,
+html[data-theme=dark][data-visual] #visual-dialog button:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+html[data-theme=dark][data-visual] #app .timer {font-variant-numeric:tabular-nums}
+html[data-theme=dark][data-visual] body>footer::after {opacity:.18}
+#visual-dialog .visual-choice {min-height:72px;box-shadow:none}
+@media(max-width:350px) {
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-template-columns:minmax(0,1fr)}
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-card:not(:first-child) {min-height:82px}
+}
+@media(min-width:1024px) {
+ html[data-theme=dark][data-visual][data-screen=home] main {max-width:960px}
+ html[data-theme=dark][data-visual]:not([data-screen=home]) main {max-width:960px}
+}
+@media(prefers-reduced-motion:reduce) {
+ html[data-theme=dark][data-visual] *,html[data-theme=dark][data-visual] *::before,html[data-theme=dark][data-visual] *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+</style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
 const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){const j=randomIndex(i+1);[b[i],b[j]]=[b[j],b[i]]}return b};
