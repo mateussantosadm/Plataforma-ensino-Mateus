@@ -1,0 +1,1351 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "70 candidatos dos capítulos 4–6",
+  "count": 70,
+  "difficultyDistribution": {
+    "Intermediária": 27,
+    "Fácil": 43
+  },
+  "reviewClusters": [
+    {
+      "key": "bases",
+      "note": "Diferenciar identificação direta, associação e aplicação; revisar excesso de classificações equivalentes.",
+      "ids": [
+        "mkt26-0073",
+        "mkt26-0034",
+        "mkt26-0762",
+        "mkt26-0191",
+        "mkt26-0375",
+        "mkt26-0672",
+        "mkt26-0722",
+        "mkt26-0164",
+        "mkt26-0749"
+      ]
+    },
+    {
+      "key": "persona",
+      "note": "Redundância forte entre 0159 e 0432; 0154 e 0542 cobram base real. Separar definição, construção e interpretação de dados.",
+      "ids": [
+        "mkt26-0159",
+        "mkt26-0099",
+        "mkt26-0154",
+        "mkt26-0219",
+        "mkt26-0432",
+        "mkt26-0542"
+      ]
+    },
+    {
+      "key": "comportamento",
+      "note": "Evitar repetição de benefícios e frequência; distinguir ocasião, recorrência e benefício.",
+      "ids": [
+        "mkt26-0096",
+        "mkt26-0124",
+        "mkt26-0123",
+        "mkt26-0290",
+        "mkt26-0758"
+      ]
+    },
+    {
+      "key": "empresas",
+      "note": "Diferenciar reconhecimento do conjunto de critérios e aplicação a público empresarial.",
+      "ids": [
+        "mkt26-0122",
+        "mkt26-0250",
+        "mkt26-0393"
+      ]
+    },
+    {
+      "key": "estimulos",
+      "note": "Sensibilidade e demais estímulos repetidos; variar objetivos sem extrapolar a página 7.",
+      "ids": [
+        "mkt26-0438",
+        "mkt26-0793",
+        "mkt26-0437",
+        "mkt26-0246",
+        "mkt26-0340",
+        "mkt26-0562"
+      ]
+    },
+    {
+      "key": "relacao",
+      "note": "Reavaliar asserções com vínculo lógico artificial, mesmo quando o gabarito está correto.",
+      "ids": [
+        "mkt26-0097",
+        "mkt26-0483",
+        "mkt26-0243",
+        "mkt26-0350",
+        "mkt26-0403"
+      ]
+    },
+    {
+      "key": "distratores",
+      "note": "Proposições falsas muito distantes do conceito ou absolutas; revisar plausibilidade.",
+      "ids": [
+        "mkt26-0112",
+        "mkt26-0598"
+      ]
+    },
+    {
+      "key": "marca",
+      "note": "Distinguir função da marca, slogan e padronização.",
+      "ids": [
+        "mkt26-0029",
+        "mkt26-0731",
+        "mkt26-0077"
+      ]
+    },
+    {
+      "key": "posicionamento",
+      "note": "0280, 0396 e 0795 têm forte sobreposição de objetivo; diversificar a interpretação da concorrência.",
+      "ids": [
+        "mkt26-0372",
+        "mkt26-0280",
+        "mkt26-0015",
+        "mkt26-0396",
+        "mkt26-0442",
+        "mkt26-0795"
+      ]
+    },
+    {
+      "key": "visual",
+      "note": "Manter foco nos critérios expressos de legibilidade e aplicação.",
+      "ids": [
+        "mkt26-0469"
+      ]
+    },
+    {
+      "key": "registro",
+      "note": "Distinguir registro de marca e domínio conforme roteiro, sem acrescentar requisitos jurídicos externos.",
+      "ids": [
+        "mkt26-0039",
+        "mkt26-0001",
+        "mkt26-0143"
+      ]
+    },
+    {
+      "key": "quadro",
+      "note": "Separar reconhecimento das categorias e análise comparativa; quadro da página 9 inspecionado.",
+      "ids": [
+        "mkt26-0139",
+        "mkt26-0180"
+      ]
+    },
+    {
+      "key": "meta",
+      "note": "0059 e 0065 cobram a mesma meta de lançamento; 0470, 0619 e 0590 repetem distinção de protótipo e lançamento. Variar competências.",
+      "ids": [
+        "mkt26-0059",
+        "mkt26-0146",
+        "mkt26-0240",
+        "mkt26-0470",
+        "mkt26-0619",
+        "mkt26-0673",
+        "mkt26-0065",
+        "mkt26-0590"
+      ]
+    },
+    {
+      "key": "objetivos",
+      "note": "Distinguir definições gerais de classificação de exemplos.",
+      "ids": [
+        "mkt26-0117",
+        "mkt26-0040",
+        "mkt26-0150",
+        "mkt26-0306",
+        "mkt26-0779"
+      ]
+    },
+    {
+      "key": "smart",
+      "note": "Distribuir requisitos SMART e introduzir julgamento de metas quando houver suporte.",
+      "ids": [
+        "mkt26-0072",
+        "mkt26-0282",
+        "mkt26-0334",
+        "mkt26-0694",
+        "mkt26-0161"
+      ]
+    },
+    {
+      "key": "estrategia",
+      "note": "Verificar vínculo com os quatro Ps sem duplicar capítulo 7–8.",
+      "ids": [
+        "mkt26-0460"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0073",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Segmentação geográfica",
+        "Segmentação demográfica",
+        "Segmentação psicográfica",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro bases a variáveis",
+      "reviewFlag": "bases",
+      "sourcePages": "p. 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0159",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Público-alvo",
+        "Persona"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir segmento de representação fictícia",
+      "reviewFlag": "persona",
+      "sourcePages": "7–8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0034",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação demográfica",
+        "Segmentação psicográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir atributos demográficos e psicográficos",
+      "reviewFlag": "bases",
+      "sourcePages": "p. 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0096",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação comportamental",
+        "Hábitos de consumo",
+        "Estímulos de compra"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer variáveis comportamentais",
+      "reviewFlag": "comportamento",
+      "sourcePages": "p. 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0122",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Público-alvo de pessoas jurídicas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer critérios do público empresarial",
+      "reviewFlag": "empresas",
+      "sourcePages": "p. 8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0099",
+      "chapter": 4,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Persona",
+        "Dados reais",
+        "Motivações"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar requisitos de construção de persona",
+      "reviewFlag": "persona",
+      "sourcePages": "p. 8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0124",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Benefícios procurados",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer o sentido de benefício buscado",
+      "reviewFlag": "comportamento",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0154",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Persona",
+        "Dados reais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a necessidade de fundamentação empírica",
+      "reviewFlag": "persona",
+      "sourcePages": "8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0219",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Persona",
+        "Motivações"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar componentes de motivação",
+      "reviewFlag": "persona",
+      "sourcePages": "8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0250",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Público-alvo de pessoas jurídicas",
+        "Ramo de atividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer critério empresarial",
+      "reviewFlag": "empresas",
+      "sourcePages": "8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0432",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Público-alvo",
+        "Persona"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir perfil geral e personagem fundamentado",
+      "reviewFlag": "persona",
+      "sourcePages": "7–8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0762",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação demográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer grupo de variáveis demográficas",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0097",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Persona",
+        "Frequência de compra"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar conceitos independentes",
+      "reviewFlag": "relacao",
+      "sourcePages": "7–8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0112",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Frequência de compra",
+        "Público-alvo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer duas classificações incorretas",
+      "reviewFlag": "distratores",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0123",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ocasião de compra",
+        "Frequência de compra",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir recorrência e ocasião",
+      "reviewFlag": "comportamento",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0191",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação psicográfica",
+        "Segmentação geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir atitudes e localização",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0290",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Benefícios procurados",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir benefício do custo promocional",
+      "reviewFlag": "comportamento",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0375",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Escolaridade",
+        "Profissão",
+        "Segmentação demográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar escolaridade e profissão",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0393",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Público-alvo de pessoas jurídicas",
+        "Filiais",
+        "Ramo de atividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar dois critérios empresariais independentes",
+      "reviewFlag": "empresas",
+      "sourcePages": "8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0438",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Estímulos de compra",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir estímulos e demografia",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0483",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Público-alvo",
+        "Segmentação geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar segmentação múltipla e critérios territoriais",
+      "reviewFlag": "relacao",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0542",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Persona",
+        "Dados reais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a base real de representação fictícia",
+      "reviewFlag": "persona",
+      "sourcePages": "8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0672",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação psicográfica",
+        "Lugar habitual de compra"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir estilo de vida e local de compra",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0722",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação demográfica",
+        "Segmentação geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar idade e território",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0758",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Benefícios procurados",
+        "Frequência de compra",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir benefício e recorrência de atributos demográficos",
+      "reviewFlag": "comportamento",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0793",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Segmentação demográfica",
+        "Sensibilidade ao preço"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar renda, escolaridade e estímulos",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0437",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Sensibilidade ao preço",
+        "Estímulos de compra"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer disposição de pagar",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0164",
+      "chapter": 4,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Sensibilidade ao preço",
+        "Frequência de compra",
+        "Distribuição geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar três variáveis a descrições",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0246",
+      "chapter": 4,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Estímulos de compra",
+        "Segmentação demográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer qualidade e atendimento como estímulos",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0340",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Sensibilidade ao preço",
+        "Marca",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar estímulos de compra",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0562",
+      "chapter": 4,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Prazo de pagamento",
+        "Segmentação comportamental",
+        "Renda"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prazo de pagamento e renda",
+      "reviewFlag": "estimulos",
+      "sourcePages": "7–8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0749",
+      "chapter": 4,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Frequência de compra",
+        "Segmentação geográfica",
+        "Segmentação comportamental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir recorrência e localização",
+      "reviewFlag": "bases",
+      "sourcePages": "7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0029",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Slogan",
+        "Posicionamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer características de slogan",
+      "reviewFlag": "marca",
+      "sourcePages": "p. 10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0372",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Marca"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir imagem desejada e identidade",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "8–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0280",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Concorrência",
+        "Diferencial competitivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar análise concorrencial ao posicionamento",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "p. 8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0469",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Logomarca",
+        "Legibilidade",
+        "Aplicação da marca"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer critérios de avaliação visual",
+      "reviewFlag": "visual",
+      "sourcePages": "p. 9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0731",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Padronização da marca",
+        "Identidade da empresa"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar coerência entre suportes de comunicação",
+      "reviewFlag": "marca",
+      "sourcePages": "p. 9–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0039",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Registro da marca",
+        "Slogan"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir proteção e comunicação de posicionamento",
+      "reviewFlag": "registro",
+      "sourcePages": "p. 10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0139",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro comparativo de concorrentes",
+        "Público-alvo",
+        "Área de atuação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer categorias do quadro da página 9",
+      "reviewFlag": "quadro",
+      "sourcePages": "9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0001",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ativação da marca",
+        "Registro de domínio"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir ativação e endereço digital",
+      "reviewFlag": "registro",
+      "sourcePages": "9–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0015",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Posicionamento",
+        "Análise da concorrência"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar confusão entre localização e imagem desejada",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "8–9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0077",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Logomarca",
+        "Slogan",
+        "Posicionamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir frase e identidade visual",
+      "reviewFlag": "marca",
+      "sourcePages": "9–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0143",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Registro de domínio",
+        "Registro da marca",
+        "Legibilidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir proteção, domínio e avaliação visual",
+      "reviewFlag": "registro",
+      "sourcePages": "9–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0243",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Aplicação da logomarca"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar tradição e aplicação visual como conceitos independentes",
+      "reviewFlag": "relacao",
+      "sourcePages": "8–9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0350",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Registro da marca",
+        "INPI",
+        "Slogan"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir proteção e memorização sem relação causal",
+      "reviewFlag": "relacao",
+      "sourcePages": "10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0598",
+      "chapter": 5,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Marca",
+        "Registro de domínio",
+        "Mercado concorrente"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar duas definições incorretas",
+      "reviewFlag": "distratores",
+      "sourcePages": "8–10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0396",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Posicionamento",
+        "Diferencial competitivo",
+        "Análise da concorrência"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer necessidade da comparação competitiva",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "8–9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0180",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Quadro comparativo de concorrentes",
+        "Público-alvo",
+        "Área de atuação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Interpretar a função conjunta de dois critérios",
+      "reviewFlag": "quadro",
+      "sourcePages": "5, 9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0442",
+      "chapter": 5,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Marca",
+        "Diferencial competitivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar coerência entre identidade e diferenciação",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "8–9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0795",
+      "chapter": 5,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Diferencial competitivo",
+        "Análise da concorrência"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar comparação de ofertas à imagem pretendida",
+      "reviewFlag": "posicionamento",
+      "sourcePages": "5–6, 8",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0059",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Metas SMART",
+        "Meta de lançamento",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer exemplo de meta numérica com prazo",
+      "reviewFlag": "meta",
+      "sourcePages": "p. 10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0117",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Objetivos",
+        "Metas",
+        "Estratégias de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir três níveis do planejamento",
+      "reviewFlag": "objetivos",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0040",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Objetivos",
+        "Metas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer desdobramento mensurável de objetivo",
+      "reviewFlag": "objetivos",
+      "sourcePages": "p. 10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0072",
+      "chapter": 6,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Metas SMART",
+        "Especificidade",
+        "Mensurabilidade",
+        "Alcançabilidade",
+        "Relevância",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar cinco requisitos SMART a suas funções",
+      "reviewFlag": "smart",
+      "sourcePages": "p. 10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0150",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Objetivos",
+        "Metas",
+        "Estratégias de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar os três elementos no exemplo docente",
+      "reviewFlag": "objetivos",
+      "sourcePages": "p. 11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0460",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Estratégia de marketing",
+        "Composto de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a combinação dos quatro Ps",
+      "reviewFlag": "estrategia",
+      "sourcePages": "p. 11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0282",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Metas SMART",
+        "Relevância",
+        "Mensurabilidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir pertinência e medida",
+      "reviewFlag": "smart",
+      "sourcePages": "10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0334",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Metas SMART",
+        "Alcançabilidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer viabilidade da meta",
+      "reviewFlag": "smart",
+      "sourcePages": "10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0694",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Metas SMART",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer prazo explícito",
+      "reviewFlag": "smart",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0146",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Meta de faturamento",
+        "Meta de lançamento",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir indicador monetário e quantidade de modelos",
+      "reviewFlag": "meta",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0161",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Metas SMART",
+        "Especificidade",
+        "Mensurabilidade",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer meta incompleta",
+      "reviewFlag": "smart",
+      "sourcePages": "10",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0240",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Meta de lançamento",
+        "Meta de faturamento",
+        "Mensurabilidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir indicadores de metas diferentes",
+      "reviewFlag": "meta",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0306",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Objetivos",
+        "Metas SMART",
+        "Estratégias de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar duas confusões conceituais",
+      "reviewFlag": "objetivos",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0403",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Temporalidade",
+        "Estratégias de marketing",
+        "Canais de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar proposições independentes de planejamento",
+      "reviewFlag": "relacao",
+      "sourcePages": "10–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0470",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensurabilidade",
+        "Meta de lançamento",
+        "Controle"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir medida e execução da meta",
+      "reviewFlag": "meta",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0619",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Meta de lançamento",
+        "Metas SMART",
+        "Temporalidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir criação e lançamento e reconhecer requisito temporal",
+      "reviewFlag": "meta",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0673",
+      "chapter": 6,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Implementação",
+        "Estratégias de marketing",
+        "Metas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir ação preparatória e resultado",
+      "reviewFlag": "meta",
+      "sourcePages": "10–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0065",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Meta de lançamento",
+        "Objetivos",
+        "Estratégias de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer meta no exemplo docente",
+      "reviewFlag": "meta",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0590",
+      "chapter": 6,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Meta de lançamento",
+        "Mensurabilidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar indicador de modelos efetivamente lançados",
+      "reviewFlag": "meta",
+      "sourcePages": "11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0779",
+      "chapter": 6,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Objetivos",
+        "Meta de faturamento",
+        "Estratégia de produto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação das informações do exemplo",
+      "reviewFlag": "objetivos",
+      "sourcePages": "10–11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "limitations": [
+    "Classificação preliminar dos enunciados e respostas, não auditoria integral das alternativas e justificativas.",
+    "Rótulos conceituais não constituem vínculos com IDs oficiais. Dificuldade não calibrada empiricamente.",
+    "Agrupamentos são alertas pedagógicos, não contagem definitiva de duplicatas. Nenhum candidato deste lote recebeu dificuldade alta preliminar.",
+    "Não importar."
+  ],
+  "productionChanges": 0
+}
