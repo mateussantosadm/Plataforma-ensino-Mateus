@@ -876,7 +876,7 @@ html[data-theme=dark][data-visual]:is([data-screen=practice-group],[data-screen=
  grid-area:copy;position:relative;width:100%;max-width:100%;min-width:0;padding:0 0 8px;align-self:center;z-index:2;
 }
 html[data-theme=dark][data-visual]:is([data-screen=practice-group],[data-screen=revision-group]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review])>.visual-photo {
- grid-area:photo;position:relative;inset:auto;width:100%;max-width:100%;height:100%;min-height:0;min-width:0;
+ grid-area:photo;position:absolute;inset:0;width:100%;max-width:100%;height:100%;min-height:0;min-width:0;
  object-fit:contain;object-position:center bottom;align-self:stretch;opacity:1;
  mask-image:linear-gradient(90deg,transparent 0%,#000 10%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 10%);
 }
@@ -923,7 +923,7 @@ html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-car
  grid-area:book;position:relative;inset:auto;top:auto;right:auto;width:100%;height:auto;max-width:100%;max-height:90px;min-width:0;object-fit:contain;align-self:center;z-index:0;
 }
 html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:first-child>.group-arrow {grid-area:arrow;position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1;align-self:center;margin:0}
-html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-auto-rows:1fr;align-items:stretch}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-auto-rows:auto;grid-template-rows:auto repeat(2,1fr);align-items:stretch}
 html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child) {
  grid-template-areas:"icon copy" ". arrow";grid-template-rows:1fr auto;row-gap:5px;
  grid-template-columns:clamp(25px,7cqw,44px) minmax(0,1fr);padding:clamp(10px,2.5cqw,15px);align-items:start;
@@ -971,6 +971,42 @@ html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=pra
 @media(max-width:300px){
  html[data-theme=dark][data-visual]:is([data-screen=practice-group],[data-screen=revision-group]) #app .visual-hero:is([data-visual-art=practice],[data-visual-art=review]) {grid-template-columns:minmax(0,1fr);grid-template-areas:"back" "copy" "photo";grid-template-rows:auto auto 100px;padding-right:12px}
  html[data-theme=dark][data-visual][data-screen=home] #app .hero.hero-multi.visual-hero[data-visual-art=home] {grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "scene";grid-template-rows:auto 110px}
+}
+
+/* A common alignment axis for icons, labels and arrows. */
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) {
+ grid-template-columns:clamp(42px,10.8cqw,66px) minmax(0,1fr) clamp(30px,7.7cqw,46px);
+ align-items:center;column-gap:clamp(10px,2.5cqw,16px);
+}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child)>.glyph {
+ width:100%;height:auto;aspect-ratio:1;display:grid;place-items:center;align-self:center;justify-self:center;padding:0;margin:0;
+}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child)>.glyph svg {
+ width:68%;height:68%;display:block;flex:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child)>div {
+ align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start;gap:4px;
+ min-width:0;width:100%;padding:4px 0 4px clamp(9px,2.5cqw,15px);
+}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) h2 {margin:0;line-height:1.24;letter-spacing:-.25px;text-align:left}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) p {margin:0;line-height:1.38;text-align:left}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child)>.glyph {
+ display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;align-self:start;justify-self:center;padding:0;margin:0;
+}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child)>.glyph svg {
+ width:90%;height:90%;display:block;stroke-width:1.8;
+}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child)>div {
+ display:flex;flex-direction:column;align-self:start;gap:4px;
+}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child) h2 {margin:0;letter-spacing:-.2px}
+html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child) p {margin:0}
+@media(min-width:351px) and (max-width:480px) {
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-grid .group-card:not(:first-child) h2 {min-height:2.44em}
+}
+@media(max-width:350px) {
+ html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-template-rows:none;grid-auto-rows:auto}
+ html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) {grid-template-columns:34px minmax(0,1fr) 26px;column-gap:7px}
 }
 </style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
