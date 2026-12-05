@@ -760,48 +760,48 @@ html[data-theme=dark][data-visual][data-screen=study-group] #app .visual-hero[da
 html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid {
  display:grid;grid-template-columns:minmax(0,1fr);gap:var(--ref-gap);margin:0;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) {
  display:grid;grid-template-columns:clamp(42px,11.8cqw,74px) minmax(0,1fr) clamp(30px,8cqw,49px);
  gap:clamp(10px,3.1cqw,20px);align-items:center;
  min-height:clamp(78px,19.4cqw,121px);padding:clamp(11px,2.8cqw,18px) clamp(13px,4cqw,25px);
  background:var(--ref-card);color:var(--ink);border:1px solid var(--ref-border);
  border-radius:var(--ref-radius);box-shadow:0 3px 8px #0003,inset 0 1px 0 #ffffff10;isolation:isolate;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card>div {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child)>div {
  padding:1px 0 1px clamp(10px,3cqw,19px);border-left:1px solid var(--ref-border);min-width:0;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card h2 {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) h2 {
  font-size:clamp(17px,4.55cqw,28px);font-weight:700;line-height:1.13;margin:0 0 4px;color:inherit;overflow-wrap:break-word;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card p {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) p {
  font-size:clamp(13px,3.45cqw,21px);line-height:1.27;color:inherit;margin:0;overflow-wrap:break-word;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card .glyph {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) .glyph {
  display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;margin:0;background:none;color:var(--accent);box-shadow:none;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card .glyph svg {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) .glyph svg {
  width:76%;height:76%;stroke-width:1.8;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card .group-arrow,
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) .group-arrow,
 html[data-theme=dark][data-visual][data-screen=home] #app .group-card .group-arrow {
  display:grid;place-items:center;border-radius:50%;background:var(--ref-highlight)!important;color:#fff!important;
  box-shadow:0 3px 5px #0004,inset 0 1px 0 #ffffff22!important;font-size:clamp(19px,5.1cqw,31px);font-weight:700;line-height:1;
 }
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card .group-arrow {
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) .group-arrow {
  width:100%;height:auto;aspect-ratio:1;align-self:center;
 }
-html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid .group-card {
+html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid :is(.group-card,.group-card:first-child) {
  background:var(--ref-light);color:var(--visual-text);border:1px solid #ffffff99;
 }
-html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid .group-card>div {border-left-color:#76808a70}
-html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid .group-card .glyph {
+html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid :is(.group-card,.group-card:first-child)>div {border-left-color:#76808a70}
+html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid :is(.group-card,.group-card:first-child) .glyph {
  background:var(--ref-icon-light);color:var(--ref-icon-dark);border-radius:10px;box-shadow:0 2px 3px #0001;
 }
-html[data-theme=dark][data-visual][data-screen=revision-group] #app .group-grid .group-card .glyph {
+html[data-theme=dark][data-visual][data-screen=revision-group] #app .group-grid :is(.group-card,.group-card:first-child) .glyph {
  background:var(--ref-highlight);color:#fff;border-radius:10px;box-shadow:0 2px 5px #0003;
 }
-html[data-theme=dark][data-visual][data-screen=study-group] #app .group-grid .group-card .glyph {color:var(--ink)}
-html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card:hover {
+html[data-theme=dark][data-visual][data-screen=study-group] #app .group-grid :is(.group-card,.group-card:first-child) .glyph {color:var(--ink)}
+html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child):hover {
  border-color:var(--accent);box-shadow:0 3px 8px #0003,inset 0 0 0 1px var(--accent);transform:none;
 }
 html[data-theme=dark][data-visual][data-screen=home] #app .hero.hero-multi.visual-hero {
@@ -845,8 +845,22 @@ html[data-theme=dark][data-visual]:is([data-screen=home],[data-screen=study-grou
 }
 @media(max-width:350px) {
  html[data-theme=dark][data-visual][data-screen=home] #app .group-grid {grid-template-columns:minmax(0,1fr)}
- html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid .group-card {grid-template-columns:36px minmax(0,1fr) 28px;gap:8px;padding:10px}
+ html[data-theme=dark][data-visual]:is([data-screen=study-group],[data-screen=practice-group],[data-screen=revision-group]) #app .group-grid :is(.group-card,.group-card:first-child) {grid-template-columns:36px minmax(0,1fr) 28px;gap:8px;padding:10px}
  html[data-theme=dark][data-visual]:is([data-screen=practice-group],[data-screen=revision-group]) #app .visual-hero .visual-copy {width:65%;max-width:65%}
+}
+
+/* Explicit first-child overrides: prior Visual 05 promoted the first menu tile. */
+html[data-theme=dark][data-visual][data-screen=study-group] #app .group-grid .group-card:first-child {
+ background:var(--ref-card);color:var(--ink);border-color:var(--ref-border);
+}
+html[data-theme=dark][data-visual][data-screen=study-group] #app .group-grid .group-card:first-child :is(p,.glyph) {
+ color:var(--ink);background:none;
+}
+html[data-theme=dark][data-visual][data-screen=practice-group] #app .group-grid .group-card:first-child {
+ background:var(--ref-light);color:var(--visual-text);border-color:#ffffff99;
+}
+html[data-theme=dark][data-visual][data-screen=revision-group] #app .group-grid .group-card:first-child {
+ background:var(--ref-card);color:var(--ink);border-color:var(--ref-border);
 }
 </style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
