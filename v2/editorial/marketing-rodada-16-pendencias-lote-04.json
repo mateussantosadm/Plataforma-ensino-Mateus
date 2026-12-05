@@ -1,0 +1,1496 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 25,
+  "rationaleCount": 125,
+  "scope": "Todas as 25 pendências de PDCA no controle parcial 01",
+  "limitations": [
+    "Candidatos não comprovam correção da questão original.",
+    "Integração 5W2H–PDCA explicitada como aplicação autoral, não formulação literal docente.",
+    "Verificar concentração de questões similares, dificuldade, distribuição de gabaritos e compatibilidade do histórico antes de importar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0022",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de execução incompleta no pdca — A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "Uma empresa planejou testar um novo atendimento durante quatro semanas, mas o aplicou durante apenas duas. Considere: I. A execução efetiva pertence à etapa Do. II. Na checagem, o resultado deve ser confrontado com o padrão esperado. III. A realização parcial comprova, por si só, a eficácia da solução. Estão corretas:",
+      "correct": "I e II, apenas.",
+      "why": "I e II decorrem das funções de Do e Check; III não é sustentada pela execução parcial.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II e III, apenas.",
+        "I e II, apenas.",
+        "III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também é correta."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "B",
+          "rationale": "III é incorreta e I é correta."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "C",
+          "rationale": "I e II decorrem das funções de Do e Check; III não é sustentada pela execução parcial."
+        },
+        {
+          "option": "III, apenas.",
+          "originalLetter": "D",
+          "rationale": "A execução parcial não comprova eficácia."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde execução com resultado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0141",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. Uma ação de melhoria pode ser descrita em um plano com prazo e responsável.\nPORQUE\nII. O quadro de implementação do roteiro prevê campos distintos para quando e quem executa a ação.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "A estrutura do quadro permite explicitar prazo e responsabilidade; sua aplicação à melhoria é uma integração autoral dos dois instrumentos.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são verdadeiras, e II justifica I.",
+        "I e II são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "A existência dos campos explica a possibilidade descrita em I."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "Os campos estão no quadro original."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "É possível usar os campos para organizar a ação."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "D",
+          "rationale": "A estrutura do quadro permite explicitar prazo e responsabilidade; sua aplicação à melhoria é uma integração autoral dos dois instrumentos."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas têm apoio na estrutura do quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0215",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Em uma aplicação conjunta do PDCA e do quadro 5W2H, qual informação deve ser definida para que a etapa Check tenha uma referência objetiva de comparação?",
+      "correct": "O objetivo ou padrão esperado estabelecido no planejamento.",
+      "why": "Check mede os resultados em relação aos objetivos e padrões; um cronograma de execução não substitui essa referência.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Somente o nome do responsável pela ação.",
+        "O objetivo ou padrão esperado estabelecido no planejamento.",
+        "A data de contratação de um prestador, independentemente da meta.",
+        "A lista de meios de divulgação disponíveis.",
+        "A soma dos custos sem especificar o resultado."
+      ],
+      "optionRationales": [
+        {
+          "option": "Somente o nome do responsável pela ação.",
+          "originalLetter": "A",
+          "rationale": "Responsabilidade não define o resultado esperado."
+        },
+        {
+          "option": "O objetivo ou padrão esperado estabelecido no planejamento.",
+          "originalLetter": "B",
+          "rationale": "Check mede os resultados em relação aos objetivos e padrões; um cronograma de execução não substitui essa referência."
+        },
+        {
+          "option": "A data de contratação de um prestador, independentemente da meta.",
+          "originalLetter": "C",
+          "rationale": "É informação de execução, não necessariamente padrão de desempenho."
+        },
+        {
+          "option": "A lista de meios de divulgação disponíveis.",
+          "originalLetter": "D",
+          "rationale": "São alternativas de comunicação, não uma referência de resultado por si mesmas."
+        },
+        {
+          "option": "A soma dos custos sem especificar o resultado.",
+          "originalLetter": "E",
+          "rationale": "Custo isolado não substitui o objetivo que será verificado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0239",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Execução incompleta no PDCA — É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma ação foi planejada para reduzir reclamações mensais, mas não foi executada integralmente. Qual conclusão é mais coerente com a distinção entre Do e Check?",
+      "correct": "Distinguir o grau de execução da ação dos resultados medidos antes de decidir a correção.",
+      "why": "Do executa; Check examina o resultado em relação ao esperado. A interpretação da execução incompleta é uma aplicação autoral dessa distinção.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Considerar o objetivo cumprido porque houve alguma execução.",
+        "Concluir que a estratégia é ineficaz sem observar resultados.",
+        "Excluir o objetivo original da avaliação.",
+        "Iniciar outra ação sem examinar o que ocorreu.",
+        "Distinguir o grau de execução da ação dos resultados medidos antes de decidir a correção."
+      ],
+      "optionRationales": [
+        {
+          "option": "Considerar o objetivo cumprido porque houve alguma execução.",
+          "originalLetter": "A",
+          "rationale": "A execução parcial não comprova cumprimento da meta."
+        },
+        {
+          "option": "Concluir que a estratégia é ineficaz sem observar resultados.",
+          "originalLetter": "B",
+          "rationale": "A etapa Check exige medição."
+        },
+        {
+          "option": "Excluir o objetivo original da avaliação.",
+          "originalLetter": "C",
+          "rationale": "O objetivo é referência de comparação."
+        },
+        {
+          "option": "Iniciar outra ação sem examinar o que ocorreu.",
+          "originalLetter": "D",
+          "rationale": "Isso elimina a informação necessária à decisão de melhoria."
+        },
+        {
+          "option": "Distinguir o grau de execução da ação dos resultados medidos antes de decidir a correção.",
+          "originalLetter": "E",
+          "rationale": "Do executa; Check examina o resultado em relação ao esperado. A interpretação da execução incompleta é uma aplicação autoral dessa distinção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0296",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de execução incompleta no pdca — A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe cada atividade à etapa do PDCA: I. Identificar o problema de atrasos. II. Testar uma solução para reduzir atrasos. III. Examinar os resultados do teste. IV. Implementar a melhor solução identificada. 1. Act. 2. Check. 3. Plan. 4. Do. Qual sequência corresponde a I, II, III e IV?",
+      "correct": "3 – 4 – 2 – 1.",
+      "why": "O diagrama da página 15 associa identificar problemas a Plan, testar soluções a Do, estudar resultados a Check e implementar a melhor solução a Act.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "3 – 4 – 2 – 1.",
+        "4 – 3 – 2 – 1.",
+        "3 – 2 – 4 – 1.",
+        "3 – 4 – 1 – 2.",
+        "1 – 4 – 2 – 3."
+      ],
+      "optionRationales": [
+        {
+          "option": "3 – 4 – 2 – 1.",
+          "originalLetter": "A",
+          "rationale": "O diagrama da página 15 associa identificar problemas a Plan, testar soluções a Do, estudar resultados a Check e implementar a melhor solução a Act."
+        },
+        {
+          "option": "4 – 3 – 2 – 1.",
+          "originalLetter": "B",
+          "rationale": "Troca identificação do problema e teste."
+        },
+        {
+          "option": "3 – 2 – 4 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca teste e estudo dos resultados."
+        },
+        {
+          "option": "3 – 4 – 1 – 2.",
+          "originalLetter": "D",
+          "rationale": "Troca estudo dos resultados e implementação da melhor solução."
+        },
+        {
+          "option": "1 – 4 – 2 – 3.",
+          "originalLetter": "E",
+          "rationale": "Troca identificação inicial e ação de melhoria."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0301",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Após a checagem de uma ação, a equipe identifica uma correção a implementar. Ao utilizar o quadro 5W2H para detalhar a correção, qual par de campos permite explicitar a responsabilidade e o custo?",
+      "correct": "Who e How much.",
+      "why": "Who indica quem executa e How much indica quanto custa. A combinação com Act é proposta de aplicação dos instrumentos.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Where e When.",
+        "Why e How.",
+        "Who e How much.",
+        "What e Why.",
+        "When e How."
+      ],
+      "optionRationales": [
+        {
+          "option": "Where e When.",
+          "originalLetter": "A",
+          "rationale": "Indicam local e prazo."
+        },
+        {
+          "option": "Why e How.",
+          "originalLetter": "B",
+          "rationale": "Indicam finalidade e procedimento."
+        },
+        {
+          "option": "Who e How much.",
+          "originalLetter": "C",
+          "rationale": "Who indica quem executa e How much indica quanto custa. A combinação com Act é proposta de aplicação dos instrumentos."
+        },
+        {
+          "option": "What e Why.",
+          "originalLetter": "D",
+          "rationale": "Indicam atividade e finalidade."
+        },
+        {
+          "option": "When e How.",
+          "originalLetter": "E",
+          "rationale": "Indicam prazo e modo de execução."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0441",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O plano de ação pode detalhar o procedimento de uma melhoria. II. A medição dos resultados é dispensada quando há um responsável definido. III. A checagem deve usar objetivos e padrões esperados como referência. Quais afirmativas estão corretas?",
+      "correct": "I e III, apenas.",
+      "why": "I aplica o campo How; III decorre da definição de Check; II é falsa porque atribuição de responsabilidade não substitui medição.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "III também é correta."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "II é falsa e I é correta."
+        },
+        {
+          "option": "I e III, apenas.",
+          "originalLetter": "D",
+          "rationale": "I aplica o campo How; III decorre da definição de Check; II é falsa porque atribuição de responsabilidade não substitui medição."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "II elimina indevidamente a checagem."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0746",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de pdca contínuo — O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "Julgue: I. O PDCA é apresentado como metodologia de qualidade que facilita a tomada de decisões. II. Seu uso deve limitar-se à primeira ação de melhoria. III. O plano de marketing deve permanecer em evolução. Qual sequência está correta?",
+      "correct": "V – F – V.",
+      "why": "O roteiro associa o PDCA à decisão, ao planejamento e à aplicação contínua para melhoria do negócio.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "V – V – F.",
+        "V – F – V.",
+        "F – F – V.",
+        "V – F – F.",
+        "F – V – V."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – V – F.",
+          "originalLetter": "A",
+          "rationale": "II é falsa e III é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "B",
+          "rationale": "O roteiro associa o PDCA à decisão, ao planejamento e à aplicação contínua para melhoria do negócio."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "C",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – F – F.",
+          "originalLetter": "D",
+          "rationale": "III também é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "originalLetter": "E",
+          "rationale": "I é verdadeira e II é falsa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0797",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Execução incompleta no PDCA — É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe possui registros das tarefas realizadas, mas ainda não dispõe de dados do indicador que pretendia melhorar. Qual etapa do PDCA permanece sem a evidência essencial para ser concluída?",
+      "correct": "Check, pois é necessário medir o resultado em relação ao esperado.",
+      "why": "O roteiro define Check pela verificação dos resultados; registro de tarefas não equivale à mensuração do indicador.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Plan, porque toda execução deve ocorrer antes do planejamento.",
+        "Do, porque o indicador substitui a execução das tarefas.",
+        "Act, porque o indicador é utilizado somente para escolher o responsável.",
+        "Todas as etapas estão concluídas, porque as tarefas foram registradas.",
+        "Check, pois é necessário medir o resultado em relação ao esperado."
+      ],
+      "optionRationales": [
+        {
+          "option": "Plan, porque toda execução deve ocorrer antes do planejamento.",
+          "originalLetter": "A",
+          "rationale": "O planejamento antecede a execução."
+        },
+        {
+          "option": "Do, porque o indicador substitui a execução das tarefas.",
+          "originalLetter": "B",
+          "rationale": "Do trata da implementação das ações."
+        },
+        {
+          "option": "Act, porque o indicador é utilizado somente para escolher o responsável.",
+          "originalLetter": "C",
+          "rationale": "A decisão corretiva depende da verificação, não apenas da atribuição de responsabilidade."
+        },
+        {
+          "option": "Todas as etapas estão concluídas, porque as tarefas foram registradas.",
+          "originalLetter": "D",
+          "rationale": "O registro das tarefas não comprova a etapa de checagem."
+        },
+        {
+          "option": "Check, pois é necessário medir o resultado em relação ao esperado.",
+          "originalLetter": "E",
+          "rationale": "O roteiro define Check pela verificação dos resultados; registro de tarefas não equivale à mensuração do indicador."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0049",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Em uma proposta de melhoria, associe os campos do quadro 5W2H: I. What. II. Why. III. How. IV. How much. 1. Custo previsto. 2. Ação a executar. 3. Procedimento. 4. Motivo da ação. Qual sequência está correta?",
+      "correct": "2 – 4 – 3 – 1.",
+      "why": "As correspondências são explicitadas nos cabeçalhos do quadro da página 14; sua aplicação à melhoria é autoral.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "2 – 4 – 3 – 1.",
+        "4 – 2 – 3 – 1.",
+        "2 – 3 – 4 – 1.",
+        "2 – 4 – 1 – 3.",
+        "1 – 4 – 3 – 2."
+      ],
+      "optionRationales": [
+        {
+          "option": "2 – 4 – 3 – 1.",
+          "originalLetter": "A",
+          "rationale": "As correspondências são explicitadas nos cabeçalhos do quadro da página 14; sua aplicação à melhoria é autoral."
+        },
+        {
+          "option": "4 – 2 – 3 – 1.",
+          "originalLetter": "B",
+          "rationale": "Troca ação e motivo."
+        },
+        {
+          "option": "2 – 3 – 4 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca motivo e procedimento."
+        },
+        {
+          "option": "2 – 4 – 1 – 3.",
+          "originalLetter": "D",
+          "rationale": "Troca procedimento e custo."
+        },
+        {
+          "option": "1 – 4 – 3 – 2.",
+          "originalLetter": "E",
+          "rationale": "Troca ação e custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0237",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O diagrama do PDCA apresentado no roteiro distingue testar possíveis soluções de estudar os resultados. Qual é a razão conceitual dessa distinção?",
+      "correct": "Testar corresponde a executar uma ação; estudar os resultados corresponde a verificar seus efeitos.",
+      "why": "O diagrama associa o teste a Do e o estudo dos resultados a Check.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Ambas as atividades são exclusivamente a formulação inicial de objetivos.",
+        "Estudar resultados equivale a definir o custo antes da execução.",
+        "Testar corresponde a executar uma ação; estudar os resultados corresponde a verificar seus efeitos.",
+        "Testar soluções é necessariamente a implementação final da melhor alternativa.",
+        "O teste torna dispensável qualquer estudo posterior."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambas as atividades são exclusivamente a formulação inicial de objetivos.",
+          "originalLetter": "A",
+          "rationale": "Plan é a etapa de planejamento."
+        },
+        {
+          "option": "Estudar resultados equivale a definir o custo antes da execução.",
+          "originalLetter": "B",
+          "rationale": "Checar resultados não é estimar custos."
+        },
+        {
+          "option": "Testar corresponde a executar uma ação; estudar os resultados corresponde a verificar seus efeitos.",
+          "originalLetter": "C",
+          "rationale": "O diagrama associa o teste a Do e o estudo dos resultados a Check."
+        },
+        {
+          "option": "Testar soluções é necessariamente a implementação final da melhor alternativa.",
+          "originalLetter": "D",
+          "rationale": "O diagrama distingue o teste da implementação da melhor solução em Act."
+        },
+        {
+          "option": "O teste torna dispensável qualquer estudo posterior.",
+          "originalLetter": "E",
+          "rationale": "Check permanece uma etapa do ciclo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0242",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "Uma empresa realiza uma correção após analisar um problema de atendimento. I. A execução da correção pode integrar Act. II. O ciclo termina definitivamente após a correção. III. Novos resultados podem ser acompanhados na continuidade do PDCA. Assinale as corretas.",
+      "correct": "I e III, apenas.",
+      "why": "Act executa ações de melhoria, e o caráter contínuo do método permite nova verificação.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "III também é correta."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "II é falsa e I é correta."
+        },
+        {
+          "option": "I e III, apenas.",
+          "originalLetter": "D",
+          "rationale": "Act executa ações de melhoria, e o caráter contínuo do método permite nova verificação."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "II contradiz o caráter cíclico."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0267",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados.",
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe escolheu uma correção para o problema encontrado em Check. Ao organizar essa correção, qual conjunto de informações corresponde à estrutura do quadro 5W2H?",
+      "correct": "Ação, motivo, local, prazo, responsável, procedimento e custo.",
+      "why": "Os sete campos aparecem no quadro docente. O emprego do quadro para organizar uma correção é uma aplicação conjunta proposta.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Apenas objetivo e indicador de desempenho.",
+        "Ação, motivo, local, prazo, responsável, procedimento e custo.",
+        "Apenas público-alvo, preço e canais de venda.",
+        "Somente ação, meta e resultado observado.",
+        "Nome da empresa, logomarca, slogan e contatos."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas objetivo e indicador de desempenho.",
+          "originalLetter": "A",
+          "rationale": "Esses dados não abrangem os sete campos."
+        },
+        {
+          "option": "Ação, motivo, local, prazo, responsável, procedimento e custo.",
+          "originalLetter": "B",
+          "rationale": "Os sete campos aparecem no quadro docente. O emprego do quadro para organizar uma correção é uma aplicação conjunta proposta."
+        },
+        {
+          "option": "Apenas público-alvo, preço e canais de venda.",
+          "originalLetter": "C",
+          "rationale": "São decisões do planejamento de marketing, não os sete campos."
+        },
+        {
+          "option": "Somente ação, meta e resultado observado.",
+          "originalLetter": "D",
+          "rationale": "Faltam vários elementos operacionais."
+        },
+        {
+          "option": "Nome da empresa, logomarca, slogan e contatos.",
+          "originalLetter": "E",
+          "rationale": "São dados de apresentação da empresa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0275",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "Em uma aplicação do PDCA, julgue: I. A realização de uma tarefa planejada integra Do. II. A simples conclusão da tarefa garante o alcance do padrão esperado. III. O exame de resultados integra Check. Qual sequência está correta?",
+      "correct": "V – F – V.",
+      "why": "A execução e a medição são etapas distintas; a tarefa concluída não demonstra sozinha o resultado.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "F – F – V.",
+        "V – V – V.",
+        "V – F – F.",
+        "F – V – F.",
+        "V – F – V."
+      ],
+      "optionRationales": [
+        {
+          "option": "F – F – V.",
+          "originalLetter": "A",
+          "rationale": "I é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "B",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "V – F – F.",
+          "originalLetter": "C",
+          "rationale": "III é verdadeira."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "D",
+          "rationale": "As três classificações estão incorretas."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "E",
+          "rationale": "A execução e a medição são etapas distintas; a tarefa concluída não demonstra sozinha o resultado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0292",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O que diferencia a etapa Act de uma decisão de simplesmente repetir as ações anteriores, sem considerar os resultados?",
+      "correct": "Act envolve identificar e executar as correções necessárias à melhoria do processo.",
+      "why": "Essa é a função de Act na definição do roteiro.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Act envolve identificar e executar as correções necessárias à melhoria do processo.",
+        "Act consiste exclusivamente em realizar a primeira coleta de dados.",
+        "Act elimina os objetivos estabelecidos em Plan.",
+        "Act é a definição de um prazo, sem execução de correções.",
+        "Act corresponde a manter todas as ações anteriores sem análise."
+      ],
+      "optionRationales": [
+        {
+          "option": "Act envolve identificar e executar as correções necessárias à melhoria do processo.",
+          "originalLetter": "A",
+          "rationale": "Essa é a função de Act na definição do roteiro."
+        },
+        {
+          "option": "Act consiste exclusivamente em realizar a primeira coleta de dados.",
+          "originalLetter": "B",
+          "rationale": "A medição integra Check."
+        },
+        {
+          "option": "Act elimina os objetivos estabelecidos em Plan.",
+          "originalLetter": "C",
+          "rationale": "A melhoria não exige eliminar os objetivos."
+        },
+        {
+          "option": "Act é a definição de um prazo, sem execução de correções.",
+          "originalLetter": "D",
+          "rationale": "A etapa envolve agir, não somente definir prazo."
+        },
+        {
+          "option": "Act corresponde a manter todas as ações anteriores sem análise.",
+          "originalLetter": "E",
+          "rationale": "Contraria a finalidade corretiva."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0359",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "É um fator a considerar antes de atribuir o resultado às características da solução.",
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. Um prazo registrado no plano de ação informa quando a atividade deve ser realizada. II. O prazo, sozinho, mede o efeito da ação sobre o objetivo. III. A etapa Check confronta o resultado com a referência planejada. Quais afirmativas estão corretas?",
+      "correct": "I e III, apenas.",
+      "why": "When informa prazo; Check mede efeitos em relação a objetivos. O prazo não substitui a medida de resultado.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "II, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "III também é correta."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "B",
+          "rationale": "II é falsa e I é correta."
+        },
+        {
+          "option": "I e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "When informa prazo; Check mede efeitos em relação a objetivos. O prazo não substitui a medida de resultado."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "D",
+          "rationale": "II é incorreta."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "II confunde cronograma com desempenho."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0445",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa conclui um teste de melhoria e percebe que o indicador observado não atingiu a meta definida. Qual providência corresponde à transição de Check para Act?",
+      "correct": "Utilizar a diferença identificada na checagem para decidir e executar as correções necessárias.",
+      "why": "Check mede e compara; Act promove as correções para melhoria.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Arquivar os resultados e abandonar a avaliação.",
+        "Declarar a meta cumprida apenas porque o teste ocorreu.",
+        "Ignorar a referência estabelecida inicialmente.",
+        "Utilizar a diferença identificada na checagem para decidir e executar as correções necessárias.",
+        "Retornar à execução sem considerar o resultado obtido."
+      ],
+      "optionRationales": [
+        {
+          "option": "Arquivar os resultados e abandonar a avaliação.",
+          "originalLetter": "A",
+          "rationale": "A etapa Act requer ação corretiva."
+        },
+        {
+          "option": "Declarar a meta cumprida apenas porque o teste ocorreu.",
+          "originalLetter": "B",
+          "rationale": "A checagem mostrou diferença em relação à meta."
+        },
+        {
+          "option": "Ignorar a referência estabelecida inicialmente.",
+          "originalLetter": "C",
+          "rationale": "A referência é essencial à comparação."
+        },
+        {
+          "option": "Utilizar a diferença identificada na checagem para decidir e executar as correções necessárias.",
+          "originalLetter": "D",
+          "rationale": "Check mede e compara; Act promove as correções para melhoria."
+        },
+        {
+          "option": "Retornar à execução sem considerar o resultado obtido.",
+          "originalLetter": "E",
+          "rationale": "A correção deve considerar o que foi verificado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0494",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Ao descrever uma ação corretiva no quadro de implementação, a equipe registra que irá comparar propostas, solicitar referências e contratar um prestador. Qual campo contém esse detalhamento?",
+      "correct": "How (como).",
+      "why": "O quadro da página 14 apresenta procedimentos desse tipo na coluna How. O contexto corretivo é uma aplicação autoral.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Who.",
+        "How (como).",
+        "Why.",
+        "When.",
+        "Where."
+      ],
+      "optionRationales": [
+        {
+          "option": "Who.",
+          "originalLetter": "A",
+          "rationale": "Who registra o responsável."
+        },
+        {
+          "option": "How (como).",
+          "originalLetter": "B",
+          "rationale": "O quadro da página 14 apresenta procedimentos desse tipo na coluna How. O contexto corretivo é uma aplicação autoral."
+        },
+        {
+          "option": "Why.",
+          "originalLetter": "C",
+          "rationale": "Why registra o motivo."
+        },
+        {
+          "option": "When.",
+          "originalLetter": "D",
+          "rationale": "When registra o prazo."
+        },
+        {
+          "option": "Where.",
+          "originalLetter": "E",
+          "rationale": "Where registra o local ou setor."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0521",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade.",
+        "É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. A checagem deve anteceder a escolha de correções sustentadas pelos resultados do teste.\nPORQUE\nII. Na etapa Check, o desempenho observado é comparado com os objetivos e padrões esperados.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "A medição e a comparação fornecem a informação necessária à decisão corretiva em Act.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são falsas.",
+        "I e II são verdadeiras, e II justifica I."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "II explica a função da checagem como base para a correção."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "II é a definição de Check."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "A sequência Check–Act sustenta I."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "D",
+          "rationale": "Ambas são coerentes com o ciclo."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "E",
+          "rationale": "A medição e a comparação fornecem a informação necessária à decisão corretiva em Act."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0526",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No diagrama do PDCA do roteiro, a implementação da melhor solução após o estudo dos resultados está associada a qual etapa?",
+      "correct": "Act (agir).",
+      "why": "O diagrama indica implementar a melhor solução no quadrante Agir, após a checagem.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Act (agir).",
+        "Plan (planejar).",
+        "Do (fazer).",
+        "Check (checar).",
+        "What (o quê)."
+      ],
+      "optionRationales": [
+        {
+          "option": "Act (agir).",
+          "originalLetter": "A",
+          "rationale": "O diagrama indica implementar a melhor solução no quadrante Agir, após a checagem."
+        },
+        {
+          "option": "Plan (planejar).",
+          "originalLetter": "B",
+          "rationale": "O diagrama vincula essa etapa à identificação de problemas."
+        },
+        {
+          "option": "Do (fazer).",
+          "originalLetter": "C",
+          "rationale": "O diagrama vincula essa etapa ao teste de possíveis soluções."
+        },
+        {
+          "option": "Check (checar).",
+          "originalLetter": "D",
+          "rationale": "O diagrama vincula essa etapa ao estudo dos resultados."
+        },
+        {
+          "option": "What (o quê).",
+          "originalLetter": "E",
+          "rationale": "É campo do 5W2H, não etapa do PDCA."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0624",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma ação de melhoria já foi escolhida, mas o registro informa apenas quem irá executá-la e quanto custará. Quais campos adicionais permitem explicitar sua finalidade e seu prazo?",
+      "correct": "Why e When.",
+      "why": "Why indica por que a ação será feita; When indica quando. O uso para melhoria é aplicação autoral.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "What e Where.",
+        "How e Where.",
+        "Why e When.",
+        "Who e How much.",
+        "How e What."
+      ],
+      "optionRationales": [
+        {
+          "option": "What e Where.",
+          "originalLetter": "A",
+          "rationale": "Indicam atividade e local."
+        },
+        {
+          "option": "How e Where.",
+          "originalLetter": "B",
+          "rationale": "Indicam procedimento e local."
+        },
+        {
+          "option": "Why e When.",
+          "originalLetter": "C",
+          "rationale": "Why indica por que a ação será feita; When indica quando. O uso para melhoria é aplicação autoral."
+        },
+        {
+          "option": "Who e How much.",
+          "originalLetter": "D",
+          "rationale": "Esses campos já foram preenchidos."
+        },
+        {
+          "option": "How e What.",
+          "originalLetter": "E",
+          "rationale": "Indicam procedimento e atividade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0781",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. O campo Who identifica a responsabilidade de uma ação. II. O campo How much indica seu custo estimado. III. Esses campos substituem a comparação de resultados realizada em Check. Assinale a sequência.",
+      "correct": "V – V – F.",
+      "why": "Os dois campos detalham a execução, mas não substituem a medição do PDCA.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "V – F – V.",
+        "F – V – F.",
+        "V – V – V.",
+        "V – V – F.",
+        "F – F – V."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – F – V.",
+          "originalLetter": "A",
+          "rationale": "II é verdadeira e III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "C",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "V – V – F.",
+          "originalLetter": "D",
+          "rationale": "Os dois campos detalham a execução, mas não substituem a medição do PDCA."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0800",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Por que o roteiro caracteriza o plano de marketing como um processo em constante evolução ao apresentar o PDCA?",
+      "correct": "Porque o acompanhamento de resultados e as ações de melhoria devem ocorrer continuamente.",
+      "why": "O texto vincula controle, atualização e aplicação contínua do ciclo.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Porque a empresa deve alterar sua marca a cada execução.",
+        "Porque o acompanhamento de resultados e as ações de melhoria devem ocorrer continuamente.",
+        "Porque o planejamento se torna desnecessário após a primeira ação.",
+        "Porque basta executar a ação uma vez para dispensar novas verificações.",
+        "Porque a avaliação deve ser substituída por decisões intuitivas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Porque a empresa deve alterar sua marca a cada execução.",
+          "originalLetter": "A",
+          "rationale": "O roteiro não prescreve mudança permanente de marca."
+        },
+        {
+          "option": "Porque o acompanhamento de resultados e as ações de melhoria devem ocorrer continuamente.",
+          "originalLetter": "B",
+          "rationale": "O texto vincula controle, atualização e aplicação contínua do ciclo."
+        },
+        {
+          "option": "Porque o planejamento se torna desnecessário após a primeira ação.",
+          "originalLetter": "C",
+          "rationale": "Plan permanece parte do ciclo."
+        },
+        {
+          "option": "Porque basta executar a ação uma vez para dispensar novas verificações.",
+          "originalLetter": "D",
+          "rationale": "A aplicação do método é contínua."
+        },
+        {
+          "option": "Porque a avaliação deve ser substituída por decisões intuitivas.",
+          "originalLetter": "E",
+          "rationale": "O método facilita decisões apoiadas na verificação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Conceitos e diagrama do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0012",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O 5W2H pode indicar quem será responsável por uma ação de correção."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. O responsável por uma ação corretiva pode ser identificado por meio de Who.\nPORQUE\nII. O campo Who do 5W2H identifica quem deverá executar a ação.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "A função explícita do campo Who explica sua utilização em uma ação corretiva. A integração é uma aplicação autoral.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são falsas.",
+        "I e II são verdadeiras, e II justifica I."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "A definição de Who justifica a aplicação."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "II corresponde à coluna Quem."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "O campo pode ser usado para designar responsabilidade."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "D",
+          "rationale": "Ambas são coerentes com o quadro."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "E",
+          "rationale": "A função explícita do campo Who explica sua utilização em uma ação corretiva. A integração é uma aplicação autoral."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    },
+    {
+      "id": "mkt26-0019",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual alternativa apresenta uma utilização complementar do PDCA e do quadro de implementação, sem confundir os dois instrumentos?",
+      "correct": "O PDCA orienta o ciclo de melhoria; o quadro de implementação detalha ações, procedimentos, prazos, responsáveis e custos.",
+      "why": "As funções são sustentadas separadamente pelas páginas 14 e 15; sua utilização complementar é uma proposta autoral, não uma definição expressa do roteiro.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "O PDCA orienta o ciclo de melhoria; o quadro de implementação detalha ações, procedimentos, prazos, responsáveis e custos.",
+        "O quadro de implementação substitui todas as etapas do PDCA.",
+        "O PDCA limita-se a distribuir gastos entre meses.",
+        "Ambos são exclusivamente instrumentos de identificação da marca.",
+        "O PDCA é utilizado apenas para registrar o nome do executor."
+      ],
+      "optionRationales": [
+        {
+          "option": "O PDCA orienta o ciclo de melhoria; o quadro de implementação detalha ações, procedimentos, prazos, responsáveis e custos.",
+          "originalLetter": "A",
+          "rationale": "As funções são sustentadas separadamente pelas páginas 14 e 15; sua utilização complementar é uma proposta autoral, não uma definição expressa do roteiro."
+        },
+        {
+          "option": "O quadro de implementação substitui todas as etapas do PDCA.",
+          "originalLetter": "B",
+          "rationale": "O quadro não realiza, por si só, a medição e a melhoria do ciclo."
+        },
+        {
+          "option": "O PDCA limita-se a distribuir gastos entre meses.",
+          "originalLetter": "C",
+          "rationale": "Esse é um aspecto do quadro de implementação, não a finalidade do PDCA."
+        },
+        {
+          "option": "Ambos são exclusivamente instrumentos de identificação da marca.",
+          "originalLetter": "D",
+          "rationale": "Nenhum tem essa finalidade exclusiva."
+        },
+        {
+          "option": "O PDCA é utilizado apenas para registrar o nome do executor.",
+          "originalLetter": "E",
+          "rationale": "O PDCA abrange planejamento, execução, checagem e ação corretiva."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das definições e quadros; o roteiro não formula todas as relações propostas literalmente."
+      }
+    }
+  ]
+}
