@@ -1,0 +1,696 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "36 candidatos do capítulo 9",
+  "count": 36,
+  "difficultyDistribution": {
+    "Intermediária": 13,
+    "Fácil": 23
+  },
+  "reviewClusters": [
+    {
+      "key": "campos",
+      "note": "Muitas questões de identificação direta dos campos; variar análise de completude e interpretação de quadros.",
+      "ids": [
+        "mkt26-0137",
+        "mkt26-0119",
+        "mkt26-0002",
+        "mkt26-0528",
+        "mkt26-0247",
+        "mkt26-0333",
+        "mkt26-0503",
+        "mkt26-0599",
+        "mkt26-0620",
+        "mkt26-0189",
+        "mkt26-0461",
+        "mkt26-0668"
+      ]
+    },
+    {
+      "key": "implementacao",
+      "note": "0288, 0085 e 0455 sobrepõem finalidade operacional; preservar distinções entre execução e resultado.",
+      "ids": [
+        "mkt26-0288",
+        "mkt26-0085",
+        "mkt26-0305",
+        "mkt26-0455",
+        "mkt26-0508"
+      ]
+    },
+    {
+      "key": "whatwhy",
+      "note": "0178 e 0174 repetem contratação e motivo; 0199, 0236 e 0100 sobrepõem treinamento e finalidade; revisar.",
+      "ids": [
+        "mkt26-0178",
+        "mkt26-0199",
+        "mkt26-0798",
+        "mkt26-0236",
+        "mkt26-0174",
+        "mkt26-0100"
+      ]
+    },
+    {
+      "key": "prazo",
+      "note": "0472 e 0497 repetem identificação de When; diversificar.",
+      "ids": [
+        "mkt26-0472",
+        "mkt26-0414",
+        "mkt26-0497"
+      ]
+    },
+    {
+      "key": "custo",
+      "note": "Distinguir custo, desembolso e prazo sem cobrar fórmulas ausentes.",
+      "ids": [
+        "mkt26-0543",
+        "mkt26-0038",
+        "mkt26-0227",
+        "mkt26-0160",
+        "mkt26-0783"
+      ]
+    },
+    {
+      "key": "relacao",
+      "note": "Asserções independentes podem demandar reformulação do formato e maior plausibilidade.",
+      "ids": [
+        "mkt26-0158",
+        "mkt26-0358",
+        "mkt26-0636",
+        "mkt26-0645",
+        "mkt26-0703"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0137",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "What",
+        "Why",
+        "Who",
+        "How much"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro campos",
+      "reviewFlag": "campos",
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0288",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Implementação",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da implementação",
+      "reviewFlag": "implementacao",
+      "sourcePages": "13–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0085",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Plano de ação",
+        "Implementação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer desdobramento operacional",
+      "reviewFlag": "implementacao",
+      "sourcePages": "p. 13–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0119",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Why",
+        "How"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir motivo e procedimento",
+      "reviewFlag": "campos",
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0178",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "What",
+        "Why",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar contratação e justificativa",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0002",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Who",
+        "When"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar responsável e data no quadro",
+      "reviewFlag": "campos",
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0199",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Why",
+        "Treinamento de vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar finalidade de treinamento",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0305",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Implementação",
+        "Avaliação e controle",
+        "Reunião comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prospecção de acompanhamento",
+      "reviewFlag": "implementacao",
+      "sourcePages": "13–14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0472",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "When",
+        "Prazo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer função do campo período",
+      "reviewFlag": "prazo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0528",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "When",
+        "How"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prazo e procedimento",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0543",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "How much",
+        "Custo previsto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar valor estimado",
+      "reviewFlag": "custo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0798",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Why",
+        "Finalidade da ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer função do motivo",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0038",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Plano de ação",
+        "Custo previsto",
+        "Faturamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir custo e receita",
+      "reviewFlag": "custo",
+      "sourcePages": "13–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0158",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Custo previsto",
+        "When"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar campos independentes",
+      "reviewFlag": "relacao",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0227",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Plano de ação",
+        "Desembolso",
+        "Prazo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir completude e calendário de pagamentos",
+      "reviewFlag": "custo",
+      "sourcePages": "13–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0247",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "How much",
+        "How",
+        "Treinamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir custo e procedimento",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0333",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Where",
+        "How much",
+        "Who"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir local, custo e responsável",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0358",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Why",
+        "Desembolso mensal"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar informações independentes do quadro",
+      "reviewFlag": "relacao",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0414",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "When",
+        "Custo previsto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prazo e custo",
+      "reviewFlag": "prazo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0455",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Implementação",
+        "Who"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer necessidade de responsável",
+      "reviewFlag": "implementacao",
+      "sourcePages": "13–14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0503",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "How",
+        "Where",
+        "Why"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir procedimento, local e motivo",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0599",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "When",
+        "Why",
+        "Who"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prazo, motivo e responsável",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0620",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "How",
+        "How much",
+        "Reunião comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir procedimento de custo e aplicar ao exemplo",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0636",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Plano de ação",
+        "Estratégia",
+        "Treinamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar desdobramento de estratégia e finalidade de treinamento",
+      "reviewFlag": "relacao",
+      "sourcePages": "11, 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0645",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Who",
+        "Desembolso mensal"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar dois componentes independentes",
+      "reviewFlag": "relacao",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0703",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "How",
+        "What",
+        "Prospecção comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar sequência de tarefas e identificação da ação",
+      "reviewFlag": "relacao",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0236",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "What",
+        "Why",
+        "Treinamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar ação e finalidade no quadro",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0508",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Plano de ação",
+        "Agendamento",
+        "Execução"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir tarefa de agendar e resultado comercial",
+      "reviewFlag": "implementacao",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0160",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Custo previsto",
+        "Desembolso mensal"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir estimativa total e distribuição temporal",
+      "reviewFlag": "custo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0174",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "What",
+        "Why",
+        "Contratação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar contratação e justificativa",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0189",
+      "chapter": 9,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "What",
+        "Why",
+        "How",
+        "Where",
+        "How much"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar campos e funções",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0461",
+      "chapter": 9,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "When",
+        "Who",
+        "Where",
+        "How much"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro campos às informações",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0497",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "When",
+        "Prazo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campo faltante",
+      "reviewFlag": "prazo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0783",
+      "chapter": 9,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Who",
+        "When",
+        "How much",
+        "Desembolso mensal"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar estrutura do quadro",
+      "reviewFlag": "custo",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0100",
+      "chapter": 9,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Why",
+        "Treinamento de vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar classificação da finalidade",
+      "reviewFlag": "whatwhy",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0668",
+      "chapter": 9,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "How",
+        "Plano de ação",
+        "Lançamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campo de procedimentos",
+      "reviewFlag": "campos",
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "limitations": [
+    "Classificação preliminar do enunciado e resposta, não auditoria completa dos distratores.",
+    "Rótulos conceituais não vinculados a IDs oficiais; dificuldade não calibrada.",
+    "Alertas temáticos não constituem número definitivo de duplicações. Não importar."
+  ],
+  "productionChanges": 0
+}
