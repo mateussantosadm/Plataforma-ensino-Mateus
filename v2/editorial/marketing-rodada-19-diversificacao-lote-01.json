@@ -1,0 +1,373 @@
+{
+  "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 19,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 6,
+  "rationaleCount": 30,
+  "scope": "Revisão de 6 candidatos redundantes em quatro grupos prioritários da rodada 18.",
+  "items": [
+    {
+      "id": "mkt26-0151",
+      "chapter": 3,
+      "duplicateWith": "mkt26-0113",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Em uma pesquisa hipotética, 80 potenciais clientes puderam escolher mais de um fator decisivo de compra: 48 marcaram qualidade, 40 preço e 24 prazo de entrega. Qual interpretação deve acompanhar a tabela no plano de marketing?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Fatores decisivos de compra",
+        "Interpretação de resultados"
+      ],
+      "originalAnswer": "A",
+      "correct": "Qualidade foi o fator mais assinalado, seguido de preço e prazo de entrega; as frequências não representam grupos exclusivos de clientes.",
+      "why": "O roteiro solicita interpretação da pesquisa e análise dos fatores decisivos de compra. Como era possível marcar mais de um fator, as frequências são sobrepostas. Entre os 80 participantes, 48 assinalaram qualidade, 40 preço e 24 prazo; não se pode inferir a composição dos grupos exclusivos.",
+      "options": [
+        "Qualidade foi o fator mais assinalado, seguido de preço e prazo de entrega; as frequências não representam grupos exclusivos de clientes.",
+        "Qualidade foi o único fator decisivo para 48 clientes.",
+        "A soma das três frequências identifica 112 potenciais clientes distintos.",
+        "Preço e prazo de entrega, somados, foram decisivos para 64 clientes distintos.",
+        "Qualidade deve ser priorizada em detrimento do preço porque sua frequência comprova maior disposição de pagar."
+      ],
+      "optionRationales": [
+        {
+          "option": "Qualidade foi o fator mais assinalado, seguido de preço e prazo de entrega; as frequências não representam grupos exclusivos de clientes.",
+          "originalLetter": "A",
+          "rationale": "O roteiro solicita interpretação da pesquisa e análise dos fatores decisivos de compra. Como era possível marcar mais de um fator, as frequências são sobrepostas. Entre os 80 participantes, 48 assinalaram qualidade, 40 preço e 24 prazo; não se pode inferir a composição dos grupos exclusivos."
+        },
+        {
+          "option": "Qualidade foi o único fator decisivo para 48 clientes.",
+          "originalLetter": "B",
+          "rationale": "A contagem não informa exclusividade, pois havia múltiplas respostas."
+        },
+        {
+          "option": "A soma das três frequências identifica 112 potenciais clientes distintos.",
+          "originalLetter": "C",
+          "rationale": "São 112 marcações de 80 participantes, com possível sobreposição."
+        },
+        {
+          "option": "Preço e prazo de entrega, somados, foram decisivos para 64 clientes distintos.",
+          "originalLetter": "D",
+          "rationale": "Não se sabe quantos participantes marcaram ambos."
+        },
+        {
+          "option": "Qualidade deve ser priorizada em detrimento do preço porque sua frequência comprova maior disposição de pagar.",
+          "originalLetter": "E",
+          "rationale": "A frequência de escolha de um fator não mede a disposição de pagar nem determina isoladamente a estratégia."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0683",
+      "chapter": 3,
+      "duplicateWith": "mkt26-0113",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Uma empresa identifica, em pesquisa com potenciais clientes, forte valorização da qualidade. No quadro comparativo, observa que os concorrentes já oferecem produtos avaliados como de boa qualidade; na análise de fornecedores, identifica opções de abastecimento com níveis diferentes de qualidade e prazo. Qual conclusão articula corretamente os três mercados antes de decidir a estratégia?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Mercado concorrente",
+        "Mercado fornecedor",
+        "Pesquisa de mercado"
+      ],
+      "originalAnswer": "B",
+      "correct": "A preferência dos consumidores deve orientar a oferta, mas é preciso avaliar os diferenciais perante os concorrentes e as condições de fornecimento para sustentá-la.",
+      "why": "O roteiro exige analisar consumidor, concorrente e fornecedor de forma complementar e adverte que estudar somente o fornecedor pode resultar em uma oferta sem diferenciação. O cenário é aplicação autoral.",
+      "options": [
+        "A boa qualidade dos concorrentes demonstra que os consumidores deixaram de valorizar esse atributo.",
+        "A preferência dos consumidores deve orientar a oferta, mas é preciso avaliar os diferenciais perante os concorrentes e as condições de fornecimento para sustentá-la.",
+        "A preferência declarada permite escolher o fornecedor apenas pelo prazo de entrega.",
+        "A qualidade deve ser tratada como diferencial exclusivo da empresa, pois foi valorizada pelos consumidores.",
+        "A avaliação dos fornecedores basta para definir a estratégia, pois estabelece a qualidade possível da oferta."
+      ],
+      "optionRationales": [
+        {
+          "option": "A boa qualidade dos concorrentes demonstra que os consumidores deixaram de valorizar esse atributo.",
+          "originalLetter": "A",
+          "rationale": "A oferta concorrente não invalida a preferência observada na pesquisa."
+        },
+        {
+          "option": "A preferência dos consumidores deve orientar a oferta, mas é preciso avaliar os diferenciais perante os concorrentes e as condições de fornecimento para sustentá-la.",
+          "originalLetter": "B",
+          "rationale": "O roteiro exige analisar consumidor, concorrente e fornecedor de forma complementar e adverte que estudar somente o fornecedor pode resultar em uma oferta sem diferenciação. O cenário é aplicação autoral."
+        },
+        {
+          "option": "A preferência declarada permite escolher o fornecedor apenas pelo prazo de entrega.",
+          "originalLetter": "C",
+          "rationale": "O roteiro também exige analisar qualidade, preço e outras condições de fornecimento."
+        },
+        {
+          "option": "A qualidade deve ser tratada como diferencial exclusivo da empresa, pois foi valorizada pelos consumidores.",
+          "originalLetter": "D",
+          "rationale": "Ser valorizada pelo público não torna a característica exclusiva perante concorrentes que já a oferecem."
+        },
+        {
+          "option": "A avaliação dos fornecedores basta para definir a estratégia, pois estabelece a qualidade possível da oferta.",
+          "originalLetter": "E",
+          "rationale": "Essa avaliação é necessária, mas não substitui a análise da demanda e dos concorrentes."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0432",
+      "chapter": 4,
+      "duplicateWith": "mkt26-0159",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Uma empresa identificou um público de adultos de 25 a 45 anos, residentes na região atendida. A pesquisa indicou que os participantes apresentam diferentes frequências de compra e valorizam atendimento e prazo de entrega. Qual procedimento transforma essas informações em uma persona sem confundir representação fictícia com resultado efetivamente observado?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Público-alvo",
+        "Persona",
+        "Segmentação comportamental",
+        "Dados reais"
+      ],
+      "originalAnswer": "C",
+      "correct": "Construir um personagem representativo de um grupo de clientes, fundamentando seus hábitos e motivações nos dados e identificando como fictícios os detalhes narrativos criados.",
+      "why": "A página 8 distingue o público genérico da persona fictícia baseada em dados reais de comportamento e características demográficas. A narrativa pode ser construída, mas não deve ser apresentada como dado efetivamente coletado.",
+      "options": [
+        "Utilizar o intervalo de idade e a região como a descrição completa da persona, mantendo o perfil no nível de um segmento.",
+        "Atribuir ao personagem a mesma frequência de compra de todos os participantes, tomando as respostas diferentes como um único hábito.",
+        "Construir um personagem representativo de um grupo de clientes, fundamentando seus hábitos e motivações nos dados e identificando como fictícios os detalhes narrativos criados.",
+        "Selecionar uma pessoa entrevistada e apresentar todos os seus dados como se representassem necessariamente o público inteiro.",
+        "Definir a história do personagem antes da pesquisa e usar somente dados que confirmem as características inicialmente escolhidas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Utilizar o intervalo de idade e a região como a descrição completa da persona, mantendo o perfil no nível de um segmento.",
+          "originalLetter": "A",
+          "rationale": "Esse é um recorte genérico de público, não a representação detalhada indicada no roteiro."
+        },
+        {
+          "option": "Atribuir ao personagem a mesma frequência de compra de todos os participantes, tomando as respostas diferentes como um único hábito.",
+          "originalLetter": "B",
+          "rationale": "Os dados indicam diferenças; a representação deve ser coerente com um grupo e não pressupor uniformidade."
+        },
+        {
+          "option": "Construir um personagem representativo de um grupo de clientes, fundamentando seus hábitos e motivações nos dados e identificando como fictícios os detalhes narrativos criados.",
+          "originalLetter": "C",
+          "rationale": "A página 8 distingue o público genérico da persona fictícia baseada em dados reais de comportamento e características demográficas. A narrativa pode ser construída, mas não deve ser apresentada como dado efetivamente coletado."
+        },
+        {
+          "option": "Selecionar uma pessoa entrevistada e apresentar todos os seus dados como se representassem necessariamente o público inteiro.",
+          "originalLetter": "D",
+          "rationale": "A persona é representação fictícia de um grupo fundamentada em dados, não a generalização automática de um participante."
+        },
+        {
+          "option": "Definir a história do personagem antes da pesquisa e usar somente dados que confirmem as características inicialmente escolhidas.",
+          "originalLetter": "E",
+          "rationale": "Isso compromete a fundamentação da persona nos dados reais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7–8",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0396",
+      "chapter": 5,
+      "duplicateWith": "mkt26-0280",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Uma empresa pretende ser reconhecida pela tradição. A pesquisa indica que seus concorrentes também se apresentam como tradicionais. O quadro comparativo mostra que a própria empresa possui atendimento personalizado mais bem avaliado pelo público do que as demais. Qual encaminhamento é mais coerente com a definição de posicionamento do roteiro?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Posicionamento",
+        "Diferencial competitivo",
+        "Marca",
+        "Slogan"
+      ],
+      "originalAnswer": "B",
+      "correct": "Examinar se o atendimento personalizado constitui um diferencial relevante para o público e definir uma imagem distinta que possa combinar tradição e esse atributo.",
+      "why": "O roteiro exige imagem clara e distinta e análise comparativa dos concorrentes. A tradição compartilhada pode não diferenciar a empresa; a evidência sobre atendimento oferece uma possibilidade a ser avaliada, sem garantir vantagem automaticamente.",
+      "options": [
+        "Manter tradição como único diferencial, porque uma característica declarada se torna exclusiva quando inserida no slogan.",
+        "Examinar se o atendimento personalizado constitui um diferencial relevante para o público e definir uma imagem distinta que possa combinar tradição e esse atributo.",
+        "Substituir tradição pelo atendimento personalizado sem avaliar a importância desse atributo para o público.",
+        "Escolher um slogan diferente dos concorrentes mantendo indefinida a imagem que a empresa deseja transmitir.",
+        "Repetir a proposta de tradição dos concorrentes e diferenciar a marca apenas pelas cores utilizadas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Manter tradição como único diferencial, porque uma característica declarada se torna exclusiva quando inserida no slogan.",
+          "originalLetter": "A",
+          "rationale": "O slogan comunica posicionamento, mas não torna exclusivo um atributo compartilhado."
+        },
+        {
+          "option": "Examinar se o atendimento personalizado constitui um diferencial relevante para o público e definir uma imagem distinta que possa combinar tradição e esse atributo.",
+          "originalLetter": "B",
+          "rationale": "O roteiro exige imagem clara e distinta e análise comparativa dos concorrentes. A tradição compartilhada pode não diferenciar a empresa; a evidência sobre atendimento oferece uma possibilidade a ser avaliada, sem garantir vantagem automaticamente."
+        },
+        {
+          "option": "Substituir tradição pelo atendimento personalizado sem avaliar a importância desse atributo para o público.",
+          "originalLetter": "C",
+          "rationale": "A imagem pretendida deve considerar o mercado e o público, não apenas uma diferença observada."
+        },
+        {
+          "option": "Escolher um slogan diferente dos concorrentes mantendo indefinida a imagem que a empresa deseja transmitir.",
+          "originalLetter": "D",
+          "rationale": "O slogan deve seguir o posicionamento definido, não substituí-lo."
+        },
+        {
+          "option": "Repetir a proposta de tradição dos concorrentes e diferenciar a marca apenas pelas cores utilizadas.",
+          "originalLetter": "E",
+          "rationale": "Diferença visual não resolve por si só a falta de uma imagem distinta no mercado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–10",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0795",
+      "chapter": 5,
+      "duplicateWith": "mkt26-0280",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Considere um quadro comparativo hipotético em que 0 significa inexistente e 5 excelente, conforme a escala do roteiro. A própria empresa recebe nota 5 em atendimento, 3 em preço e 4 em qualidade; o concorrente A recebe 3, 5 e 4; o B recebe 4, 4 e 5. A pesquisa indica que o público prioriza atendimento. Qual interpretação é mais consistente para orientar o posicionamento?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Análise da concorrência",
+        "Diferencial competitivo",
+        "Posicionamento"
+      ],
+      "originalAnswer": "E",
+      "correct": "O atendimento é uma vantagem relativa no quadro e é valorizado pelo público; pode fundamentar o posicionamento, desde que a empresa avalie sua capacidade de sustentá-lo.",
+      "why": "O roteiro orienta comparar concorrentes, identificar diferenciais e estabelecer uma imagem distinta. Na situação hipotética, a maior nota da empresa está no atributo prioritário para o público. A interpretação não autoriza presumir superioridade em todos os critérios.",
+      "options": [
+        "O preço é o diferencial da empresa, porque o concorrente A recebeu a nota mais alta nesse critério.",
+        "A qualidade é necessariamente o diferencial, porque a empresa supera sua própria nota de preço nesse critério.",
+        "A empresa deve posicionar-se como superior em todos os critérios, pois obteve a nota máxima em atendimento.",
+        "O atendimento deve ser desconsiderado, pois a empresa não obteve a maior nota em preço.",
+        "O atendimento é uma vantagem relativa no quadro e é valorizado pelo público; pode fundamentar o posicionamento, desde que a empresa avalie sua capacidade de sustentá-lo."
+      ],
+      "optionRationales": [
+        {
+          "option": "O preço é o diferencial da empresa, porque o concorrente A recebeu a nota mais alta nesse critério.",
+          "originalLetter": "A",
+          "rationale": "A maior nota em preço pertence a A, não à própria empresa."
+        },
+        {
+          "option": "A qualidade é necessariamente o diferencial, porque a empresa supera sua própria nota de preço nesse critério.",
+          "originalLetter": "B",
+          "rationale": "Comparar critérios dentro da empresa não demonstra vantagem perante concorrentes; B tem nota superior em qualidade."
+        },
+        {
+          "option": "A empresa deve posicionar-se como superior em todos os critérios, pois obteve a nota máxima em atendimento.",
+          "originalLetter": "C",
+          "rationale": "As notas mostram vantagens distintas entre as empresas."
+        },
+        {
+          "option": "O atendimento deve ser desconsiderado, pois a empresa não obteve a maior nota em preço.",
+          "originalLetter": "D",
+          "rationale": "O público prioriza atendimento e a comparação mostra vantagem relativa nesse atributo."
+        },
+        {
+          "option": "O atendimento é uma vantagem relativa no quadro e é valorizado pelo público; pode fundamentar o posicionamento, desde que a empresa avalie sua capacidade de sustentá-lo.",
+          "originalLetter": "E",
+          "rationale": "O roteiro orienta comparar concorrentes, identificar diferenciais e estabelecer uma imagem distinta. Na situação hipotética, a maior nota da empresa está no atributo prioritário para o público. A interpretação não autoriza presumir superioridade em todos os critérios."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "6, 8–9",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0065",
+      "chapter": 6,
+      "duplicateWith": "mkt26-0059",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior, preservada para rastreabilidade",
+      "stem": "Uma empresa pretende ampliar sua coleção sustentável. Seu diagnóstico indica capacidade máxima de lançar quatro modelos até 31 de outubro, mantidos os recursos atuais. Analise as propostas: I. Lançar seis modelos até 31 de outubro é necessariamente alcançável por apresentar número e prazo. II. Lançar quatro modelos até 31 de outubro atende aos critérios de quantidade e prazo e é compatível com a capacidade informada. III. A relevância da meta deve ser examinada em relação ao objetivo de ampliar a coleção. Quais afirmativas estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Reavaliar após auditoria de distratores e calibração; não atribuir dificuldade alta automaticamente.",
+      "conceptNames": [
+        "Objetivos",
+        "Metas SMART",
+        "Mensurabilidade",
+        "Alcançabilidade",
+        "Temporalidade"
+      ],
+      "originalAnswer": "C",
+      "correct": "II e III, apenas.",
+      "why": "O roteiro exige que metas sejam específicas, mensuráveis, alcançáveis, relevantes e temporais. I é falsa porque número e prazo não asseguram viabilidade. II é compatível com a capacidade informada e III expressa a pertinência da meta ao objetivo. A capacidade indicada é hipotética.",
+      "options": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "II, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "I é falsa: seis excede a capacidade informada sem mudança de recursos."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I é falsa e III é verdadeira."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "O roteiro exige que metas sejam específicas, mensuráveis, alcançáveis, relevantes e temporais. I é falsa porque número e prazo não asseguram viabilidade. II é compatível com a capacidade informada e III expressa a pertinência da meta ao objetivo. A capacidade indicada é hipotética."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "D",
+          "rationale": "III também é verdadeira, pois relevância é critério SMART."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "I atribui viabilidade automática a número e prazo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; funções e critérios fundamentados no roteiro."
+      }
+    }
+  ],
+  "limitations": [
+    "Não é homologação; novas situações e dados são autorais.",
+    "Os 6 candidatos substituem propostas anteriores, não aumentam o total do catálogo.",
+    "Manter identificadores e letras candidatas; não alterar histórico, metadados oficiais nem produção.",
+    "Conferir sobreposição com os demais 840 itens e dificuldade antes de homologar."
+  ],
+  "productionChanges": 0
+}
