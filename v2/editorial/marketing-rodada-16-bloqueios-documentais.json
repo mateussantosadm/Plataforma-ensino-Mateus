@@ -1,0 +1,557 @@
+{
+  "status": "BLOQUEIO_DOCUMENTAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "completedDrafts": 145,
+  "remainingWithoutDraft": 51,
+  "sourceInspected": {
+    "name": "Roteiro Plano de Marketing-Atualizado.docx",
+    "pages": "12–13, 16",
+    "finding": "Enumera categorias e instrumentos, mas não desenvolve definições individuais."
+  },
+  "blocked": [
+    {
+      "id": "mkt26-0459",
+      "chapter": 7,
+      "round": 4,
+      "issues": [
+        "Exemplo de forma de pagamento — A loja permite pagar por cartão ou dinheiro."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0512",
+      "chapter": 7,
+      "round": 4,
+      "issues": [
+        "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0524",
+      "chapter": 7,
+      "round": 4,
+      "issues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0585",
+      "chapter": 7,
+      "round": 4,
+      "issues": [
+        "Modelo de cobrança — Define a unidade ou forma de cálculo da cobrança comercial.",
+        "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0440",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Assessoria de imprensa — Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa.",
+        "Venda pessoal — Envolve contato direto do vendedor para apresentar a oferta e orientar o comprador."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0453",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Assessoria de imprensa — Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0458",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Exemplo de venda pessoal — O representante faz uma demonstração e responde às dúvidas do cliente."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0479",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Exemplo de merchandising — A loja organiza uma exposição destacada na área em que o cliente escolhe."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0641",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Assessoria de imprensa — Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0705",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Exemplo de propaganda — Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0729",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Propaganda — É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0771",
+      "chapter": 8,
+      "round": 4,
+      "issues": [
+        "Assessoria de imprensa — Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0752",
+      "chapter": 12,
+      "round": 5,
+      "issues": [
+        "Considerações finais — Retomam problema e objetivos relacionando achados, decisões e evidências.",
+        "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta.",
+        "Entrevista — É uma técnica de coleta por perguntas dirigidas a participantes.",
+        "Pesquisa descritiva — Equivale a resolver o problema pela execução de uma campanha experimental.",
+        "Pesquisa bibliográfica — Consulta materiais já publicados para contextualizar o problema."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0004",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Define a unidade ou forma de cálculo da cobrança comercial.",
+        "Indica o meio aceito para liquidar a compra."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0093",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0166",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas.",
+        "O laboratório cobra por sessão de orientação contratada."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0176",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "A loja permite pagar por cartão ou dinheiro."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0222",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "A loja permite pagar por cartão ou dinheiro."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0370",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Define a unidade ou forma de cálculo da cobrança comercial."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0491",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0499",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0759",
+      "chapter": 7,
+      "round": 7,
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0089",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0175",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "O representante faz uma demonstração e responde às dúvidas do cliente."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0277",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0376",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto.",
+        "O plano reúne ações de relacionamento institucional e divulgação da oferta.",
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0389",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "A loja organiza uma exposição destacada na área em que o cliente escolhe."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0410",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0447",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "O representante faz uma demonstração e responde às dúvidas do cliente.",
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0504",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0539",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0576",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0582",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Utiliza um incentivo comercial para estimular compras."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0650",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Envolve contato direto do vendedor para apresentar a oferta e orientar o comprador.",
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0712",
+      "chapter": 8,
+      "round": 7,
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+        "Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa.",
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0481",
+      "chapter": 12,
+      "round": 8,
+      "issues": [
+        "A equipe conversa com compradores para esclarecer razões da escolha de um serviço.",
+        "O grupo registra em que ponto ocorrem demoras no fluxo de retirada.",
+        "A equipe contabiliza as respostas de preferência por cada região de venda.",
+        "A análise procura entender por que os clientes relatam insegurança no prazo.",
+        "A equipe entrevista clientes para descobrir por onde começar a investigar dificuldades na retirada."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0567",
+      "chapter": 12,
+      "round": 8,
+      "issues": [
+        "A análise procura entender por que os clientes relatam insegurança no prazo.",
+        "É uma técnica de coleta que utiliza perguntas definidas para obter respostas.",
+        "O grupo registra em que ponto ocorrem demoras no fluxo de retirada."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0605",
+      "chapter": 12,
+      "round": 8,
+      "issues": [
+        "Caracteriza as ocorrências e os perfis investigados.",
+        "É uma técnica de coleta que utiliza perguntas definidas para obter respostas.",
+        "Retomam problema e objetivos relacionando achados, decisões e evidências."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0320",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Aplicação de modelo de cobrança — O laboratório cobra por sessão de orientação contratada."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0329",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Aplicação de modelo de cobrança — O laboratório cobra por sessão de orientação contratada."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0386",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Aplicação de forma de pagamento — A loja permite pagar por cartão ou dinheiro."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0422",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Parcelar um pagamento em cartão mantém o cartão classificado como meio de pagamento.",
+        "O parcelamento define os termos comerciais de uma compra, e o cartão identifica como ela é liquidada."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0454",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0657",
+      "chapter": 7,
+      "round": 10,
+      "issues": [
+        "Cartão é uma forma de pagamento."
+      ],
+      "sourceNeeded": "Material docente com distinção entre condições, formas de pagamento e modelo de cobrança.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0482",
+      "chapter": 8,
+      "round": 10,
+      "issues": [
+        "A forma de expor um item no contexto de compra pode favorecer sua visibilidade."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0640",
+      "chapter": 8,
+      "round": 10,
+      "issues": [
+        "Aplicação de assessoria de imprensa — O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0774",
+      "chapter": 8,
+      "round": 10,
+      "issues": [
+        "A demonstração interativa conduzida por um representante integra a venda pessoal."
+      ],
+      "sourceNeeded": "Material docente com definições e exemplos dos instrumentos promocionais.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0054",
+      "chapter": 12,
+      "round": 11,
+      "issues": [
+        "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0171",
+      "chapter": 12,
+      "round": 11,
+      "issues": [
+        "Um questionário pode registrar preferências entre horários de compra.",
+        "A pesquisa bibliográfica usa materiais já publicados."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0338",
+      "chapter": 12,
+      "round": 11,
+      "issues": [
+        "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+        "O registro da observação descreve ocorrências de um contexto definido."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    },
+    {
+      "id": "mkt26-0391",
+      "chapter": 12,
+      "round": 11,
+      "issues": [
+        "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta."
+      ],
+      "sourceNeeded": "Material docente com definições de tipos, abordagens e técnicas de pesquisa e orientações sobre conclusões.",
+      "decision": "MANTER_PENDENTE_SEM_SUBSTITUICAO_REPETITIVA"
+    }
+  ],
+  "parallelAllowed": "Auditoria antecipada de candidatos existentes; não declarar conclusão da etapa 3, 4 ou homologação.",
+  "productionChanges": 0
+}
