@@ -663,6 +663,18 @@ html[data-theme=dark][data-visual] body>footer::after {opacity:.18}
  html[data-theme=dark][data-visual] *,html[data-theme=dark][data-visual] *::before,html[data-theme=dark][data-visual] *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 
+
+/* Preview uses the production palette and existing hero assets; no external requests. */
+#visual-dialog .visual-choice {gap:14px;align-items:center;padding:10px 12px;min-height:104px}
+#visual-dialog .visual-theme-preview {--pbg:#041725;--ppaper:#07273c;--paccent:#54d1ed;--pink:#f9fbff;--pline:#22536d;--ppale:#e8eaed;--ptext:#111820;display:grid;flex:0 0 138px;gap:4px;padding:5px;background:var(--pbg);border:1px solid var(--pline);border-radius:8px;color:var(--pink);overflow:hidden}
+#visual-dialog [data-choice=feminino] .visual-theme-preview {--pbg:#270514;--ppaper:#460b23;--paccent:#f889b5;--pink:#fff9fb;--pline:#793049;--ppale:#f9cbd5;--ptext:#281019}
+#visual-dialog .preview-scene {position:relative;display:block;isolation:isolate;min-height:35px;padding:6px;background:var(--ppaper);border-radius:4px;overflow:hidden}
+#visual-dialog .preview-scene img {position:absolute;z-index:-1;right:0;top:0;width:55%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,#000 35%)}
+#visual-dialog .preview-label {display:block;max-width:66%;font-size:8px;font-weight:700;line-height:1.2}
+#visual-dialog .preview-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+#visual-dialog .preview-cards>span {display:block;background:var(--ppaper);border:1px solid var(--pline);border-radius:3px;padding:3px;font-size:7px;line-height:1.2;min-width:0;overflow-wrap:anywhere}
+#visual-dialog .preview-cards .preview-study {grid-column:1/-1;background:var(--ppale);color:var(--ptext)}
+@media(max-width:350px){#visual-dialog .visual-theme-preview{flex-basis:112px}#visual-dialog .visual-choice{gap:8px}}
 </style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
@@ -1116,6 +1128,16 @@ function visualInstall(){
     if(!dialog){
       dialog=node('dialog');dialog.id='visual-dialog';dialog.setAttribute('aria-labelledby','visual-dialog-title');
       dialog.innerHTML='<div class="eyebrow" id="visual-dialog-kicker"></div><h2 id="visual-dialog-title">Escolha seu tema</h2><p id="visual-dialog-description">Escolha uma das opções abaixo.</p><button type="button" class="visual-choice" data-choice="masculino"><span class="swatch" aria-hidden="true"></span><span><strong>Tema 1</strong></span></button><button type="button" class="visual-choice" data-choice="feminino"><span class="swatch" aria-hidden="true"></span><span><strong>Tema 2</strong></span></button><button type="button" id="visual-later" class="btn secondary full">Escolher depois</button>';
+      // Miniatura ilustrativa construída com os mesmos recursos e cores do painel.
+      dialog.querySelectorAll('.visual-choice').forEach(b=>{
+        const rose=b.dataset.choice==='feminino', preview=node('span','visual-theme-preview');
+        preview.setAttribute('aria-hidden','true');
+        const scene=node('span','preview-scene'),img=node('img');img.alt='';img.src=visualAssets['home-'+(rose?'rose':'blue')];scene.append(img);
+        const label=node('span','preview-label');label.textContent='Central de Estudos';scene.append(label);
+        const cards=node('span','preview-cards');
+        ['Estudar','Praticar','Revisar','Desempenho','Meu espaço'].forEach((name,i)=>{const tile=node('span');tile.textContent=name;tile.className=i===0?'preview-study':'';cards.append(tile)});
+        preview.append(scene,cards);b.querySelector('.swatch').replaceWith(preview);
+      });
       document.body.append(dialog);
       dialog.querySelectorAll('.visual-choice').forEach(b=>b.addEventListener('click',()=>selectVisual(b.dataset.choice)));
       dialog.addEventListener('cancel',event=>{if(!valid(chosen))event.preventDefault()});
