@@ -1,0 +1,1636 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "68 candidatos do capítulo 10",
+  "count": 68,
+  "difficultyDistribution": {
+    "Fácil": 39,
+    "Intermediária": 29
+  },
+  "reviewClusters": [
+    {
+      "key": "meta",
+      "note": "0211 e 0778 repetem finalidade; 0418 e 0704 sobrepõem mensuração; 0411 também se aproxima de 0590 no capítulo 6.",
+      "ids": [
+        "mkt26-0211",
+        "mkt26-0418",
+        "mkt26-0456",
+        "mkt26-0094",
+        "mkt26-0778",
+        "mkt26-0721",
+        "mkt26-0704",
+        "mkt26-0356",
+        "mkt26-0411",
+        "mkt26-0708"
+      ]
+    },
+    {
+      "key": "financeiro",
+      "note": "0063, 0575, 0740, 0670 e outros repetem acompanhamento de indicadores; fonte não fornece fórmula de lucratividade.",
+      "ids": [
+        "mkt26-0094",
+        "mkt26-0575",
+        "mkt26-0740",
+        "mkt26-0063",
+        "mkt26-0346",
+        "mkt26-0634",
+        "mkt26-0051",
+        "mkt26-0413",
+        "mkt26-0670",
+        "mkt26-0589"
+      ]
+    },
+    {
+      "key": "instrumentos",
+      "note": "0434, 0608 e 0735 enumeram instrumentos com variações; diversificar competência.",
+      "ids": [
+        "mkt26-0735",
+        "mkt26-0434",
+        "mkt26-0740",
+        "mkt26-0346",
+        "mkt26-0608"
+      ]
+    },
+    {
+      "key": "reuniao",
+      "note": "0616, 0291, 0534 e 0298 cobram a mesma linha do quadro; variar análise e finalidade.",
+      "ids": [
+        "mkt26-0689",
+        "mkt26-0571",
+        "mkt26-0088",
+        "mkt26-0537",
+        "mkt26-0616",
+        "mkt26-0298",
+        "mkt26-0079",
+        "mkt26-0168",
+        "mkt26-0520",
+        "mkt26-0634",
+        "mkt26-0051",
+        "mkt26-0115",
+        "mkt26-0184",
+        "mkt26-0291",
+        "mkt26-0341",
+        "mkt26-0534",
+        "mkt26-0165",
+        "mkt26-0318",
+        "mkt26-0589",
+        "mkt26-0708"
+      ]
+    },
+    {
+      "key": "vendas",
+      "note": "0435, 0043, 0614, 0677 repetem objetivo do relatório; 0109 e 0144 recortam partes desse objetivo.",
+      "ids": [
+        "mkt26-0571",
+        "mkt26-0435",
+        "mkt26-0043",
+        "mkt26-0088",
+        "mkt26-0109",
+        "mkt26-0541",
+        "mkt26-0606",
+        "mkt26-0614",
+        "mkt26-0129",
+        "mkt26-0079",
+        "mkt26-0168",
+        "mkt26-0520",
+        "mkt26-0556",
+        "mkt26-0184",
+        "mkt26-0235",
+        "mkt26-0291",
+        "mkt26-0341",
+        "mkt26-0670",
+        "mkt26-0144",
+        "mkt26-0165",
+        "mkt26-0589",
+        "mkt26-0677",
+        "mkt26-0708"
+      ]
+    },
+    {
+      "key": "defeitos",
+      "note": "0323 e 0656 repetem finalidade; 0363 e 0710 repetem detecção antes do envio.",
+      "ids": [
+        "mkt26-0571",
+        "mkt26-0323",
+        "mkt26-0408",
+        "mkt26-0485",
+        "mkt26-0541",
+        "mkt26-0606",
+        "mkt26-0147",
+        "mkt26-0293",
+        "mkt26-0556",
+        "mkt26-0656",
+        "mkt26-0235",
+        "mkt26-0341",
+        "mkt26-0363",
+        "mkt26-0632",
+        "mkt26-0782",
+        "mkt26-0318",
+        "mkt26-0710"
+      ]
+    },
+    {
+      "key": "reclamacoes",
+      "note": "0763 e 0610 repetem causas e soluções; 0408, 0147 e 0293 sobrepõem distinção de defeitos.",
+      "ids": [
+        "mkt26-0662",
+        "mkt26-0763",
+        "mkt26-0408",
+        "mkt26-0485",
+        "mkt26-0541",
+        "mkt26-0147",
+        "mkt26-0293",
+        "mkt26-0520",
+        "mkt26-0051",
+        "mkt26-0341",
+        "mkt26-0632",
+        "mkt26-0782",
+        "mkt26-0610",
+        "mkt26-0710"
+      ]
+    },
+    {
+      "key": "estrutura",
+      "note": "0507 e 0129 repetem identificação de responsável; 0289 e 0588 cobram colunas.",
+      "ids": [
+        "mkt26-0662",
+        "mkt26-0721",
+        "mkt26-0289",
+        "mkt26-0507",
+        "mkt26-0553",
+        "mkt26-0129",
+        "mkt26-0556",
+        "mkt26-0588",
+        "mkt26-0115",
+        "mkt26-0184",
+        "mkt26-0235",
+        "mkt26-0356",
+        "mkt26-0505"
+      ]
+    },
+    {
+      "key": "periodo",
+      "note": "Evitar memorização excessiva de frequências e nomes de um exemplo docente.",
+      "ids": [
+        "mkt26-0537",
+        "mkt26-0606",
+        "mkt26-0079",
+        "mkt26-0299",
+        "mkt26-0520",
+        "mkt26-0184",
+        "mkt26-0413",
+        "mkt26-0632",
+        "mkt26-0165"
+      ]
+    },
+    {
+      "key": "pdca",
+      "note": "Revisar sobreposição com capítulo 11.",
+      "ids": [
+        "mkt26-0782"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0211",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da comparação",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "p. 14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0735",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Avaliação e controle",
+        "Instrumentos de monitoramento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar instrumentos e caráter evolutivo",
+      "reviewFlags": [
+        "instrumentos"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0418",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer mensuração por objetivo",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0434",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Avaliação e controle",
+        "Instrumentos de monitoramento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar controles enumerados",
+      "reviewFlags": [
+        "instrumentos"
+      ],
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0456",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar avaliação como base de ajustes",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "p. 14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0094",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado",
+        "Faturamento",
+        "Índice de lucratividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar faturamento observado a meta e prazo",
+      "reviewFlags": [
+        "meta",
+        "financeiro"
+      ],
+      "sourcePages": "p. 14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0575",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir acompanhamentos financeiros",
+      "reviewFlags": [
+        "financeiro"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0689",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade das reuniões",
+      "reviewFlags": [
+        "reuniao"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0778",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da comparação",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0571",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar finalidades indevidas",
+      "reviewFlags": [
+        "vendas",
+        "defeitos",
+        "reuniao"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0662",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas",
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir investigação, frequência e responsabilidade",
+      "reviewFlags": [
+        "reclamacoes",
+        "estrutura"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0721",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado",
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar referência temporal e estrutura do quadro",
+      "reviewFlags": [
+        "meta",
+        "estrutura"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0435",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer objetivo do relatório",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0740",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Avaliação e controle",
+        "Instrumentos de monitoramento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer complementaridade dos indicadores",
+      "reviewFlags": [
+        "financeiro",
+        "instrumentos"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0763",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer causas e soluções como objeto de análise",
+      "reviewFlags": [
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0043",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer uso da análise regional e individual",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0088",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar funções de dois controles",
+      "reviewFlags": [
+        "vendas",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0109",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar recorte por representante",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0289",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro campos do quadro",
+      "reviewFlags": [
+        "estrutura"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0323",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade do controle de qualidade",
+      "reviewFlags": [
+        "defeitos"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0408",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir objetos de duas verificações",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0485",
+      "chapter": 10,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar diferenças entre controles de qualidade e reclamação",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0507",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer função de responsáveis",
+      "reviewFlags": [
+        "estrutura"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0537",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar frequência da reunião no exemplo",
+      "reviewFlags": [
+        "periodo",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0541",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar três ações a objetivos",
+      "reviewFlags": [
+        "vendas",
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0553",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir frequência de responsabilidade",
+      "reviewFlags": [
+        "estrutura"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0606",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer frequência comum a duas ações",
+      "reviewFlags": [
+        "periodo",
+        "vendas",
+        "defeitos"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0614",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar informações do relatório",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0616",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar reunião adequada à avaliação de visitas e vendas",
+      "reviewFlags": [
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0129",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar os nomes no quadro",
+      "reviewFlags": [
+        "estrutura",
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0147",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar a distinção entre os objetos de controle",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0298",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar finalidade da orientação dos representantes",
+      "reviewFlags": [
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0063",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer dois acompanhamentos enumerados",
+      "reviewFlags": [
+        "financeiro"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0079",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Periodicidade de controle"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar objetivos e frequências distintas",
+      "reviewFlags": [
+        "vendas",
+        "reuniao",
+        "periodo"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0168",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Interpretar diferença regional sem inferir causa",
+      "reviewFlags": [
+        "vendas",
+        "reuniao"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0293",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir momento e objeto da verificação",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0299",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Periodicidade de controle"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer variedade de frequências no exemplo",
+      "reviewFlags": [
+        "periodo"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0346",
+      "chapter": 10,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Avaliação e controle",
+        "Instrumentos de monitoramento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar abrangência dos controles",
+      "reviewFlags": [
+        "financeiro",
+        "instrumentos"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0520",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar três ações às frequências",
+      "reviewFlags": [
+        "periodo",
+        "vendas",
+        "reuniao",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0556",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar responsabilidades indicadas no exemplo",
+      "reviewFlags": [
+        "estrutura",
+        "defeitos",
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0588",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer colunas do quadro",
+      "reviewFlags": [
+        "estrutura"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0608",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Avaliação e controle",
+        "Instrumentos de monitoramento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar controles complementares ao relatório",
+      "reviewFlags": [
+        "instrumentos"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0634",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir indicador econômico e ação de acompanhamento",
+      "reviewFlags": [
+        "financeiro",
+        "reuniao"
+      ],
+      "sourcePages": "14",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0656",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar ação de controle de falhas e perdas",
+      "reviewFlags": [
+        "defeitos"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0704",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar mensuração e referência planejada",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0051",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar instrumentos e finalidades distintas",
+      "reviewFlags": [
+        "financeiro",
+        "reuniao",
+        "reclamacoes"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0115",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar informações a colunas",
+      "reviewFlags": [
+        "estrutura",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0184",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar duas linhas do quadro por frequência e responsável",
+      "reviewFlags": [
+        "periodo",
+        "estrutura",
+        "vendas",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0235",
+      "chapter": 10,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar objetos e responsabilidades",
+      "reviewFlags": [
+        "defeitos",
+        "vendas",
+        "estrutura"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0291",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar análise de vendas à discussão de dificuldades",
+      "reviewFlags": [
+        "vendas",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0341",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro finalidades a ações",
+      "reviewFlags": [
+        "vendas",
+        "defeitos",
+        "reuniao",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0356",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado",
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar referência de comparação ausente",
+      "reviewFlags": [
+        "meta",
+        "estrutura"
+      ],
+      "sourcePages": "15–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0363",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar possibilidade de verificação anterior à entrega",
+      "reviewFlags": [
+        "defeitos"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0411",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar indicador de lançamento",
+      "reviewFlags": [
+        "meta"
+      ],
+      "sourcePages": "11, 14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0413",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Faturamento",
+        "Índice de lucratividade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar estrutura temporal e medidas econômicas",
+      "reviewFlags": [
+        "periodo",
+        "financeiro"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0534",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar visitas e vendas no objetivo",
+      "reviewFlags": [
+        "reuniao"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0632",
+      "chapter": 10,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas",
+        "Periodicidade de controle"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar frequência e finalidade",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes",
+        "periodo"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0670",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir registros comerciais e acompanhamento econômico",
+      "reviewFlags": [
+        "financeiro",
+        "vendas"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0782",
+      "chapter": 10,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas",
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar controles e ação corretiva",
+      "reviewFlags": [
+        "reclamacoes",
+        "defeitos",
+        "pdca"
+      ],
+      "sourcePages": "15–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0144",
+      "chapter": 10,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar recorte territorial do relatório",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0165",
+      "chapter": 10,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Periodicidade de controle",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar adaptação de controles",
+      "reviewFlags": [
+        "periodo",
+        "vendas",
+        "reuniao"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0318",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Reuniões com representantes",
+        "Visitas e vendas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir informações produtivas e comerciais",
+      "reviewFlags": [
+        "defeitos",
+        "reuniao"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0505",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Quadro de controle",
+        "Ação",
+        "Periodicidade",
+        "Responsáveis",
+        "Objetivo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir frequência e finalidade",
+      "reviewFlags": [
+        "estrutura"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0589",
+      "chapter": 10,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Faturamento",
+        "Índice de lucratividade",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar complementaridade de controles",
+      "reviewFlags": [
+        "financeiro",
+        "reuniao",
+        "vendas"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0610",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer informações de resposta a problemas",
+      "reviewFlags": [
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0677",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade do relatório",
+      "reviewFlags": [
+        "vendas"
+      ],
+      "sourcePages": "14, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0708",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mensuração por objetivo",
+        "Comparação planejado e realizado",
+        "Reuniões com representantes",
+        "Visitas e vendas",
+        "Relatório de vendas e faturamento",
+        "Vendas por região e representante"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir cumprimento de visitas e alcance de meta",
+      "reviewFlags": [
+        "meta",
+        "reuniao",
+        "vendas"
+      ],
+      "sourcePages": "14–16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0710",
+      "chapter": 10,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Índice de produtos com defeito",
+        "Qualidade do processo produtivo",
+        "Análise de reclamações",
+        "Origem dos problemas",
+        "Soluções encaminhadas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer controle anterior à entrega",
+      "reviewFlags": [
+        "defeitos",
+        "reclamacoes"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "limitations": [
+    "Classificação preliminar de enunciados e respostas; revisão completa de alternativas pendente.",
+    "Conceitos em grupos descritivos propostos, ainda não IDs oficiais; refinamento individual necessário antes de integração.",
+    "Concentração elevada de perguntas sobre o quadro da página 16; não aprovar sem diversificação. Não importar."
+  ],
+  "productionChanges": 0
+}
