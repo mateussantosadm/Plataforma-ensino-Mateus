@@ -1,0 +1,1667 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 7,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Associação de conceitos. Confirmação por pares de descrições e conceitos explicitamente examinados, incluindo aplicações interpretativas. Não assume como correto o gabarito preexistente.",
+  "counts": {
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 28,
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 20
+  },
+  "matrices": [
+    {
+      "chapter": 5,
+      "pages": "8–10",
+      "propositions": [
+        {
+          "description": "A empresa cruza área atendida e grupos de clientes para identificar quem disputa seus pedidos.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A empresa inicia o procedimento indicado para proteger sua marca.",
+          "concept": "Registro de marca no INPI",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa registra o endereço para publicar seu site.",
+          "concept": "Registro de domínio",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa testa se o nome continua compreensível no uniforme e em tela pequena.",
+          "concept": "Legibilidade da identidade",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe apresenta o desenho, seu significado e suas aplicações.",
+          "concept": "Logomarca",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Contribui para o posicionamento quando é importante para o cliente e sustentado pela operação.",
+          "concept": "Atributo distintivo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O mesmo padrão visual orienta embalagens, redes sociais e uniformes.",
+          "concept": "Padronização da marca",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O negócio ajusta comunicação e atendimento para que o mercado reconheça sua promessa.",
+          "concept": "Imagem desejada",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Orienta a mensagem que a empresa pretende transmitir de modo consistente.",
+          "concept": "Imagem desejada",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um evento de demonstração dá visibilidade ao atributo central da oferta.",
+          "concept": "Ativação da marca",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma empresa decide ser reconhecida por reposição ágil de pequenos pedidos.",
+          "concept": "Posicionamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma empresa que entrega na região atende ao mesmo grupo do comércio local.",
+          "concept": "Concorrente com sobreposição de público",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma frase comunica facilidade de retirada de forma coerente com a proposta da loja.",
+          "concept": "Slogan",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma loja fundamenta sua promessa na rapidez que consegue manter nas entregas.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "pages": "10–11, 15",
+      "propositions": [
+        {
+          "description": "A empresa declara que deseja vender mais e introduzir uma linha de produtos.",
+          "concept": "Objetivo de marketing",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa pretende lançar pelo menos cinco modelos até o fim de outubro.",
+          "concept": "Meta de lançamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe estabelece uma quantidade observável de pedidos a entregar.",
+          "concept": "Mensurabilidade da meta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe valida o volume proposto diante dos turnos e insumos disponíveis.",
+          "concept": "Alcançabilidade da meta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A gerência seleciona medidas ligadas à redução dos atrasos que pretende resolver.",
+          "concept": "Relevância da meta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Especifica quantas ofertas devem ser efetivamente introduzidas dentro do prazo.",
+          "concept": "Meta de lançamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Explicita um resultado em valor de vendas para um período.",
+          "concept": "Meta de faturamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O plano fixa a data até a qual a coleção deve ser oferecida.",
+          "concept": "Temporalidade da meta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O plano registra um mínimo de modelos inéditos disponíveis para venda até outubro.",
+          "concept": "Meta de lançamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "pages": "11–12",
+      "propositions": [
+        {
+          "description": "A confecção oferece uma coleção de uniformes com opções de modelo.",
+          "concept": "Linha de produtos",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A confecção pratica um valor reduzido em meses de baixa procura.",
+          "concept": "Política de descontos",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa adota uma embalagem que protege o conteúdo durante a retirada.",
+          "concept": "Design da embalagem",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa anuncia o valor unitário da oferta no cardápio.",
+          "concept": "Preço de venda",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa avalia valores distintos para dois mercados em que atua.",
+          "concept": "Variação regional de preço",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa fornece orientação de instalação depois da compra.",
+          "concept": "Serviço agregado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe verifica se consegue manter a oferta ao reduzir gastos de operação.",
+          "concept": "Análise de custos para precificação",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A loja permite pagar por cartão ou dinheiro.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Define a unidade ou forma de cálculo da cobrança comercial.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Indica o meio aceito para liquidar a compra.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O cliente consegue transportar a bebida com menor risco de vazamento.",
+          "concept": "Benefício da oferta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O laboratório cobra por sessão de orientação contratada.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Uma empresa vende mochilas com fechos reforçados e bolsos internos.",
+          "concept": "Produto tangível",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma garrafa tem uma tampa com vedação.",
+          "concept": "Característica do produto",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma lista de verificação registra falhas antes de encaminhar o pedido.",
+          "concept": "Conferência de qualidade da oferta",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma oficina oferece reparo e orientação de uso ao cliente.",
+          "concept": "Serviço no composto de marketing",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma venda pode ser dividida em duas parcelas previstas.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "pages": "11–13",
+      "propositions": [
+        {
+          "description": "A empresa anuncia atendimento noturno e disponibiliza vagas nesse período.",
+          "concept": "Alinhamento do composto",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa escolhe o depósito mais adequado para abastecer seus pontos.",
+          "concept": "Local de estoque",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe apresenta amostras em encontro organizado por uma associação comercial.",
+          "concept": "Feiras e canais de associações",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A fabricante publica um artigo sobre uniformes e bem-estar no trabalho.",
+          "concept": "Marketing de conteúdo no exemplo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A loja organiza uma exposição destacada na área em que o cliente escolhe.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A operação ajusta as rotas para cumprir o prazo divulgado.",
+          "concept": "Frete e logística",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A rede mapeia os bairros a que consegue entregar dentro do prazo.",
+          "concept": "Cobertura de distribuição",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Envolve contato direto do vendedor para apresentar a oferta e orientar o comprador.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "No mesmo site, uma página explica benefícios e outra recebe pedidos.",
+          "concept": "Função do canal digital",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O consumidor pode encomendar e pagar no quiosque de um terminal.",
+          "concept": "Ponto de venda",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O negócio prepara material para canais de notícias compatíveis com seu público.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O plano reúne ações de relacionamento institucional e divulgação da oferta.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O representante faz uma demonstração e responde às dúvidas do cliente.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Uma empresa recebe pedidos por um site e disponibiliza retirada em loja.",
+          "concept": "Canal de distribuição",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Utiliza um incentivo comercial para estimular compras.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "É uma ação planejada de comunicação que apresenta a empresa ou a oferta.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0180",
+      "chapter": 5,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A empresa cruza área atendida e grupos de clientes para identificar quem disputa seus pedidos."
+      ],
+      "observedMappings": [
+        "registro de marca no inpi",
+        "ativacao da marca",
+        "imagem desejada",
+        "posicionamento",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0310",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Registro de domínio\nII. Posicionamento\nIII. Marca\nIV. Padronização da marca\n\nColuna II — descrições\n1. Uma empresa decide ser reconhecida por reposição ágil de pequenos pedidos.\n2. Expressa a identidade pela qual a empresa é conhecida e à qual sua reputação se associa.\n3. O mesmo padrão visual orienta embalagens, redes sociais e uniformes.\n4. Relaciona-se ao endereço utilizado na internet.",
+      "correct": "I–4  II–1  III–2  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Posicionamento) corresponde a 1; III (Marca) corresponde a 2; IV (Padronização da marca) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 4; II (Posicionamento) corresponde a 1; III (Marca) corresponde a 2; IV (Padronização da marca) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 4; II (Posicionamento) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 4; II (Posicionamento) corresponde a 1; III (Marca) corresponde a 2; IV (Padronização da marca) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0342",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Revisão da marca\nII. Posicionamento\nIII. Ativação da marca\nIV. Legibilidade da identidade\n\nColuna II — descrições\n1. Aplica a identidade em ações coerentes com a imagem que a empresa deseja comunicar.\n2. Verifica e corrige problemas de aplicação a partir da pesquisa e das necessidades da empresa.\n3. A empresa testa se o nome continua compreensível no uniforme e em tela pequena.\n4. Uma empresa decide ser reconhecida por reposição ágil de pequenos pedidos.",
+      "correct": "I–2  II–4  III–1  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Revisão da marca) corresponde a 2; II (Posicionamento) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Revisão da marca) corresponde a 2; II (Posicionamento) corresponde a 4; III (Ativação da marca) corresponde a 1; IV (Legibilidade da identidade) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Revisão da marca) corresponde a 2; II (Posicionamento) corresponde a 4; III (Ativação da marca) corresponde a 1; IV (Legibilidade da identidade) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Revisão da marca) corresponde a 2; II (Posicionamento) corresponde a 4; III (Ativação da marca) corresponde a 1; IV (Legibilidade da identidade) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0442",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma loja fundamenta sua promessa na rapidez que consegue manter nas entregas."
+      ],
+      "observedMappings": [
+        null,
+        "registro de marca no inpi",
+        "slogan",
+        "imagem desejada",
+        "logomarca"
+      ]
+    },
+    {
+      "id": "mkt26-0540",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Atributo distintivo\nII. Imagem desejada\nIII. Legibilidade da identidade\nIV. Registro de domínio\n\nColuna II — descrições\n1. Verifica se letras e elementos visuais são reconhecíveis nos suportes de uso.\n2. O negócio ajusta comunicação e atendimento para que o mercado reconheça sua promessa.\n3. Contribui para o posicionamento quando é importante para o cliente e sustentado pela operação.\n4. A empresa registra o endereço para publicar seu site.",
+      "correct": "I–3  II–2  III–1  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 3; II (Imagem desejada) corresponde a 2; III (Legibilidade da identidade) corresponde a 1; IV (Registro de domínio) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 3; III (Legibilidade da identidade) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 3; II (Imagem desejada) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 3; II (Imagem desejada) corresponde a 2; III (Legibilidade da identidade) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0611",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Atributo distintivo\nII. Imagem desejada\nIII. Concorrente com sobreposição de público\n\nColuna II — descrições\n1. Contribui para o posicionamento quando é importante para o cliente e sustentado pela operação.\n2. É relevante para a comparação quando sua oferta alcança parte dos mesmos compradores.\n3. Orienta a mensagem que a empresa pretende transmitir de modo consistente.",
+      "correct": "I–1  II–3  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 1; III (Concorrente com sobreposição de público) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Imagem desejada) corresponde a 3; III (Concorrente com sobreposição de público) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 1; II (Imagem desejada) corresponde a 3; III (Concorrente com sobreposição de público) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Atributo distintivo) corresponde a 1; II (Imagem desejada) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0702",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Marca\nII. Legibilidade da identidade\nIII. Logomarca\n\nColuna II — descrições\n1. Verifica se letras e elementos visuais são reconhecíveis nos suportes de uso.\n2. Expressa visualmente a identidade, geralmente por nome e símbolo no roteiro.\n3. Expressa a identidade pela qual a empresa é conhecida e à qual sua reputação se associa.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Marca) corresponde a 3; II (Legibilidade da identidade) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Legibilidade da identidade) corresponde a 1; III (Logomarca) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Marca) corresponde a 3; II (Legibilidade da identidade) corresponde a 1; III (Logomarca) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Marca) corresponde a 3; II (Legibilidade da identidade) corresponde a 1; III (Logomarca) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0736",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Registro de domínio\nII. Padronização da marca\nIII. Registro de marca no INPI\n\nColuna II — descrições\n1. Relaciona-se ao endereço utilizado na internet.\n2. É indicado no roteiro como medida de proteção do nome e da identidade visual.\n3. Mantém identidade coerente em materiais impressos, digitais e espaços da empresa.",
+      "correct": "I–1  II–3  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 1; III (Registro de marca no INPI) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 1; II (Padronização da marca) corresponde a 3; III (Registro de marca no INPI) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Padronização da marca) corresponde a 3; III (Registro de marca no INPI) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Registro de domínio) corresponde a 1; II (Padronização da marca) corresponde a 3; III (Registro de marca no INPI) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0795",
+      "chapter": 5,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "8–10",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A empresa cruza área atendida e grupos de clientes para identificar quem disputa seus pedidos."
+      ],
+      "observedMappings": [
+        null,
+        "posicionamento",
+        "concorrente com sobreposicao de publico",
+        "logomarca"
+      ]
+    },
+    {
+      "id": "mkt26-0065",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A empresa pretende lançar pelo menos cinco modelos até o fim de outubro."
+      ],
+      "observedMappings": [
+        "meta de lancamento",
+        "relevancia da meta",
+        "meta de faturamento",
+        "objetivo de marketing"
+      ]
+    },
+    {
+      "id": "mkt26-0444",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Meta de faturamento\nII. Alcançabilidade da meta\nIII. Meta de lançamento\nIV. Relevância da meta\n\nColuna II — descrições\n1. A gerência seleciona medidas ligadas à redução dos atrasos que pretende resolver.\n2. Especifica quantas ofertas devem ser efetivamente introduzidas dentro do prazo.\n3. A equipe valida o volume proposto diante dos turnos e insumos disponíveis.\n4. Explicita um resultado em valor de vendas para um período.",
+      "correct": "I–4  II–3  III–2  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de faturamento) corresponde a 4; IV (Relevância da meta) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de faturamento) corresponde a 4; II (Alcançabilidade da meta) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Alcançabilidade da meta) corresponde a 3; III (Meta de lançamento) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Alcançabilidade da meta) corresponde a 3; III (Meta de lançamento) corresponde a 2; IV (Relevância da meta) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0587",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Ação de marketing\nII. Temporalidade da meta\nIII. Base de comparação\nIV. Alcançabilidade da meta\n\nColuna II — descrições\n1. Traduz a estratégia em tarefa que pode ser atribuída e executada.\n2. A equipe valida o volume proposto diante dos turnos e insumos disponíveis.\n3. O plano fixa a data até a qual a coleção deve ser oferecida.\n4. Define a referência contra a qual o resultado ou aumento será verificado.",
+      "correct": "I–1  II–3  III–4  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de marketing) corresponde a 1; II (Temporalidade da meta) corresponde a 3; III (Base de comparação) corresponde a 4; IV (Alcançabilidade da meta) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de marketing) corresponde a 1; II (Temporalidade da meta) corresponde a 3; III (Base de comparação) corresponde a 4; IV (Alcançabilidade da meta) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Temporalidade da meta) corresponde a 3; III (Base de comparação) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de marketing) corresponde a 1; II (Temporalidade da meta) corresponde a 3; IV (Alcançabilidade da meta) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0590",
+      "chapter": 6,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 1,
+      "pages": "10–11, 15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados."
+      ],
+      "observedMappings": [
+        null,
+        "temporalidade da meta",
+        "meta de marketing",
+        "meta de lancamento"
+      ]
+    },
+    {
+      "id": "mkt26-0627",
+      "chapter": 6,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 3,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Estratégia de marketing\nII. Objetivo de marketing\nIII. Meta de lançamento\n\nColuna II — descrições\n1. Define como a empresa pretende chegar aos objetivos combinando os quatro Ps.\n2. Expressa a direção ampla de um resultado pretendido.\n3. Especifica quantas ofertas devem ser efetivamente introduzidas dentro do prazo.",
+      "correct": "I–1  II–2  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Objetivo de marketing) corresponde a 2; III (Meta de lançamento) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estratégia de marketing) corresponde a 1; II (Objetivo de marketing) corresponde a 2; III (Meta de lançamento) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estratégia de marketing) corresponde a 1; II (Objetivo de marketing) corresponde a 2; III (Meta de lançamento) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estratégia de marketing) corresponde a 1; III (Meta de lançamento) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0706",
+      "chapter": 6,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 1,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Meta de faturamento\nII. Base de comparação\nIII. Ação de marketing\n\nColuna II — descrições\n1. Define a referência contra a qual o resultado ou aumento será verificado.\n2. Traduz a estratégia em tarefa que pode ser atribuída e executada.\n3. Explicita um resultado em valor de vendas para um período.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de faturamento) corresponde a 3; III (Ação de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Base de comparação) corresponde a 1; III (Ação de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de faturamento) corresponde a 3; II (Base de comparação) corresponde a 1; III (Ação de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de faturamento) corresponde a 3; II (Base de comparação) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0707",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Meta de lançamento\nII. Meta de marketing\nIII. Ação de marketing\n\nColuna II — descrições\n1. Traduz a estratégia em tarefa que pode ser atribuída e executada.\n2. Especifica quantas ofertas devem ser efetivamente introduzidas dentro do prazo.\n3. Especifica numericamente um resultado verificável, vinculado a prazo e objetivo.",
+      "correct": "I–2  II–3  III–1",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de lançamento) corresponde a 2; III (Ação de marketing) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Meta de marketing) corresponde a 3; III (Ação de marketing) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de lançamento) corresponde a 2; II (Meta de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Meta de lançamento) corresponde a 2; II (Meta de marketing) corresponde a 3; III (Ação de marketing) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0745",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Relevância da meta\nII. Mensurabilidade da meta\nIII. Objetivo de marketing\nIV. Temporalidade da meta\n\nColuna II — descrições\n1. O plano fixa a data até a qual a coleção deve ser oferecida.\n2. Expressa a direção ampla de um resultado pretendido.\n3. Verifica se o resultado contribui para o objetivo que motivou a ação.\n4. A equipe estabelece uma quantidade observável de pedidos a entregar.",
+      "correct": "I–3  II–4  III–2  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Relevância da meta) corresponde a 3; II (Mensurabilidade da meta) corresponde a 4; III (Objetivo de marketing) corresponde a 2; IV (Temporalidade da meta) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Relevância da meta) corresponde a 3; II (Mensurabilidade da meta) corresponde a 4; III (Objetivo de marketing) corresponde a 2; IV (Temporalidade da meta) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Mensurabilidade da meta) corresponde a 4; III (Objetivo de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Relevância da meta) corresponde a 3; II (Mensurabilidade da meta) corresponde a 4; III (Objetivo de marketing) corresponde a 2; IV (Temporalidade da meta) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0779",
+      "chapter": 6,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "10–11, 15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados."
+      ],
+      "observedMappings": [
+        null,
+        "objetivo de marketing",
+        "acao de marketing",
+        "mensurabilidade da meta"
+      ]
+    },
+    {
+      "id": "mkt26-0004",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Define a unidade ou forma de cálculo da cobrança comercial.",
+        "Indica o meio aceito para liquidar a compra."
+      ],
+      "observedMappings": [
+        "politica de descontos",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0093",
+      "chapter": 7,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 3,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "observedMappings": [
+        "variacao regional de preco",
+        "produto tangivel",
+        null,
+        "politica de descontos"
+      ]
+    },
+    {
+      "id": "mkt26-0128",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Benefício da oferta\nII. Conferência de qualidade da oferta\nIII. Design da embalagem\n\nColuna II — descrições\n1. É uma decisão de produto sobre a apresentação e a forma de acondicionar a oferta.\n2. Verifica se o produto atende às características planejadas para entrega.\n3. Mostra a necessidade atendida pela característica do bem ou serviço.",
+      "correct": "I–3  II–2  III–1",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Benefício da oferta) corresponde a 3; III (Design da embalagem) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Benefício da oferta) corresponde a 3; II (Conferência de qualidade da oferta) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Conferência de qualidade da oferta) corresponde a 2; III (Design da embalagem) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Benefício da oferta) corresponde a 3; II (Conferência de qualidade da oferta) corresponde a 2; III (Design da embalagem) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0166",
+      "chapter": 7,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 2,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas.",
+        "O laboratório cobra por sessão de orientação contratada."
+      ],
+      "observedMappings": [
+        "conferencia de qualidade da oferta",
+        "produto tangivel",
+        "preco de venda",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0176",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja permite pagar por cartão ou dinheiro."
+      ],
+      "observedMappings": [
+        "analise de custos para precificacao",
+        null,
+        "beneficio da oferta",
+        "produto tangivel",
+        "linha de produtos"
+      ]
+    },
+    {
+      "id": "mkt26-0222",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja permite pagar por cartão ou dinheiro."
+      ],
+      "observedMappings": [
+        "politica de descontos",
+        "conferencia de qualidade da oferta",
+        "design da embalagem",
+        "servico no composto de marketing",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0370",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Define a unidade ou forma de cálculo da cobrança comercial."
+      ],
+      "observedMappings": [
+        "variacao regional de preco",
+        null,
+        "design da embalagem",
+        "linha de produtos"
+      ]
+    },
+    {
+      "id": "mkt26-0374",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Preço de venda\nII. Análise de custos para precificação\nIII. Serviço no composto de marketing\nIV. Produto tangível\n\nColuna II — descrições\n1. Uma empresa vende mochilas com fechos reforçados e bolsos internos.\n2. Integra a oferta como componente intangível.\n3. Expressa o valor estabelecido para a transação.\n4. A equipe verifica se consegue manter a oferta ao reduzir gastos de operação.",
+      "correct": "I–3  II–4  III–2  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Análise de custos para precificação) corresponde a 4; III (Serviço no composto de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 3; II (Análise de custos para precificação) corresponde a 4; III (Serviço no composto de marketing) corresponde a 2; IV (Produto tangível) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Análise de custos para precificação) corresponde a 4; III (Serviço no composto de marketing) corresponde a 2; IV (Produto tangível) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 3; III (Serviço no composto de marketing) corresponde a 2; IV (Produto tangível) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0491",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "observedMappings": [
+        "beneficio da oferta",
+        "preco de venda",
+        "servico agregado",
+        "caracteristica do produto",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0499",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "observedMappings": [
+        null,
+        "servico agregado",
+        "linha de produtos",
+        "design da embalagem",
+        "politica de descontos"
+      ]
+    },
+    {
+      "id": "mkt26-0544",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Conferência de qualidade da oferta\nII. Linha de produtos\nIII. Análise de custos para precificação\nIV. Design da embalagem\n\nColuna II — descrições\n1. Verifica se o produto atende às características planejadas para entrega.\n2. Examina elementos de custo que influenciam a política de preço.\n3. A empresa adota uma embalagem que protege o conteúdo durante a retirada.\n4. A confecção oferece uma coleção de uniformes com opções de modelo.",
+      "correct": "I–1  II–4  III–2  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência de qualidade da oferta) corresponde a 1; II (Linha de produtos) corresponde a 4; III (Análise de custos para precificação) corresponde a 2; IV (Design da embalagem) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência de qualidade da oferta) corresponde a 1; II (Linha de produtos) corresponde a 4; III (Análise de custos para precificação) corresponde a 2; IV (Design da embalagem) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência de qualidade da oferta) corresponde a 1; III (Análise de custos para precificação) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência de qualidade da oferta) corresponde a 1; II (Linha de produtos) corresponde a 4; III (Análise de custos para precificação) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0633",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Característica do produto\nII. Linha de produtos\nIII. Serviço no composto de marketing\n\nColuna II — descrições\n1. Reúne ofertas relacionadas que a empresa organiza para atender ao mercado.\n2. Integra a oferta como componente intangível.\n3. Descreve um atributo da oferta apresentado ao consumidor.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Característica do produto) corresponde a 3; II (Linha de produtos) corresponde a 1; III (Serviço no composto de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Característica do produto) corresponde a 3; II (Linha de produtos) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Característica do produto) corresponde a 3; III (Serviço no composto de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Característica do produto) corresponde a 3; II (Linha de produtos) corresponde a 1; III (Serviço no composto de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0688",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Serviço no composto de marketing\nII. Benefício da oferta\nIII. Política de descontos\nIV. Preço de venda\n\nColuna II — descrições\n1. A empresa anuncia o valor unitário da oferta no cardápio.\n2. O cliente consegue transportar a bebida com menor risco de vazamento.\n3. Organiza as reduções de preço concedidas segundo condições definidas.\n4. Integra a oferta como componente intangível.",
+      "correct": "I–4  II–2  III–3  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Serviço no composto de marketing) corresponde a 4; II (Benefício da oferta) corresponde a 2; III (Política de descontos) corresponde a 3; IV (Preço de venda) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Benefício da oferta) corresponde a 2; IV (Preço de venda) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Serviço no composto de marketing) corresponde a 4; II (Benefício da oferta) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Serviço no composto de marketing) corresponde a 4; II (Benefício da oferta) corresponde a 2; III (Política de descontos) corresponde a 3; IV (Preço de venda) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0748",
+      "chapter": 7,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–12",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Preço de venda\nII. Benefício da oferta\nIII. Variação regional de preço\nIV. Design da embalagem\n\nColuna II — descrições\n1. Expressa o valor estabelecido para a transação.\n2. Ajusta valores praticados entre regiões dentro da política comercial.\n3. A empresa adota uma embalagem que protege o conteúdo durante a retirada.\n4. O cliente consegue transportar a bebida com menor risco de vazamento.",
+      "correct": "I–1  II–4  III–2  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 1; II (Benefício da oferta) corresponde a 4; III (Variação regional de preço) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 1; II (Benefício da oferta) corresponde a 4; IV (Design da embalagem) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 1; IV (Design da embalagem) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Preço de venda) corresponde a 1; II (Benefício da oferta) corresponde a 4; III (Variação regional de preço) corresponde a 2; IV (Design da embalagem) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0759",
+      "chapter": 7,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 2,
+      "pages": "11–12",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "observedMappings": [
+        "analise de custos para precificacao",
+        null,
+        "variacao regional de preco",
+        "caracteristica do produto"
+      ]
+    },
+    {
+      "id": "mkt26-0089",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 1,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "observedMappings": [
+        "relacoes publicas e publicidade",
+        "funcao do canal digital",
+        "feiras e canais de associacoes",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0175",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O representante faz uma demonstração e responde às dúvidas do cliente."
+      ],
+      "observedMappings": [
+        "marketing de conteudo no exemplo",
+        "canal de distribuicao",
+        "frete e logistica",
+        "feiras e canais de associacoes",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0204",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 2,
+      "pages": "11–13",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Canal de distribuição\nII. Região de venda\nIII. Cobertura de distribuição\n\nColuna II — descrições\n1. É um meio pelo qual a oferta chega ao público ou é prestada.\n2. Indica o alcance da distribuição nas áreas e grupos atendidos.\n3. Delimita onde a oferta é comercializada ou os serviços são prestados.",
+      "correct": "I–1  II–3  III–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Região de venda) corresponde a 3; III (Cobertura de distribuição) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Canal de distribuição) corresponde a 1; II (Região de venda) corresponde a 3; III (Cobertura de distribuição) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Canal de distribuição) corresponde a 1; II (Região de venda) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Canal de distribuição) corresponde a 1; III (Cobertura de distribuição) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0277",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto."
+      ],
+      "observedMappings": [
+        "regiao de venda",
+        "alinhamento do composto",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0376",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 2,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto.",
+        "O plano reúne ações de relacionamento institucional e divulgação da oferta.",
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        "frete e logistica",
+        null,
+        "local de estoque"
+      ]
+    },
+    {
+      "id": "mkt26-0389",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja organiza uma exposição destacada na área em que o cliente escolhe."
+      ],
+      "observedMappings": [
+        "marketing de conteudo no exemplo",
+        null,
+        "canal de distribuicao",
+        "relacoes publicas e publicidade"
+      ]
+    },
+    {
+      "id": "mkt26-0410",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 1,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "observedMappings": [
+        null,
+        "local de estoque",
+        "cobertura de distribuicao",
+        "alinhamento do composto",
+        "canal de distribuicao"
+      ]
+    },
+    {
+      "id": "mkt26-0447",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O representante faz uma demonstração e responde às dúvidas do cliente.",
+        "Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "observedMappings": [
+        "ponto de venda",
+        null,
+        null,
+        "marketing de conteudo no exemplo",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0504",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "observedMappings": [
+        "cobertura de distribuicao",
+        "canal de distribuicao",
+        "funcao do canal digital",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0539",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+        "O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "observedMappings": [
+        null,
+        "ponto de venda",
+        "frete e logistica",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0576",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto."
+      ],
+      "observedMappings": [
+        "feiras e canais de associacoes",
+        "local de estoque",
+        "cobertura de distribuicao",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0582",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 3,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Utiliza um incentivo comercial para estimular compras."
+      ],
+      "observedMappings": [
+        "feiras e canais de associacoes",
+        "ponto de venda",
+        null,
+        "local de estoque"
+      ]
+    },
+    {
+      "id": "mkt26-0650",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Envolve contato direto do vendedor para apresentar a oferta e orientar o comprador.",
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        "alinhamento do composto"
+      ]
+    },
+    {
+      "id": "mkt26-0655",
+      "chapter": 8,
+      "bank": "quiz",
+      "module": 3,
+      "caderno": 4,
+      "pages": "11–13",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Alinhamento do composto\nII. Função do canal digital\nIII. Região de venda\nIV. Marketing de conteúdo no exemplo\n\nColuna II — descrições\n1. A fabricante publica um artigo sobre uniformes e bem-estar no trabalho.\n2. Exige que oferta, preço, acesso e comunicação sejam coerentes com público e posicionamento.\n3. Delimita onde a oferta é comercializada ou os serviços são prestados.\n4. No mesmo site, uma página explica benefícios e outra recebe pedidos.",
+      "correct": "I–2  II–4  III–3  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Função do canal digital) corresponde a 4; III (Região de venda) corresponde a 3; IV (Marketing de conteúdo no exemplo) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Função do canal digital) corresponde a 4; IV (Marketing de conteúdo no exemplo) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Alinhamento do composto) corresponde a 2; II (Função do canal digital) corresponde a 4; IV (Marketing de conteúdo no exemplo) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Alinhamento do composto) corresponde a 2; II (Função do canal digital) corresponde a 4; III (Região de venda) corresponde a 3; IV (Marketing de conteúdo no exemplo) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0712",
+      "chapter": 8,
+      "bank": "simulado",
+      "module": 3,
+      "caderno": 2,
+      "pages": "11–13",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+        "Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa.",
+        "É uma ação planejada de comunicação que apresenta a empresa ou a oferta."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 5,
+      "rows": 9
+    },
+    {
+      "chapter": 6,
+      "rows": 10
+    },
+    {
+      "chapter": 7,
+      "rows": 15
+    },
+    {
+      "chapter": 8,
+      "rows": 15
+    }
+  ]
+}
