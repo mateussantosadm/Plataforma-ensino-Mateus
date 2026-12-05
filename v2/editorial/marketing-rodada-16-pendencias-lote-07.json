@@ -1,0 +1,1083 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 18,
+  "rationaleCount": 90,
+  "scope": "10 pendências de produto e preço e 8 de praça e promoção",
+  "limitations": [
+    "Não atribuir ao roteiro definições individuais não desenvolvidas de condição, forma de pagamento, modelo de cobrança, venda pessoal, merchandising ou outros instrumentos. Substituições restringem cobrança ao conteúdo documentado e aplicações identificadas.",
+    "Revisão de redundância semântica e formatos permanece obrigatória. Substituições podem reduzir cobertura de conceitos originais, cuja confirmação depende de material complementar.",
+    "Não importar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0003",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de modelo de cobrança — O laboratório cobra por sessão de orientação contratada."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. A análise de custos para identificar reduções é uma estratégia de preço no exemplo docente. II. A formação do preço e o modelo de cobrança integram o P de preço. III. A garantia integra esse mesmo P por representar um compromisso comercial. Estão corretas:",
+      "correct": "I e II, apenas.",
+      "why": "I e II são expressas nas páginas 11–12; garantia é serviço agregado ao produto.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também está correta."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também está correta."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "C",
+          "rationale": "I e II são expressas nas páginas 11–12; garantia é serviço agregado ao produto."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "D",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III desloca garantia de produto para preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0011",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá.",
+        "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. O estudo do público pode fornecer informações pertinentes à definição da política comercial.\nPORQUE\nII. O roteiro inclui a disposição de pagar e o prazo de pagamento entre os estímulos de compra examinados na análise comportamental.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "A disposição de pagar e o prazo de pagamento são informações do consumidor relevantes às decisões de preço; a relação é uma aplicação dos dois trechos.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são verdadeiras, e II justifica I.",
+        "I e II são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "II explicita informações que fundamentam a política comercial."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "II consta da página 7."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "Os dados de II podem orientar a política comercial."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "D",
+          "rationale": "A disposição de pagar e o prazo de pagamento são informações do consumidor relevantes às decisões de preço; a relação é uma aplicação dos dois trechos."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas são coerentes com o material."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7, 12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0026",
+      "chapter": 7,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O quadro comparativo de concorrentes registra preço e formas de pagamento. Ao transformar os dados desse diagnóstico em decisões próprias, a empresa estará trabalhando principalmente com qual dimensão do composto?",
+      "correct": "Preço, ao estabelecer seu valor de venda e sua política comercial.",
+      "why": "O quadro da página 6 permite comparar condições comerciais; a página 12 classifica preço e formas de pagamento em preço.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Produto, ao escolher as características físicas da oferta.",
+        "Preço, ao estabelecer seu valor de venda e sua política comercial.",
+        "Praça, ao definir regiões de distribuição.",
+        "Promoção, ao selecionar os meios de comunicação.",
+        "Avaliação, ao medir o resultado depois da implementação."
+      ],
+      "optionRationales": [
+        {
+          "option": "Produto, ao escolher as características físicas da oferta.",
+          "originalLetter": "A",
+          "rationale": "Características da oferta não são as decisões citadas."
+        },
+        {
+          "option": "Preço, ao estabelecer seu valor de venda e sua política comercial.",
+          "originalLetter": "B",
+          "rationale": "O quadro da página 6 permite comparar condições comerciais; a página 12 classifica preço e formas de pagamento em preço."
+        },
+        {
+          "option": "Praça, ao definir regiões de distribuição.",
+          "originalLetter": "C",
+          "rationale": "A região não é o objeto específico das informações citadas."
+        },
+        {
+          "option": "Promoção, ao selecionar os meios de comunicação.",
+          "originalLetter": "D",
+          "rationale": "Não se trata da seleção de veículos de comunicação."
+        },
+        {
+          "option": "Avaliação, ao medir o resultado depois da implementação.",
+          "originalLetter": "E",
+          "rationale": "O cenário descreve decisão estratégica a partir do diagnóstico, não medição posterior."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "6, 12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0031",
+      "chapter": 7,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa pretende ser reconhecida por preços acessíveis. Qual decisão é mais consistente com o vínculo entre posicionamento e composto de marketing apresentado no roteiro?",
+      "correct": "Definir uma política comercial compatível com a imagem desejada e com as necessidades do público.",
+      "why": "O roteiro cita preços baixos e acessíveis como posicionamento possível e exige coerência entre preço e demais decisões.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Definir uma política comercial compatível com a imagem desejada e com as necessidades do público.",
+        "Adotar descontos independentemente dos custos, da oferta e do público.",
+        "Definir o slogan de preço acessível, sem considerar a política comercial real.",
+        "Usar somente a localização dos concorrentes para estabelecer todos os preços.",
+        "Dispensar a definição do preço enquanto a identidade visual estiver pronta."
+      ],
+      "optionRationales": [
+        {
+          "option": "Definir uma política comercial compatível com a imagem desejada e com as necessidades do público.",
+          "originalLetter": "A",
+          "rationale": "O roteiro cita preços baixos e acessíveis como posicionamento possível e exige coerência entre preço e demais decisões."
+        },
+        {
+          "option": "Adotar descontos independentemente dos custos, da oferta e do público.",
+          "originalLetter": "B",
+          "rationale": "O alinhamento das decisões e a análise de custos são relevantes."
+        },
+        {
+          "option": "Definir o slogan de preço acessível, sem considerar a política comercial real.",
+          "originalLetter": "C",
+          "rationale": "A comunicação deve ser coerente com as demais estratégias."
+        },
+        {
+          "option": "Usar somente a localização dos concorrentes para estabelecer todos os preços.",
+          "originalLetter": "D",
+          "rationale": "A localização é um aspecto do diagnóstico, não critério suficiente para toda a política comercial."
+        },
+        {
+          "option": "Dispensar a definição do preço enquanto a identidade visual estiver pronta.",
+          "originalLetter": "E",
+          "rationale": "A identidade visual não substitui decisões de preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8, 12–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0087",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Condição de pagamento — É sinônimo do meio de pagamento disponível."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe as informações ao contexto em que são examinadas: I. Preço e prazo de entrega na comparação de fornecedores. II. Disposição de pagar e prazo de pagamento na análise do público. III. Formação do preço de venda e políticas de descontos. 1. Decisão estratégica de preço. 2. Diagnóstico do mercado fornecedor. 3. Estudo comportamental do consumidor. Qual sequência corresponde a I, II e III?",
+      "correct": "2 – 3 – 1.",
+      "why": "I consta da análise de fornecedores, II da análise comportamental e III das decisões do P de preço.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "1 – 3 – 2.",
+        "2 – 1 – 3.",
+        "3 – 2 – 1.",
+        "1 – 2 – 3.",
+        "2 – 3 – 1."
+      ],
+      "optionRationales": [
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "A",
+          "rationale": "Troca diagnóstico de fornecedores e decisão própria de preço."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "B",
+          "rationale": "Troca comportamento do cliente e definição de preço."
+        },
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca análise de fornecedor e consumidor."
+        },
+        {
+          "option": "1 – 2 – 3.",
+          "originalLetter": "D",
+          "rationale": "As três correspondências estão incorretas."
+        },
+        {
+          "option": "2 – 3 – 1.",
+          "originalLetter": "E",
+          "rationale": "I consta da análise de fornecedores, II da análise comportamental e III das decisões do P de preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "6–7, 12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0157",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No exemplo da Uniformes Trabalhe Bem, a empresa pretende ofertar preços promocionais entre abril e julho. Qual alternativa diferencia corretamente essa ação da decisão de divulgá-la em redes sociais?",
+      "correct": "Definir o preço promocional é decisão de preço; comunicar a oferta é decisão de promoção.",
+      "why": "O exemplo lista preços promocionais em Preços e divulgação pelo site e redes sociais em Promoção.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Ambas são necessariamente decisões de produto.",
+        "Definir o preço é promoção; divulgar nas redes é praça.",
+        "Definir o preço promocional é decisão de preço; comunicar a oferta é decisão de promoção.",
+        "Ambas pertencem exclusivamente à praça.",
+        "O preço promocional é um indicador de controle e a divulgação é decisão de produto."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambas são necessariamente decisões de produto.",
+          "originalLetter": "A",
+          "rationale": "Não alteram necessariamente características ou benefícios da oferta."
+        },
+        {
+          "option": "Definir o preço é promoção; divulgar nas redes é praça.",
+          "originalLetter": "B",
+          "rationale": "Inverte a classificação do preço e confunde comunicação com distribuição."
+        },
+        {
+          "option": "Definir o preço promocional é decisão de preço; comunicar a oferta é decisão de promoção.",
+          "originalLetter": "C",
+          "rationale": "O exemplo lista preços promocionais em Preços e divulgação pelo site e redes sociais em Promoção."
+        },
+        {
+          "option": "Ambas pertencem exclusivamente à praça.",
+          "originalLetter": "D",
+          "rationale": "Praça trata da disponibilização e distribuição da oferta."
+        },
+        {
+          "option": "O preço promocional é um indicador de controle e a divulgação é decisão de produto.",
+          "originalLetter": "E",
+          "rationale": "As duas são decisões estratégicas do composto, não as categorias indicadas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0233",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de condição de pagamento — Uma venda pode ser dividida em duas parcelas previstas."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. Aumentar o faturamento para um valor determinado até uma data é uma meta. II. Ofertar preços promocionais em meses de baixa demanda é uma estratégia de preço no exemplo. III. O roteiro classifica a análise de custos para reduções como definição do público-alvo. Estão corretas:",
+      "correct": "I e II, apenas.",
+      "why": "As duas primeiras correspondem ao exemplo docente; a análise de custos para reduções está listada em Preços.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também está correta."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "B",
+          "rationale": "As duas primeiras correspondem ao exemplo docente; a análise de custos para reduções está listada em Preços."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "III, apenas.",
+          "originalLetter": "D",
+          "rationale": "III não corresponde ao exemplo."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde estratégia de preço e segmentação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0234",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. O composto abrange bens tangíveis e serviços intangíveis no elemento produto. II. A oferta de serviços torna desnecessário definir a política de preço. III. O modelo de cobrança integra o P de preço. Qual é a sequência correta?",
+      "correct": "V – F – V.",
+      "why": "A página 12 inclui produtos e serviços e, separadamente, as decisões de preço, entre elas o modelo de cobrança.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "V – V – F.",
+        "F – F – V.",
+        "V – V – V.",
+        "V – F – V.",
+        "F – V – F."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – V – F.",
+          "originalLetter": "A",
+          "rationale": "II é falsa e III é verdadeira."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "C",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "D",
+          "rationale": "A página 12 inclui produtos e serviços e, separadamente, as decisões de preço, entre elas o modelo de cobrança."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0379",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de forma de pagamento — A loja permite pagar por cartão ou dinheiro."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe: I. Formação do preço. II. Regiões de venda. III. Serviços agregados à oferta. IV. Assessoria de imprensa. 1. Promoção. 2. Produto. 3. Praça. 4. Preço. Qual sequência corresponde a I, II, III e IV?",
+      "correct": "4 – 3 – 2 – 1.",
+      "why": "A classificação consta das listas de decisões dos quatro Ps.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "4 – 3 – 2 – 1.",
+        "3 – 4 – 2 – 1.",
+        "4 – 2 – 3 – 1.",
+        "4 – 3 – 1 – 2.",
+        "1 – 3 – 2 – 4."
+      ],
+      "optionRationales": [
+        {
+          "option": "4 – 3 – 2 – 1.",
+          "originalLetter": "A",
+          "rationale": "A classificação consta das listas de decisões dos quatro Ps."
+        },
+        {
+          "option": "3 – 4 – 2 – 1.",
+          "originalLetter": "B",
+          "rationale": "Troca formação do preço e regiões de venda."
+        },
+        {
+          "option": "4 – 2 – 3 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca regiões e serviços agregados."
+        },
+        {
+          "option": "4 – 3 – 1 – 2.",
+          "originalLetter": "D",
+          "rationale": "Troca serviços agregados e assessoria de imprensa."
+        },
+        {
+          "option": "1 – 3 – 2 – 4.",
+          "originalLetter": "E",
+          "rationale": "Troca formação do preço e assessoria de imprensa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0428",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Modelo de cobrança — Define a unidade ou forma de cálculo da cobrança comercial."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "A empresa pretende oferecer reparo rápido aos uniformes vendidos e analisar os custos para identificar reduções. Como o roteiro classifica essas duas estratégias do exemplo, respectivamente?",
+      "correct": "Produto e preço.",
+      "why": "Reparo rápido está na lista de estratégias de produto; análise de custos está em Preços.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Preço e produto.",
+        "Praça e preço.",
+        "Produto e promoção.",
+        "Promoção e praça.",
+        "Produto e preço."
+      ],
+      "optionRationales": [
+        {
+          "option": "Preço e produto.",
+          "originalLetter": "A",
+          "rationale": "Inverte as classificações."
+        },
+        {
+          "option": "Praça e preço.",
+          "originalLetter": "B",
+          "rationale": "A oferta de reparo é serviço agregado, não decisão de distribuição."
+        },
+        {
+          "option": "Produto e promoção.",
+          "originalLetter": "C",
+          "rationale": "A análise de custos integra preço no exemplo."
+        },
+        {
+          "option": "Promoção e praça.",
+          "originalLetter": "D",
+          "rationale": "Nenhuma dessas duas classificações corresponde ao exemplo."
+        },
+        {
+          "option": "Produto e preço.",
+          "originalLetter": "E",
+          "rationale": "Reparo rápido está na lista de estratégias de produto; análise de custos está em Preços."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–12",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0060",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de propaganda — Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto.",
+        "Exemplo de merchandising — A loja organiza uma exposição destacada na área em que o cliente escolhe."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. Ampliar a promoção pelo site e redes sociais é uma estratégia de promoção no exemplo. II. Participar de eventos empresariais também aparece nesse grupo de estratégias. III. A promoção constitui o único elemento necessário para uma estratégia de marketing completa. Estão corretas:",
+      "correct": "I e II, apenas.",
+      "why": "As duas ações aparecem na página 11; a página 12 exige os quatro elementos do composto.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I e II, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também é verdadeira."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "D",
+          "rationale": "As duas ações aparecem na página 11; a página 12 exige os quatro elementos do composto."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III contraria a combinação dos quatro Ps."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0061",
+      "chapter": 8,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Promoção de vendas — Utiliza um incentivo comercial para estimular compras."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe registra promoção de vendas, política de descontos e cobertura de distribuição como se fossem decisões de um único P. Qual correção respeita a classificação expressa no roteiro?",
+      "correct": "Classificá-las, respectivamente, em promoção, preço e praça.",
+      "why": "Os três termos constam das listas correspondentes nas páginas 12–13.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Preço, promoção e praça.",
+        "Classificá-las, respectivamente, em promoção, preço e praça.",
+        "Promoção, praça e preço.",
+        "Produto, preço e promoção.",
+        "Praça, promoção e produto."
+      ],
+      "optionRationales": [
+        {
+          "option": "Preço, promoção e praça.",
+          "originalLetter": "A",
+          "rationale": "Inverte promoção de vendas e política de descontos."
+        },
+        {
+          "option": "Classificá-las, respectivamente, em promoção, preço e praça.",
+          "originalLetter": "B",
+          "rationale": "Os três termos constam das listas correspondentes nas páginas 12–13."
+        },
+        {
+          "option": "Promoção, praça e preço.",
+          "originalLetter": "C",
+          "rationale": "Troca política de descontos e cobertura de distribuição."
+        },
+        {
+          "option": "Produto, preço e promoção.",
+          "originalLetter": "D",
+          "rationale": "Promoção de vendas e cobertura estão classificadas incorretamente."
+        },
+        {
+          "option": "Praça, promoção e produto.",
+          "originalLetter": "E",
+          "rationale": "As três classificações não correspondem ao roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0090",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Propaganda — É uma ação planejada de comunicação que apresenta a empresa ou a oferta.",
+        "Exemplo de promoção de vendas — Uma loja comunica uma vantagem temporária para pedidos de reposição."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. A comunicação prevista no plano deve ser compatível com as condições de atuação da empresa e com o público.\nPORQUE\nII. O roteiro orienta alinhar as estratégias dos quatro Ps às necessidades e expectativas dos clientes e ao ambiente de atuação.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "A promoção é um dos quatro Ps, e a orientação de alinhamento inclui a comunicação.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são falsas.",
+        "I e II são verdadeiras, e II justifica I."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "II oferece o princípio que fundamenta I."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "II está expressa no roteiro."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "A comunicação também deve respeitar o princípio de alinhamento."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "D",
+          "rationale": "Ambas são coerentes com o princípio exposto."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "E",
+          "rationale": "A promoção é um dos quatro Ps, e a orientação de alinhamento inclui a comunicação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11, 13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0133",
+      "chapter": 8,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de relações públicas e publicidade — O plano reúne ações de relacionamento institucional e divulgação da oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe: I. Cobertura e canais de distribuição. II. Publicidade e relações públicas. III. Política de descontos. IV. Garantia e assistência. 1. Produto. 2. Preço. 3. Praça. 4. Promoção. Qual sequência está correta?",
+      "correct": "3 – 4 – 2 – 1.",
+      "why": "Os grupos correspondem às decisões de praça, promoção, preço e produto, respectivamente.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "4 – 3 – 2 – 1.",
+        "3 – 4 – 1 – 2.",
+        "3 – 4 – 2 – 1.",
+        "3 – 2 – 4 – 1.",
+        "1 – 4 – 2 – 3."
+      ],
+      "optionRationales": [
+        {
+          "option": "4 – 3 – 2 – 1.",
+          "originalLetter": "A",
+          "rationale": "Troca distribuição e comunicação."
+        },
+        {
+          "option": "3 – 4 – 1 – 2.",
+          "originalLetter": "B",
+          "rationale": "Troca desconto e serviços agregados."
+        },
+        {
+          "option": "3 – 4 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Os grupos correspondem às decisões de praça, promoção, preço e produto, respectivamente."
+        },
+        {
+          "option": "3 – 2 – 4 – 1.",
+          "originalLetter": "D",
+          "rationale": "Troca publicidade e descontos."
+        },
+        {
+          "option": "1 – 4 – 2 – 3.",
+          "originalLetter": "E",
+          "rationale": "Troca distribuição e serviços agregados."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0181",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de venda pessoal — O representante faz uma demonstração e responde às dúvidas do cliente."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O plano prevê venda pessoal e escolha de novos pontos de venda. Segundo o roteiro, por que as duas decisões devem ser classificadas separadamente?",
+      "correct": "Venda pessoal integra promoção; pontos de venda integram praça.",
+      "why": "A classificação explícita do roteiro distingue as decisões de comunicação e vendas das decisões de distribuição, sem definir detalhadamente venda pessoal.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Venda pessoal integra promoção; pontos de venda integram praça.",
+        "Venda pessoal integra preço e pontos de venda integram produto.",
+        "Ambas pertencem a preço por envolverem transações.",
+        "Venda pessoal integra praça e pontos de venda integram promoção.",
+        "Ambas pertencem à avaliação porque ocorrem após o planejamento."
+      ],
+      "optionRationales": [
+        {
+          "option": "Venda pessoal integra promoção; pontos de venda integram praça.",
+          "originalLetter": "A",
+          "rationale": "A classificação explícita do roteiro distingue as decisões de comunicação e vendas das decisões de distribuição, sem definir detalhadamente venda pessoal."
+        },
+        {
+          "option": "Venda pessoal integra preço e pontos de venda integram produto.",
+          "originalLetter": "B",
+          "rationale": "Nenhuma classificação corresponde às listas."
+        },
+        {
+          "option": "Ambas pertencem a preço por envolverem transações.",
+          "originalLetter": "C",
+          "rationale": "O roteiro classifica os dois elementos em Ps distintos."
+        },
+        {
+          "option": "Venda pessoal integra praça e pontos de venda integram promoção.",
+          "originalLetter": "D",
+          "rationale": "Inverte as categorias."
+        },
+        {
+          "option": "Ambas pertencem à avaliação porque ocorrem após o planejamento.",
+          "originalLetter": "E",
+          "rationale": "São decisões estratégicas do composto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0231",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de relações públicas e publicidade — O plano reúne ações de relacionamento institucional e divulgação da oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. O exemplo recomenda marketing de conteúdo relacionado ao bem-estar dos colaboradores. II. O roteiro inclui redes sociais e blog entre as decisões de praça. III. A escolha de ações de comunicação deve considerar as necessidades e expectativas do cliente. Assinale a sequência.",
+      "correct": "V – F – V.",
+      "why": "Marketing de conteúdo aparece em promoção; redes sociais e blog também são promoção; o alinhamento ao cliente é expresso no texto.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "V – V – V.",
+        "F – F – V.",
+        "V – F – F.",
+        "V – F – V.",
+        "F – V – F."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – V – V.",
+          "originalLetter": "A",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – F – F.",
+          "originalLetter": "C",
+          "rationale": "III é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "D",
+          "rationale": "Marketing de conteúdo aparece em promoção; redes sociais e blog também são promoção; o alinhamento ao cliente é expresso no texto."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0335",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Merchandising — Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Um plano registra merchandising e design da embalagem em sua lista de estratégias. Qual classificação reproduz a organização do material docente?",
+      "correct": "Merchandising integra promoção; design da embalagem integra produto.",
+      "why": "As listas das páginas 12 e 13 classificam expressamente os dois termos. Não se pressupõe uma definição detalhada de merchandising.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Ambos integram produto.",
+        "Merchandising integra promoção; design da embalagem integra produto.",
+        "Ambos integram promoção.",
+        "Merchandising integra praça; embalagem integra preço.",
+        "Merchandising integra produto; embalagem integra promoção."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambos integram produto.",
+          "originalLetter": "A",
+          "rationale": "Merchandising é listado em promoção."
+        },
+        {
+          "option": "Merchandising integra promoção; design da embalagem integra produto.",
+          "originalLetter": "B",
+          "rationale": "As listas das páginas 12 e 13 classificam expressamente os dois termos. Não se pressupõe uma definição detalhada de merchandising."
+        },
+        {
+          "option": "Ambos integram promoção.",
+          "originalLetter": "C",
+          "rationale": "Design da embalagem é listado em produto."
+        },
+        {
+          "option": "Merchandising integra praça; embalagem integra preço.",
+          "originalLetter": "D",
+          "rationale": "Nenhuma corresponde à classificação do roteiro."
+        },
+        {
+          "option": "Merchandising integra produto; embalagem integra promoção.",
+          "originalLetter": "E",
+          "rationale": "Inverte a classificação expressa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    },
+    {
+      "id": "mkt26-0361",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de assessoria de imprensa — O negócio prepara material para canais de notícias compatíveis com seu público."
+      ],
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_DOCUMENTADO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No exemplo docente, a empresa pretende divulgar produtos em jornais e informativos de associações comerciais. A qual finalidade estratégica essa decisão está diretamente vinculada no composto?",
+      "correct": "Organizar ações de promoção da empresa e de sua oferta.",
+      "why": "O exemplo coloca a divulgação em jornais e informativos na estratégia de promoção.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave anterior não confirmada.",
+      "options": [
+        "Escolher as condições de pagamento oferecidas aos clientes.",
+        "Definir a qualidade e as opções dos uniformes.",
+        "Determinar os locais de estoque.",
+        "Estabelecer a frequência de análise de produtos defeituosos.",
+        "Organizar ações de promoção da empresa e de sua oferta."
+      ],
+      "optionRationales": [
+        {
+          "option": "Escolher as condições de pagamento oferecidas aos clientes.",
+          "originalLetter": "A",
+          "rationale": "Essa é uma decisão de preço."
+        },
+        {
+          "option": "Definir a qualidade e as opções dos uniformes.",
+          "originalLetter": "B",
+          "rationale": "Essa é uma decisão de produto."
+        },
+        {
+          "option": "Determinar os locais de estoque.",
+          "originalLetter": "C",
+          "rationale": "Essa é uma decisão de praça."
+        },
+        {
+          "option": "Estabelecer a frequência de análise de produtos defeituosos.",
+          "originalLetter": "D",
+          "rationale": "Essa é uma decisão de avaliação e controle."
+        },
+        {
+          "option": "Organizar ações de promoção da empresa e de sua oferta.",
+          "originalLetter": "E",
+          "rationale": "O exemplo coloca a divulgação em jornais e informativos na estratégia de promoção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11, 13",
+        "sourceBoundary": "Questão de classificação explícita ou aplicação autoral do roteiro; não fornece definições individuais ausentes."
+      }
+    }
+  ]
+}
