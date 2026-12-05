@@ -1,0 +1,1103 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 18,
+  "rationaleCount": 90,
+  "scope": "18 pendências de avaliação e controle",
+  "limitations": [
+    "Não se atribui fórmula ou definição financeira detalhada de lucratividade ao documento docente, que apenas enumera o indicador.",
+    "Candidatos não comprovam correção da questão original; posições de gabarito propostas.",
+    "Questões de quadros e indicadores devem ser conferidas por redundância semântica e dificuldade antes de publicar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0063",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual conclusão pode ser retirada da enumeração dos instrumentos de controle financeiro no roteiro, sem acrescentar uma fórmula não fornecida pelo material?",
+      "correct": "A evolução do faturamento e a evolução do índice de lucratividade são acompanhamentos distintos previstos na avaliação do plano.",
+      "why": "O texto enumera ambos separadamente. Não apresenta fórmula de cálculo da lucratividade.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "A evolução do faturamento e a evolução do índice de lucratividade são acompanhamentos distintos previstos na avaliação do plano.",
+        "O faturamento e a lucratividade são apresentados como sinônimos.",
+        "A lucratividade substitui a análise das reclamações.",
+        "A avaliação do faturamento é uma etapa de identificação da marca.",
+        "O roteiro estabelece uma fórmula única para calcular todos os indicadores."
+      ],
+      "optionRationales": [
+        {
+          "option": "A evolução do faturamento e a evolução do índice de lucratividade são acompanhamentos distintos previstos na avaliação do plano.",
+          "originalLetter": "A",
+          "rationale": "O texto enumera ambos separadamente. Não apresenta fórmula de cálculo da lucratividade."
+        },
+        {
+          "option": "O faturamento e a lucratividade são apresentados como sinônimos.",
+          "originalLetter": "B",
+          "rationale": "O roteiro os lista separadamente."
+        },
+        {
+          "option": "A lucratividade substitui a análise das reclamações.",
+          "originalLetter": "C",
+          "rationale": "Ambos os tipos de acompanhamento são previstos."
+        },
+        {
+          "option": "A avaliação do faturamento é uma etapa de identificação da marca.",
+          "originalLetter": "D",
+          "rationale": "Trata-se de avaliação e controle."
+        },
+        {
+          "option": "O roteiro estabelece uma fórmula única para calcular todos os indicadores.",
+          "originalLetter": "E",
+          "rationale": "O trecho não apresenta essa fórmula."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0079",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O relatório de vendas pode ser analisado por região e representante. II. A reunião com representantes examina visitas e vendas realizadas. III. O relatório e a reunião são descritos como uma única ação, com periodicidade idêntica. Quais afirmativas estão corretas?",
+      "correct": "I e II, apenas.",
+      "why": "O quadro distingue o relatório semanal da reunião quinzenal e atribui objetivos específicos a cada um.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II está expressamente prevista."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também está prevista."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "C",
+          "rationale": "O quadro distingue o relatório semanal da reunião quinzenal e atribui objetivos específicos a cada um."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "D",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III é incompatível com o quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0168",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos.",
+        "Frequências do quadro de controle — São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa dispõe de dados de vendas por região. O relatório mostra menor volume vendido em um território. Qual utilização dos dados é coerente com as finalidades de controle apresentadas no roteiro?",
+      "correct": "Usar o relatório para identificar diferenças comerciais e discutir possíveis dificuldades com a equipe de vendas.",
+      "why": "O quadro prevê análise regional e reuniões para orientação sobre dificuldades. A aplicação ao cenário é autoral; o relatório isolado não comprova causas.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Concluir que a localização da empresa é necessariamente a causa.",
+        "Alterar a marca imediatamente, sem avaliar outras informações.",
+        "Considerar desnecessária qualquer reunião de acompanhamento.",
+        "Avaliar exclusivamente o volume de produtos defeituosos.",
+        "Usar o relatório para identificar diferenças comerciais e discutir possíveis dificuldades com a equipe de vendas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Concluir que a localização da empresa é necessariamente a causa.",
+          "originalLetter": "A",
+          "rationale": "O relatório identifica resultados, não demonstra isoladamente sua causa."
+        },
+        {
+          "option": "Alterar a marca imediatamente, sem avaliar outras informações.",
+          "originalLetter": "B",
+          "rationale": "O quadro recomenda acompanhamento e orientação, não uma alteração automática de marca."
+        },
+        {
+          "option": "Considerar desnecessária qualquer reunião de acompanhamento.",
+          "originalLetter": "C",
+          "rationale": "As reuniões integram os controles previstos."
+        },
+        {
+          "option": "Avaliar exclusivamente o volume de produtos defeituosos.",
+          "originalLetter": "D",
+          "rationale": "Essa é outra ação de controle."
+        },
+        {
+          "option": "Usar o relatório para identificar diferenças comerciais e discutir possíveis dificuldades com a equipe de vendas.",
+          "originalLetter": "E",
+          "rationale": "O quadro prevê análise regional e reuniões para orientação sobre dificuldades. A aplicação ao cenário é autoral; o relatório isolado não comprova causas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14, 16",
+        "sourceBoundary": "Aplicação autoral das funções dos instrumentos; não afirma causalidade não demonstrada pelo roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0293",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Resultado comercial e resultado econômico — Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O quadro distingue o índice de produtos com defeito das reclamações dos clientes. Qual critério separa os objetos dessas duas verificações?",
+      "correct": "O primeiro abrange defeitos identificados antes do envio; o segundo examina reclamações e soluções encaminhadas.",
+      "why": "O quadro indica explicitamente o momento da identificação dos defeitos e o objeto da análise de reclamações.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "O primeiro acompanha vendas por região; o segundo acompanha a formação do preço.",
+        "O primeiro abrange defeitos identificados antes do envio; o segundo examina reclamações e soluções encaminhadas.",
+        "Ambos registram apenas o mesmo indicador de faturamento.",
+        "O primeiro trata exclusivamente de reclamações já recebidas; o segundo apenas de perdas produtivas.",
+        "A diferença é apenas a pessoa responsável, sem alteração do objeto."
+      ],
+      "optionRationales": [
+        {
+          "option": "O primeiro acompanha vendas por região; o segundo acompanha a formação do preço.",
+          "originalLetter": "A",
+          "rationale": "Nenhuma corresponde à finalidade descrita."
+        },
+        {
+          "option": "O primeiro abrange defeitos identificados antes do envio; o segundo examina reclamações e soluções encaminhadas.",
+          "originalLetter": "B",
+          "rationale": "O quadro indica explicitamente o momento da identificação dos defeitos e o objeto da análise de reclamações."
+        },
+        {
+          "option": "Ambos registram apenas o mesmo indicador de faturamento.",
+          "originalLetter": "C",
+          "rationale": "São atividades distintas do acompanhamento de faturamento."
+        },
+        {
+          "option": "O primeiro trata exclusivamente de reclamações já recebidas; o segundo apenas de perdas produtivas.",
+          "originalLetter": "D",
+          "rationale": "A caracterização inverte os focos do quadro."
+        },
+        {
+          "option": "A diferença é apenas a pessoa responsável, sem alteração do objeto.",
+          "originalLetter": "E",
+          "rationale": "Os objetos também são distintos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0299",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês.",
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. Não se pode concluir que todo controle de marketing deve ser mensal com base no exemplo docente.\nPORQUE\nII. O quadro apresentado inclui verificações semanais, quinzenais e mensais.",
+      "correct": "I e II são verdadeiras, e II justifica I.",
+      "why": "As frequências distintas do próprio exemplo refutam a exigência de periodicidade mensal para todo controle.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I e II são verdadeiras, mas II não justifica I.",
+        "I é verdadeira e II é falsa.",
+        "I é falsa e II é verdadeira.",
+        "I e II são verdadeiras, e II justifica I.",
+        "I e II são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "A variedade de frequências justifica I."
+        },
+        {
+          "option": "I é verdadeira e II é falsa.",
+          "originalLetter": "B",
+          "rationale": "II descreve as frequências presentes no quadro."
+        },
+        {
+          "option": "I é falsa e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira porque há outras periodicidades."
+        },
+        {
+          "option": "I e II são verdadeiras, e II justifica I.",
+          "originalLetter": "D",
+          "rationale": "As frequências distintas do próprio exemplo refutam a exigência de periodicidade mensal para todo controle."
+        },
+        {
+          "option": "I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas têm apoio direto no exemplo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14, 16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0346",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. A análise de evolução do faturamento é mencionada como controle. II. A análise de evolução do índice de lucratividade também é mencionada. III. O roteiro restringe a avaliação do plano a esses dois indicadores. Assinale a sequência.",
+      "correct": "V – V – F.",
+      "why": "O texto enumera os dois acompanhamentos, mas também reuniões, relatórios de vendas e reclamações.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "V – F – V.",
+        "F – V – F.",
+        "V – V – F.",
+        "V – V – V.",
+        "F – F – V."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – F – V.",
+          "originalLetter": "A",
+          "rationale": "II é verdadeira e III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "originalLetter": "C",
+          "rationale": "O texto enumera os dois acompanhamentos, mas também reuniões, relatórios de vendas e reclamações."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "D",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0520",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião.",
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+        "Resultado comercial e resultado econômico — Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "Exemplo de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Relacione as ações à frequência apresentada no quadro docente: I. Relatório de vendas e faturamento. II. Reunião com representantes comerciais. III. Reclamações de clientes. 1. Quinzenal. 2. Mensal. 3. Semanal. Qual sequência corresponde a I, II e III?",
+      "correct": "3 – 1 – 2.",
+      "why": "O exemplo atribui periodicidade semanal ao relatório, quinzenal às reuniões e mensal às reclamações.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "3 – 1 – 2.",
+        "1 – 3 – 2.",
+        "3 – 2 – 1.",
+        "2 – 1 – 3.",
+        "1 – 2 – 3."
+      ],
+      "optionRationales": [
+        {
+          "option": "3 – 1 – 2.",
+          "originalLetter": "A",
+          "rationale": "O exemplo atribui periodicidade semanal ao relatório, quinzenal às reuniões e mensal às reclamações."
+        },
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "B",
+          "rationale": "Troca relatório e reunião."
+        },
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca reunião e reclamações."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "D",
+          "rationale": "Troca relatório e reclamações."
+        },
+        {
+          "option": "1 – 2 – 3.",
+          "originalLetter": "E",
+          "rationale": "As três frequências estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0556",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+        "Exemplo de responsabilidade de controle — O quadro identifica quem analisa o relatório toda semana.",
+        "Exemplo de resultado comercial e resultado econômico — O faturamento cresce enquanto o indicador de lucratividade cai."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. Pedro e Paula são indicados para analisar o relatório de vendas e faturamento. II. Paula é a responsável indicada para a análise de produtos com defeito. III. O nome dos responsáveis determina, por si só, a periodicidade do controle. Assinale as corretas.",
+      "correct": "I e II, apenas.",
+      "why": "O quadro identifica os responsáveis de I e II e mantém frequência em coluna separada.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I, II e III.",
+        "I e II, apenas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também corresponde ao quadro."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também corresponde ao quadro."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "D",
+          "rationale": "III confunde responsabilidade e frequência."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "E",
+          "rationale": "O quadro identifica os responsáveis de I e II e mantém frequência em coluna separada."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0588",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe prepara um quadro de controle com quatro colunas. Qual conjunto reproduz a estrutura do exemplo apresentado na página 16 do roteiro?",
+      "correct": "Ação, periodicidade, responsáveis e objetivo.",
+      "why": "São os quatro cabeçalhos do quadro original.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Produto, preço, praça e promoção.",
+        "Ação, periodicidade, responsáveis e objetivo.",
+        "Pontos fortes, pontos fracos, oportunidades e ameaças.",
+        "Ação, desembolso, fornecedor e embalagem.",
+        "Público-alvo, persona, logomarca e slogan."
+      ],
+      "optionRationales": [
+        {
+          "option": "Produto, preço, praça e promoção.",
+          "originalLetter": "A",
+          "rationale": "São os quatro elementos do composto de marketing."
+        },
+        {
+          "option": "Ação, periodicidade, responsáveis e objetivo.",
+          "originalLetter": "B",
+          "rationale": "São os quatro cabeçalhos do quadro original."
+        },
+        {
+          "option": "Pontos fortes, pontos fracos, oportunidades e ameaças.",
+          "originalLetter": "C",
+          "rationale": "São categorias da SWOT."
+        },
+        {
+          "option": "Ação, desembolso, fornecedor e embalagem.",
+          "originalLetter": "D",
+          "rationale": "Não são os cabeçalhos do quadro de avaliação."
+        },
+        {
+          "option": "Público-alvo, persona, logomarca e slogan.",
+          "originalLetter": "E",
+          "rationale": "São elementos de outras etapas do plano."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0608",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês.",
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe acompanha a evolução das vendas, mas pretende ampliar a avaliação do plano para além desse relatório. Qual conjunto reúne apenas outras formas de controle expressamente mencionadas no roteiro?",
+      "correct": "Reuniões periódicas, análise de reclamações e acompanhamento do índice de lucratividade.",
+      "why": "As três medidas estão listadas na fase de avaliação e controle.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Escolha de slogan, análise de reclamações e registro de domínio.",
+        "Definição do público-alvo, elaboração de persona e escolha de marca.",
+        "Definição de descontos, canais e design da embalagem.",
+        "Reuniões periódicas, análise de reclamações e acompanhamento do índice de lucratividade.",
+        "Identificação de fornecedores, comparação de preços e elaboração de persona."
+      ],
+      "optionRationales": [
+        {
+          "option": "Escolha de slogan, análise de reclamações e registro de domínio.",
+          "originalLetter": "A",
+          "rationale": "Slogan e domínio pertencem à gestão da identidade e presença digital."
+        },
+        {
+          "option": "Definição do público-alvo, elaboração de persona e escolha de marca.",
+          "originalLetter": "B",
+          "rationale": "São decisões de planejamento."
+        },
+        {
+          "option": "Definição de descontos, canais e design da embalagem.",
+          "originalLetter": "C",
+          "rationale": "São decisões do composto."
+        },
+        {
+          "option": "Reuniões periódicas, análise de reclamações e acompanhamento do índice de lucratividade.",
+          "originalLetter": "D",
+          "rationale": "As três medidas estão listadas na fase de avaliação e controle."
+        },
+        {
+          "option": "Identificação de fornecedores, comparação de preços e elaboração de persona.",
+          "originalLetter": "E",
+          "rationale": "São etapas de diagnóstico e definição de público."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14, 16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0634",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual alternativa preserva a distinção apresentada no roteiro entre um indicador econômico acompanhado pela empresa e uma atividade de acompanhamento com a equipe?",
+      "correct": "Análise de evolução do índice de lucratividade e realização de reuniões periódicas.",
+      "why": "O roteiro lista o índice de lucratividade e as reuniões como controles de naturezas distintas.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Realização de reunião e realização de visita comercial.",
+        "Análise de evolução do índice de lucratividade e realização de reuniões periódicas.",
+        "Escolha de slogan e análise de concorrentes.",
+        "Definição de preço e escolha de embalagem.",
+        "Periodicidade quinzenal e nome do responsável."
+      ],
+      "optionRationales": [
+        {
+          "option": "Realização de reunião e realização de visita comercial.",
+          "originalLetter": "A",
+          "rationale": "Ambas são atividades, não o indicador econômico pedido."
+        },
+        {
+          "option": "Análise de evolução do índice de lucratividade e realização de reuniões periódicas.",
+          "originalLetter": "B",
+          "rationale": "O roteiro lista o índice de lucratividade e as reuniões como controles de naturezas distintas."
+        },
+        {
+          "option": "Escolha de slogan e análise de concorrentes.",
+          "originalLetter": "C",
+          "rationale": "São decisões de outras etapas, não o par de controles solicitado."
+        },
+        {
+          "option": "Definição de preço e escolha de embalagem.",
+          "originalLetter": "D",
+          "rationale": "São decisões de preço e produto."
+        },
+        {
+          "option": "Periodicidade quinzenal e nome do responsável.",
+          "originalLetter": "E",
+          "rationale": "São atributos de organização do controle, não um indicador econômico e uma atividade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0656",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro de controle, qual ação contempla expressamente tanto a qualidade do processo produtivo quanto a verificação de perdas provocadas por falhas?",
+      "correct": "Analisar produtos com defeito identificados antes do envio aos clientes.",
+      "why": "A linha correspondente prevê verificar a qualidade do processo produtivo e identificar perdas por defeitos.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Analisar produtos com defeito identificados antes do envio aos clientes.",
+        "Analisar o relatório de vendas e faturamento.",
+        "Reunir representantes comerciais.",
+        "Analisar o índice de reclamações dos clientes.",
+        "Comparar fornecedores por localização."
+      ],
+      "optionRationales": [
+        {
+          "option": "Analisar produtos com defeito identificados antes do envio aos clientes.",
+          "originalLetter": "A",
+          "rationale": "A linha correspondente prevê verificar a qualidade do processo produtivo e identificar perdas por defeitos."
+        },
+        {
+          "option": "Analisar o relatório de vendas e faturamento.",
+          "originalLetter": "B",
+          "rationale": "O objetivo é acompanhar resultados de vendas."
+        },
+        {
+          "option": "Reunir representantes comerciais.",
+          "originalLetter": "C",
+          "rationale": "O foco é o trabalho comercial, visitas, vendas, metas e dificuldades."
+        },
+        {
+          "option": "Analisar o índice de reclamações dos clientes.",
+          "originalLetter": "D",
+          "rationale": "O foco são reclamações, soluções e causas dos problemas relatados."
+        },
+        {
+          "option": "Comparar fornecedores por localização.",
+          "originalLetter": "E",
+          "rationale": "É diagnóstico de fornecimento, não ação do quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0704",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de resultado comercial e resultado econômico — O faturamento cresce enquanto o indicador de lucratividade cai."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual procedimento corresponde à orientação de estabelecer mensuração para cada objetivo de marketing, apresentada na fase de avaliação e controle?",
+      "correct": "Definir o resultado que se pretende acompanhar e comparar a medida observada com a referência planejada.",
+      "why": "O roteiro pede mensuração de cada objetivo e explicita a comparação entre planejado e realizado.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Definir somente a data de execução de cada tarefa.",
+        "Avaliar qualquer indicador sem relação com o objetivo.",
+        "Definir o resultado que se pretende acompanhar e comparar a medida observada com a referência planejada.",
+        "Substituir os objetivos por uma lista de atividades realizadas.",
+        "Registrar apenas o valor do orçamento previsto."
+      ],
+      "optionRationales": [
+        {
+          "option": "Definir somente a data de execução de cada tarefa.",
+          "originalLetter": "A",
+          "rationale": "Data organiza a ação, mas não mede seu resultado."
+        },
+        {
+          "option": "Avaliar qualquer indicador sem relação com o objetivo.",
+          "originalLetter": "B",
+          "rationale": "A mensuração deve se referir ao objetivo."
+        },
+        {
+          "option": "Definir o resultado que se pretende acompanhar e comparar a medida observada com a referência planejada.",
+          "originalLetter": "C",
+          "rationale": "O roteiro pede mensuração de cada objetivo e explicita a comparação entre planejado e realizado."
+        },
+        {
+          "option": "Substituir os objetivos por uma lista de atividades realizadas.",
+          "originalLetter": "D",
+          "rationale": "Atividades não equivalem a resultados."
+        },
+        {
+          "option": "Registrar apenas o valor do orçamento previsto.",
+          "originalLetter": "E",
+          "rationale": "O orçamento isolado não comprova alcance de todos os objetivos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicação autoral das funções dos instrumentos; não afirma causalidade não demonstrada pelo roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0051",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O roteiro prevê acompanhar a evolução do faturamento. II. A evolução do índice de lucratividade também integra os controles. III. No quadro de controle, a reunião com representantes tem a mesma finalidade da análise de reclamações. Quais afirmativas estão corretas?",
+      "correct": "I e II, apenas.",
+      "why": "Os dois acompanhamentos financeiros são listados; as reuniões e reclamações possuem finalidades diferentes no quadro.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I, II e III.",
+        "I e II, apenas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também está prevista."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também está prevista."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "D",
+          "rationale": "III confunde objetivos diferentes."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "E",
+          "rationale": "Os dois acompanhamentos financeiros são listados; as reuniões e reclamações possuem finalidades diferentes no quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14, 16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0115",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Atribui a alguém a condução da verificação."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe a informação registrada à coluna do quadro: I. Pedro e Paula. II. Quinzenal. III. Avaliar o trabalho realizado. 1. Objetivo. 2. Responsáveis. 3. Periodicidade. Qual sequência está correta?",
+      "correct": "2 – 3 – 1.",
+      "why": "Na linha das reuniões, os nomes são responsáveis, quinzenal é frequência e avaliar o trabalho é finalidade.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "3 – 2 – 1.",
+        "2 – 1 – 3.",
+        "1 – 3 – 2.",
+        "2 – 3 – 1.",
+        "3 – 1 – 2."
+      ],
+      "optionRationales": [
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "A",
+          "rationale": "Troca nomes e frequência."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "B",
+          "rationale": "Troca frequência e finalidade."
+        },
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "C",
+          "rationale": "Troca nomes e finalidade."
+        },
+        {
+          "option": "2 – 3 – 1.",
+          "originalLetter": "D",
+          "rationale": "Na linha das reuniões, os nomes são responsáveis, quinzenal é frequência e avaliar o trabalho é finalidade."
+        },
+        {
+          "option": "3 – 1 – 2.",
+          "originalLetter": "E",
+          "rationale": "As três correspondências estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0184",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O quadro identifica quem analisa o relatório toda semana.",
+        "A coordenação identifica que uma área vendeu menos no período de referência."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro docente, duas ações são atribuídas a Pedro e Paula, uma semanal e outra quinzenal. Quais são essas ações, respectivamente?",
+      "correct": "Análise do relatório de vendas e faturamento; reunião com representantes comerciais.",
+      "why": "Essas duas linhas têm Pedro e Paula como responsáveis e as frequências indicadas.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Análise de reclamações; análise de produtos com defeito.",
+        "Análise do relatório de vendas e faturamento; reunião com representantes comerciais.",
+        "Reunião com representantes; relatório de vendas.",
+        "Controle de defeitos; análise de reclamações.",
+        "Análise de fornecedores; análise da concorrência."
+      ],
+      "optionRationales": [
+        {
+          "option": "Análise de reclamações; análise de produtos com defeito.",
+          "originalLetter": "A",
+          "rationale": "Reclamações são mensais, e defeitos são atribuídos a Paula."
+        },
+        {
+          "option": "Análise do relatório de vendas e faturamento; reunião com representantes comerciais.",
+          "originalLetter": "B",
+          "rationale": "Essas duas linhas têm Pedro e Paula como responsáveis e as frequências indicadas."
+        },
+        {
+          "option": "Reunião com representantes; relatório de vendas.",
+          "originalLetter": "C",
+          "rationale": "Inverte as frequências."
+        },
+        {
+          "option": "Controle de defeitos; análise de reclamações.",
+          "originalLetter": "D",
+          "rationale": "As frequências são semanal e mensal, e defeitos têm outra atribuição."
+        },
+        {
+          "option": "Análise de fornecedores; análise da concorrência.",
+          "originalLetter": "E",
+          "rationale": "Não são as ações do quadro de controle."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0235",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A empresa descobre defeitos em produtos retidos antes que clientes os recebam.",
+        "O quadro identifica quem analisa o relatório toda semana.",
+        "A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+        "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "resolutionType": "SUBSTITUICAO_COM_BASE_DIRETA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. O quadro prevê acompanhar defeitos identificados antes do envio. II. O objetivo do relatório de vendas inclui analisar resultados por representante. III. A responsabilidade por defeitos e pelo relatório é atribuída exclusivamente à mesma pessoa. Qual sequência está correta?",
+      "correct": "V – V – F.",
+      "why": "I e II estão expressas; o relatório tem Pedro e Paula, e os defeitos têm Paula.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "V – F – V.",
+        "F – V – F.",
+        "V – V – F.",
+        "V – V – V.",
+        "F – F – V."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – F – V.",
+          "originalLetter": "A",
+          "rationale": "II é verdadeira e III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "originalLetter": "C",
+          "rationale": "I e II estão expressas; o relatório tem Pedro e Paula, e os defeitos têm Paula."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "D",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Base direta no texto ou quadro; não pressupõe fórmula de lucratividade ausente."
+      }
+    },
+    {
+      "id": "mkt26-0291",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Ajudam a comparar resultados comerciais entre participantes da equipe.",
+        "A coordenação identifica que uma área vendeu menos no período de referência.",
+        "Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ],
+      "resolutionType": "APLICACAO_AUTORAL_EXPLICITADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Ao identificar diferenças nos resultados de venda entre representantes, qual atividade complementar, prevista no quadro, permite discutir o volume de visitas e orientar dificuldades de atendimento?",
+      "correct": "Reunião quinzenal com os representantes comerciais.",
+      "why": "Essa finalidade consta da linha de reuniões; a conexão com as diferenças do relatório é uma aplicação autoral dos controles.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta, não confirmação da chave anterior.",
+      "options": [
+        "Reunião quinzenal com os representantes comerciais.",
+        "Análise mensal do índice de reclamações.",
+        "Controle semanal de defeitos antes do envio.",
+        "Definição dos descontos comerciais.",
+        "Elaboração do sumário executivo."
+      ],
+      "optionRationales": [
+        {
+          "option": "Reunião quinzenal com os representantes comerciais.",
+          "originalLetter": "A",
+          "rationale": "Essa finalidade consta da linha de reuniões; a conexão com as diferenças do relatório é uma aplicação autoral dos controles."
+        },
+        {
+          "option": "Análise mensal do índice de reclamações.",
+          "originalLetter": "B",
+          "rationale": "Essa atividade examina reclamações, soluções e causas."
+        },
+        {
+          "option": "Controle semanal de defeitos antes do envio.",
+          "originalLetter": "C",
+          "rationale": "Essa atividade verifica falhas produtivas e perdas."
+        },
+        {
+          "option": "Definição dos descontos comerciais.",
+          "originalLetter": "D",
+          "rationale": "É uma decisão de preço."
+        },
+        {
+          "option": "Elaboração do sumário executivo.",
+          "originalLetter": "E",
+          "rationale": "É uma atividade de síntese do plano."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Aplicação autoral das funções dos instrumentos; não afirma causalidade não demonstrada pelo roteiro."
+      }
+    }
+  ]
+}
