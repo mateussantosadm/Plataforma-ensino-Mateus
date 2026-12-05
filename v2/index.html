@@ -772,7 +772,17 @@ html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-s
 @media(min-width:540px){html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app{padding-inline:18px}
 html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app .group-grid>.group-card{grid-template-columns:52px minmax(0,1fr) 38px;padding:14px 16px}
 html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app .group-grid>.group-card>.glyph{width:48px;height:48px}
-html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app .group-grid>.group-card>.glyph svg{width:34px;height:34px}}</style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app .group-grid>.group-card>.glyph svg{width:34px;height:34px}}</style><style id="visual-09-arrows">/* Visual 09: geometric arrows, independent of font baseline. */
+.group-arrow>.navigation-arrow-svg{display:block;flex:none;width:64%;height:64%;max-width:22px;max-height:22px;margin:0;padding:0;overflow:visible;transform:none;align-self:center;justify-self:center}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual] body #app .group-grid>.group-card>.group-arrow{display:grid;place-items:center;justify-items:center;align-items:center;box-sizing:border-box;line-height:0;padding:0}
+#app .navigation-arrow-label{display:inline-flex;align-items:center;justify-content:center;gap:.45em;vertical-align:middle}
+#app .navigation-arrow-label.back{justify-content:flex-start}
+#app .navigation-arrow-label.full{display:flex}
+#app .navigation-arrow-label>.navigation-arrow-svg{display:block;flex:0 0 auto;width:1.1em;height:1.1em;margin:0;padding:0;align-self:center;overflow:visible}
+#app .navigation-arrow-label>.navigation-arrow-text{min-width:0;overflow-wrap:anywhere;line-height:inherit}
+#app .navigation-arrow-label>.navigation-arrow-original{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#app .navigation-arrow-label.navigation-arrow-only{gap:0;justify-content:center}
+</style></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
 const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){const j=randomIndex(i+1);[b[i],b[j]]=[b[j],b[i]]}return b};
@@ -1040,7 +1050,7 @@ const perfKey=KEY+':performance-v1';let perfHistory=read(perfKey);if(!Array.isAr
 let perfRange=0,perfStorageOk=true;
 const groupIcons={study:icons.rev,practice:icons.quiz,review:'<path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7M12 8v4l3 2"/>',performance:'<path d="M4 19V5m0 14h16M8 15v-4m4 4V7m4 8v-6m4 6V4"/>',space:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/>',home:'<path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/>',tips:'<path d="M9 18h6m-5 4h4M8 15c0-2-4-3-4-7a8 8 0 0 1 16 0c0 4-4 5-4 7v1H8z"/>',map:'<circle cx="12" cy="12" r="3"/><path d="M9 12H4V5m11 7h5v7M12 9V4m0 11v5"/>',sim:icons.sim,custom:icons.custom,flash:'<rect x="5" y="6" width="15" height="13" rx="2"/><path d="M3 14V5a2 2 0 0 1 2-2h11M9 10h7m-7 4h4"/>',saved:'<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-3-5.5 3 1-6.2L3 9.6l6.2-.9z"/>'};
 function groupSvg(k){return `<svg viewBox="0 0 24 24" aria-hidden="true">${groupIcons[k]||groupIcons.study}</svg>`}
-function groupCard(t,d,k,action,wide=false){return `<button class="group-card${wide?' group-wide':''}" onclick="${action}"><span class="glyph">${groupSvg(k)}</span><div><h2>${esc(t)}</h2><p>${esc(d)}</p></div><span class="group-arrow" aria-hidden="true">→</span></button>`}
+function groupCard(t,d,k,action,wide=false){return `<button class="group-card${wide?' group-wide':''}" onclick="${action}"><span class="glyph">${groupSvg(k)}</span><div><h2>${esc(t)}</h2><p>${esc(d)}</p></div><span class="group-arrow" aria-hidden="true"><svg class="navigation-arrow-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></button>`}
 function groupPage(id,title,desc,cards){save();view(id,`${back()}<div class="eyebrow">Seu estudo</div><h1>${title}</h1><p class="muted">${desc}</p><div class="group-grid">${cards.join('')}</div>`)}
 function studyGroup(){groupPage('study-group','Estudar','Acesse os conteúdos da disciplina no seu ritmo.',[groupCard('Central de Estudos','Teoria, capítulos e quadros comparativos.','study','studyHub()'),groupCard('Mapas mentais','Esquemas visuais por módulo.','map','mapGroup()'),groupCard('Dicas para a prova','Pontos-chave e alertas para a avaliação.','tips','examTipsHub()',true)])}
 function practiceGroup(){groupPage('practice-group','Praticar','Escolha a modalidade de avaliação.',[groupCard('Quizzes por assunto','Prática com correção imediata.','practice',"listing('quiz')"),groupCard('Simulados gerais','Questões de diferentes conteúdos.','sim',"listing('sim')"),groupCard('Simulado personalizado','Escolha temas e quantidade de questões.','custom','customSetup()',true)])}
@@ -1195,7 +1205,39 @@ function visualInstall(){
     if(s==='revision-group'){const grid=A.querySelector('.group-grid');if(grid){const cards=Array.from(grid.children);const order=['Flashcards','Favoritos','Caderno de erros','Revisão rápida'];for(const name of order){const card=cards.find(x=>x.querySelector('h2')?.textContent===name);if(card)grid.append(card);}const errCard=cards.find(x=>x.querySelector('h2')?.textContent==='Caderno de erros');const errGlyph=errCard?.querySelector('.glyph');if(errGlyph)errGlyph.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2m-6 8 2 2 4-5"/></svg>';}}
   }
   visualAddWave(document.querySelector('body>footer'),'footer');
-  const releaseFooter=document.querySelector('body>footer');if(releaseFooter){const release=node('small','visual-release-id');release.textContent='Visual 08';releaseFooter.append(release);}
+  const releaseFooter=document.querySelector('body>footer');if(releaseFooter){const release=node('small','visual-release-id');release.textContent='Visual 09';releaseFooter.append(release);}
+  // Normalize remaining text-only navigation arrows, including dynamically rendered controls.
+  // Keep original textContent and accessible labels; do not change navigation actions.
+  function alignNavigationArrow(el){
+    if(!el||!el.matches('button:not(.group-card), .hub-card-foot, .hub-card-foot>span')||el.children.length)return;
+    const raw=el.textContent, match=raw.match(/^\s*([←→↑↓])\s*([\s\S]*?)\s*$|^\s*([\s\S]*?)\s*([←→↑↓])\s*$/u);
+    if(!match){el.classList.remove('navigation-arrow-label','navigation-arrow-only');return;}
+    const symbol=match[1]||match[4], label=match[1]?match[2]:match[3], leading=!!match[1];
+    const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    for(const [k,v] of Object.entries({class:'navigation-arrow-svg',viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'2.4','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',focusable:'false'}))icon.setAttribute(k,v);
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+    path.setAttribute('d',{'→':'M5 12h14m-6-6 6 6-6 6','←':'M19 12H5m6-6-6 6 6 6','↑':'M12 19V5m-6 6 6-6 6 6','↓':'M12 5v14m-6-6 6 6 6-6'}[symbol]);icon.append(path);
+    const original=node('span','navigation-arrow-original');original.textContent=symbol;original.setAttribute('aria-hidden','true');
+    const words=node('span','navigation-arrow-text');words.textContent=leading?raw.slice(raw.indexOf(symbol)+1):raw.slice(0,raw.lastIndexOf(symbol));
+    el.classList.add('navigation-arrow-label');el.classList.toggle('navigation-arrow-only',!label.trim());
+    if(leading)el.replaceChildren(original,icon,...(label.trim()?[words]:[]));else el.replaceChildren(words,icon,original);
+    if(!label.trim()&&!el.hasAttribute('aria-label'))el.setAttribute('aria-label',symbol==='←'?'Anterior':symbol==='→'?'Próximo':symbol==='↑'?'Acima':'Abaixo');
+  }
+  const arrowSelector='button:not(.group-card), .hub-card-foot, .hub-card-foot>span';
+  function scanNavigationArrows(rootNode){
+    if(rootNode?.nodeType!==1)return;
+    if(rootNode.matches(arrowSelector))alignNavigationArrow(rootNode);
+    rootNode.querySelectorAll(arrowSelector).forEach(alignNavigationArrow);
+  }
+  const arrowObserver=new MutationObserver(records=>{
+    for(const record of records){
+      const target=record.target.nodeType===1?record.target:record.target.parentElement;
+      if(target?.matches(arrowSelector))alignNavigationArrow(target);
+      for(const added of record.addedNodes)if(added.nodeType===1)scanNavigationArrows(added);
+    }
+  });
+  arrowObserver.observe(A,{childList:true,subtree:true,characterData:true});
+  scanNavigationArrows(A);
   const prev=view;
   view=function(s,html,scroll=true){const out=prev(s,html,scroll);try{decorate(s)}catch(err){console.warn('Visual V2:',err)}return out;};
   const panel=document.querySelector('.site-menu-panel');

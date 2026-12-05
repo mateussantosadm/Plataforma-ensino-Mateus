@@ -1,0 +1,2 @@
+# Visual 09 — centralização de setas
+Setas dos cartões passam a usar SVG com centro geométrico (viewBox 24×24, eixo y=12), sem depender da fonte ou da linha de base. Navegação textual em botões e rodapés de módulos recebe SVG centralizado, inclusive em renderizações dinâmicas. Rótulos e ações existentes preservados. Mantém Visual 08, paletas e ausência de fotografias. Verificação estática: seis scripts compilados; validação no navegador autenticado não realizada.
