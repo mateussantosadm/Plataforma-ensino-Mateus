@@ -1,0 +1,1178 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 20,
+  "rationaleCount": 100,
+  "scope": "Pendências dos capítulos 2–6 das rodadas 3, 4, 6, 7 e 9",
+  "limitations": [
+    "Substituições autorais; não são confirmação do gabarito original.",
+    "Posições propostas de gabarito precisam ser conciliadas com histórico e integração; não importar.",
+    "Aferir redundância semântica e dificuldade antes de homologação."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0351",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 3,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de tamanho do mercado — O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa que vende exclusivamente a estabelecimentos comerciais pretende estimar seu mercado consumidor regional. Qual informação é a mais adequada ao dimensionamento inicial desse mercado?",
+      "correct": "Quantidade de estabelecimentos pertencentes ao perfil de cliente definido na região atendida.",
+      "why": "O roteiro inclui público-alvo, distribuição geográfica e tamanho do mercado na análise da demanda; o universo deve corresponder ao perfil definido.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Quantidade de fornecedores de matérias-primas na região.",
+        "Quantidade total de habitantes, sem qualquer recorte.",
+        "Quantidade de estabelecimentos pertencentes ao perfil de cliente definido na região atendida.",
+        "Número de campanhas publicitárias da própria empresa.",
+        "Quantidade de produtos mantidos no estoque próprio."
+      ],
+      "optionRationales": [
+        {
+          "option": "Quantidade de fornecedores de matérias-primas na região.",
+          "originalLetter": "A",
+          "rationale": "Dimensiona um grupo de fornecedores, não o de potenciais compradores."
+        },
+        {
+          "option": "Quantidade total de habitantes, sem qualquer recorte.",
+          "originalLetter": "B",
+          "rationale": "A oferta é empresarial; a população geral não identifica o universo de clientes definido."
+        },
+        {
+          "option": "Quantidade de estabelecimentos pertencentes ao perfil de cliente definido na região atendida.",
+          "originalLetter": "C",
+          "rationale": "O roteiro inclui público-alvo, distribuição geográfica e tamanho do mercado na análise da demanda; o universo deve corresponder ao perfil definido."
+        },
+        {
+          "option": "Número de campanhas publicitárias da própria empresa.",
+          "originalLetter": "D",
+          "rationale": "Mede atividades promocionais, não o tamanho do mercado."
+        },
+        {
+          "option": "Quantidade de produtos mantidos no estoque próprio.",
+          "originalLetter": "E",
+          "rationale": "Descreve capacidade ou situação interna, não a demanda regional."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0529",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 3,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de tamanho do mercado — O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "Considere os aspectos da análise de mercado: I. O tamanho do mercado consumidor deve ser examinado. II. O porte dos concorrentes é uma informação pertinente à análise da concorrência. III. A localização dos fornecedores substitui a análise do público-alvo. Assinale o conjunto de afirmativas corretas.",
+      "correct": "Apenas I e II.",
+      "why": "I e II são aspectos explicitamente indicados para seus respectivos mercados; III é incorreta porque os três mercados devem ser examinados.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I.",
+        "Apenas I e II.",
+        "Apenas II e III.",
+        "Apenas III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também está correta."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "B",
+          "rationale": "I e II são aspectos explicitamente indicados para seus respectivos mercados; III é incorreta porque os três mercados devem ser examinados."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "C",
+          "rationale": "III é incorreta e I é correta."
+        },
+        {
+          "option": "Apenas III.",
+          "originalLetter": "D",
+          "rationale": "III é incorreta."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde análises complementares."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6"
+      }
+    },
+    {
+      "id": "mkt26-0437",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 3,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de sensibilidade ao preço — Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Ao investigar a sensibilidade ao preço do público-alvo, qual informação o roteiro orienta a observar?",
+      "correct": "Quanto o cliente está disposto a pagar pela oferta.",
+      "why": "O roteiro define a sensibilidade a preço a partir da disposição de pagamento do cliente.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "A distribuição dos clientes entre cidades e bairros.",
+        "O número de funcionários dos fornecedores.",
+        "O custo de fabricação de cada unidade.",
+        "Quanto o cliente está disposto a pagar pela oferta.",
+        "A quantidade de peças de divulgação previstas."
+      ],
+      "optionRationales": [
+        {
+          "option": "A distribuição dos clientes entre cidades e bairros.",
+          "originalLetter": "A",
+          "rationale": "É uma variável geográfica."
+        },
+        {
+          "option": "O número de funcionários dos fornecedores.",
+          "originalLetter": "B",
+          "rationale": "Não mede a disposição de pagamento do cliente."
+        },
+        {
+          "option": "O custo de fabricação de cada unidade.",
+          "originalLetter": "C",
+          "rationale": "Informa a empresa sobre custos, não diretamente a disposição do cliente."
+        },
+        {
+          "option": "Quanto o cliente está disposto a pagar pela oferta.",
+          "originalLetter": "D",
+          "rationale": "O roteiro define a sensibilidade a preço a partir da disposição de pagamento do cliente."
+        },
+        {
+          "option": "A quantidade de peças de divulgação previstas.",
+          "originalLetter": "E",
+          "rationale": "Trata do planejamento da comunicação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0151",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O grupo apresenta frequência de preferências e explica como elas afetam a oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual procedimento atende integralmente à orientação do roteiro para apresentar resultados de pesquisa de mercado?",
+      "correct": "Exibir gráficos ou tabelas dos resultados e apresentar a interpretação de cada um.",
+      "why": "O roteiro exige apresentação e interpretação dos resultados, com foco nos potenciais clientes e seu interesse pelo produto.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Exibir gráficos ou tabelas dos resultados e apresentar a interpretação de cada um.",
+        "Apresentar apenas os formulários preenchidos.",
+        "Apresentar gráficos sem explicar seu significado.",
+        "Descrever somente as características do produto antes da coleta.",
+        "Substituir os dados por opiniões pessoais dos autores do plano."
+      ],
+      "optionRationales": [
+        {
+          "option": "Exibir gráficos ou tabelas dos resultados e apresentar a interpretação de cada um.",
+          "originalLetter": "A",
+          "rationale": "O roteiro exige apresentação e interpretação dos resultados, com foco nos potenciais clientes e seu interesse pelo produto."
+        },
+        {
+          "option": "Apresentar apenas os formulários preenchidos.",
+          "originalLetter": "B",
+          "rationale": "Não apresenta uma síntese interpretada dos resultados."
+        },
+        {
+          "option": "Apresentar gráficos sem explicar seu significado.",
+          "originalLetter": "C",
+          "rationale": "Não cumpre a exigência de interpretação."
+        },
+        {
+          "option": "Descrever somente as características do produto antes da coleta.",
+          "originalLetter": "D",
+          "rationale": "Não apresenta os resultados da pesquisa."
+        },
+        {
+          "option": "Substituir os dados por opiniões pessoais dos autores do plano.",
+          "originalLetter": "E",
+          "rationale": "Não corresponde à apresentação de resultados da pesquisa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0357",
+      "chapter": 3,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Relacione os mercados às informações investigadas. I. Consumidor. II. Concorrente. III. Fornecedor. 1. Condições de negociação de insumos. 2. Fatores decisivos de compra dos clientes. 3. Diferenciais de empresas que disputam o mesmo público. Assinale a sequência de I a III.",
+      "correct": "2 – 3 – 1.",
+      "why": "A demanda é examinada por critérios de compra; a concorrência por diferenciais; o fornecimento por condições de negociação.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "1 – 2 – 3.",
+        "2 – 1 – 3.",
+        "3 – 2 – 1.",
+        "1 – 3 – 2.",
+        "2 – 3 – 1."
+      ],
+      "optionRationales": [
+        {
+          "option": "1 – 2 – 3.",
+          "originalLetter": "A",
+          "rationale": "Troca a análise de fornecimento, demanda e concorrência."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "B",
+          "rationale": "Identifica o consumidor, mas inverte concorrente e fornecedor."
+        },
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Identifica o fornecedor, mas inverte consumidor e concorrente."
+        },
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "D",
+          "rationale": "Identifica o concorrente, mas inverte consumidor e fornecedor."
+        },
+        {
+          "option": "2 – 3 – 1.",
+          "originalLetter": "E",
+          "rationale": "A demanda é examinada por critérios de compra; a concorrência por diferenciais; o fornecimento por condições de negociação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6"
+      }
+    },
+    {
+      "id": "mkt26-0490",
+      "chapter": 3,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma análise identifica diversas empresas instaladas no território de atuação. Que informação adicional permite distinguir aquelas que pertencem ao mercado concorrente, segundo o roteiro?",
+      "correct": "Se oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo.",
+      "why": "A definição de concorrente exige relação entre a oferta e o público atendido; localização isolada não basta.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Se possuem o mesmo número de funcionários.",
+        "Se utilizam o mesmo fornecedor de insumos.",
+        "Se oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo.",
+        "Se foram constituídas no mesmo ano.",
+        "Se possuem o mesmo formato de cadastro empresarial."
+      ],
+      "optionRationales": [
+        {
+          "option": "Se possuem o mesmo número de funcionários.",
+          "originalLetter": "A",
+          "rationale": "Porte é um critério de comparação, não condição definidora."
+        },
+        {
+          "option": "Se utilizam o mesmo fornecedor de insumos.",
+          "originalLetter": "B",
+          "rationale": "Compartilhar fornecedor não define concorrência."
+        },
+        {
+          "option": "Se oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo.",
+          "originalLetter": "C",
+          "rationale": "A definição de concorrente exige relação entre a oferta e o público atendido; localização isolada não basta."
+        },
+        {
+          "option": "Se foram constituídas no mesmo ano.",
+          "originalLetter": "D",
+          "rationale": "Tempo de atuação não é condição necessária à concorrência."
+        },
+        {
+          "option": "Se possuem o mesmo formato de cadastro empresarial.",
+          "originalLetter": "E",
+          "rationale": "O cadastro não define a disputa pelo mesmo público."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6"
+      }
+    },
+    {
+      "id": "mkt26-0683",
+      "chapter": 3,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O grupo apresenta frequência de preferências e explica como elas afetam a oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma pesquisa sobre potenciais clientes apresenta a distribuição de suas preferências por uma oferta. Qual é o passo analítico exigido pelo roteiro após a organização dos resultados?",
+      "correct": "Interpretar os resultados apresentados, relacionando-os ao interesse dos potenciais clientes pelo produto.",
+      "why": "O roteiro solicita interpretação de cada gráfico ou tabela de pesquisa.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Usar o total de entrevistados como número de compradores efetivos.",
+        "Interpretar os resultados apresentados, relacionando-os ao interesse dos potenciais clientes pelo produto.",
+        "Registrar os gráficos sem discutir seus resultados.",
+        "Transferir automaticamente os dados para o quadro de fornecedores.",
+        "Eliminar as respostas que não confirmam a oferta pretendida."
+      ],
+      "optionRationales": [
+        {
+          "option": "Usar o total de entrevistados como número de compradores efetivos.",
+          "originalLetter": "A",
+          "rationale": "Interesse pesquisado não equivale necessariamente a compra."
+        },
+        {
+          "option": "Interpretar os resultados apresentados, relacionando-os ao interesse dos potenciais clientes pelo produto.",
+          "originalLetter": "B",
+          "rationale": "O roteiro solicita interpretação de cada gráfico ou tabela de pesquisa."
+        },
+        {
+          "option": "Registrar os gráficos sem discutir seus resultados.",
+          "originalLetter": "C",
+          "rationale": "A interpretação é expressamente exigida."
+        },
+        {
+          "option": "Transferir automaticamente os dados para o quadro de fornecedores.",
+          "originalLetter": "D",
+          "rationale": "O objeto da pesquisa são os potenciais clientes."
+        },
+        {
+          "option": "Eliminar as respostas que não confirmam a oferta pretendida.",
+          "originalLetter": "E",
+          "rationale": "Isso impede a apresentação fiel dos resultados."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0164",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 2,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe: I. Sensibilidade ao preço. II. Frequência de compra. III. Distribuição geográfica. 1. Cidades e bairros dos clientes. 2. Disposição de pagar pela oferta. 3. Regularidade das aquisições. Qual é a sequência correta?",
+      "correct": "2 – 3 – 1.",
+      "why": "O roteiro situa sensibilidade e frequência na análise do comportamento, e cidades e bairros no recorte geográfico.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "1 – 2 – 3.",
+        "2 – 1 – 3.",
+        "3 – 2 – 1.",
+        "2 – 3 – 1.",
+        "1 – 3 – 2."
+      ],
+      "optionRationales": [
+        {
+          "option": "1 – 2 – 3.",
+          "originalLetter": "A",
+          "rationale": "Confunde as três descrições."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "B",
+          "rationale": "Acerta sensibilidade, mas troca frequência e localização."
+        },
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Acerta geografia, mas troca frequência e sensibilidade."
+        },
+        {
+          "option": "2 – 3 – 1.",
+          "originalLetter": "D",
+          "rationale": "O roteiro situa sensibilidade e frequência na análise do comportamento, e cidades e bairros no recorte geográfico."
+        },
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "E",
+          "rationale": "Acerta frequência, mas troca sensibilidade e geografia."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0246",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. A qualidade do produto pode funcionar como estímulo de compra. II. O atendimento da empresa pode funcionar como estímulo de compra. III. A faixa etária é classificada no roteiro como variável psicográfica. Quais afirmativas estão corretas?",
+      "correct": "Apenas I e II.",
+      "why": "Qualidade e atendimento constam dos estímulos; faixa etária é demográfica.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I e II.",
+        "Apenas I.",
+        "Apenas II e III.",
+        "Apenas III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "A",
+          "rationale": "Qualidade e atendimento constam dos estímulos; faixa etária é demográfica."
+        },
+        {
+          "option": "Apenas I.",
+          "originalLetter": "B",
+          "rationale": "II também é correta."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "Apenas III.",
+          "originalLetter": "D",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III não corresponde à classificação docente."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0340",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O diagnóstico do público revela diferenças de disposição para pagar e de importância atribuída à marca. Em que dimensão do público-alvo o roteiro reúne esses estímulos de compra?",
+      "correct": "Comportamental.",
+      "why": "O roteiro enumera preço e marca entre os estímulos de compra considerados no recorte comportamental.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Geográfica.",
+        "Demográfica.",
+        "Psicográfica exclusivamente.",
+        "Cadastral da própria empresa.",
+        "Comportamental."
+      ],
+      "optionRationales": [
+        {
+          "option": "Geográfica.",
+          "originalLetter": "A",
+          "rationale": "Examina a localização do mercado."
+        },
+        {
+          "option": "Demográfica.",
+          "originalLetter": "B",
+          "rationale": "Examina atributos como idade, renda e profissão."
+        },
+        {
+          "option": "Psicográfica exclusivamente.",
+          "originalLetter": "C",
+          "rationale": "O roteiro classifica estilos de vida e atitudes nesse recorte, e os estímulos citados no comportamental."
+        },
+        {
+          "option": "Cadastral da própria empresa.",
+          "originalLetter": "D",
+          "rationale": "Identifica a organização, não o comportamento dos compradores."
+        },
+        {
+          "option": "Comportamental.",
+          "originalLetter": "E",
+          "rationale": "O roteiro enumera preço e marca entre os estímulos de compra considerados no recorte comportamental."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0562",
+      "chapter": 4,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 2,
+      "previousRound": 6,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual informação da análise comportamental é diferente da renda mensal, ainda que ambas possam ser pertinentes ao estudo do consumidor?",
+      "correct": "O prazo de pagamento que o cliente considera relevante ao escolher a oferta.",
+      "why": "Prazo de pagamento integra os estímulos de compra; renda é demográfica no roteiro.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "A faixa etária.",
+        "A escolaridade.",
+        "O prazo de pagamento que o cliente considera relevante ao escolher a oferta.",
+        "A profissão.",
+        "O município de residência."
+      ],
+      "optionRationales": [
+        {
+          "option": "A faixa etária.",
+          "originalLetter": "A",
+          "rationale": "É demográfica, assim como renda."
+        },
+        {
+          "option": "A escolaridade.",
+          "originalLetter": "B",
+          "rationale": "É classificada como demográfica."
+        },
+        {
+          "option": "O prazo de pagamento que o cliente considera relevante ao escolher a oferta.",
+          "originalLetter": "C",
+          "rationale": "Prazo de pagamento integra os estímulos de compra; renda é demográfica no roteiro."
+        },
+        {
+          "option": "A profissão.",
+          "originalLetter": "D",
+          "rationale": "É classificada como demográfica."
+        },
+        {
+          "option": "O município de residência.",
+          "originalLetter": "E",
+          "rationale": "É uma variável geográfica, e não comportamental."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7–8"
+      }
+    },
+    {
+      "id": "mkt26-0396",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 4,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de atributo distintivo — Uma loja fundamenta sua promessa na rapidez que consegue manter nas entregas."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Antes de definir como pretende ser reconhecida no mercado, qual análise o roteiro recomenda à empresa para identificar seu diferencial competitivo?",
+      "correct": "Comparar-se com os concorrentes, examinando as características que distinguem sua oferta e sua imagem.",
+      "why": "A etapa de posicionamento exige uma imagem distinta em relação aos concorrentes e análise comparativa.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Definir sua imagem somente com base nos dados cadastrais.",
+        "Comparar-se com os concorrentes, examinando as características que distinguem sua oferta e sua imagem.",
+        "Adotar a imagem de um concorrente sem avaliar diferenças.",
+        "Escolher a imagem apenas após concluir a avaliação de todas as ações.",
+        "Substituir a análise da concorrência pela escolha de um slogan."
+      ],
+      "optionRationales": [
+        {
+          "option": "Definir sua imagem somente com base nos dados cadastrais.",
+          "originalLetter": "A",
+          "rationale": "Esses dados identificam a empresa, não seus diferenciais perante concorrentes."
+        },
+        {
+          "option": "Comparar-se com os concorrentes, examinando as características que distinguem sua oferta e sua imagem.",
+          "originalLetter": "B",
+          "rationale": "A etapa de posicionamento exige uma imagem distinta em relação aos concorrentes e análise comparativa."
+        },
+        {
+          "option": "Adotar a imagem de um concorrente sem avaliar diferenças.",
+          "originalLetter": "C",
+          "rationale": "Contraria o objetivo de estabelecer imagem distinta."
+        },
+        {
+          "option": "Escolher a imagem apenas após concluir a avaliação de todas as ações.",
+          "originalLetter": "D",
+          "rationale": "Posicionamento é uma etapa do planejamento."
+        },
+        {
+          "option": "Substituir a análise da concorrência pela escolha de um slogan.",
+          "originalLetter": "E",
+          "rationale": "O slogan transmite o posicionamento, não substitui sua fundamentação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–9"
+      }
+    },
+    {
+      "id": "mkt26-0180",
+      "chapter": 5,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A empresa cruza área atendida e grupos de clientes para identificar quem disputa seus pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro comparativo de concorrentes, por que área de atuação e público-alvo são examinados conjuntamente?",
+      "correct": "Porque permitem comparar onde os concorrentes atuam e quais grupos atendem, contribuindo para analisar a concorrência.",
+      "why": "O quadro inclui ambas as dimensões e o roteiro define concorrentes por ofertas semelhantes ao mesmo público.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Porque ambos representam o custo de uma ação.",
+        "Porque identificam exclusivamente fornecedores de insumos.",
+        "Porque tornam desnecessária a avaliação de pontos fortes e fracos.",
+        "Porque permitem comparar onde os concorrentes atuam e quais grupos atendem, contribuindo para analisar a concorrência.",
+        "Porque definem a data de execução das ações."
+      ],
+      "optionRationales": [
+        {
+          "option": "Porque ambos representam o custo de uma ação.",
+          "originalLetter": "A",
+          "rationale": "Não são variáveis de orçamento."
+        },
+        {
+          "option": "Porque identificam exclusivamente fornecedores de insumos.",
+          "originalLetter": "B",
+          "rationale": "O quadro examinado é de concorrentes."
+        },
+        {
+          "option": "Porque tornam desnecessária a avaliação de pontos fortes e fracos.",
+          "originalLetter": "C",
+          "rationale": "O quadro inclui essas dimensões complementarmente."
+        },
+        {
+          "option": "Porque permitem comparar onde os concorrentes atuam e quais grupos atendem, contribuindo para analisar a concorrência.",
+          "originalLetter": "D",
+          "rationale": "O quadro inclui ambas as dimensões e o roteiro define concorrentes por ofertas semelhantes ao mesmo público."
+        },
+        {
+          "option": "Porque definem a data de execução das ações.",
+          "originalLetter": "E",
+          "rationale": "Datas são informações do plano de ação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5, 9"
+      }
+    },
+    {
+      "id": "mkt26-0442",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Uma loja fundamenta sua promessa na rapidez que consegue manter nas entregas."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O posicionamento deve expressar uma imagem clara e distinta. II. A gestão da marca deve traduzir a imagem que a empresa deseja passar. III. Uma imagem idêntica à dos concorrentes é a finalidade da diferenciação. Assinale as corretas.",
+      "correct": "Apenas I e II.",
+      "why": "O roteiro articula posicionamento e marca como imagem desejada e exige diferenciação em relação à concorrência.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I e II.",
+        "Apenas I.",
+        "Apenas II.",
+        "Apenas II e III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "A",
+          "rationale": "O roteiro articula posicionamento e marca como imagem desejada e exige diferenciação em relação à concorrência."
+        },
+        {
+          "option": "Apenas I.",
+          "originalLetter": "B",
+          "rationale": "II também está correta."
+        },
+        {
+          "option": "Apenas II.",
+          "originalLetter": "C",
+          "rationale": "I também está correta."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "D",
+          "rationale": "III contraria a diferenciação e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III é incorreta."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–9"
+      }
+    },
+    {
+      "id": "mkt26-0795",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A empresa cruza área atendida e grupos de clientes para identificar quem disputa seus pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa compara preços e serviços oferecidos por outras organizações que atendem ao mesmo público. Qual é a contribuição dessa análise para o posicionamento?",
+      "correct": "Identificar diferenças relevantes entre sua oferta e as concorrentes para definir a imagem desejada no mercado.",
+      "why": "A análise de concorrência e o posicionamento são ligados à identificação de diferenciais.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Definir apenas o custo dos insumos adquiridos.",
+        "Comprovar que todos os clientes preferem a própria empresa.",
+        "Determinar exclusivamente os dados cadastrais da empresa.",
+        "Eliminar a necessidade de definir o público-alvo.",
+        "Identificar diferenças relevantes entre sua oferta e as concorrentes para definir a imagem desejada no mercado."
+      ],
+      "optionRationales": [
+        {
+          "option": "Definir apenas o custo dos insumos adquiridos.",
+          "originalLetter": "A",
+          "rationale": "Isso corresponde principalmente à análise do fornecimento."
+        },
+        {
+          "option": "Comprovar que todos os clientes preferem a própria empresa.",
+          "originalLetter": "B",
+          "rationale": "Uma comparação de concorrentes não comprova preferência de todos os clientes."
+        },
+        {
+          "option": "Determinar exclusivamente os dados cadastrais da empresa.",
+          "originalLetter": "C",
+          "rationale": "Não é a finalidade da comparação estratégica."
+        },
+        {
+          "option": "Eliminar a necessidade de definir o público-alvo.",
+          "originalLetter": "D",
+          "rationale": "O público-alvo continua sendo referência do posicionamento."
+        },
+        {
+          "option": "Identificar diferenças relevantes entre sua oferta e as concorrentes para definir a imagem desejada no mercado.",
+          "originalLetter": "E",
+          "rationale": "A análise de concorrência e o posicionamento são ligados à identificação de diferenciais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5–6, 8"
+      }
+    },
+    {
+      "id": "mkt26-0065",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A empresa pretende lançar pelo menos cinco modelos até o fim de outubro."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No exemplo da Uniformes Trabalhe Bem, qual enunciado caracteriza a meta de lançamento, em vez de um objetivo amplo ou uma estratégia?",
+      "correct": "Criar e lançar no mínimo cinco modelos de camisetas de malha sustentável até o fim de outubro do ano vigente.",
+      "why": "O roteiro apresenta uma quantidade mínima e um prazo para o resultado de lançamento.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Lançar uma linha de uniformes com tecidos sustentáveis.",
+        "Criar protótipos virtuais para apresentar aos clientes.",
+        "Criar e lançar no mínimo cinco modelos de camisetas de malha sustentável até o fim de outubro do ano vigente.",
+        "Implantar serviço de reparo rápido.",
+        "Ampliar a divulgação pelo site e redes sociais."
+      ],
+      "optionRationales": [
+        {
+          "option": "Lançar uma linha de uniformes com tecidos sustentáveis.",
+          "originalLetter": "A",
+          "rationale": "É o objetivo amplo apresentado no exemplo."
+        },
+        {
+          "option": "Criar protótipos virtuais para apresentar aos clientes.",
+          "originalLetter": "B",
+          "rationale": "É estratégia de produto."
+        },
+        {
+          "option": "Criar e lançar no mínimo cinco modelos de camisetas de malha sustentável até o fim de outubro do ano vigente.",
+          "originalLetter": "C",
+          "rationale": "O roteiro apresenta uma quantidade mínima e um prazo para o resultado de lançamento."
+        },
+        {
+          "option": "Implantar serviço de reparo rápido.",
+          "originalLetter": "D",
+          "rationale": "É estratégia de produto."
+        },
+        {
+          "option": "Ampliar a divulgação pelo site e redes sociais.",
+          "originalLetter": "E",
+          "rationale": "É estratégia de promoção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0590",
+      "chapter": 6,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 3,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "A Uniformes Trabalhe Bem definiu a meta de criar e lançar ao menos cinco modelos até 31 de outubro. Qual indicador permite verificar diretamente a dimensão quantitativa dessa meta?",
+      "correct": "Número de modelos efetivamente criados e lançados até a data estabelecida.",
+      "why": "A meta exige ambas as condições: criação e lançamento, com quantidade e prazo.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Número de protótipos virtuais elaborados, ainda não lançados.",
+        "Número de modelos efetivamente criados e lançados até a data estabelecida.",
+        "Total de postagens realizadas pela equipe.",
+        "Número de reuniões com fornecedores.",
+        "Valor de descontos concedidos no período."
+      ],
+      "optionRationales": [
+        {
+          "option": "Número de protótipos virtuais elaborados, ainda não lançados.",
+          "originalLetter": "A",
+          "rationale": "Protótipos são estratégia preparatória, não comprovam lançamento."
+        },
+        {
+          "option": "Número de modelos efetivamente criados e lançados até a data estabelecida.",
+          "originalLetter": "B",
+          "rationale": "A meta exige ambas as condições: criação e lançamento, com quantidade e prazo."
+        },
+        {
+          "option": "Total de postagens realizadas pela equipe.",
+          "originalLetter": "C",
+          "rationale": "Mede divulgação, não quantidade de modelos lançados."
+        },
+        {
+          "option": "Número de reuniões com fornecedores.",
+          "originalLetter": "D",
+          "rationale": "Mede atividades preparatórias, não o resultado da meta."
+        },
+        {
+          "option": "Valor de descontos concedidos no período.",
+          "originalLetter": "E",
+          "rationale": "É informação sobre política de preço, não o lançamento de modelos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11"
+      }
+    },
+    {
+      "id": "mkt26-0779",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 7,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O lançamento exige registro dos modelos disponíveis, além dos protótipos fabricados."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "Julgue as afirmativas. I. Vender e faturar mais é um objetivo amplo do exemplo docente. II. A meta de faturamento do exemplo não possui prazo. III. Criar protótipos virtuais é uma estratégia de produto. Qual sequência está correta?",
+      "correct": "V – F – V.",
+      "why": "I e III correspondem ao exemplo; II é falsa porque a meta tem prazo até 31 de dezembro.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "V – V – F.",
+        "F – V – V.",
+        "F – F – V.",
+        "V – F – V.",
+        "V – F – F."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – V – F.",
+          "originalLetter": "A",
+          "rationale": "II é falsa e III é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira e II é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "C",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "D",
+          "rationale": "I e III correspondem ao exemplo; II é falsa porque a meta tem prazo até 31 de dezembro."
+        },
+        {
+          "option": "V – F – F.",
+          "originalLetter": "E",
+          "rationale": "III é verdadeira."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0548",
+      "chapter": 2,
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "previousRound": 9,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O problema do sistema é uma condição interna desfavorável ao atendimento."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. Uma deficiência na capacidade de atendimento da própria empresa pode ser identificada como fraqueza na SWOT.\nPORQUE\nII. Fraquezas se referem a condições internas desfavoráveis do empreendimento.",
+      "correct": "As duas asserções são verdadeiras, e II justifica I.",
+      "why": "A origem interna e o caráter desfavorável do fator explicam sua classificação como fraqueza.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "As duas asserções são verdadeiras, e II justifica I.",
+        "As duas são verdadeiras, mas II não justifica I.",
+        "I é verdadeira, e II é falsa.",
+        "I é falsa, e II é verdadeira.",
+        "As duas são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "As duas asserções são verdadeiras, e II justifica I.",
+          "originalLetter": "A",
+          "rationale": "A origem interna e o caráter desfavorável do fator explicam sua classificação como fraqueza."
+        },
+        {
+          "option": "As duas são verdadeiras, mas II não justifica I.",
+          "originalLetter": "B",
+          "rationale": "II apresenta precisamente o critério de classificação da condição descrita."
+        },
+        {
+          "option": "I é verdadeira, e II é falsa.",
+          "originalLetter": "C",
+          "rationale": "II também é verdadeira."
+        },
+        {
+          "option": "I é falsa, e II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "As duas são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas correspondem à distinção entre condições internas e externas da SWOT."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0749",
+      "chapter": 4,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 9,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. A frequência com que um cliente adquire determinado produto integra a análise comportamental.\nPORQUE\nII. A classificação geográfica considera a recorrência das compras, e não a localização dos clientes.",
+      "correct": "I é verdadeira, e II é falsa.",
+      "why": "Frequência pertence ao comportamento; o recorte geográfico examina países, regiões, cidades e bairros.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "As duas são verdadeiras, e II justifica I.",
+        "As duas são verdadeiras, mas II não justifica I.",
+        "I é falsa, e II é verdadeira.",
+        "As duas são falsas.",
+        "I é verdadeira, e II é falsa."
+      ],
+      "optionRationales": [
+        {
+          "option": "As duas são verdadeiras, e II justifica I.",
+          "originalLetter": "A",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "As duas são verdadeiras, mas II não justifica I.",
+          "originalLetter": "B",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "I é falsa, e II é verdadeira.",
+          "originalLetter": "C",
+          "rationale": "Inverte a veracidade das proposições."
+        },
+        {
+          "option": "As duas são falsas.",
+          "originalLetter": "D",
+          "rationale": "I é verdadeira."
+        },
+        {
+          "option": "I é verdadeira, e II é falsa.",
+          "originalLetter": "E",
+          "rationale": "Frequência pertence ao comportamento; o recorte geográfico examina países, regiões, cidades e bairros."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    }
+  ]
+}
