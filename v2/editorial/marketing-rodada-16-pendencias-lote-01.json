@@ -1,0 +1,850 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 16,
+  "rationaleCount": 80,
+  "scope": "Pendências das rodadas 13 e 14",
+  "limitations": [
+    "Substituições autorais não demonstram que a questão original estava correta; limitam a cobrança ao conteúdo documentado.",
+    "As 16 propostas precisam de revisão de diversidade e duplicidade com o restante do catálogo.",
+    "Não importar; provas originais e complemento docente de endomarketing ainda não recuperados."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0343",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "definição de condição de pagamento não explicitada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual conjunto corresponde à política comercial do P de preço no roteiro?",
+      "correct": "Formação do preço, condições de pagamento e formas de pagamento.",
+      "why": "Os três elementos são explicitamente associados à política comercial.",
+      "originalAnswer": "B",
+      "options": [
+        "Qualidade, garantia e características físicas.",
+        "Formação do preço, condições de pagamento e formas de pagamento.",
+        "Canais, pontos de venda e frete.",
+        "Propaganda, relações públicas e publicidade.",
+        "Público-alvo, persona e histórico da empresa."
+      ],
+      "optionRationales": [
+        {
+          "option": "Qualidade, garantia e características físicas.",
+          "originalLetter": "A",
+          "rationale": "São decisões de produto."
+        },
+        {
+          "option": "Formação do preço, condições de pagamento e formas de pagamento.",
+          "originalLetter": "B",
+          "rationale": "Os três elementos são explicitamente associados à política comercial."
+        },
+        {
+          "option": "Canais, pontos de venda e frete.",
+          "originalLetter": "C",
+          "rationale": "São decisões de praça."
+        },
+        {
+          "option": "Propaganda, relações públicas e publicidade.",
+          "originalLetter": "D",
+          "rationale": "São decisões de promoção."
+        },
+        {
+          "option": "Público-alvo, persona e histórico da empresa.",
+          "originalLetter": "E",
+          "rationale": "São elementos de outras etapas do planejamento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0355",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "definições complementares de cobrança e pagamento",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa pretende analisar seus custos para identificar possibilidades de redução e definir a política de cobrança. A qual elemento do composto essas decisões se vinculam no roteiro?",
+      "correct": "Preço.",
+      "why": "A análise de custos do exemplo e a política de cobrança integram preço.",
+      "originalAnswer": "E",
+      "options": [
+        "Produto.",
+        "Praça.",
+        "Promoção.",
+        "Posicionamento.",
+        "Preço."
+      ],
+      "optionRationales": [
+        {
+          "option": "Produto.",
+          "originalLetter": "A",
+          "rationale": "Produto trata da oferta, seus atributos e serviços agregados."
+        },
+        {
+          "option": "Praça.",
+          "originalLetter": "B",
+          "rationale": "Praça trata da distribuição."
+        },
+        {
+          "option": "Promoção.",
+          "originalLetter": "C",
+          "rationale": "Promoção trata da comunicação e ações de vendas."
+        },
+        {
+          "option": "Posicionamento.",
+          "originalLetter": "D",
+          "rationale": "Posicionamento trata do reconhecimento desejado no mercado."
+        },
+        {
+          "option": "Preço.",
+          "originalLetter": "E",
+          "rationale": "A análise de custos do exemplo e a política de cobrança integram preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–12"
+      }
+    },
+    {
+      "id": "mkt26-0404",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "condição de pagamento não definida",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Ao definir o preço de venda, a empresa deve considerar sua política comercial. Qual decisão pertence a esse conjunto?",
+      "correct": "Estabelecer as condições de pagamento oferecidas ao cliente.",
+      "why": "Condições de pagamento são explicitamente listadas em preço.",
+      "originalAnswer": "B",
+      "options": [
+        "Estabelecer a composição da embalagem.",
+        "Estabelecer as condições de pagamento oferecidas ao cliente.",
+        "Escolher a área de cobertura logística.",
+        "Selecionar os meios de assessoria de imprensa.",
+        "Definir a representação fictícia do cliente ideal."
+      ],
+      "optionRationales": [
+        {
+          "option": "Estabelecer a composição da embalagem.",
+          "originalLetter": "A",
+          "rationale": "É decisão de produto."
+        },
+        {
+          "option": "Estabelecer as condições de pagamento oferecidas ao cliente.",
+          "originalLetter": "B",
+          "rationale": "Condições de pagamento são explicitamente listadas em preço."
+        },
+        {
+          "option": "Escolher a área de cobertura logística.",
+          "originalLetter": "C",
+          "rationale": "É decisão de praça."
+        },
+        {
+          "option": "Selecionar os meios de assessoria de imprensa.",
+          "originalLetter": "D",
+          "rationale": "É decisão de promoção."
+        },
+        {
+          "option": "Definir a representação fictícia do cliente ideal.",
+          "originalLetter": "E",
+          "rationale": "É construção da persona."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0475",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "exemplos de condição e forma não explicitados",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "Analise as afirmativas sobre o composto de marketing: I. Formas e condições de pagamento integram preço. II. A garantia integra produto. III. O frete integra promoção. Quais estão corretas?",
+      "correct": "Apenas I e II.",
+      "why": "I e II correspondem às categorias do roteiro; frete é praça.",
+      "originalAnswer": "B",
+      "options": [
+        "Apenas I.",
+        "Apenas I e II.",
+        "Apenas II e III.",
+        "Apenas III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também é correta."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "B",
+          "rationale": "I e II correspondem às categorias do roteiro; frete é praça."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "Apenas III.",
+          "originalLetter": "D",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III é falsa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0607",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "modelo de cobrança sem definição detalhada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual das decisões abaixo é expressamente incluída no P de preço, e não em produto ou praça?",
+      "correct": "Definição do modelo de cobrança.",
+      "why": "O roteiro enumera modelo de cobrança no P de preço.",
+      "originalAnswer": "D",
+      "options": [
+        "Definição das linhas de produtos.",
+        "Definição das regiões de venda.",
+        "Definição das características da oferta.",
+        "Definição do modelo de cobrança.",
+        "Definição dos locais de estoque."
+      ],
+      "optionRationales": [
+        {
+          "option": "Definição das linhas de produtos.",
+          "originalLetter": "A",
+          "rationale": "É decisão de produto."
+        },
+        {
+          "option": "Definição das regiões de venda.",
+          "originalLetter": "B",
+          "rationale": "É decisão de praça."
+        },
+        {
+          "option": "Definição das características da oferta.",
+          "originalLetter": "C",
+          "rationale": "É decisão de produto."
+        },
+        {
+          "option": "Definição do modelo de cobrança.",
+          "originalLetter": "D",
+          "rationale": "O roteiro enumera modelo de cobrança no P de preço."
+        },
+        {
+          "option": "Definição dos locais de estoque.",
+          "originalLetter": "E",
+          "rationale": "É decisão de praça."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0443",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "venda pessoal e merchandising apenas enumerados",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O roteiro inclui venda pessoal e merchandising em qual conjunto de decisões?",
+      "correct": "Promoção, responsável por organizar as ações promocionais e de vendas.",
+      "why": "Ambos estão expressamente enumerados no P de promoção.",
+      "originalAnswer": "E",
+      "options": [
+        "Produto, responsável por especificar a oferta.",
+        "Preço, responsável pela política comercial.",
+        "Praça, responsável pela distribuição.",
+        "Controle, responsável pela avaliação dos resultados.",
+        "Promoção, responsável por organizar as ações promocionais e de vendas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Produto, responsável por especificar a oferta.",
+          "originalLetter": "A",
+          "rationale": "Produto reúne atributos e serviços agregados."
+        },
+        {
+          "option": "Preço, responsável pela política comercial.",
+          "originalLetter": "B",
+          "rationale": "Preço reúne decisões sobre cobrança e pagamentos."
+        },
+        {
+          "option": "Praça, responsável pela distribuição.",
+          "originalLetter": "C",
+          "rationale": "Praça envolve logística e pontos de venda."
+        },
+        {
+          "option": "Controle, responsável pela avaliação dos resultados.",
+          "originalLetter": "D",
+          "rationale": "Controle acompanha o desempenho."
+        },
+        {
+          "option": "Promoção, responsável por organizar as ações promocionais e de vendas.",
+          "originalLetter": "E",
+          "rationale": "Ambos estão expressamente enumerados no P de promoção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    },
+    {
+      "id": "mkt26-0509",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "conceitos de promoção de vendas e merchandising não desenvolvidos",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "Analise: I. Publicidade integra promoção. II. Promoção de vendas integra promoção. III. Merchandising é classificado no roteiro como decisão de preço. Quais afirmativas estão corretas?",
+      "correct": "Apenas I e II.",
+      "why": "Publicidade e promoção de vendas são listadas em promoção; merchandising também é promoção, não preço.",
+      "originalAnswer": "C",
+      "options": [
+        "Apenas I.",
+        "Apenas II.",
+        "Apenas I e II.",
+        "Apenas II e III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também é correta."
+        },
+        {
+          "option": "Apenas II.",
+          "originalLetter": "B",
+          "rationale": "I também é correta."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "C",
+          "rationale": "Publicidade e promoção de vendas são listadas em promoção; merchandising também é promoção, não preço."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "D",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III é falsa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    },
+    {
+      "id": "mkt26-0535",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "venda pessoal e assessoria sem definição detalhada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual alternativa reúne somente instrumentos enumerados no roteiro como decisões de promoção?",
+      "correct": "Venda pessoal, relações públicas e assessoria de imprensa.",
+      "why": "Os três constam da lista de promoção.",
+      "originalAnswer": "D",
+      "options": [
+        "Venda pessoal, formas de pagamento e frete.",
+        "Assessoria de imprensa, embalagem e garantia.",
+        "Relações públicas, canais de distribuição e estoque.",
+        "Venda pessoal, relações públicas e assessoria de imprensa.",
+        "Venda pessoal, modelo de cobrança e cobertura."
+      ],
+      "optionRationales": [
+        {
+          "option": "Venda pessoal, formas de pagamento e frete.",
+          "originalLetter": "A",
+          "rationale": "Formas de pagamento são preço; frete é praça."
+        },
+        {
+          "option": "Assessoria de imprensa, embalagem e garantia.",
+          "originalLetter": "B",
+          "rationale": "Embalagem e garantia são produto."
+        },
+        {
+          "option": "Relações públicas, canais de distribuição e estoque.",
+          "originalLetter": "C",
+          "rationale": "Canais e estoque são praça."
+        },
+        {
+          "option": "Venda pessoal, relações públicas e assessoria de imprensa.",
+          "originalLetter": "D",
+          "rationale": "Os três constam da lista de promoção."
+        },
+        {
+          "option": "Venda pessoal, modelo de cobrança e cobertura.",
+          "originalLetter": "E",
+          "rationale": "Cobrança é preço e cobertura é praça."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    },
+    {
+      "id": "mkt26-0552",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "venda pessoal apenas listada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No exemplo da Uniformes Trabalhe Bem, investir em conteúdo sobre o bem-estar dos colaboradores e divulgar a empresa em informativos setoriais atende principalmente a qual dimensão do composto?",
+      "correct": "Promoção.",
+      "why": "As duas ações estão enumeradas na estratégia de promoção do exemplo.",
+      "originalAnswer": "A",
+      "options": [
+        "Promoção.",
+        "Produto.",
+        "Preço.",
+        "Praça.",
+        "Controle."
+      ],
+      "optionRationales": [
+        {
+          "option": "Promoção.",
+          "originalLetter": "A",
+          "rationale": "As duas ações estão enumeradas na estratégia de promoção do exemplo."
+        },
+        {
+          "option": "Produto.",
+          "originalLetter": "B",
+          "rationale": "Produto reúne a oferta de uniformes e serviços agregados."
+        },
+        {
+          "option": "Preço.",
+          "originalLetter": "C",
+          "rationale": "Preço reúne preços promocionais e análise de custos."
+        },
+        {
+          "option": "Praça.",
+          "originalLetter": "D",
+          "rationale": "Praça trata da distribuição e região de atuação."
+        },
+        {
+          "option": "Controle.",
+          "originalLetter": "E",
+          "rationale": "As atividades descritas são ações planejadas, não medidas de avaliação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11, 13"
+      }
+    },
+    {
+      "id": "mkt26-0621",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "merchandising sem definição",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma empresa pretende combinar merchandising com melhoria das condições de pagamento. No roteiro, as decisões pertencem, respectivamente, a:",
+      "correct": "Promoção e preço.",
+      "why": "Merchandising é listado em promoção; condições de pagamento em preço.",
+      "originalAnswer": "C",
+      "options": [
+        "Produto e praça.",
+        "Preço e promoção.",
+        "Promoção e preço.",
+        "Praça e produto.",
+        "Promoção e praça."
+      ],
+      "optionRationales": [
+        {
+          "option": "Produto e praça.",
+          "originalLetter": "A",
+          "rationale": "Nenhuma das duas decisões corresponde às categorias indicadas."
+        },
+        {
+          "option": "Preço e promoção.",
+          "originalLetter": "B",
+          "rationale": "Inverte as classificações."
+        },
+        {
+          "option": "Promoção e preço.",
+          "originalLetter": "C",
+          "rationale": "Merchandising é listado em promoção; condições de pagamento em preço."
+        },
+        {
+          "option": "Praça e produto.",
+          "originalLetter": "D",
+          "rationale": "Ambas estão classificadas em outros Ps."
+        },
+        {
+          "option": "Promoção e praça.",
+          "originalLetter": "E",
+          "rationale": "A segunda decisão integra preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0709",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "distinção de venda pessoal exige complemento",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual princípio deve orientar a escolha das ações de promoção em relação aos demais componentes do marketing?",
+      "correct": "A comunicação deve ser coerente com a oferta, a precificação, a distribuição e as expectativas dos clientes.",
+      "why": "O roteiro exige alinhamento das estratégias e das necessidades do público.",
+      "originalAnswer": "E",
+      "options": [
+        "A promoção deve ser planejada sem considerar a região atendida.",
+        "O conteúdo promocional deve substituir a definição de produto.",
+        "A promoção determina isoladamente todos os resultados do plano.",
+        "As ações promocionais dispensam a política de preço.",
+        "A comunicação deve ser coerente com a oferta, a precificação, a distribuição e as expectativas dos clientes."
+      ],
+      "optionRationales": [
+        {
+          "option": "A promoção deve ser planejada sem considerar a região atendida.",
+          "originalLetter": "A",
+          "rationale": "As escolhas devem ser coerentes com o ambiente de atuação."
+        },
+        {
+          "option": "O conteúdo promocional deve substituir a definição de produto.",
+          "originalLetter": "B",
+          "rationale": "Produto e promoção têm funções complementares."
+        },
+        {
+          "option": "A promoção determina isoladamente todos os resultados do plano.",
+          "originalLetter": "C",
+          "rationale": "O roteiro destaca a combinação simultânea dos quatro Ps."
+        },
+        {
+          "option": "As ações promocionais dispensam a política de preço.",
+          "originalLetter": "D",
+          "rationale": "A política de preço é um componente do composto."
+        },
+        {
+          "option": "A comunicação deve ser coerente com a oferta, a precificação, a distribuição e as expectativas dos clientes.",
+          "originalLetter": "E",
+          "rationale": "O roteiro exige alinhamento das estratégias e das necessidades do público."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    },
+    {
+      "id": "mkt26-0236",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "entregável não definido expressamente",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro 5W2H, o treinamento em técnicas de vendas é a ação a realizar; aumentar a capacidade de argumentação nas vendas é sua finalidade. A quais campos correspondem essas informações, respectivamente?",
+      "correct": "What e Why.",
+      "why": "What identifica a ação; Why indica sua finalidade no quadro.",
+      "originalAnswer": "A",
+      "options": [
+        "What e Why.",
+        "How e Who.",
+        "Why e What.",
+        "Where e When.",
+        "How much e How."
+      ],
+      "optionRationales": [
+        {
+          "option": "What e Why.",
+          "originalLetter": "A",
+          "rationale": "What identifica a ação; Why indica sua finalidade no quadro."
+        },
+        {
+          "option": "How e Who.",
+          "originalLetter": "B",
+          "rationale": "How indica procedimento; Who, responsável."
+        },
+        {
+          "option": "Why e What.",
+          "originalLetter": "C",
+          "rationale": "Inverte a ação e a finalidade."
+        },
+        {
+          "option": "Where e When.",
+          "originalLetter": "D",
+          "rationale": "Where indica local; When, prazo."
+        },
+        {
+          "option": "How much e How.",
+          "originalLetter": "E",
+          "rationale": "How much registra custo; How, procedimento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0508",
+      "chapter": 9,
+      "previousRound": 14,
+      "previousStatus": "PENDENTE_CORRECAO_ENTREGAVEL",
+      "previousIssue": "fonte diz agendar reunião; corrigir exigência de reuniões realizadas",
+      "resolutionType": "CORRECAO_ESCOPO_COM_FONTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro 5W2H, a ação referente às 30 empresas com maior potencial de crescimento foi especificada como agendar reunião. Qual evidência demonstra diretamente a execução da tarefa tal como descrita, sem ampliar seu escopo?",
+      "correct": "Registro das reuniões agendadas com as empresas selecionadas.",
+      "why": "A atividade exige levantamento das empresas e agendamento; não afirma que todas as reuniões precisam já ter ocorrido.",
+      "originalAnswer": "E",
+      "options": [
+        "Aumento comprovado do faturamento de todas as empresas.",
+        "Contratação de um vendedor para a região Nordeste.",
+        "Conclusão obrigatória de todas as reuniões presenciais.",
+        "Registro de despesas sem comprovação de agendamento.",
+        "Registro das reuniões agendadas com as empresas selecionadas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Aumento comprovado do faturamento de todas as empresas.",
+          "originalLetter": "A",
+          "rationale": "O resultado comercial extrapola a atividade de agendar."
+        },
+        {
+          "option": "Contratação de um vendedor para a região Nordeste.",
+          "originalLetter": "B",
+          "rationale": "É outra ação do quadro."
+        },
+        {
+          "option": "Conclusão obrigatória de todas as reuniões presenciais.",
+          "originalLetter": "C",
+          "rationale": "O roteiro registra agendar, não realizar todas as reuniões."
+        },
+        {
+          "option": "Registro de despesas sem comprovação de agendamento.",
+          "originalLetter": "D",
+          "rationale": "O custo, isoladamente, não demonstra a execução da tarefa."
+        },
+        {
+          "option": "Registro das reuniões agendadas com as empresas selecionadas.",
+          "originalLetter": "E",
+          "rationale": "A atividade exige levantamento das empresas e agendamento; não afirma que todas as reuniões precisam já ter ocorrido."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0435",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "interpretação econômica não desenvolvida no Word",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro de avaliação e controle, a análise do relatório de vendas e faturamento tem qual objetivo?",
+      "correct": "Acompanhar a evolução das vendas e do faturamento e examinar vendas por região e representante.",
+      "why": "Essas finalidades constam expressamente da primeira linha do quadro.",
+      "originalAnswer": "D",
+      "options": [
+        "Identificar perdas por produtos com defeito.",
+        "Identificar a origem das reclamações dos clientes.",
+        "Definir a logomarca da empresa.",
+        "Acompanhar a evolução das vendas e do faturamento e examinar vendas por região e representante.",
+        "Definir os custos de contratação de uma agência."
+      ],
+      "optionRationales": [
+        {
+          "option": "Identificar perdas por produtos com defeito.",
+          "originalLetter": "A",
+          "rationale": "É objetivo da análise de defeitos."
+        },
+        {
+          "option": "Identificar a origem das reclamações dos clientes.",
+          "originalLetter": "B",
+          "rationale": "É objetivo da análise de reclamações."
+        },
+        {
+          "option": "Definir a logomarca da empresa.",
+          "originalLetter": "C",
+          "rationale": "É uma decisão de identidade visual."
+        },
+        {
+          "option": "Acompanhar a evolução das vendas e do faturamento e examinar vendas por região e representante.",
+          "originalLetter": "D",
+          "rationale": "Essas finalidades constam expressamente da primeira linha do quadro."
+        },
+        {
+          "option": "Definir os custos de contratação de uma agência.",
+          "originalLetter": "E",
+          "rationale": "É parte do plano de ação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0740",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "definição de lucratividade não explicitada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O roteiro apresenta a evolução do faturamento e do índice de lucratividade como instrumentos de avaliação. Qual conclusão é compatível com essa apresentação?",
+      "correct": "Ambos devem ser acompanhados como medidas de desempenho, sem substituir automaticamente os demais instrumentos de controle.",
+      "why": "O roteiro os enumera separadamente e inclui reuniões, relatórios e reclamações.",
+      "originalAnswer": "C",
+      "options": [
+        "O acompanhamento financeiro torna desnecessária a análise das reclamações.",
+        "Somente a lucratividade deve ser acompanhada.",
+        "Ambos devem ser acompanhados como medidas de desempenho, sem substituir automaticamente os demais instrumentos de controle.",
+        "A análise de faturamento substitui a avaliação das estratégias.",
+        "As duas medidas pertencem exclusivamente à definição inicial da marca."
+      ],
+      "optionRationales": [
+        {
+          "option": "O acompanhamento financeiro torna desnecessária a análise das reclamações.",
+          "originalLetter": "A",
+          "rationale": "Reclamações são um instrumento de controle previsto."
+        },
+        {
+          "option": "Somente a lucratividade deve ser acompanhada.",
+          "originalLetter": "B",
+          "rationale": "O roteiro inclui outras medidas."
+        },
+        {
+          "option": "Ambos devem ser acompanhados como medidas de desempenho, sem substituir automaticamente os demais instrumentos de controle.",
+          "originalLetter": "C",
+          "rationale": "O roteiro os enumera separadamente e inclui reuniões, relatórios e reclamações."
+        },
+        {
+          "option": "A análise de faturamento substitui a avaliação das estratégias.",
+          "originalLetter": "D",
+          "rationale": "É um dos instrumentos para avaliar as estratégias."
+        },
+        {
+          "option": "As duas medidas pertencem exclusivamente à definição inicial da marca.",
+          "originalLetter": "E",
+          "rationale": "Pertencem à avaliação e controle."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0763",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssue": "definição de lucratividade não explicitada",
+      "resolutionType": "SUBSTITUICAO_POR_CONTEUDO_EXPLICITO",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual procedimento está associado, no quadro de controle, à análise mensal das reclamações dos clientes?",
+      "correct": "Examinar reclamações, soluções encaminhadas e origem dos problemas, buscando ações para reduzir as ocorrências.",
+      "why": "O quadro vincula a ação mensal à identificação de causas e soluções.",
+      "originalAnswer": "B",
+      "options": [
+        "Comparar apenas os custos previstos de promoção.",
+        "Examinar reclamações, soluções encaminhadas e origem dos problemas, buscando ações para reduzir as ocorrências.",
+        "Definir os canais de distribuição.",
+        "Analisar exclusivamente as vendas por representante.",
+        "Definir o posicionamento sem considerar dados de clientes."
+      ],
+      "optionRationales": [
+        {
+          "option": "Comparar apenas os custos previstos de promoção.",
+          "originalLetter": "A",
+          "rationale": "Custos previstos pertencem ao plano de ação."
+        },
+        {
+          "option": "Examinar reclamações, soluções encaminhadas e origem dos problemas, buscando ações para reduzir as ocorrências.",
+          "originalLetter": "B",
+          "rationale": "O quadro vincula a ação mensal à identificação de causas e soluções."
+        },
+        {
+          "option": "Definir os canais de distribuição.",
+          "originalLetter": "C",
+          "rationale": "É uma decisão de praça."
+        },
+        {
+          "option": "Analisar exclusivamente as vendas por representante.",
+          "originalLetter": "D",
+          "rationale": "Essa é finalidade do relatório de vendas e faturamento."
+        },
+        {
+          "option": "Definir o posicionamento sem considerar dados de clientes.",
+          "originalLetter": "E",
+          "rationale": "Não corresponde à avaliação de reclamações."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    }
+  ]
+}
