@@ -1,0 +1,661 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "limitations": [
+    "Original das provas não recuperado nesta sessão; formato conceitual provisório.",
+    "Não auditado integralmente; 12 substituições propostas de 840.",
+    "Manter catálogo antigo, histórico e IDs originais arquivados; nenhuma escrita no Supabase."
+  ],
+  "replacements": [
+    {
+      "targetId": "mkt26-0006",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-001",
+        "module": 0,
+        "chapter": 1,
+        "topic": "Sumário executivo",
+        "stem": "Em relação ao sumário executivo do plano de marketing, assinale a alternativa correta.",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 3",
+        "options": [
+          "É apresentado no início, mas elaborado por último, pois sintetiza o plano concluído.",
+          "É apresentado no início e deve ser elaborado antes da análise ambiental.",
+          "É apresentado ao final e elaborado antes da definição dos objetivos.",
+          "É a seção destinada exclusivamente às informações cadastrais da empresa.",
+          "Substitui a introdução e a análise ambiental do plano."
+        ],
+        "correct": "É apresentado no início, mas elaborado por último, pois sintetiza o plano concluído.",
+        "why": "O roteiro estabelece a diferença entre a ordem de apresentação e a ordem de elaboração.",
+        "optionRationales": [
+          {
+            "option": "É apresentado no início, mas elaborado por último, pois sintetiza o plano concluído.",
+            "rationale": "O roteiro estabelece a diferença entre a ordem de apresentação e a ordem de elaboração.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "É apresentado no início e deve ser elaborado antes da análise ambiental.",
+            "rationale": "O roteiro orienta elaborá-lo somente depois de concluir a estrutura do plano.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "É apresentado ao final e elaborado antes da definição dos objetivos.",
+            "rationale": "A posição de apresentação e a ordem de elaboração estão invertidas.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "É a seção destinada exclusivamente às informações cadastrais da empresa.",
+            "rationale": "Além dos dados empresariais, resume situação, objetivos, metas, direcionamento e ações.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Substitui a introdução e a análise ambiental do plano.",
+            "rationale": "O sumário sintetiza o planejamento, mas não elimina suas demais etapas.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "3"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0057",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-002",
+        "module": 0,
+        "chapter": 12,
+        "topic": "Metodologia",
+        "stem": "Sobre a metodologia de elaboração de um plano de marketing, analise as afirmativas.\nI. A metodologia identifica o tipo de pesquisa adotado.\nII. O método qualitativo ou quantitativo deve ser informado.\nIII. Questionários, entrevistas e observação podem ser técnicas de coleta de dados.\nIV. A metodologia corresponde à definição da logomarca da empresa.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 16",
+        "options": [
+          "I e IV, apenas.",
+          "II e III, apenas.",
+          "I, II e III, apenas.",
+          "III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "As três primeiras afirmativas correspondem aos elementos metodológicos listados no roteiro. IV pertence à definição da marca.",
+        "optionRationales": [
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "I é verdadeira; IV confunde metodologia com definição de marca.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "II e III são verdadeiras, mas I também é.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "As três primeiras afirmativas correspondem aos elementos metodológicos listados no roteiro. IV pertence à definição da marca.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "III e IV, apenas.",
+            "rationale": "III é verdadeira e IV é falsa; I e II também são verdadeiras.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "IV é falsa, pois logomarca não constitui método de pesquisa.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "16"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0213",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-003",
+        "module": 0,
+        "chapter": 1,
+        "topic": "Fases do plano de marketing",
+        "stem": "De acordo com o roteiro da disciplina, quais são as três fases do plano de marketing, em sua sequência correta?",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 4, 13–15",
+        "options": [
+          "Pesquisa de mercado, posicionamento e definição da marca.",
+          "Implementação, planejamento e avaliação.",
+          "Planejamento, avaliação e implementação.",
+          "Planejamento, implementação e avaliação e controle.",
+          "Diagnóstico, promoção e vendas."
+        ],
+        "correct": "Planejamento, implementação e avaliação e controle.",
+        "why": "O roteiro define planejamento, execução das ações e avaliação dos resultados como as três fases.",
+        "optionRationales": [
+          {
+            "option": "Pesquisa de mercado, posicionamento e definição da marca.",
+            "rationale": "São etapas ou decisões do planejamento, não as três fases do plano.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Implementação, planejamento e avaliação.",
+            "rationale": "A implementação depende das decisões tomadas no planejamento.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Planejamento, avaliação e implementação.",
+            "rationale": "A avaliação dos resultados das ações é posterior à implementação.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Planejamento, implementação e avaliação e controle.",
+            "rationale": "O roteiro define planejamento, execução das ações e avaliação dos resultados como as três fases.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Diagnóstico, promoção e vendas.",
+            "rationale": "Não corresponde à divisão em fases prevista no roteiro.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "4, 13–15"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0027",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-004",
+        "module": 1,
+        "chapter": 2,
+        "topic": "Ambiente interno e externo: SWOT",
+        "stem": "A respeito da análise SWOT, considere:\nI. Forças e fraquezas relacionam-se ao ambiente interno.\nII. Oportunidades e ameaças relacionam-se ao ambiente externo.\nIII. Uma ameaça deve ser classificada como força quando a empresa consegue enfrentá-la.\nIV. A análise de ameaças permite pensar em estratégias de defesa.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 5, 7",
+        "options": [
+          "I e III, apenas.",
+          "I, II e IV, apenas.",
+          "II e III, apenas.",
+          "III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e IV, apenas.",
+        "why": "Os fatores internos e externos estão corretamente classificados em I e II; IV corresponde à orientação de avaliar riscos e defesas. Enfrentar uma ameaça não muda sua origem externa.",
+        "optionRationales": [
+          {
+            "option": "I e III, apenas.",
+            "rationale": "III é falsa; II e IV também são corretas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I, II e IV, apenas.",
+            "rationale": "Os fatores internos e externos estão corretamente classificados em I e II; IV corresponde à orientação de avaliar riscos e defesas. Enfrentar uma ameaça não muda sua origem externa.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "II é verdadeira, mas III é falsa.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "III e IV, apenas.",
+            "rationale": "III é falsa e IV é verdadeira; I e II também são verdadeiras.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "III confunde a resposta estratégica da empresa com a classificação do fator.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "5, 7"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0498",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-005",
+        "module": 1,
+        "chapter": 3,
+        "topic": "Mercado concorrente e fornecedor",
+        "stem": "Qual alternativa distingue corretamente os mercados concorrente e fornecedor?",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 5–6",
+        "options": [
+          "O concorrente abastece a empresa com insumos; o fornecedor atende ao mesmo público-alvo com produtos semelhantes.",
+          "O concorrente é formado somente por empresas de grande porte; o fornecedor, por pequenas empresas.",
+          "O concorrente reúne compradores finais; o fornecedor reúne potenciais compradores.",
+          "Ambos são definidos exclusivamente pelo preço dos produtos.",
+          "O concorrente oferece produtos ou serviços iguais ou semelhantes ao mesmo público-alvo; o fornecedor disponibiliza recursos necessários à atividade da empresa."
+        ],
+        "correct": "O concorrente oferece produtos ou serviços iguais ou semelhantes ao mesmo público-alvo; o fornecedor disponibiliza recursos necessários à atividade da empresa.",
+        "why": "As duas definições correspondem às apresentadas no roteiro.",
+        "optionRationales": [
+          {
+            "option": "O concorrente abastece a empresa com insumos; o fornecedor atende ao mesmo público-alvo com produtos semelhantes.",
+            "rationale": "Os conceitos foram invertidos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "O concorrente é formado somente por empresas de grande porte; o fornecedor, por pequenas empresas.",
+            "rationale": "O porte não define a natureza desses mercados.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "O concorrente reúne compradores finais; o fornecedor reúne potenciais compradores.",
+            "rationale": "Compradores pertencem ao mercado consumidor.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Ambos são definidos exclusivamente pelo preço dos produtos.",
+            "rationale": "Preço é um critério de análise, não a definição de mercado.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "O concorrente oferece produtos ou serviços iguais ou semelhantes ao mesmo público-alvo; o fornecedor disponibiliza recursos necessários à atividade da empresa.",
+            "rationale": "As duas definições correspondem às apresentadas no roteiro.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "5–6"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0372",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-006",
+        "module": 2,
+        "chapter": 5,
+        "topic": "Posicionamento e marca",
+        "stem": "Qual é a relação entre posicionamento de mercado e marca, conforme o roteiro?",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 8–10",
+        "options": [
+          "O posicionamento define a imagem distinta que se deseja transmitir; a marca expressa essa identidade ao mercado.",
+          "O posicionamento é o registro jurídico da marca e não depende do público-alvo.",
+          "A marca consiste somente em um símbolo visual, independentemente da reputação.",
+          "O posicionamento depende exclusivamente da escolha de um slogan.",
+          "A definição da marca deve ignorar as pesquisas de mercado para preservar a criatividade."
+        ],
+        "correct": "O posicionamento define a imagem distinta que se deseja transmitir; a marca expressa essa identidade ao mercado.",
+        "why": "O roteiro vincula a definição da marca à imagem pretendida perante os concorrentes.",
+        "optionRationales": [
+          {
+            "option": "O posicionamento define a imagem distinta que se deseja transmitir; a marca expressa essa identidade ao mercado.",
+            "rationale": "O roteiro vincula a definição da marca à imagem pretendida perante os concorrentes.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "O posicionamento é o registro jurídico da marca e não depende do público-alvo.",
+            "rationale": "Registro é uma medida de proteção; posicionamento envolve a imagem percebida e a diferenciação.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "A marca consiste somente em um símbolo visual, independentemente da reputação.",
+            "rationale": "O roteiro define a marca como identidade e representação da reputação.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "O posicionamento depende exclusivamente da escolha de um slogan.",
+            "rationale": "O slogan ajuda a transmitir o posicionamento, mas não o determina sozinho.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A definição da marca deve ignorar as pesquisas de mercado para preservar a criatividade.",
+            "rationale": "O roteiro indica as pesquisas de mercado e público-alvo como fontes de criação.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "8–10"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0117",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-007",
+        "module": 3,
+        "chapter": 6,
+        "topic": "Objetivos, metas e critérios SMART",
+        "stem": "Assinale a alternativa que distingue corretamente objetivo, meta e estratégia de marketing.",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 10–11",
+        "options": [
+          "Objetivo é uma medida numérica; meta é uma declaração ampla; estratégia é o prazo.",
+          "Objetivo, meta e estratégia são expressões equivalentes.",
+          "Objetivo é o resultado amplo pretendido; meta especifica um resultado mensurável e com prazo; estratégia define como alcançá-lo.",
+          "Objetivo é uma ação de promoção; meta é a escolha da praça; estratégia é a definição do produto.",
+          "Meta é uma intenção sem prazo, desde que esteja alinhada ao objetivo."
+        ],
+        "correct": "Objetivo é o resultado amplo pretendido; meta especifica um resultado mensurável e com prazo; estratégia define como alcançá-lo.",
+        "why": "Essa distinção é apresentada no roteiro, que também estabelece os critérios SMART para metas.",
+        "optionRationales": [
+          {
+            "option": "Objetivo é uma medida numérica; meta é uma declaração ampla; estratégia é o prazo.",
+            "rationale": "Objetivo é amplo e meta é específica; estratégia corresponde à forma de atingir o resultado.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Objetivo, meta e estratégia são expressões equivalentes.",
+            "rationale": "Os três elementos possuem funções diferentes no plano.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Objetivo é o resultado amplo pretendido; meta especifica um resultado mensurável e com prazo; estratégia define como alcançá-lo.",
+            "rationale": "Essa distinção é apresentada no roteiro, que também estabelece os critérios SMART para metas.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Objetivo é uma ação de promoção; meta é a escolha da praça; estratégia é a definição do produto.",
+            "rationale": "Esses exemplos não definem os três conceitos.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Meta é uma intenção sem prazo, desde que esteja alinhada ao objetivo.",
+            "rationale": "O roteiro exige prazo e demais critérios SMART.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "10–11"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0501",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-008",
+        "module": 3,
+        "chapter": 7,
+        "topic": "Composto de marketing",
+        "stem": "Associe os elementos do composto de marketing às decisões correspondentes.\nI. Produto\nII. Preço\nIII. Praça\nIV. Promoção\n\n1. Canais de distribuição e pontos de venda.\n2. Propaganda, publicidade e venda pessoal.\n3. Qualidade, design e serviços agregados.\n4. Descontos e condições de pagamento.\nAssinale a sequência correta:",
+        "format": "Associação de conceitos",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 12–13",
+        "options": [
+          "I–1; II–2; III–3; IV–4.",
+          "I–3; II–4; III–2; IV–1.",
+          "I–4; II–3; III–1; IV–2.",
+          "I–3; II–4; III–1; IV–2.",
+          "I–2; II–1; III–4; IV–3."
+        ],
+        "correct": "I–3; II–4; III–1; IV–2.",
+        "why": "Cada associação corresponde à lista de decisões do respectivo P no roteiro.",
+        "optionRationales": [
+          {
+            "option": "I–1; II–2; III–3; IV–4.",
+            "rationale": "Todos os elementos foram associados a decisões de outros Ps.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I–3; II–4; III–2; IV–1.",
+            "rationale": "Produto e preço estão corretos; praça e promoção estão invertidas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I–4; II–3; III–1; IV–2.",
+            "rationale": "Praça e promoção estão corretas; produto e preço estão invertidos.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I–3; II–4; III–1; IV–2.",
+            "rationale": "Cada associação corresponde à lista de decisões do respectivo P no roteiro.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I–2; II–1; III–4; IV–3.",
+            "rationale": "As associações confundem comunicação, distribuição, preço e características da oferta.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "12–13"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0288",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-009",
+        "module": 4,
+        "chapter": 9,
+        "topic": "Implementação do plano de marketing",
+        "stem": "Qual é a finalidade da fase de implementação do plano de marketing?",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 13–14",
+        "options": [
+          "Elaborar o sumário executivo antes do diagnóstico.",
+          "Colocar em prática as estratégias definidas durante o planejamento, por meio do plano de ação.",
+          "Definir apenas o público-alvo e o posicionamento da empresa.",
+          "Avaliar exclusivamente a lucratividade ao final das ações.",
+          "Substituir o planejamento por decisões tomadas sem objetivos previamente definidos."
+        ],
+        "correct": "Colocar em prática as estratégias definidas durante o planejamento, por meio do plano de ação.",
+        "why": "O roteiro caracteriza a implementação como a execução das estratégias planejadas.",
+        "optionRationales": [
+          {
+            "option": "Elaborar o sumário executivo antes do diagnóstico.",
+            "rationale": "O sumário é elaborado por último e não define a fase de implementação.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Colocar em prática as estratégias definidas durante o planejamento, por meio do plano de ação.",
+            "rationale": "O roteiro caracteriza a implementação como a execução das estratégias planejadas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Definir apenas o público-alvo e o posicionamento da empresa.",
+            "rationale": "Essas decisões integram o planejamento.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Avaliar exclusivamente a lucratividade ao final das ações.",
+            "rationale": "A mensuração dos resultados pertence à avaliação e controle.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Substituir o planejamento por decisões tomadas sem objetivos previamente definidos.",
+            "rationale": "A implementação executa as estratégias traçadas no planejamento.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "13–14"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0735",
+      "bank": "quiz",
+      "replacement": {
+        "id": "mkt-conc-l01-010",
+        "module": 5,
+        "chapter": 10,
+        "topic": "Avaliação e controle",
+        "stem": "Sobre a avaliação e o controle do plano de marketing, analise as afirmativas.\nI. Reuniões periódicas com a equipe podem auxiliar o acompanhamento.\nII. Relatórios de vendas e reclamações de clientes são fontes de avaliação.\nIII. A evolução do faturamento e da lucratividade pode ser monitorada.\nIV. A avaliação deve impedir alterações no plano originalmente definido.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 14–15",
+        "options": [
+          "I e IV, apenas.",
+          "II e IV, apenas.",
+          "III e IV, apenas.",
+          "I, II, III e IV.",
+          "I, II e III, apenas."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "As três primeiras afirmativas reproduzem os tipos de avaliação e controle do roteiro. IV contraria a melhoria contínua.",
+        "optionRationales": [
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "IV é falsa, e II e III também são verdadeiras.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "II e IV, apenas.",
+            "rationale": "IV é falsa; I e III também são verdadeiras.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "III e IV, apenas.",
+            "rationale": "IV contraria a evolução contínua do plano.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "IV é falsa porque a avaliação deve permitir correções.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "As três primeiras afirmativas reproduzem os tipos de avaliação e controle do roteiro. IV contraria a melhoria contínua.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "14–15"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0197",
+      "bank": "simulado",
+      "replacement": {
+        "id": "mkt-conc-l01-011",
+        "module": 1,
+        "chapter": 3,
+        "topic": "Análise dos mercados",
+        "stem": "Segundo o roteiro, a análise de mercado deve contemplar:\nI. O mercado consumidor, considerando o público-alvo, fatores de compra e perspectivas de crescimento.\nII. O mercado concorrente, considerando ofertas semelhantes, preços e diferenciais.\nIII. O mercado fornecedor, considerando qualidade, preços, prazos e condições de negociação.\nIV. Apenas o mercado consumidor, quando o produto já está definido.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 5–6",
+        "options": [
+          "I, II e III, apenas.",
+          "I e IV, apenas.",
+          "II e III, apenas.",
+          "II, III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "O roteiro exige a análise dos três mercados e adverte que nenhum deve ser deixado de lado.",
+        "optionRationales": [
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "O roteiro exige a análise dos três mercados e adverte que nenhum deve ser deixado de lado.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "IV contradiz a necessidade de analisar os três mercados.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "I também é correta: a demanda e o perfil dos compradores devem ser analisados.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "II, III e IV, apenas.",
+            "rationale": "IV é incorreta e I é correta.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "IV contraria expressamente a orientação do roteiro.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "5–6"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    },
+    {
+      "targetId": "mkt26-0159",
+      "bank": "simulado",
+      "replacement": {
+        "id": "mkt-conc-l01-012",
+        "module": 2,
+        "chapter": 4,
+        "topic": "Público-alvo e persona",
+        "stem": "Assinale a alternativa que apresenta corretamente a diferença entre público-alvo e persona.",
+        "format": "Questão objetiva",
+        "slide": "Roteiro Plano de Marketing-Atualizado.docx, p. 7–8",
+        "options": [
+          "Público-alvo é uma personagem fictícia; persona é a descrição genérica de um segmento.",
+          "Público-alvo corresponde aos empregados; persona corresponde aos fornecedores.",
+          "Público-alvo e persona são definidos exclusivamente pela idade e pela renda.",
+          "Público-alvo caracteriza segmentos da população que a empresa deseja atender; persona representa ficticiamente o cliente ideal com base em dados reais.",
+          "Persona deve ser inventada sem pesquisa, pois se trata de representação fictícia."
+        ],
+        "correct": "Público-alvo caracteriza segmentos da população que a empresa deseja atender; persona representa ficticiamente o cliente ideal com base em dados reais.",
+        "why": "O roteiro distingue a descrição mais genérica do público e a representação detalhada do cliente ideal.",
+        "optionRationales": [
+          {
+            "option": "Público-alvo é uma personagem fictícia; persona é a descrição genérica de um segmento.",
+            "rationale": "Os conceitos estão invertidos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Público-alvo corresponde aos empregados; persona corresponde aos fornecedores.",
+            "rationale": "Nenhuma definição corresponde ao roteiro.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Público-alvo e persona são definidos exclusivamente pela idade e pela renda.",
+            "rationale": "O roteiro utiliza também variáveis geográficas, psicográficas, comportamentais e motivações.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Público-alvo caracteriza segmentos da população que a empresa deseja atender; persona representa ficticiamente o cliente ideal com base em dados reais.",
+            "rationale": "O roteiro distingue a descrição mais genérica do público e a representação detalhada do cliente ideal.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Persona deve ser inventada sem pesquisa, pois se trata de representação fictícia.",
+            "rationale": "A representação é fictícia, mas precisa basear-se em dados reais.",
+            "originalLetter": "E"
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "7–8"
+        },
+        "editorialLot": "conceitual-l01"
+      }
+    }
+  ]
+}
