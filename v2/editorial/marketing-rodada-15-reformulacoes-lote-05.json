@@ -1,0 +1,1500 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 15,
+  "stage": 2,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 28,
+  "rationaleCount": 140,
+  "limitations": [
+    "Reformulações autorais; conservam formato e posição do gabarito. Redundância semântica e dificuldade pendentes de revisão final.",
+    "Não importar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0038",
+      "chapter": 9,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O plano de ação descreve procedimentos para colocar estratégias de marketing em prática.\n\nPORQUE\n\nII. O custo previsto de uma ação equivale ao faturamento que a empresa espera obter com sua execução.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A implementação operacionaliza as estratégias. II é falsa: Custo previsto e faturamento pretendido são grandezas distintas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13–14"
+      }
+    },
+    {
+      "id": "mkt26-0158",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O quadro de implementação permite registrar o custo previsto de cada ação.\n\nPORQUE\n\nII. O campo When estabelece o prazo para a execução da ação.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O quadro prevê uma coluna de custo. II é verdadeira: O prazo também é necessário, mas não explica diretamente o registro de custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0227",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O plano de ação é completo quando contém somente a declaração do objetivo geral.\n\nPORQUE\n\nII. A existência de parcelas em meses diferentes implica que todas as datas de pagamento sejam iguais ao prazo final da ação.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O plano explicita ações, prazos, responsáveis e procedimentos. II é falsa: O quadro distingue período da ação e desembolso mensal."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13–14"
+      }
+    },
+    {
+      "id": "mkt26-0247",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O campo How much é destinado à avaliação da satisfação dos clientes após uma campanha.\n\nPORQUE\n\nII. O campo How pode incluir a comparação de prestadores para contratar um serviço de treinamento.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: How much registra custo. II é verdadeira: O exemplo de treinamento descreve levantar prestadores, pedir referências e contratar."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0333",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O campo Where pode identificar o setor em que a ação será desenvolvida.\n\nPORQUE\n\nII. O campo How much deve registrar o responsável pela execução.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O quadro associa Where ao local ou setor. II é falsa: O responsável pertence a Who, enquanto How much indica custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0358",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A baixa participação de mercado em uma região pode motivar a contratação de um vendedor regional.\n\nPORQUE\n\nII. O quadro de implementação pode apresentar desembolsos distribuídos por mês.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Esse motivo consta do exemplo de contratação regional. II é verdadeira: O quadro apresenta desembolso mensal; essa possibilidade não justifica diretamente a contratação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0414",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Um plano de ação deve indicar quando cada atividade será realizada.\n\nPORQUE\n\nII. Duas ações com o mesmo custo devem necessariamente ser realizadas na mesma data.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: When registra data ou período. II é falsa: A igualdade de custos não determina prazos ou sequência."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0455",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A implementação exige transformar estratégias em atividades executáveis.\n\nPORQUE\n\nII. A execução dispensa especificar responsáveis quando o objetivo de marketing já foi definido.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A fase coloca as estratégias em prática. II é falsa: O quadro prevê responsáveis pelas ações."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13–14"
+      }
+    },
+    {
+      "id": "mkt26-0503",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Comparar propostas de prestadores pode constituir um procedimento registrado em How.\n\nPORQUE\n\nII. O campo Where deve ser preenchido com o motivo pelo qual a ação será realizada.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: How descreve como realizar a ação. II é falsa: O motivo pertence a Why; Where indica o local."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0599",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma data-limite para a seleção de modelos pode ser registrada em When.\n\nPORQUE\n\nII. O campo Why deve identificar o profissional responsável pela seleção.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: When registra o prazo. II é falsa: Who registra o responsável; Why registra a finalidade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0620",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O campo How registra exclusivamente o valor financeiro da atividade.\n\nPORQUE\n\nII. O agendamento de reuniões com potenciais clientes pode envolver a elaboração de uma lista de empresas a contatar.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: How descreve o procedimento, e How much registra o custo. II é verdadeira: O quadro exemplifica levantamento de empresas e agendamento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0636",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A criação e o lançamento de uma coleção podem exigir o desdobramento da estratégia em diversas tarefas.\n\nPORQUE\n\nII. No exemplo do roteiro, o treinamento de vendas tem como finalidade principal inspecionar defeitos de produtos.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O quadro detalha procedimentos de criação e lançamento. II é falsa: O treinamento visa aumentar a capacidade de argumentação nas vendas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11, 14"
+      }
+    },
+    {
+      "id": "mkt26-0645",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A definição do responsável por uma ação faz parte da organização de sua implementação.\n\nPORQUE\n\nII. O plano de ação pode discriminar o desembolso mensal.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O quadro contém uma coluna de responsável. II é verdadeira: O desembolso mensal é informação financeira; não justifica diretamente a atribuição de responsabilidade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0703",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O levantamento de empresas com potencial de crescimento pode anteceder o agendamento de reuniões comerciais.\n\nPORQUE\n\nII. O campo What identifica a atividade a ser executada.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O procedimento do quadro inclui levantar empresas e agendar reunião. II é verdadeira: What nomeia a ação; essa definição não explica diretamente a necessidade de selecionar empresas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0571",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O relatório de vendas tem como única finalidade identificar defeitos de produtos antes de seu envio.\n\nPORQUE\n\nII. As reuniões periódicas com representantes comerciais servem exclusivamente para registrar o desembolso mensal.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O quadro de controle usa relatórios para acompanhar vendas e faturamento. II é falsa: As reuniões avaliam trabalho, visitas, vendas, metas e dificuldades."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14, 16"
+      }
+    },
+    {
+      "id": "mkt26-0662",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma ação corretiva é concluída pelo simples arquivamento de uma reclamação, sem analisar sua causa.\n\nPORQUE\n\nII. A periodicidade de controle determina quem será o responsável pela atividade.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O quadro prevê análise de reclamações, soluções e origem dos problemas. II é falsa: Periodicidade indica frequência; responsável indica quem acompanha."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–16"
+      }
+    },
+    {
+      "id": "mkt26-0721",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Comparar resultados com metas dispensa verificar se os dados correspondem ao período avaliado.\n\nPORQUE\n\nII. O quadro de avaliação deve registrar somente a periodicidade, omitindo o objetivo da ação.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: A comparação precisa respeitar a referência planejada. II é falsa: O quadro contém ação, periodicidade, responsáveis e objetivo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–16"
+      }
+    },
+    {
+      "id": "mkt26-0203",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Na etapa Act, são identificadas e executadas correções para promover melhoria contínua.\n\nPORQUE\n\nII. A etapa Plan é definida como execução das ações necessárias.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Act é a etapa de agir e corrigir. II é falsa: Plan estabelece objetivos e ações; Do implementa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0253",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. No PDCA, a melhoria deve ser escolhida sem verificar o resultado das ações.\n\nPORQUE\n\nII. Após Check, a função de Act é exclusivamente arquivar os dados coletados.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Check fornece resultados para orientar a melhoria. II é falsa: Act identifica e executa correções."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15"
+      }
+    },
+    {
+      "id": "mkt26-0382",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. As ações a realizar são estabelecidas em Plan e implementadas em Do.\n\nPORQUE\n\nII. A organização de tarefas por um plano de ação torna dispensável a etapa Check.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: As duas etapas têm funções consecutivas e distintas. II é falsa: Check continua necessário para medir resultados em relação ao esperado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0384",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A fase de execução do PDCA coloca em prática as ações previamente planejadas.\n\nPORQUE\n\nII. A identificação de desvios em Check elimina a necessidade de avaliar correções em Act.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Do implementa as ações planejadas. II é falsa: Act existe para identificar e executar correções."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0429",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O PDCA admite escolher correções exclusivamente pela rapidez, sem examinar o desempenho.\n\nPORQUE\n\nII. A passagem de Do para Check consiste em redefinir objetivos sem medir resultados.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: A checagem fornece evidências para a decisão de melhoria. II é falsa: Check monitora e mede resultados em relação aos objetivos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0517",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A etapa Do corresponde à execução das ações planejadas.\n\nPORQUE\n\nII. O caráter cíclico do PDCA exige sua aplicação contínua.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Do é a etapa de fazer. II é verdadeira: A continuidade caracteriza o ciclo, mas não explica diretamente o significado de Do."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0566",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A etapa Check compara resultados com os padrões esperados.\n\nPORQUE\n\nII. A etapa Act executa correções para aperfeiçoar o processo.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A comparação é a função de Check. II é verdadeira: A correção posterior é função de Act, mas não explica diretamente a definição da etapa Check."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0593",
+      "chapter": 11,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Plan consiste em medir os resultados já obtidos e executar correções.\n\nPORQUE\n\nII. Os objetivos e padrões esperados oferecem referência para a etapa Check.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Plan estabelece objetivos e ações; medir e corrigir são funções de Check e Act. II é verdadeira: O roteiro define a medição em relação aos objetivos e padrões."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0637",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O PDCA é definitivamente encerrado após a primeira implementação das ações.\n\nPORQUE\n\nII. Depois de Do, a etapa Check verifica os resultados alcançados.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro orienta a aplicação contínua do ciclo. II é verdadeira: Check é a etapa de monitoramento e medição."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0767",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O caráter cíclico do PDCA permite dispensar o planejamento das ações.\n\nPORQUE\n\nII. A etapa Check corresponde à implementação das correções definitivas.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Plan integra cada ciclo de melhoria. II é falsa: Check verifica; Act promove as correções."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0784",
+      "chapter": 11,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "previousRound": 11,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O monitoramento dos resultados permite identificar diferenças entre o desempenho observado e o esperado.\n\nPORQUE\n\nII. A passagem de Plan para Do garante, por si só, que a meta tenha sido alcançada.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Check compara o observado com os objetivos e padrões. II é falsa: A execução não comprova o resultado sem checagem."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    }
+  ]
+}
