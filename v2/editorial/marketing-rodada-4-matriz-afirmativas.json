@@ -1,0 +1,1230 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 4,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Análise de afirmativas e verdadeiro/falso; matriz de proposições julgada diretamente pelo roteiro. Exemplos são interpretações pedagógicas, não transcrições. U indica insuficiência de fonte ou ambiguidade.",
+  "counts": {
+    "PENDENTE_CORRESPONDENCIA_COM_CATALOGO": 84
+  },
+  "matrices": [
+    {
+      "chapter": 5,
+      "pages": "8–10",
+      "propositions": [
+        {
+          "text": "Ativação da marca — Aplica a identidade em ações coerentes com a imagem que a empresa deseja comunicar.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Ativação da marca — É realizada por registrar um domínio, mesmo sem qualquer ação de comunicação.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Atributo distintivo — É escolhido simplesmente por aparecer em todos os anúncios do setor.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Comparação para posicionamento — Confronta público, alcance, forças, fraquezas e ofertas relevantes dos concorrentes.",
+          "truth": "V",
+          "index": 4
+        },
+        {
+          "text": "Comparação para posicionamento — Usa apenas o tempo de mercado para identificar a imagem de cada oferta.",
+          "truth": "F",
+          "index": 5
+        },
+        {
+          "text": "Concorrente com sobreposição de público — Só deve ser considerado quando tem o mesmo CNPJ e a mesma forma de atendimento.",
+          "truth": "F",
+          "index": 6
+        },
+        {
+          "text": "Concorrente com sobreposição de público — É relevante para a comparação quando sua oferta alcança parte dos mesmos compradores.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de ativação da marca — Um evento de demonstração dá visibilidade ao atributo central da oferta.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de atributo distintivo — Uma loja fundamenta sua promessa na rapidez que consegue manter nas entregas.",
+          "truth": "U",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de concorrente com sobreposição de público — Uma empresa que entrega na região atende ao mesmo grupo do comércio local.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de imagem desejada — O negócio ajusta comunicação e atendimento para que o mercado reconheça sua promessa.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de legibilidade da identidade — A empresa testa se o nome continua compreensível no uniforme e em tela pequena.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de logomarca — A equipe apresenta o desenho, seu significado e suas aplicações.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de padronização da marca — O mesmo padrão visual orienta embalagens, redes sociais e uniformes.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de posicionamento — Uma empresa decide ser reconhecida por reposição ágil de pequenos pedidos.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de registro de domínio — A empresa registra o endereço para publicar seu site.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de registro de marca no inpi — A empresa inicia o procedimento indicado para proteger sua marca.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de revisão da marca — O negócio corrige contraste e proporção do símbolo em fundos diferentes.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de slogan — Uma frase comunica facilidade de retirada de forma coerente com a proposta da loja.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Imagem desejada — Equivale a qualquer associação que os gestores imaginem, mesmo sem relação com a oferta.",
+          "truth": "F",
+          "index": 20
+        },
+        {
+          "text": "Legibilidade da identidade — Verifica se letras e elementos visuais são reconhecíveis nos suportes de uso.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Legibilidade da identidade — É assegurada apenas pelo registro da marca.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Logomarca — Expressa visualmente a identidade, geralmente por nome e símbolo no roteiro.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Logomarca — É a frase curta que verbaliza o posicionamento.",
+          "truth": "F",
+          "index": 24
+        },
+        {
+          "text": "Marca — Corresponde exclusivamente ao endereço usado para acessar o site.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Marca — Expressa a identidade pela qual a empresa é conhecida e à qual sua reputação se associa.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Padronização da marca — Mantém identidade coerente em materiais impressos, digitais e espaços da empresa.",
+          "truth": "V",
+          "index": 27
+        },
+        {
+          "text": "Padronização da marca — Recomenda uma identidade sem relação entre os canais para ampliar reconhecimento.",
+          "truth": "F",
+          "index": 28
+        },
+        {
+          "text": "Posicionamento — Define a imagem que a empresa deseja construir diante de seu público em relação à concorrência.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "Registro de domínio — Relaciona-se ao endereço utilizado na internet.",
+          "truth": "V",
+          "index": 30
+        },
+        {
+          "text": "Registro de domínio — É a medida mencionada pelo roteiro para registrar a marca no INPI.",
+          "truth": "F",
+          "index": 31
+        },
+        {
+          "text": "Registro de marca no INPI — Garante automaticamente o endereço disponível para o site.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Registro de marca no INPI — É indicado no roteiro como medida de proteção do nome e da identidade visual.",
+          "truth": "V",
+          "index": 33
+        },
+        {
+          "text": "Revisão da marca — Verifica e corrige problemas de aplicação a partir da pesquisa e das necessidades da empresa.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "Revisão da marca — É suficiente para substituir a entrega da promessa feita ao cliente.",
+          "truth": "F",
+          "index": 35
+        },
+        {
+          "text": "Slogan — Precisa mudar a cada campanha para impedir associação duradoura à marca.",
+          "truth": "F",
+          "index": 36
+        },
+        {
+          "text": "Slogan — É uma frase breve e memorável que reforça o posicionamento.",
+          "truth": "V",
+          "index": 37
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "pages": "10–11, 15",
+      "propositions": [
+        {
+          "text": "Alcançabilidade da meta — Examina se a capacidade e os recursos tornam o resultado factível.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Alcançabilidade da meta — É assegurada por escolher uma meta mais ambiciosa que a capacidade observada.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Ação de marketing — Traduz a estratégia em tarefa que pode ser atribuída e executada.",
+          "truth": "V",
+          "index": 3
+        },
+        {
+          "text": "Ação de marketing — É a declaração ampla de que a empresa espera crescer.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "Base de comparação — Define a referência contra a qual o resultado ou aumento será verificado.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Base de comparação — Pode ser escolhida depois da apuração, sem declarar a mudança no indicador.",
+          "truth": "F",
+          "index": 6
+        },
+        {
+          "text": "Especificidade da meta — Delimita com clareza qual resultado precisa ser obtido.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Especificidade da meta — É preenchida apenas com uma data, ainda que o resultado esteja indefinido.",
+          "truth": "F",
+          "index": 8
+        },
+        {
+          "text": "Estratégia de marketing — Define como a empresa pretende chegar aos objetivos combinando os quatro Ps.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Estratégia de marketing — É a anotação de que um pedido foi efetivamente entregue depois da execução.",
+          "truth": "F",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de alcançabilidade da meta — A equipe valida o volume proposto diante dos turnos e insumos disponíveis.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de ação de marketing — A equipe elabora e testa peças-piloto para selecionar a coleção.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de estratégia de marketing — Uma marca planeja oferta sob medida e comunicação dirigida a compradores empresariais.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de mensurabilidade da meta — A equipe estabelece uma quantidade observável de pedidos a entregar.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de meta de faturamento — O negócio fixa um valor a atingir até o fim do ano.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de meta de lançamento — O plano registra um mínimo de modelos inéditos disponíveis para venda até outubro.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de objetivo de marketing — A empresa declara que deseja vender mais e introduzir uma linha de produtos.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de relevância da meta — A gerência seleciona medidas ligadas à redução dos atrasos que pretende resolver.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de temporalidade da meta — O plano fixa a data até a qual a coleção deve ser oferecida.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Mensurabilidade da meta — Consiste em sugerir uma direção sem indicar como verificar seu avanço.",
+          "truth": "F",
+          "index": 20
+        },
+        {
+          "text": "Mensurabilidade da meta — Permite verificar o resultado por uma variável registrável.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Meta de faturamento — É verificada apenas pela contagem de peças desenvolvidas.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Meta de lançamento — É atingida assim que os esboços são aprovados, mesmo sem oferta ao público.",
+          "truth": "F",
+          "index": 23
+        },
+        {
+          "text": "Meta de marketing — Especifica numericamente um resultado verificável, vinculado a prazo e objetivo.",
+          "truth": "V",
+          "index": 24
+        },
+        {
+          "text": "Meta de marketing — Pode ser considerada completa por usar somente a palavra melhorar.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Objetivo de marketing — Descreve apenas a lista detalhada de materiais que serão comprados.",
+          "truth": "F",
+          "index": 26
+        },
+        {
+          "text": "Objetivo de marketing — Expressa a direção ampla de um resultado pretendido.",
+          "truth": "V",
+          "index": 27
+        },
+        {
+          "text": "Relevância da meta — Depende apenas de a equipe conseguir medir o indicador escolhido.",
+          "truth": "F",
+          "index": 28
+        },
+        {
+          "text": "Relevância da meta — Verifica se o resultado contribui para o objetivo que motivou a ação.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "Temporalidade da meta — Estabelece um período ou uma data que delimita a verificação.",
+          "truth": "V",
+          "index": 30
+        },
+        {
+          "text": "Temporalidade da meta — É cumprida com uma quantidade precisa sem qualquer prazo.",
+          "truth": "F",
+          "index": 31
+        },
+        {
+          "text": "Vínculo entre meta e controle — Considera toda atividade preparatória equivalente ao resultado final.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Vínculo entre meta e controle — Indica o que será considerado realização para efeito de comparação.",
+          "truth": "V",
+          "index": 33
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "pages": "11–12",
+      "propositions": [
+        {
+          "text": "Análise de custos para precificação — Examina elementos de custo que influenciam a política de preço.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Análise de custos para precificação — Garante conhecer a disposição de pagar apenas com informações internas.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Benefício da oferta — Descreve exclusivamente o material e a cor escolhidos na fabricação.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Benefício da oferta — Mostra a necessidade atendida pela característica do bem ou serviço.",
+          "truth": "V",
+          "index": 4
+        },
+        {
+          "text": "Característica do produto — Descreve um atributo da oferta apresentado ao consumidor.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Característica do produto — Indica somente o valor que o cliente paga pela oferta.",
+          "truth": "F",
+          "index": 6
+        },
+        {
+          "text": "Condição de pagamento — É sinônimo do meio de pagamento disponível.",
+          "truth": "U",
+          "index": 7
+        },
+        {
+          "text": "Conferência de qualidade da oferta — Substitui a avaliação das necessidades do cliente no planejamento de produto.",
+          "truth": "F",
+          "index": 8
+        },
+        {
+          "text": "Conferência de qualidade da oferta — Verifica se o produto atende às características planejadas para entrega.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Design da embalagem — Classifica-se como praça sempre que a embalagem aparece no ponto de venda.",
+          "truth": "F",
+          "index": 10
+        },
+        {
+          "text": "Design da embalagem — É uma decisão de produto sobre a apresentação e a forma de acondicionar a oferta.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de análise de custos para precificação — A equipe verifica se consegue manter a oferta ao reduzir gastos de operação.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de benefício da oferta — O cliente consegue transportar a bebida com menor risco de vazamento.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de característica do produto — Uma garrafa tem uma tampa com vedação.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de condição de pagamento — Uma venda pode ser dividida em duas parcelas previstas.",
+          "truth": "U",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de conferência de qualidade da oferta — Uma lista de verificação registra falhas antes de encaminhar o pedido.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de design da embalagem — A empresa adota uma embalagem que protege o conteúdo durante a retirada.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de forma de pagamento — A loja permite pagar por cartão ou dinheiro.",
+          "truth": "U",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de linha de produtos — A confecção oferece uma coleção de uniformes com opções de modelo.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Exemplo de modelo de cobrança — O laboratório cobra por sessão de orientação contratada.",
+          "truth": "U",
+          "index": 20
+        },
+        {
+          "text": "Exemplo de preço de venda — A empresa anuncia o valor unitário da oferta no cardápio.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Exemplo de produto tangível — Uma empresa vende mochilas com fechos reforçados e bolsos internos.",
+          "truth": "V",
+          "index": 22
+        },
+        {
+          "text": "Exemplo de variação regional de preço — A empresa avalia valores distintos para dois mercados em que atua.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Forma de pagamento — Especifica a quantidade de parcelas que o comprador terá.",
+          "truth": "U",
+          "index": 24
+        },
+        {
+          "text": "Linha de produtos — Designa a sequência de visitas programadas para a equipe comercial.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Linha de produtos — Reúne ofertas relacionadas que a empresa organiza para atender ao mercado.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Modelo de cobrança — Corresponde apenas à cor e ao design do material de divulgação.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Modelo de cobrança — Define a unidade ou forma de cálculo da cobrança comercial.",
+          "truth": "U",
+          "index": 28
+        },
+        {
+          "text": "Política de descontos — Organiza as reduções de preço concedidas segundo condições definidas.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "Política de descontos — É uma decisão de comunicação mesmo quando a gerência está definindo o valor praticado.",
+          "truth": "F",
+          "index": 30
+        },
+        {
+          "text": "Preço de venda — Expressa o valor estabelecido para a transação.",
+          "truth": "V",
+          "index": 31
+        },
+        {
+          "text": "Preço de venda — É o meio escolhido pelo cliente para quitar a compra.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Produto tangível — É definido pela ausência de atributos físicos visíveis.",
+          "truth": "F",
+          "index": 33
+        },
+        {
+          "text": "Produto tangível — É um bem ofertado que possui atributos materiais.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "Serviço agregado — Completa a oferta com assistência, garantia, treinamento ou atendimento adicional.",
+          "truth": "V",
+          "index": 35
+        },
+        {
+          "text": "Serviço agregado — Passa a ser praça sempre que a assistência ocorre no endereço do cliente.",
+          "truth": "F",
+          "index": 36
+        },
+        {
+          "text": "Serviço no composto de marketing — Fica fora do composto por não possuir embalagem própria.",
+          "truth": "F",
+          "index": 37
+        },
+        {
+          "text": "Serviço no composto de marketing — Integra a oferta como componente intangível.",
+          "truth": "V",
+          "index": 38
+        },
+        {
+          "text": "Variação regional de preço — Ajusta valores praticados entre regiões dentro da política comercial.",
+          "truth": "V",
+          "index": 39
+        },
+        {
+          "text": "Variação regional de preço — É uma decisão exclusiva de praça, ainda que se trate de valores ofertados.",
+          "truth": "F",
+          "index": 40
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "pages": "11–13",
+      "propositions": [
+        {
+          "text": "Alinhamento do composto — Exige que oferta, preço, acesso e comunicação sejam coerentes com público e posicionamento.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Alinhamento do composto — É demonstrado quando cada área decide isoladamente e todas gastam o mesmo valor.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Assessoria de imprensa — Trabalha o relacionamento com veículos e o encaminhamento de informações à imprensa.",
+          "truth": "U",
+          "index": 3
+        },
+        {
+          "text": "Assessoria de imprensa — É uma técnica para estimar o preço necessário para cobrir custos.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "Canal de distribuição — É definido apenas por quem aparece num anúncio de mídia social.",
+          "truth": "F",
+          "index": 5
+        },
+        {
+          "text": "Canal de distribuição — É um meio pelo qual a oferta chega ao público ou é prestada.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Cobertura de distribuição — Equivale ao número de unidades de um produto separado para estoque.",
+          "truth": "F",
+          "index": 7
+        },
+        {
+          "text": "Cobertura de distribuição — Indica o alcance da distribuição nas áreas e grupos atendidos.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de assessoria de imprensa — O negócio prepara material para canais de notícias compatíveis com seu público.",
+          "truth": "U",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de canal de distribuição — Uma empresa recebe pedidos por um site e disponibiliza retirada em loja.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de cobertura de distribuição — A rede mapeia os bairros a que consegue entregar dentro do prazo.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de frete e logística — A operação ajusta as rotas para cumprir o prazo divulgado.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de função do canal digital — No mesmo site, uma página explica benefícios e outra recebe pedidos.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de local de estoque — A empresa escolhe o depósito mais adequado para abastecer seus pontos.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de merchandising — A loja organiza uma exposição destacada na área em que o cliente escolhe.",
+          "truth": "U",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de ponto de venda — O consumidor pode encomendar e pagar no quiosque de um terminal.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de promoção de vendas — Uma loja comunica uma vantagem temporária para pedidos de reposição.",
+          "truth": "U",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de propaganda — Uma marca divulga um anúncio patrocinado para dar visibilidade ao produto.",
+          "truth": "U",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de relações públicas e publicidade — O plano reúne ações de relacionamento institucional e divulgação da oferta.",
+          "truth": "U",
+          "index": 19
+        },
+        {
+          "text": "Exemplo de venda pessoal — O representante faz uma demonstração e responde às dúvidas do cliente.",
+          "truth": "U",
+          "index": 20
+        },
+        {
+          "text": "Feiras e canais de associações — Criam oportunidades de apresentar a oferta e se relacionar com compradores do setor.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Feiras e canais de associações — São definidos pelo roteiro como substitutos da comparação dos concorrentes.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Frete e logística — Organizam o deslocamento e a disponibilidade da oferta.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Frete e logística — Se limitam à escolha da condição de parcelamento.",
+          "truth": "F",
+          "index": 24
+        },
+        {
+          "text": "Função do canal digital — Classifica qualquer uso de um site como publicidade, mesmo quando o foco é fechar a compra.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Função do canal digital — Depende da finalidade exercida, como comunicar ou receber a compra.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Local de estoque — É definido pelo slogan com que os consumidores reconhecem a marca.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Local de estoque — É o ponto onde os produtos ficam armazenados antes do atendimento.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Marketing de conteúdo no exemplo — Define apenas o modelo de cobrança por pedido.",
+          "truth": "F",
+          "index": 29
+        },
+        {
+          "text": "Marketing de conteúdo no exemplo — Usa materiais informativos relacionados aos benefícios do produto para dialogar com o público.",
+          "truth": "V",
+          "index": 30
+        },
+        {
+          "text": "Merchandising — Trabalha a apresentação da oferta no contexto de compra para dar visibilidade ao produto.",
+          "truth": "U",
+          "index": 31
+        },
+        {
+          "text": "Merchandising — É definido pela escolha da rota de abastecimento ao depósito.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Ponto de venda — É o local ou meio em que a empresa disponibiliza a compra.",
+          "truth": "V",
+          "index": 33
+        },
+        {
+          "text": "Ponto de venda — É todo ponto de estoque, ainda que o comprador não possa fazer o pedido nele.",
+          "truth": "F",
+          "index": 34
+        },
+        {
+          "text": "Promoção de vendas — Utiliza um incentivo comercial para estimular compras.",
+          "truth": "U",
+          "index": 35
+        },
+        {
+          "text": "Promoção de vendas — É o processo de escolher as regiões de atendimento permanente.",
+          "truth": "F",
+          "index": 36
+        },
+        {
+          "text": "Propaganda — É o procedimento de armazenar produtos até a data da retirada.",
+          "truth": "F",
+          "index": 37
+        },
+        {
+          "text": "Propaganda — É uma ação planejada de comunicação que apresenta a empresa ou a oferta.",
+          "truth": "U",
+          "index": 38
+        },
+        {
+          "text": "Região de venda — Delimita onde a oferta é comercializada ou os serviços são prestados.",
+          "truth": "V",
+          "index": 39
+        },
+        {
+          "text": "Região de venda — Indica quem é o responsável por publicar as ações de promoção.",
+          "truth": "F",
+          "index": 40
+        },
+        {
+          "text": "Relações públicas e publicidade — Integram a lista de instrumentos de promoção do roteiro.",
+          "truth": "V",
+          "index": 41
+        },
+        {
+          "text": "Relações públicas e publicidade — São critérios de classificação do porte dos clientes empresariais.",
+          "truth": "F",
+          "index": 42
+        },
+        {
+          "text": "Venda pessoal — Envolve contato direto do vendedor para apresentar a oferta e orientar o comprador.",
+          "truth": "U",
+          "index": 43
+        },
+        {
+          "text": "Venda pessoal — Ocorre pela simples inclusão do valor no catálogo, sem interação de venda.",
+          "truth": "F",
+          "index": 44
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0084",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0102",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0120",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0127",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0220",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0226",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0269",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0285",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0396",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0457",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0465",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0639",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0667",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0742",
+      "chapter": 5,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0036",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0153",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0266",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0287",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0360",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0367",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0387",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0399",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0401",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0407",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0518",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0546",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0560",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0561",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0629",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0635",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0754",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0764",
+      "chapter": 6,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0003",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0011",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0026",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0031",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0064",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0087",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0130",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0157",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0185",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0233",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0234",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0241",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0377",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0379",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0428",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0459",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0487",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0500",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0512",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0524",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0574",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0579",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0585",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0766",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0796",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0799",
+      "chapter": 7,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0009",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0060",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0061",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0081",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0090",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0133",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0148",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0179",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0181",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0202",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0231",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0335",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0361",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0366",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0440",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0453",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0458",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0479",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0584",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0641",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0687",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0699",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0705",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0729",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0737",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0771",
+      "chapter": 8,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    }
+  ]
+}
