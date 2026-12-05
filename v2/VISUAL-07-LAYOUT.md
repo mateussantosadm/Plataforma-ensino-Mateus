@@ -1,0 +1,3 @@
+# Visual 07 — organização e separação de conteúdo
+
+Correção das capturas reais do Visual 06: colunas independentes de texto e fotografia em Praticar, Revisar e Inicial; cartão Estudar em quatro colunas; quatro opções do painel com espaço separado para ícone, texto e seta; cartões das três áreas com alturas uniformes por tela, tipografia, margens e alinhamento consistentes. Ondulações suavizadas no painel. Paletas e recursos fotográficos preservados. Sem mudanças de funções, autenticação, banco de questões ou V1. Verificação estática: seis scripts compilados e chaves CSS balanceadas. Teste visual autenticado e medições de caixas renderizadas permanecem pendentes.
