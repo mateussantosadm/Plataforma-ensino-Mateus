@@ -665,7 +665,7 @@ function login(signup=false){
   if(button.disabled)return;
   const email=$('email').value.trim(),password=$('password').value;
   if(signup&&!OsmAuthSecurity.validPassword(password)){
-   status.textContent='Use pelo menos 12 caracteres e no máximo 72 bytes em uma senha exclusiva.';
+   status.textContent='Use pelo menos 8 caracteres e no máximo 72 bytes em uma senha exclusiva.';
    return;
   }
   button.disabled=true;
