@@ -1,0 +1,159 @@
+{
+  "status": "PROPOSTAS_DE_AJUSTE_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 17,
+  "stage": 5,
+  "scope": "Leitura individual dos 3 pares sinalizados pela triagem lexical",
+  "findings": [
+    {
+      "pair": [
+        "mkt26-0187",
+        "mkt26-0369"
+      ],
+      "decision": "REDUNDANCIA_DE_OBJETIVO_PEDAGOGICO",
+      "action": "Manter 0187 e propor 0369 como aplicação das quatro fases."
+    },
+    {
+      "pair": [
+        "mkt26-0025",
+        "mkt26-0344"
+      ],
+      "decision": "REDUNDANCIA_DE_OBJETIVO_PEDAGOGICO",
+      "action": "Manter 0025 e propor 0344 como interpretação de dados hipotéticos."
+    },
+    {
+      "pair": [
+        "mkt26-0638",
+        "mkt26-0661"
+      ],
+      "decision": "SIMILARIDADE_FORMAL_SEM_EQUIVALENCIA_DE_CONTEUDO",
+      "action": "Check e Do são objetos distintos; manter para revisão posterior de dificuldade e variação de enunciados."
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0369",
+      "chapter": 11,
+      "topic": "Aplicação integrada do PDCA",
+      "status": "PROPOSTA_DE_AJUSTE_NAO_IMPORTAR",
+      "supersedes": "Candidato da rodada 15, preservado para rastreabilidade.",
+      "duplicateWith": "mkt26-0187",
+      "stem": "Em uma aplicação hipotética do PDCA, uma empresa estabelece como padrão que 95% das entregas ocorram no prazo. Após testar uma alteração de procedimento, observa que 91% das entregas foram pontuais. A equipe investiga a diferença e executa uma correção no procedimento. Qual alternativa classifica corretamente o estabelecimento do padrão, o teste, a comparação e a execução da correção?",
+      "format": "Estudo de caso",
+      "difficulty": "Intermediária",
+      "difficultyStatus": "PROPOSTA_SUJEITA_A_VALIDACAO",
+      "correct": "Plan, Do, Check e Act, respectivamente.",
+      "why": "Plan estabelece objetivos e ações; Do implementa ou testa; Check mede o resultado em relação ao padrão; Act executa correções. Os percentuais e a situação são hipotéticos.",
+      "originalAnswer": "E",
+      "options": [
+        "Plan, Check, Do e Act, respectivamente.",
+        "Do, Plan, Check e Act, respectivamente.",
+        "Plan, Do, Act e Check, respectivamente.",
+        "Check, Do, Plan e Act, respectivamente.",
+        "Plan, Do, Check e Act, respectivamente."
+      ],
+      "optionRationales": [
+        {
+          "option": "Plan, Check, Do e Act, respectivamente.",
+          "originalLetter": "A",
+          "rationale": "Inverte teste e comparação."
+        },
+        {
+          "option": "Do, Plan, Check e Act, respectivamente.",
+          "originalLetter": "B",
+          "rationale": "Inverte planejamento e teste."
+        },
+        {
+          "option": "Plan, Do, Act e Check, respectivamente.",
+          "originalLetter": "C",
+          "rationale": "Inverte comparação e correção."
+        },
+        {
+          "option": "Check, Do, Plan e Act, respectivamente.",
+          "originalLetter": "D",
+          "rationale": "Confunde definição do padrão e verificação."
+        },
+        {
+          "option": "Plan, Do, Check e Act, respectivamente.",
+          "originalLetter": "E",
+          "rationale": "Classifica corretamente as quatro atividades."
+        }
+      ],
+      "conceptsToReview": [
+        "Plan",
+        "Do",
+        "Check",
+        "Act"
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; não exemplos literais do roteiro."
+      }
+    },
+    {
+      "id": "mkt26-0344",
+      "chapter": 3,
+      "topic": "Interpretação de pesquisa de mercado",
+      "status": "PROPOSTA_DE_AJUSTE_NAO_IMPORTAR",
+      "supersedes": "Candidato da rodada 15, preservado para rastreabilidade.",
+      "duplicateWith": "mkt26-0025",
+      "stem": "Em uma pesquisa hipotética com 100 potenciais clientes, 62 informaram preferir atendimento presencial e 38 preferir atendimento digital. O objetivo da pesquisa é conhecer a preferência por formas de atendimento. Qual interpretação respeita o alcance das informações coletadas?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "difficulty": "Intermediária",
+      "difficultyStatus": "PROPOSTA_SUJEITA_A_VALIDACAO",
+      "correct": "Entre os potenciais clientes consultados, predominou a preferência pelo atendimento presencial; o resultado pode orientar a análise do mercado consumidor.",
+      "why": "O roteiro exige interpretação dos resultados da pesquisa com potenciais clientes. A informação indica preferência dos respondentes, não compras efetivas, faturamento ou tamanho total do mercado. Os números são hipotéticos.",
+      "originalAnswer": "C",
+      "options": [
+        "A empresa possui exatamente 62 clientes ativos no atendimento presencial.",
+        "Os dados provam que o atendimento presencial terá faturamento superior ao digital.",
+        "Entre os potenciais clientes consultados, predominou a preferência pelo atendimento presencial; o resultado pode orientar a análise do mercado consumidor.",
+        "O mercado consumidor total é constituído por 100 pessoas, independentemente da população pesquisada.",
+        "A pesquisa comprova que todos os concorrentes devem abandonar o atendimento digital."
+      ],
+      "optionRationales": [
+        {
+          "option": "A empresa possui exatamente 62 clientes ativos no atendimento presencial.",
+          "originalLetter": "A",
+          "rationale": "Preferência declarada não comprova que o respondente seja cliente ativo."
+        },
+        {
+          "option": "Os dados provam que o atendimento presencial terá faturamento superior ao digital.",
+          "originalLetter": "B",
+          "rationale": "A pesquisa não mede faturamento."
+        },
+        {
+          "option": "Entre os potenciais clientes consultados, predominou a preferência pelo atendimento presencial; o resultado pode orientar a análise do mercado consumidor.",
+          "originalLetter": "C",
+          "rationale": "Limita a conclusão aos respondentes e relaciona o dado à análise da demanda."
+        },
+        {
+          "option": "O mercado consumidor total é constituído por 100 pessoas, independentemente da população pesquisada.",
+          "originalLetter": "D",
+          "rationale": "Número de participantes não estabelece a dimensão total do mercado."
+        },
+        {
+          "option": "A pesquisa comprova que todos os concorrentes devem abandonar o atendimento digital.",
+          "originalLetter": "E",
+          "rationale": "A pesquisa não examina decisões dos concorrentes."
+        }
+      ],
+      "conceptsToReview": [
+        "pesquisa de mercado",
+        "mercado consumidor",
+        "interpretação de resultados"
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5",
+        "sourceBoundary": "Cenários e dados hipotéticos autorais; não exemplos literais do roteiro."
+      }
+    }
+  ],
+  "limitations": [
+    "Não foram confrontadas semanticamente com as 840 questões; revisão de três pares não encerra auditoria.",
+    "Preservam letras candidatas e identificadores de destino; conceitos e dificuldade sujeitos à validação. Não importar."
+  ],
+  "productionChanges": 0
+}
