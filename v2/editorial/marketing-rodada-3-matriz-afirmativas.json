@@ -1,0 +1,1225 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 3,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Análise de afirmativas e verdadeiro/falso; matriz de proposições julgada diretamente pelo roteiro. Exemplos são interpretações pedagógicas, não transcrições. U indica insuficiência de fonte ou ambiguidade.",
+  "counts": {
+    "PENDENTE_CORRESPONDENCIA_COM_CATALOGO": 84
+  },
+  "matrices": [
+    {
+      "chapter": 1,
+      "pages": "3–5, 13–15",
+      "propositions": [
+        {
+          "text": "Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.",
+          "truth": "F",
+          "index": 1
+        },
+        {
+          "text": "Avaliação dos resultados — Compara o observado com a referência planejada para decidir ajustes.",
+          "truth": "V",
+          "index": 2
+        },
+        {
+          "text": "Avaliação dos resultados — É concluída assim que a última tarefa prevista recebe baixa, mesmo sem medir resultados.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Exemplo de apresentação da empresa — Uma ficha inclui nome, logomarca, endereço, CNPJ e sócios.",
+          "truth": "V",
+          "index": 4
+        },
+        {
+          "text": "Exemplo de implementação de marketing — Uma oficina executa as tarefas de divulgação e ajusta a agenda conforme o plano.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Exemplo de introdução do plano — O estudo apresenta as tendências da área e a dificuldade que motivou o plano.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Exemplo de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de ordem de leitura — A gestora encontra a visão geral antes de ler os quadros detalhados.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de sumário executivo — Uma página abre o relatório com seus achados e decisões centrais.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Histórico empresarial — Deve incluir toda data administrativa, independentemente do efeito sobre o negócio.",
+          "truth": "F",
+          "index": 11
+        },
+        {
+          "text": "Histórico empresarial — Seleciona acontecimentos que influenciaram a evolução do negócio.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Implementação de marketing — Coloca as estratégias planejadas em prática.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Introdução do plano — É a seção destinada a listar CNPJ, sócios e endereço como conteúdo central.",
+          "truth": "F",
+          "index": 14
+        },
+        {
+          "text": "Linha do tempo — Comprova a causa de cada mudança pela simples proximidade entre datas.",
+          "truth": "F",
+          "index": 15
+        },
+        {
+          "text": "Objetivo geral do trabalho — Consiste em repetir o faturamento esperado como se fosse a entrega do trabalho.",
+          "truth": "F",
+          "index": 16
+        },
+        {
+          "text": "Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Objetivos específicos do trabalho — Desdobram a finalidade do estudo em entregas que orientam a investigação.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.",
+          "truth": "F",
+          "index": 19
+        },
+        {
+          "text": "Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva.",
+          "truth": "F",
+          "index": 20
+        },
+        {
+          "text": "Ordem de redação — Coloca a síntese executiva depois de consolidadas as decisões do plano.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Ordem de redação — Determina que toda seção seja escrita na ordem em que aparece ao leitor.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Planejamento de marketing — Diagnostica a situação e define o público, os objetivos e as estratégias.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Planejamento de marketing — Limita-se a reduzir as diferenças já observadas depois da execução.",
+          "truth": "F",
+          "index": 24
+        },
+        {
+          "text": "Problema de marketing — Corresponde a uma lista de peças de divulgação já aprovadas.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Problema de marketing — Delimita a dificuldade ou decisão que motiva a elaboração do plano.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Sumário executivo — Funciona como diagnóstico preliminar e é concluído antes das outras seções.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Sumário executivo — Sintetiza a situação, a direção estratégica e as ações do plano concluído.",
+          "truth": "V",
+          "index": 28
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "pages": "5, 7",
+      "propositions": [
+        {
+          "text": "Ambiente externo — Reúne condições do contexto da empresa e dos mercados que a cercam.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Ambiente externo — É composto apenas por decisões tomadas pela administração da empresa.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Ambiente interno — Abrange exclusivamente leis, tendências e decisões de outras empresas.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Ambiente interno — Reúne condições da estrutura, dos recursos e do funcionamento do próprio empreendimento.",
+          "truth": "V",
+          "index": 4
+        },
+        {
+          "text": "Ameaça — É uma condição externa desfavorável capaz de afetar o negócio.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Ameaça — É uma limitação da própria equipe classificada pelo seu grau de urgência.",
+          "truth": "F",
+          "index": 6
+        },
+        {
+          "text": "Diagnóstico SWOT — Classifica todas as condições favoráveis como forças.",
+          "truth": "F",
+          "index": 7
+        },
+        {
+          "text": "Diagnóstico SWOT — Combina a origem do fator com seu efeito sobre a empresa.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Evidência da SWOT — Autoriza registrar uma condição em qualquer quadrante quando não há dado.",
+          "truth": "F",
+          "index": 9
+        },
+        {
+          "text": "Evidência da SWOT — Registra fatos e seus efeitos para sustentar a classificação.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de ambiente externo — Uma alteração no transporte regional afeta o abastecimento do setor.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de fator ecológico — Um período prolongado de baixa chuva afeta a oferta local de um insumo.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de fator legal — Uma exigência do setor modifica a documentação necessária para operar.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de fator político-econômico — Uma mudança de política econômica altera as despesas percebidas no setor.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de força — A equipe consegue personalizar e entregar pequenos pedidos dentro do prazo.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de oportunidade — Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Exemplo de tendência de mercado — Registros de vários períodos apontam uso crescente de retirada em loja.",
+          "truth": "V",
+          "index": 20
+        },
+        {
+          "text": "Exemplo de viabilidade da oportunidade — A loja revisa estoque e equipe antes de tentar atender à procura adicional.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Fator ecológico — Abrange condições e preocupações ambientais com efeito sobre a atividade.",
+          "truth": "V",
+          "index": 22
+        },
+        {
+          "text": "Fator ecológico — É medido pela legibilidade das letras na logomarca.",
+          "truth": "F",
+          "index": 23
+        },
+        {
+          "text": "Fator legal — Abrange normas e requisitos aplicáveis à atividade.",
+          "truth": "V",
+          "index": 24
+        },
+        {
+          "text": "Fator legal — É registrado como ação promocional porque afeta igualmente o mercado.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Fator político-econômico — Relaciona decisões públicas e condições econômicas que podem afetar o negócio.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Fator político-econômico — É definido pela quantidade de modelos disponíveis no estoque próprio.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Fator social e cultural — Abrange hábitos, costumes e práticas do público que afetam a demanda.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.",
+          "truth": "F",
+          "index": 29
+        },
+        {
+          "text": "Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+          "truth": "F",
+          "index": 30
+        },
+        {
+          "text": "Força — É uma condição interna favorável ao objetivo em análise.",
+          "truth": "V",
+          "index": 31
+        },
+        {
+          "text": "Força — É uma mudança favorável de origem externa, como a nova procura do setor.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.",
+          "truth": "F",
+          "index": 33
+        },
+        {
+          "text": "Fraqueza — É uma condição interna desfavorável ao objetivo.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "Oportunidade — É qualquer recurso interno bem avaliado pelos gestores.",
+          "truth": "F",
+          "index": 35
+        },
+        {
+          "text": "Resposta a uma ameaça — Exige registrar o risco externo como fraqueza para que ele entre no plano de ação.",
+          "truth": "F",
+          "index": 36
+        },
+        {
+          "text": "Resposta a uma ameaça — Prepara ações para reduzir a exposição ao fator adverso identificado.",
+          "truth": "V",
+          "index": 37
+        },
+        {
+          "text": "Tendência de mercado — Indica uma direção de mudança que merece investigação.",
+          "truth": "V",
+          "index": 38
+        },
+        {
+          "text": "Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.",
+          "truth": "F",
+          "index": 39
+        },
+        {
+          "text": "Viabilidade da oportunidade — Exige verificar condições práticas de aproveitar a situação favorável e gerar resultados.",
+          "truth": "V",
+          "index": 40
+        },
+        {
+          "text": "Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.",
+          "truth": "F",
+          "index": 41
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "pages": "5–6",
+      "propositions": [
+        {
+          "text": "Diferencial competitivo — É qualquer elogio à empresa, mesmo quando o benefício é comum às alternativas.",
+          "truth": "F",
+          "index": 1
+        },
+        {
+          "text": "Diferencial competitivo — É um atributo distintivo relevante para o público e sustentado na comparação.",
+          "truth": "V",
+          "index": 2
+        },
+        {
+          "text": "Escala de avaliação de zero a cinco — Atribui cinco a inexistente e zero a excelente para facilitar o preenchimento.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Escala de avaliação de zero a cinco — Ordena inexistente, ruim, regular, bom, ótimo e excelente.",
+          "truth": "V",
+          "index": 4
+        },
+        {
+          "text": "Exemplo de escala de avaliação de zero a cinco — Um recurso ausente recebe zero e um recurso avaliado como ótimo recebe quatro.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Exemplo de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Exemplo de mercado concorrente — Uma loja digital entrega na mesma região e disputa compradores com o comércio físico.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de mercado consumidor — O estudo descreve quem procura um serviço de conserto, quando e por quê.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de mercado fornecedor — O estudo compara quem pode entregar matéria-prima e prestar manutenção.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de perspectiva de crescimento — A gestão compara a evolução dos pedidos por período para planejar capacidade.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de prazo de entrega do fornecedor — Uma loja que promete reposição rápida compara as datas possíveis para receber o insumo.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de quadro de concorrentes — As linhas recebem notas de qualidade, preço, promoção e localização pela mesma regra.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de tamanho do mercado — O estudo estima a quantidade de empresas do ramo instaladas na região de atuação.",
+          "truth": "U",
+          "index": 13
+        },
+        {
+          "text": "Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada.",
+          "truth": "F",
+          "index": 14
+        },
+        {
+          "text": "Fator decisivo de compra — Explica o atributo ou condição que pesa na escolha do consumidor.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Integração dos três mercados — Confronta o que o público valoriza, o que já existe e o que é viável entregar.",
+          "truth": "V",
+          "index": 16
+        },
+        {
+          "text": "Integração dos três mercados — Considera suficiente conhecer a qualidade do insumo para definir a proposta de mercado.",
+          "truth": "F",
+          "index": 17
+        },
+        {
+          "text": "Intenção declarada — Expressa o interesse relatado nas condições da pesquisa.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Intenção declarada — Registra compras já concluídas e pode ser somada ao faturamento.",
+          "truth": "F",
+          "index": 19
+        },
+        {
+          "text": "Interpretação de um resultado — Explica o significado do dado para a decisão e delimita o que ele sustenta.",
+          "truth": "V",
+          "index": 20
+        },
+        {
+          "text": "Interpretação de um resultado — Pode garantir a demanda futura com base em uma opinião favorável isolada.",
+          "truth": "F",
+          "index": 21
+        },
+        {
+          "text": "Localização do fornecedor — Determina por si só a qualidade do material fornecido.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Localização do fornecedor — É um dado da análise de fornecimento que pode afetar a logística.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Mercado concorrente — Inclui apenas lojas com o mesmo formato de operação e endereço próximo.",
+          "truth": "F",
+          "index": 24
+        },
+        {
+          "text": "Mercado concorrente — Reúne ofertantes de soluções iguais ou semelhantes dirigidas a um público em comum.",
+          "truth": "V",
+          "index": 25
+        },
+        {
+          "text": "Mercado consumidor — Reúne pessoas ou empresas que compram o tipo de oferta analisado.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Mercado fornecedor — Reúne os clientes que adquirem os produtos finais da empresa.",
+          "truth": "F",
+          "index": 28
+        },
+        {
+          "text": "Mercado fornecedor — Reúne quem disponibiliza os insumos e serviços necessários à atividade.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.",
+          "truth": "F",
+          "index": 30
+        },
+        {
+          "text": "Perspectiva de crescimento — Examina a direção em que a procura pode evoluir.",
+          "truth": "V",
+          "index": 31
+        },
+        {
+          "text": "Pesquisa de mercado — Levanta e interpreta evidências para orientar decisões sobre o mercado.",
+          "truth": "V",
+          "index": 32
+        },
+        {
+          "text": "Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.",
+          "truth": "F",
+          "index": 33
+        },
+        {
+          "text": "Prazo de entrega do fornecedor — Indica em quanto tempo o suprimento pode chegar à operação.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "Prazo de entrega do fornecedor — Representa unicamente o prazo concedido para pagar a compra.",
+          "truth": "F",
+          "index": 35
+        },
+        {
+          "text": "Quadro de concorrentes — Compara empresa e concorrentes pelos mesmos critérios observáveis.",
+          "truth": "V",
+          "index": 36
+        },
+        {
+          "text": "Quadro de concorrentes — Permite usar uma definição de qualidade para a empresa e outra para o concorrente.",
+          "truth": "F",
+          "index": 37
+        },
+        {
+          "text": "Quadro de fornecedores — Compara alternativas de fornecimento por qualidade, preço, entrega, negociação e localização.",
+          "truth": "V",
+          "index": 38
+        },
+        {
+          "text": "Quadro de fornecedores — Resolve a escolha apenas pelo preço, ainda que o prazo inviabilize o lançamento.",
+          "truth": "F",
+          "index": 39
+        },
+        {
+          "text": "Tamanho do mercado — Indica o motivo individual que faz cada cliente escolher um fornecedor.",
+          "truth": "F",
+          "index": 40
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "pages": "7–8",
+      "propositions": [
+        {
+          "text": "Benefício procurado — É a vantagem que o cliente busca na oferta ou no atendimento.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Benefício procurado — É o custo estimado da ação de distribuição.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Evidência da persona — Pode ser substituída pela escolha de um nome e de uma foto plausíveis.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "Evidência da persona — Sustenta os detalhes relevantes da representação com dados observados.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Exemplo de benefício procurado — Os clientes preferem a opção que lhes permite retirar o pedido sem esperar.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Exemplo de estímulo de compra — Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de local habitual de compra — Clientes de vários bairros finalizam pedidos por um aplicativo específico.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de motivação da persona — A personagem precisa comprar depois do trabalho e quer reduzir tempo de espera.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de ocasião de compra — O consumidor procura o produto com mais frequência quando tem um aniversário.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de recorte comportamental — Os clientes compram determinado item para presentear e preferem retirada rápida.",
+          "truth": "V",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de recorte geográfico — O plano descreve moradores de dois bairros próximos entre si.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de segmentação de mercado — A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de sensibilidade ao preço — Parte dos clientes adia a compra quando a condição comercial muda.",
+          "truth": "U",
+          "index": 16
+        },
+        {
+          "text": "Frequência de compra — Indica com que regularidade o consumidor adquire a oferta.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Frequência de compra — Indica necessariamente onde o comprador mora.",
+          "truth": "F",
+          "index": 18
+        },
+        {
+          "text": "Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.",
+          "truth": "F",
+          "index": 19
+        },
+        {
+          "text": "Local habitual de compra — Define a região em que todos os compradores residem.",
+          "truth": "F",
+          "index": 20
+        },
+        {
+          "text": "Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Ocasião de compra — Identifica a situação que motiva uma compra específica.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.",
+          "truth": "F",
+          "index": 24
+        },
+        {
+          "text": "Perfil da pessoa jurídica — Descreve o cliente empresarial por ramo, porte, filiais, tempo, localização e imagem.",
+          "truth": "V",
+          "index": 25
+        },
+        {
+          "text": "Perfil da pessoa jurídica — Deve ser descrito apenas pela idade e pelo hobby do comprador individual.",
+          "truth": "F",
+          "index": 26
+        },
+        {
+          "text": "Persona — É uma pessoa inventada livremente e usada como prova do perfil do público.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Persona — É uma representação fictícia do cliente ideal baseada em dados reais.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "Público-alvo — É qualquer pessoa ou organização que reside na cidade de atuação.",
+          "truth": "F",
+          "index": 30
+        },
+        {
+          "text": "Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.",
+          "truth": "F",
+          "index": 31
+        },
+        {
+          "text": "Ramo de atividade — Indica em qual atividade o cliente empresarial opera.",
+          "truth": "V",
+          "index": 32
+        },
+        {
+          "text": "Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.",
+          "truth": "F",
+          "index": 33
+        },
+        {
+          "text": "Recorte comportamental — Considera hábitos, frequência, benefícios, ocasiões, locais e estímulos de compra.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "Recorte demográfico — Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.",
+          "truth": "V",
+          "index": 35
+        },
+        {
+          "text": "Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.",
+          "truth": "F",
+          "index": 36
+        },
+        {
+          "text": "Recorte geográfico — Agrupa por região, cidade, bairro ou outra unidade espacial.",
+          "truth": "V",
+          "index": 37
+        },
+        {
+          "text": "Recorte geográfico — É definido principalmente pela frequência com que o público compra.",
+          "truth": "F",
+          "index": 38
+        },
+        {
+          "text": "Recorte psicográfico — Considera estilo de vida e atitudes do consumidor.",
+          "truth": "V",
+          "index": 39
+        },
+        {
+          "text": "Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.",
+          "truth": "F",
+          "index": 40
+        },
+        {
+          "text": "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.",
+          "truth": "F",
+          "index": 41
+        },
+        {
+          "text": "Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.",
+          "truth": "V",
+          "index": 42
+        },
+        {
+          "text": "Sensibilidade ao preço — Refere-se ao peso do preço na escolha e à disposição a pagar.",
+          "truth": "V",
+          "index": 43
+        },
+        {
+          "text": "Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.",
+          "truth": "F",
+          "index": 44
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0080",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0172",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0265",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0405",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0425",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0478",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0523",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0550",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0623",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0642",
+      "chapter": 1,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0048",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0121",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0134",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0149",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0152",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0163",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0188",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0190",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0244",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0276",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0308",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0313",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0317",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0326",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0385",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0433",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0489",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0538",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0581",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0649",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0685",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0691",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0730",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0743",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0769",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0791",
+      "chapter": 2,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0042",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0110",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0132",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0258",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0321",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0351",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0352",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0362",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0449",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0452",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0529",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0591",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0663",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0666",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0671",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0678",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0741",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0747",
+      "chapter": 3,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0037",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0044",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0106",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0131",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0194",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0206",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0214",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0252",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0255",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0337",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0347",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0348",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0397",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0398",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0406",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0427",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0437",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0547",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0568",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0572",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0600",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0626",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0669",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0681",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0695",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0718",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0750",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0768",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0770",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0794",
+      "chapter": 4,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    }
+  ]
+}
