@@ -1,0 +1,2083 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 6,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Associação de conceitos. Confirmação por pares de descrições e conceitos explicitamente examinados, incluindo aplicações interpretativas. Não assume como correto o gabarito preexistente.",
+  "counts": {
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 40,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 8
+  },
+  "matrices": [
+    {
+      "chapter": 1,
+      "pages": "3–5, 13–15",
+      "propositions": [
+        {
+          "description": "A equipe estuda o ambiente e escolhe como competir antes do lançamento.",
+          "concept": "Planejamento de marketing",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe investiga como lançar uma turma noturna compatível com a rotina do público.",
+          "concept": "Problema de marketing",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe se propõe a elaborar um plano para lançamento.",
+          "concept": "Objetivo geral do trabalho",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A gestora encontra a visão geral antes de ler os quadros detalhados.",
+          "concept": "Ordem de leitura",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Coloca a síntese executiva na abertura do plano.",
+          "concept": "Ordem de leitura",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Complementa o histórico ao mostrar a sequência dos acontecimentos.",
+          "concept": "Linha do tempo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O estudo apresenta as tendências da área e a dificuldade que motivou o plano.",
+          "concept": "Introdução do plano",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O texto explica por que a abertura de um ponto alterou a forma de atender.",
+          "concept": "Histórico empresarial",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os estudantes definem tarefas de identificar o público, analisar o ambiente e formular ações.",
+          "concept": "Objetivos específicos do trabalho",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.",
+          "concept": "Linha do tempo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma ficha inclui nome, logomarca, endereço, CNPJ e sócios.",
+          "concept": "Apresentação da empresa",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "pages": "5, 7",
+      "propositions": [
+        {
+          "description": "A empresa compara opções de abastecimento antes da temporada de atrasos.",
+          "concept": "Resposta a uma ameaça",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe consegue personalizar e entregar pequenos pedidos dentro do prazo.",
+          "concept": "Força",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+          "concept": "Evidência da SWOT",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A gerência classifica separadamente sua dependência e uma eventual interrupção externa.",
+          "concept": "Diagnóstico SWOT",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A loja revisa estoque e equipe antes de tentar atender à procura adicional.",
+          "concept": "Viabilidade da oportunidade",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Considera avanços ou mudanças técnicas que afetam a atuação no mercado.",
+          "concept": "Fator tecnológico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O estoque registrado pela loja diverge do que existe no depósito.",
+          "concept": "Ambiente interno",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+          "concept": "Fraqueza",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Registros de vários períodos apontam uso crescente de retirada em loja.",
+          "concept": "Tendência de mercado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.",
+          "concept": "Oportunidade",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um período prolongado de baixa chuva afeta a oferta local de um insumo.",
+          "concept": "Fator ecológico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma alteração no transporte regional afeta o abastecimento do setor.",
+          "concept": "Ambiente externo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma comunidade passa a valorizar horários de atendimento compatíveis com sua rotina.",
+          "concept": "Fator social e cultural",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma exigência do setor modifica a documentação necessária para operar.",
+          "concept": "Fator legal",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma interrupção na rota regional coloca as entregas em risco.",
+          "concept": "Ameaça",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma mudança de política econômica altera as despesas percebidas no setor.",
+          "concept": "Fator político-econômico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "É uma condição externa favorável que pode ser aproveitada pela empresa.",
+          "concept": "Oportunidade",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "pages": "5–6",
+      "propositions": [
+        {
+          "description": "A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.",
+          "concept": "Diferencial competitivo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa testa se um atributo pedido pelos compradores é distinto e tem abastecimento confiável.",
+          "concept": "Integração dos três mercados",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe usa a preferência por retirada à noite para propor um teste de horário.",
+          "concept": "Interpretação de um resultado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A gestão compara a evolução dos pedidos por período para planejar capacidade.",
+          "concept": "Perspectiva de crescimento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Duas fontes oferecem qualidade semelhante, e a distância altera a programação de recebimento.",
+          "concept": "Localização do fornecedor",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Indica a escala potencial de compradores no recorte examinado.",
+          "concept": "Tamanho do mercado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O estudo compara quem pode entregar matéria-prima e prestar manutenção.",
+          "concept": "Mercado fornecedor",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O estudo descreve quem procura um serviço de conserto, quando e por quê.",
+          "concept": "Mercado consumidor",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O estudo estima a quantidade de empresas do ramo instaladas na região de atuação.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O grupo apresenta frequência de preferências e explica como elas afetam a oferta.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O grupo coteja pelo menos três fontes sob os mesmos critérios.",
+          "concept": "Quadro de fornecedores",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os entrevistados citam o prazo como motivo para escolher a oferta.",
+          "concept": "Fator decisivo de compra",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Participantes indicam a disposição de experimentar o produto mostrado.",
+          "concept": "Intenção declarada",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um recurso ausente recebe zero e um recurso avaliado como ótimo recebe quatro.",
+          "concept": "Escala de avaliação de zero a cinco",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma loja digital entrega na mesma região e disputa compradores com o comércio físico.",
+          "concept": "Mercado concorrente",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma loja que promete reposição rápida compara as datas possíveis para receber o insumo.",
+          "concept": "Prazo de entrega do fornecedor",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "pages": "7–8",
+      "propositions": [
+        {
+          "description": "A academia decide priorizar moradores que podem treinar depois do expediente.",
+          "concept": "Público-alvo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A personagem precisa comprar depois do trabalho e quer reduzir tempo de espera.",
+          "concept": "Motivação da persona",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.",
+          "concept": "Segmentação de mercado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A pesquisa distingue reposição semanal de aquisição pontual.",
+          "concept": "Frequência de compra",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O consumidor procura o produto com mais frequência quando tem um aniversário.",
+          "concept": "Ocasião de compra",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O diagnóstico distingue prestadores de serviços de empresas industriais.",
+          "concept": "Ramo de atividade",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+          "concept": "Recorte psicográfico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O grupo vincula a preferência de entrega narrada às respostas registradas.",
+          "concept": "Evidência da persona",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O plano agrupa redes varejistas com várias unidades que contratam uniformes.",
+          "concept": "Perfil da pessoa jurídica",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O plano descreve moradores de dois bairros próximos entre si.",
+          "concept": "Recorte geográfico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os clientes compram determinado item para presentear e preferem retirada rápida.",
+          "concept": "Recorte comportamental",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os clientes preferem a opção que lhes permite retirar o pedido sem esperar.",
+          "concept": "Benefício procurado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os questionários mostram uma concentração de profissionais de determinada faixa etária.",
+          "concept": "Recorte demográfico",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Parte dos clientes adia a compra quando a condição comercial muda.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Relaciona recortes complementares sem usar um como substituto automático do outro.",
+          "concept": "Integração de variáveis de segmentação",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Representa objetivos, preocupações e desafios do cliente em uma história coerente.",
+          "concept": "Motivação da persona",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma personagem tem rotina e desafios que correspondem aos relatos coletados.",
+          "concept": "Persona",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.",
+          "concept": "Estímulo de compra",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "É um fator que influencia a escolha, como marca, qualidade, pagamento ou atendimento.",
+          "concept": "Estímulo de compra",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0013",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Sumário executivo\nII. Avaliação dos resultados\nIII. Implementação de marketing\n\nColuna II — descrições\n1. Compara o observado com a referência planejada para decidir ajustes.\n2. Sintetiza a situação, a direção estratégica e as ações do plano concluído.\n3. Coloca as estratégias planejadas em prática.",
+      "correct": "I–2  II–1  III–3",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Avaliação dos resultados) corresponde a 1; III (Implementação de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Sumário executivo) corresponde a 2; III (Implementação de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Sumário executivo) corresponde a 2; II (Avaliação dos resultados) corresponde a 1; III (Implementação de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Sumário executivo) corresponde a 2; II (Avaliação dos resultados) corresponde a 1; III (Implementação de marketing) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0071",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Linha do tempo\nII. Problema de marketing\nIII. Ordem de leitura\nIV. Apresentação da empresa\n\nColuna II — descrições\n1. Complementa o histórico ao mostrar a sequência dos acontecimentos.\n2. Coloca a síntese executiva na abertura do plano.\n3. A equipe investiga como lançar uma turma noturna compatível com a rotina do público.\n4. Uma ficha inclui nome, logomarca, endereço, CNPJ e sócios.",
+      "correct": "I–1  II–3  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 1; II (Problema de marketing) corresponde a 3; III (Ordem de leitura) corresponde a 2; IV (Apresentação da empresa) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 1; III (Ordem de leitura) corresponde a 2; IV (Apresentação da empresa) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Problema de marketing) corresponde a 3; III (Ordem de leitura) corresponde a 2; IV (Apresentação da empresa) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 1; IV (Apresentação da empresa) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0076",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Problema de marketing\nII. Histórico empresarial\nIII. Implementação de marketing\nIV. Objetivo geral do trabalho\n\nColuna II — descrições\n1. Delimita a dificuldade ou decisão que motiva a elaboração do plano.\n2. Coloca as estratégias planejadas em prática.\n3. O texto explica por que a abertura de um ponto alterou a forma de atender.\n4. A equipe se propõe a elaborar um plano para lançamento.",
+      "correct": "I–1  II–3  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Problema de marketing) corresponde a 1; II (Histórico empresarial) corresponde a 3; III (Implementação de marketing) corresponde a 2; IV (Objetivo geral do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Implementação de marketing) corresponde a 2; IV (Objetivo geral do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Problema de marketing) corresponde a 1; III (Implementação de marketing) corresponde a 2; IV (Objetivo geral do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Problema de marketing) corresponde a 1; III (Implementação de marketing) corresponde a 2; IV (Objetivo geral do trabalho) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0309",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Avaliação dos resultados\nII. Ordem de leitura\nIII. Objetivo geral do trabalho\nIV. Linha do tempo\n\nColuna II — descrições\n1. Compara o observado com a referência planejada para decidir ajustes.\n2. A gestora encontra a visão geral antes de ler os quadros detalhados.\n3. Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.\n4. Indica a finalidade ampla do próprio estudo acadêmico.",
+      "correct": "I–1  II–2  III–4  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 1; II (Ordem de leitura) corresponde a 2; III (Objetivo geral do trabalho) corresponde a 4; IV (Linha do tempo) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 1; II (Ordem de leitura) corresponde a 2; III (Objetivo geral do trabalho) corresponde a 4; IV (Linha do tempo) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 1; II (Ordem de leitura) corresponde a 2; IV (Linha do tempo) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 1; II (Ordem de leitura) corresponde a 2; III (Objetivo geral do trabalho) corresponde a 4; IV (Linha do tempo) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0311",
+      "chapter": 1,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Sumário executivo\nII. Apresentação da empresa\nIII. Histórico empresarial\nIV. Planejamento de marketing\n\nColuna II — descrições\n1. Uma ficha inclui nome, logomarca, endereço, CNPJ e sócios.\n2. A equipe estuda o ambiente e escolhe como competir antes do lançamento.\n3. Seleciona acontecimentos que influenciaram a evolução do negócio.\n4. Sintetiza a situação, a direção estratégica e as ações do plano concluído.",
+      "correct": "I–4  II–1  III–3  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Apresentação da empresa) corresponde a 1; III (Histórico empresarial) corresponde a 3; IV (Planejamento de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Histórico empresarial) corresponde a 3; IV (Planejamento de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Sumário executivo) corresponde a 4; III (Histórico empresarial) corresponde a 3; IV (Planejamento de marketing) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Sumário executivo) corresponde a 4; III (Histórico empresarial) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0510",
+      "chapter": 1,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 4,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Linha do tempo\nII. Introdução do plano\nIII. Implementação de marketing\nIV. Planejamento de marketing\n\nColuna II — descrições\n1. Coloca as estratégias planejadas em prática.\n2. Complementa o histórico ao mostrar a sequência dos acontecimentos.\n3. A equipe estuda o ambiente e escolhe como competir antes do lançamento.\n4. O estudo apresenta as tendências da área e a dificuldade que motivou o plano.",
+      "correct": "I–2  II–4  III–1  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 2; II (Introdução do plano) corresponde a 4; III (Implementação de marketing) corresponde a 1; IV (Planejamento de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 2; II (Introdução do plano) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Introdução do plano) corresponde a 4; III (Implementação de marketing) corresponde a 1; IV (Planejamento de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Linha do tempo) corresponde a 2; IV (Planejamento de marketing) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0679",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Avaliação dos resultados\nII. Histórico empresarial\nIII. Problema de marketing\nIV. Objetivos específicos do trabalho\n\nColuna II — descrições\n1. Delimita a dificuldade ou decisão que motiva a elaboração do plano.\n2. O texto explica por que a abertura de um ponto alterou a forma de atender.\n3. Compara o observado com a referência planejada para decidir ajustes.\n4. Os estudantes definem tarefas de identificar o público, analisar o ambiente e formular ações.",
+      "correct": "I–3  II–2  III–1  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 3; II (Histórico empresarial) corresponde a 2; III (Problema de marketing) corresponde a 1; IV (Objetivos específicos do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 3; II (Histórico empresarial) corresponde a 2; III (Problema de marketing) corresponde a 1; IV (Objetivos específicos do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Histórico empresarial) corresponde a 2; III (Problema de marketing) corresponde a 1; IV (Objetivos específicos do trabalho) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Avaliação dos resultados) corresponde a 3; II (Histórico empresarial) corresponde a 2; III (Problema de marketing) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0082",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Viabilidade da oportunidade\nII. Fator social e cultural\nIII. Diagnóstico SWOT\nIV. Força\n\nColuna II — descrições\n1. Exige verificar condições práticas de aproveitar a situação favorável e gerar resultados.\n2. Combina a origem do fator com seu efeito sobre a empresa.\n3. Uma comunidade passa a valorizar horários de atendimento compatíveis com sua rotina.\n4. A equipe consegue personalizar e entregar pequenos pedidos dentro do prazo.",
+      "correct": "I–1  II–3  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Viabilidade da oportunidade) corresponde a 1; III (Diagnóstico SWOT) corresponde a 2; IV (Força) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Viabilidade da oportunidade) corresponde a 1; II (Fator social e cultural) corresponde a 3; III (Diagnóstico SWOT) corresponde a 2; IV (Força) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Viabilidade da oportunidade) corresponde a 1; II (Fator social e cultural) corresponde a 3; III (Diagnóstico SWOT) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Viabilidade da oportunidade) corresponde a 1; IV (Força) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0208",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Fator legal\nII. Tendência de mercado\nIII. Diagnóstico SWOT\nIV. Oportunidade\nV. Fator social e cultural\n\nColuna II — descrições\n1. Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.\n2. Uma exigência do setor modifica a documentação necessária para operar.\n3. A gerência classifica separadamente sua dependência e uma eventual interrupção externa.\n4. Uma comunidade passa a valorizar horários de atendimento compatíveis com sua rotina.\n5. Registros de vários períodos apontam uso crescente de retirada em loja.",
+      "correct": "I–2  II–5  III–3  IV–1  V–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–5  III–4  IV–1  V–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Diagnóstico SWOT) corresponde a 3; V (Fator social e cultural) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–3  III–5  IV–1  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Tendência de mercado) corresponde a 5; III (Diagnóstico SWOT) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–5  III–3  IV–1  V–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–5  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Tendência de mercado) corresponde a 5; IV (Oportunidade) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–5  III–2  IV–1  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 2; III (Diagnóstico SWOT) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0216",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Oportunidade\nII. Força\nIII. Resposta a uma ameaça\n\nColuna II — descrições\n1. Prepara ações para reduzir a exposição ao fator adverso identificado.\n2. É uma condição interna favorável ao objetivo em análise.\n3. É uma condição externa favorável que pode ser aproveitada pela empresa.",
+      "correct": "I–3  II–2  III–1",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Oportunidade) corresponde a 3; II (Força) corresponde a 2; III (Resposta a uma ameaça) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Oportunidade) corresponde a 3; II (Força) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Oportunidade) corresponde a 3; II (Força) corresponde a 2; III (Resposta a uma ameaça) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Força) corresponde a 2; III (Resposta a uma ameaça) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0268",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Fator tecnológico\nII. Fator social e cultural\nIII. Evidência da SWOT\nIV. Fator ecológico\n\nColuna II — descrições\n1. Uma comunidade passa a valorizar horários de atendimento compatíveis com sua rotina.\n2. Um período prolongado de baixa chuva afeta a oferta local de um insumo.\n3. Registra fatos e seus efeitos para sustentar a classificação.\n4. Considera avanços ou mudanças técnicas que afetam a atuação no mercado.",
+      "correct": "I–4  II–1  III–3  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator tecnológico) corresponde a 4; II (Fator social e cultural) corresponde a 1; III (Evidência da SWOT) corresponde a 3; IV (Fator ecológico) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator tecnológico) corresponde a 4; II (Fator social e cultural) corresponde a 1; IV (Fator ecológico) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator tecnológico) corresponde a 4; II (Fator social e cultural) corresponde a 1; III (Evidência da SWOT) corresponde a 3; IV (Fator ecológico) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator tecnológico) corresponde a 4; III (Evidência da SWOT) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0274",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Ameaça\nII. Fator político-econômico\nIII. Fator tecnológico\nIV. Ambiente interno\n\nColuna II — descrições\n1. Considera avanços ou mudanças técnicas que afetam a atuação no mercado.\n2. Uma mudança de política econômica altera as despesas percebidas no setor.\n3. É uma condição externa desfavorável capaz de afetar o negócio.\n4. O estoque registrado pela loja diverge do que existe no depósito.",
+      "correct": "I–3  II–2  III–1  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ameaça) corresponde a 3; II (Fator político-econômico) corresponde a 2; III (Fator tecnológico) corresponde a 1; IV (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ameaça) corresponde a 3; II (Fator político-econômico) corresponde a 2; III (Fator tecnológico) corresponde a 1; IV (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Fator político-econômico) corresponde a 2; III (Fator tecnológico) corresponde a 1; IV (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ameaça) corresponde a 3; III (Fator tecnológico) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0314",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Fator ecológico\nII. Viabilidade da oportunidade\nIII. Ambiente interno\nIV. Oportunidade\n\nColuna II — descrições\n1. A loja revisa estoque e equipe antes de tentar atender à procura adicional.\n2. Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.\n3. Reúne condições da estrutura, dos recursos e do funcionamento do próprio empreendimento.\n4. Abrange condições e preocupações ambientais com efeito sobre a atividade.",
+      "correct": "I–4  II–1  III–3  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator ecológico) corresponde a 4; II (Viabilidade da oportunidade) corresponde a 1; III (Ambiente interno) corresponde a 3; IV (Oportunidade) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator ecológico) corresponde a 4; IV (Oportunidade) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Viabilidade da oportunidade) corresponde a 1; IV (Oportunidade) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator ecológico) corresponde a 4; II (Viabilidade da oportunidade) corresponde a 1; III (Ambiente interno) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0430",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 3,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Fator político-econômico\nII. Fraqueza\nIII. Oportunidade\nIV. Ambiente externo\nV. Evidência da SWOT\n\nColuna II — descrições\n1. Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.\n2. Uma mudança de política econômica altera as despesas percebidas no setor.\n3. Uma alteração no transporte regional afeta o abastecimento do setor.\n4. A equipe usa observações de tempo de atendimento para justificar um ponto fraco.\n5. O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+      "correct": "I–2  II–5  III–1  IV–3  V–4",
+      "optionChecks": [
+        {
+          "option": "I–4  II–5  III–1  IV–3  V–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator político-econômico) corresponde a 2; V (Evidência da SWOT) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–5  III–1  IV–3  V–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–5  IV–3  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Fraqueza) corresponde a 5; III (Oportunidade) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–5  III–4  IV–3  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Oportunidade) corresponde a 1; V (Evidência da SWOT) corresponde a 4."
+        },
+        {
+          "option": "I–5  II–2  III–1  IV–3  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator político-econômico) corresponde a 2; II (Fraqueza) corresponde a 5."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0439",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Ambiente externo\nII. Tendência de mercado\nIII. Diagnóstico SWOT\nIV. Ameaça\n\nColuna II — descrições\n1. Uma interrupção na rota regional coloca as entregas em risco.\n2. Combina a origem do fator com seu efeito sobre a empresa.\n3. Reúne condições do contexto da empresa e dos mercados que a cercam.\n4. Registros de vários períodos apontam uso crescente de retirada em loja.",
+      "correct": "I–3  II–4  III–2  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ambiente externo) corresponde a 3; III (Diagnóstico SWOT) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ambiente externo) corresponde a 3; II (Tendência de mercado) corresponde a 4; IV (Ameaça) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ambiente externo) corresponde a 3; II (Tendência de mercado) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ambiente externo) corresponde a 3; II (Tendência de mercado) corresponde a 4; III (Diagnóstico SWOT) corresponde a 2; IV (Ameaça) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0480",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Fator ecológico\nII. Tendência de mercado\nIII. Resposta a uma ameaça\nIV. Viabilidade da oportunidade\nV. Fraqueza\n\nColuna II — descrições\n1. A empresa compara opções de abastecimento antes da temporada de atrasos.\n2. Um período prolongado de baixa chuva afeta a oferta local de um insumo.\n3. A loja revisa estoque e equipe antes de tentar atender à procura adicional.\n4. O ponto próprio possui baixa capacidade de atendimento no horário procurado.\n5. Registros de vários períodos apontam uso crescente de retirada em loja.",
+      "correct": "I–2  II–5  III–1  IV–3  V–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–5  IV–3  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Tendência de mercado) corresponde a 5; III (Resposta a uma ameaça) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–5  III–1  IV–3  V–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator ecológico) corresponde a 2; V (Fraqueza) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–5  III–2  IV–3  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator ecológico) corresponde a 2; III (Resposta a uma ameaça) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–5  III–1  IV–3  V–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–5  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Tendência de mercado) corresponde a 5; IV (Viabilidade da oportunidade) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0551",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Fator social e cultural\nII. Resposta a uma ameaça\nIII. Ambiente interno\nIV. Tendência de mercado\n\nColuna II — descrições\n1. Abrange hábitos, costumes e práticas do público que afetam a demanda.\n2. Registros de vários períodos apontam uso crescente de retirada em loja.\n3. A empresa compara opções de abastecimento antes da temporada de atrasos.\n4. Reúne condições da estrutura, dos recursos e do funcionamento do próprio empreendimento.",
+      "correct": "I–1  II–3  III–4  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator social e cultural) corresponde a 1; II (Resposta a uma ameaça) corresponde a 3; III (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator social e cultural) corresponde a 1; II (Resposta a uma ameaça) corresponde a 3; III (Ambiente interno) corresponde a 4; IV (Tendência de mercado) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator social e cultural) corresponde a 1; II (Resposta a uma ameaça) corresponde a 3; III (Ambiente interno) corresponde a 4; IV (Tendência de mercado) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Resposta a uma ameaça) corresponde a 3; III (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0651",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Diagnóstico SWOT\nII. Resposta a uma ameaça\nIII. Fator tecnológico\nIV. Fator político-econômico\n\nColuna II — descrições\n1. A empresa compara opções de abastecimento antes da temporada de atrasos.\n2. Considera avanços ou mudanças técnicas que afetam a atuação no mercado.\n3. Uma mudança de política econômica altera as despesas percebidas no setor.\n4. Combina a origem do fator com seu efeito sobre a empresa.",
+      "correct": "I–4  II–1  III–2  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Resposta a uma ameaça) corresponde a 1; III (Fator tecnológico) corresponde a 2; IV (Fator político-econômico) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diagnóstico SWOT) corresponde a 4; II (Resposta a uma ameaça) corresponde a 1; III (Fator tecnológico) corresponde a 2; IV (Fator político-econômico) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diagnóstico SWOT) corresponde a 4; III (Fator tecnológico) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Fator tecnológico) corresponde a 2; IV (Fator político-econômico) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0698",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Fator legal\nII. Ameaça\nIII. Fator ecológico\nIV. Fator político-econômico\n\nColuna II — descrições\n1. Uma mudança de política econômica altera as despesas percebidas no setor.\n2. Uma interrupção na rota regional coloca as entregas em risco.\n3. Abrange condições e preocupações ambientais com efeito sobre a atividade.\n4. Abrange normas e requisitos aplicáveis à atividade.",
+      "correct": "I–4  II–2  III–3  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 4; II (Ameaça) corresponde a 2; IV (Fator político-econômico) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 4; II (Ameaça) corresponde a 2; III (Fator ecológico) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Ameaça) corresponde a 2; III (Fator ecológico) corresponde a 3; IV (Fator político-econômico) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 4; II (Ameaça) corresponde a 2; III (Fator ecológico) corresponde a 3; IV (Fator político-econômico) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0772",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Fator legal\nII. Evidência da SWOT\nIII. Ameaça\nIV. Ambiente interno\n\nColuna II — descrições\n1. A equipe usa observações de tempo de atendimento para justificar um ponto fraco.\n2. É uma condição externa desfavorável capaz de afetar o negócio.\n3. Abrange normas e requisitos aplicáveis à atividade.\n4. O estoque registrado pela loja diverge do que existe no depósito.",
+      "correct": "I–3  II–1  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Evidência da SWOT) corresponde a 1; III (Ameaça) corresponde a 2; IV (Ambiente interno) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Evidência da SWOT) corresponde a 1; III (Ameaça) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 3; III (Ameaça) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Fator legal) corresponde a 3; III (Ameaça) corresponde a 2; IV (Ambiente interno) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0021",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Diferencial competitivo\nII. Escala de avaliação de zero a cinco\nIII. Mercado concorrente\n\nColuna II — descrições\n1. É um atributo distintivo relevante para o público e sustentado na comparação.\n2. Ordena inexistente, ruim, regular, bom, ótimo e excelente.\n3. Reúne ofertantes de soluções iguais ou semelhantes dirigidas a um público em comum.",
+      "correct": "I–1  II–2  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 1; II (Escala de avaliação de zero a cinco) corresponde a 2; III (Mercado concorrente) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 1; II (Escala de avaliação de zero a cinco) corresponde a 2; III (Mercado concorrente) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Escala de avaliação de zero a cinco) corresponde a 2; III (Mercado concorrente) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 1; III (Mercado concorrente) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0041",
+      "chapter": 3,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Diferencial competitivo\nII. Mercado fornecedor\nIII. Quadro de fornecedores\n\nColuna II — descrições\n1. Reúne quem disponibiliza os insumos e serviços necessários à atividade.\n2. É um atributo distintivo relevante para o público e sustentado na comparação.\n3. Compara alternativas de fornecimento por qualidade, preço, entrega, negociação e localização.",
+      "correct": "I–2  II–1  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 2; II (Mercado fornecedor) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 2; III (Quadro de fornecedores) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Mercado fornecedor) corresponde a 1; III (Quadro de fornecedores) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Diferencial competitivo) corresponde a 2; II (Mercado fornecedor) corresponde a 1; III (Quadro de fornecedores) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0095",
+      "chapter": 3,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 4,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Quadro de concorrentes\nII. Localização do fornecedor\nIII. Perspectiva de crescimento\nIV. Interpretação de um resultado\n\nColuna II — descrições\n1. Examina a direção em que a procura pode evoluir.\n2. A equipe usa a preferência por retirada à noite para propor um teste de horário.\n3. Duas fontes oferecem qualidade semelhante, e a distância altera a programação de recebimento.\n4. Compara empresa e concorrentes pelos mesmos critérios observáveis.",
+      "correct": "I–4  II–3  III–1  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Localização do fornecedor) corresponde a 3; III (Perspectiva de crescimento) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Quadro de concorrentes) corresponde a 4; II (Localização do fornecedor) corresponde a 3; III (Perspectiva de crescimento) corresponde a 1; IV (Interpretação de um resultado) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Localização do fornecedor) corresponde a 3; III (Perspectiva de crescimento) corresponde a 1; IV (Interpretação de um resultado) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Quadro de concorrentes) corresponde a 4; II (Localização do fornecedor) corresponde a 3; III (Perspectiva de crescimento) corresponde a 1; IV (Interpretação de um resultado) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0142",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Intenção declarada\nII. Pesquisa de mercado\nIII. Tamanho do mercado\n\nColuna II — descrições\n1. Levanta e interpreta evidências para orientar decisões sobre o mercado.\n2. Indica a escala potencial de compradores no recorte examinado.\n3. Expressa o interesse relatado nas condições da pesquisa.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Intenção declarada) corresponde a 3; II (Pesquisa de mercado) corresponde a 1; III (Tamanho do mercado) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Intenção declarada) corresponde a 3; II (Pesquisa de mercado) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Intenção declarada) corresponde a 3; II (Pesquisa de mercado) corresponde a 1; III (Tamanho do mercado) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Intenção declarada) corresponde a 3; III (Tamanho do mercado) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0151",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O grupo apresenta frequência de preferências e explica como elas afetam a oferta."
+      ],
+      "observedMappings": [
+        "localizacao do fornecedor",
+        "escala de avaliacao de zero a cinco",
+        "quadro de fornecedores",
+        null,
+        "intencao declarada"
+      ]
+    },
+    {
+      "id": "mkt26-0221",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Mercado concorrente\nII. Escala de avaliação de zero a cinco\nIII. Mercado fornecedor\n\nColuna II — descrições\n1. Ordena inexistente, ruim, regular, bom, ótimo e excelente.\n2. Reúne quem disponibiliza os insumos e serviços necessários à atividade.\n3. Reúne ofertantes de soluções iguais ou semelhantes dirigidas a um público em comum.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Mercado concorrente) corresponde a 3; II (Escala de avaliação de zero a cinco) corresponde a 1; III (Mercado fornecedor) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Mercado concorrente) corresponde a 3; II (Escala de avaliação de zero a cinco) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Escala de avaliação de zero a cinco) corresponde a 1; III (Mercado fornecedor) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Mercado concorrente) corresponde a 3; III (Mercado fornecedor) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0332",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Integração dos três mercados\nII. Intenção declarada\nIII. Prazo de entrega do fornecedor\nIV. Perspectiva de crescimento\n\nColuna II — descrições\n1. Participantes indicam a disposição de experimentar o produto mostrado.\n2. Confronta o que o público valoriza, o que já existe e o que é viável entregar.\n3. A gestão compara a evolução dos pedidos por período para planejar capacidade.\n4. Indica em quanto tempo o suprimento pode chegar à operação.",
+      "correct": "I–2  II–1  III–4  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Integração dos três mercados) corresponde a 2; II (Intenção declarada) corresponde a 1; IV (Perspectiva de crescimento) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Integração dos três mercados) corresponde a 2; II (Intenção declarada) corresponde a 1; III (Prazo de entrega do fornecedor) corresponde a 4; IV (Perspectiva de crescimento) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Integração dos três mercados) corresponde a 2; II (Intenção declarada) corresponde a 1; III (Prazo de entrega do fornecedor) corresponde a 4; IV (Perspectiva de crescimento) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Integração dos três mercados) corresponde a 2; II (Intenção declarada) corresponde a 1; III (Prazo de entrega do fornecedor) corresponde a 4; IV (Perspectiva de crescimento) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0357",
+      "chapter": 3,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 3,
+      "pages": "5–6",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "observedMappings": [
+        "interpretacao de um resultado",
+        "mercado fornecedor",
+        null,
+        "fator decisivo de compra",
+        "integracao dos tres mercados"
+      ]
+    },
+    {
+      "id": "mkt26-0490",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ],
+      "observedMappings": [
+        "perspectiva de crescimento",
+        "mercado concorrente",
+        "mercado consumidor",
+        "prazo de entrega do fornecedor",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0683",
+      "chapter": 3,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 1,
+      "pages": "5–6",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O grupo apresenta frequência de preferências e explica como elas afetam a oferta."
+      ],
+      "observedMappings": [
+        null,
+        "mercado fornecedor",
+        "mercado consumidor",
+        "diferencial competitivo"
+      ]
+    },
+    {
+      "id": "mkt26-0024",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Frequência de compra\nII. Público-alvo\nIII. Recorte comportamental\n\nColuna II — descrições\n1. Indica com que regularidade o consumidor adquire a oferta.\n2. É o grupo ou conjunto de grupos que a empresa escolhe atender.\n3. Considera hábitos, frequência, benefícios, ocasiões, locais e estímulos de compra.",
+      "correct": "I–1  II–2  III–3",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 1; II (Público-alvo) corresponde a 2; III (Recorte comportamental) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 1; III (Recorte comportamental) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 1; II (Público-alvo) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Público-alvo) corresponde a 2; III (Recorte comportamental) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0074",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Perfil da pessoa jurídica\nII. Recorte psicográfico\nIII. Recorte demográfico\nIV. Frequência de compra\n\nColuna II — descrições\n1. A pesquisa distingue reposição semanal de aquisição pontual.\n2. Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.\n3. Descreve o cliente empresarial por ramo, porte, filiais, tempo, localização e imagem.\n4. O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+      "correct": "I–3  II–4  III–2  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Perfil da pessoa jurídica) corresponde a 3; II (Recorte psicográfico) corresponde a 4; III (Recorte demográfico) corresponde a 2; IV (Frequência de compra) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Recorte psicográfico) corresponde a 4; III (Recorte demográfico) corresponde a 2; IV (Frequência de compra) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Perfil da pessoa jurídica) corresponde a 3; III (Recorte demográfico) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Perfil da pessoa jurídica) corresponde a 3; II (Recorte psicográfico) corresponde a 4; III (Recorte demográfico) corresponde a 2; IV (Frequência de compra) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0105",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 2,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Recorte demográfico\nII. Benefício procurado\nIII. Local habitual de compra\n\nColuna II — descrições\n1. É a vantagem que o cliente busca na oferta ou no atendimento.\n2. Registra onde o consumidor costuma concretizar uma compra.\n3. Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 3; II (Benefício procurado) corresponde a 1; III (Local habitual de compra) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Benefício procurado) corresponde a 1; III (Local habitual de compra) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 3; II (Benefício procurado) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 3; III (Local habitual de compra) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0138",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 2,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Recorte geográfico\nII. Benefício procurado\nIII. Frequência de compra\n\nColuna II — descrições\n1. Indica com que regularidade o consumidor adquire a oferta.\n2. Agrupa por região, cidade, bairro ou outra unidade espacial.\n3. É a vantagem que o cliente busca na oferta ou no atendimento.",
+      "correct": "I–2  II–3  III–1",
+      "optionChecks": [
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte geográfico) corresponde a 2; II (Benefício procurado) corresponde a 3; III (Frequência de compra) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte geográfico) corresponde a 2; II (Benefício procurado) corresponde a 3; III (Frequência de compra) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte geográfico) corresponde a 2; III (Frequência de compra) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte geográfico) corresponde a 2; II (Benefício procurado) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0164",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 4,
+      "pages": "7–8",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "observedMappings": [
+        null,
+        "ocasiao de compra",
+        "ramo de atividade",
+        "estimulo de compra",
+        "segmentacao de mercado"
+      ]
+    },
+    {
+      "id": "mkt26-0246",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "observedMappings": [
+        "publico alvo",
+        "recorte psicografico",
+        null,
+        "motivacao da persona",
+        "evidencia da persona"
+      ]
+    },
+    {
+      "id": "mkt26-0261",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Recorte demográfico\nII. Recorte psicográfico\nIII. Motivação da persona\nIV. Persona\n\nColuna II — descrições\n1. Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.\n2. Uma personagem tem rotina e desafios que correspondem aos relatos coletados.\n3. O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.\n4. Representa objetivos, preocupações e desafios do cliente em uma história coerente.",
+      "correct": "I–1  II–3  III–4  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 1; II (Recorte psicográfico) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Recorte psicográfico) corresponde a 3; III (Motivação da persona) corresponde a 4."
+        },
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 1; III (Motivação da persona) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Recorte psicográfico) corresponde a 3; III (Motivação da persona) corresponde a 4; IV (Persona) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0315",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Motivação da persona\nII. Estímulo de compra\nIII. Ramo de atividade\nIV. Perfil da pessoa jurídica\n\nColuna II — descrições\n1. Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.\n2. Indica em qual atividade o cliente empresarial opera.\n3. Representa objetivos, preocupações e desafios do cliente em uma história coerente.\n4. O plano agrupa redes varejistas com várias unidades que contratam uniformes.",
+      "correct": "I–3  II–1  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 3; II (Estímulo de compra) corresponde a 1; III (Ramo de atividade) corresponde a 2; IV (Perfil da pessoa jurídica) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 3; II (Estímulo de compra) corresponde a 1; III (Ramo de atividade) corresponde a 2; IV (Perfil da pessoa jurídica) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 3; II (Estímulo de compra) corresponde a 1; III (Ramo de atividade) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 3; II (Estímulo de compra) corresponde a 1; III (Ramo de atividade) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0340",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "observedMappings": [
+        null,
+        "beneficio procurado",
+        "estimulo de compra",
+        "recorte demografico"
+      ]
+    },
+    {
+      "id": "mkt26-0417",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Evidência da persona\nII. Persona\nIII. Recorte geográfico\nIV. Recorte comportamental\nV. Ramo de atividade\n\nColuna II — descrições\n1. Uma personagem tem rotina e desafios que correspondem aos relatos coletados.\n2. Os clientes compram determinado item para presentear e preferem retirada rápida.\n3. O plano descreve moradores de dois bairros próximos entre si.\n4. O diagnóstico distingue prestadores de serviços de empresas industriais.\n5. O grupo vincula a preferência de entrega narrada às respostas registradas.",
+      "correct": "I–5  II–1  III–3  IV–2  V–4",
+      "optionChecks": [
+        {
+          "option": "I–5  II–1  III–2  IV–3  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Recorte geográfico) corresponde a 3; IV (Recorte comportamental) corresponde a 2."
+        },
+        {
+          "option": "I–5  II–1  III–4  IV–2  V–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Recorte geográfico) corresponde a 3; V (Ramo de atividade) corresponde a 4."
+        },
+        {
+          "option": "I–5  II–1  III–3  IV–2  V–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2  V–5",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Evidência da persona) corresponde a 5; V (Ramo de atividade) corresponde a 4."
+        },
+        {
+          "option": "I–5  II–4  III–3  IV–2  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Persona) corresponde a 1; V (Ramo de atividade) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0466",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Recorte psicográfico\nII. Ramo de atividade\nIII. Benefício procurado\nIV. Recorte comportamental\nV. Segmentação de mercado\n\nColuna II — descrições\n1. A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.\n2. O diagnóstico distingue prestadores de serviços de empresas industriais.\n3. Os clientes preferem a opção que lhes permite retirar o pedido sem esperar.\n4. O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.\n5. Os clientes compram determinado item para presentear e preferem retirada rápida.",
+      "correct": "I–4  II–2  III–3  IV–5  V–1",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–4  IV–5  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte psicográfico) corresponde a 4; III (Benefício procurado) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–5  V–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–5  III–3  IV–2  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Ramo de atividade) corresponde a 2; IV (Recorte comportamental) corresponde a 5."
+        },
+        {
+          "option": "I–5  II–2  III–3  IV–4  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte psicográfico) corresponde a 4; IV (Recorte comportamental) corresponde a 5."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–5  V–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Benefício procurado) corresponde a 3; V (Segmentação de mercado) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0513",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Frequência de compra\nII. Evidência da persona\nIII. Estímulo de compra\nIV. Ocasião de compra\n\nColuna II — descrições\n1. O consumidor procura o produto com mais frequência quando tem um aniversário.\n2. O grupo vincula a preferência de entrega narrada às respostas registradas.\n3. Indica com que regularidade o consumidor adquire a oferta.\n4. É um fator que influencia a escolha, como marca, qualidade, pagamento ou atendimento.",
+      "correct": "I–3  II–2  III–4  IV–1",
+      "optionChecks": [
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Evidência da persona) corresponde a 2; III (Estímulo de compra) corresponde a 4; IV (Ocasião de compra) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–4  IV–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 3; III (Estímulo de compra) corresponde a 4."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 3; II (Evidência da persona) corresponde a 2; III (Estímulo de compra) corresponde a 4; IV (Ocasião de compra) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Frequência de compra) corresponde a 3; IV (Ocasião de compra) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0562",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 4,
+      "pages": "7–8",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Parte dos clientes adia a compra quando a condição comercial muda."
+      ],
+      "observedMappings": [
+        "persona",
+        null,
+        "perfil da pessoa juridica",
+        "frequencia de compra"
+      ]
+    },
+    {
+      "id": "mkt26-0570",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Estímulo de compra\nII. Recorte geográfico\nIII. Perfil da pessoa jurídica\nIV. Evidência da persona\n\nColuna II — descrições\n1. O plano descreve moradores de dois bairros próximos entre si.\n2. Descreve o cliente empresarial por ramo, porte, filiais, tempo, localização e imagem.\n3. É um fator que influencia a escolha, como marca, qualidade, pagamento ou atendimento.\n4. O grupo vincula a preferência de entrega narrada às respostas registradas.",
+      "correct": "I–3  II–1  III–2  IV–4",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estímulo de compra) corresponde a 3; II (Recorte geográfico) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–3  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estímulo de compra) corresponde a 3; II (Recorte geográfico) corresponde a 1; IV (Evidência da persona) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Estímulo de compra) corresponde a 3; II (Recorte geográfico) corresponde a 1; III (Perfil da pessoa jurídica) corresponde a 2; IV (Evidência da persona) corresponde a 4."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Recorte geográfico) corresponde a 1; III (Perfil da pessoa jurídica) corresponde a 2; IV (Evidência da persona) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0583",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Local habitual de compra\nII. Recorte psicográfico\nIII. Persona\nIV. Ocasião de compra\n\nColuna II — descrições\n1. É uma representação fictícia do cliente ideal baseada em dados reais.\n2. Registra onde o consumidor costuma concretizar uma compra.\n3. O consumidor procura o produto com mais frequência quando tem um aniversário.\n4. O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+      "correct": "I–2  II–4  III–1  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Local habitual de compra) corresponde a 2; II (Recorte psicográfico) corresponde a 4; III (Persona) corresponde a 1; IV (Ocasião de compra) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Local habitual de compra) corresponde a 2; II (Recorte psicográfico) corresponde a 4; III (Persona) corresponde a 1; IV (Ocasião de compra) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Local habitual de compra) corresponde a 2; II (Recorte psicográfico) corresponde a 4."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Local habitual de compra) corresponde a 2; II (Recorte psicográfico) corresponde a 4; III (Persona) corresponde a 1; IV (Ocasião de compra) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0592",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Recorte demográfico\nII. Perfil da pessoa jurídica\nIII. Recorte geográfico\nIV. Ocasião de compra\n\nColuna II — descrições\n1. O plano agrupa redes varejistas com várias unidades que contratam uniformes.\n2. Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.\n3. O consumidor procura o produto com mais frequência quando tem um aniversário.\n4. Agrupa por região, cidade, bairro ou outra unidade espacial.",
+      "correct": "I–2  II–1  III–4  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 2; II (Perfil da pessoa jurídica) corresponde a 1; III (Recorte geográfico) corresponde a 4; IV (Ocasião de compra) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 2; II (Perfil da pessoa jurídica) corresponde a 1; IV (Ocasião de compra) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Perfil da pessoa jurídica) corresponde a 1; III (Recorte geográfico) corresponde a 4; IV (Ocasião de compra) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–2  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Recorte demográfico) corresponde a 2; II (Perfil da pessoa jurídica) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0628",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Persona\nII. Motivação da persona\nIII. Integração de variáveis de segmentação\n\nColuna II — descrições\n1. Relaciona recortes complementares sem usar um como substituto automático do outro.\n2. É uma representação fictícia do cliente ideal baseada em dados reais.\n3. Representa objetivos, preocupações e desafios do cliente em uma história coerente.",
+      "correct": "I–2  II–3  III–1",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Motivação da persona) corresponde a 3; III (Integração de variáveis de segmentação) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Persona) corresponde a 2; II (Motivação da persona) corresponde a 3; III (Integração de variáveis de segmentação) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Persona) corresponde a 2; III (Integração de variáveis de segmentação) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Persona) corresponde a 2; II (Motivação da persona) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0686",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Motivação da persona\nII. Segmentação de mercado\nIII. Evidência da persona\nIV. Benefício procurado\n\nColuna II — descrições\n1. Sustenta os detalhes relevantes da representação com dados observados.\n2. Representa objetivos, preocupações e desafios do cliente em uma história coerente.\n3. Os clientes preferem a opção que lhes permite retirar o pedido sem esperar.\n4. A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.",
+      "correct": "I–2  II–4  III–1  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 2; II (Segmentação de mercado) corresponde a 4; III (Evidência da persona) corresponde a 1; IV (Benefício procurado) corresponde a 3."
+        },
+        {
+          "option": "I–1  II–3  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 2; II (Segmentação de mercado) corresponde a 4; III (Evidência da persona) corresponde a 1; IV (Benefício procurado) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 2; II (Segmentação de mercado) corresponde a 4; III (Evidência da persona) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Motivação da persona) corresponde a 2; II (Segmentação de mercado) corresponde a 4; III (Evidência da persona) corresponde a 1; IV (Benefício procurado) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 1,
+      "rows": 7
+    },
+    {
+      "chapter": 2,
+      "rows": 14
+    },
+    {
+      "chapter": 3,
+      "rows": 10
+    },
+    {
+      "chapter": 4,
+      "rows": 18
+    }
+  ]
+}
