@@ -1,0 +1,3110 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "baseManifest": "marketing-13-lotes-candidato-r1.json",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx, 16 páginas",
+  "newAuthorial": 48,
+  "cumulativeAuthorial": 73,
+  "newRationales": 240,
+  "cumulativeAuthorialRationales": 365,
+  "pendingIndividualAcademicReview": 767,
+  "remainingSimplifications": 590,
+  "byChapter": [
+    {
+      "chapter": 1,
+      "title": "Estrutura do plano de marketing",
+      "total": 36,
+      "prior": 3,
+      "new": 4,
+      "pending": 29
+    },
+    {
+      "chapter": 2,
+      "title": "Análise do ambiente e SWOT",
+      "total": 74,
+      "prior": 2,
+      "new": 4,
+      "pending": 68
+    },
+    {
+      "chapter": 3,
+      "title": "Mercado consumidor, concorrência, fornecedores e pesquisa",
+      "total": 55,
+      "prior": 3,
+      "new": 4,
+      "pending": 48
+    },
+    {
+      "chapter": 4,
+      "title": "Segmentação de mercado, público-alvo e persona",
+      "total": 86,
+      "prior": 2,
+      "new": 4,
+      "pending": 80
+    },
+    {
+      "chapter": 5,
+      "title": "Posicionamento, marca e slogan",
+      "total": 43,
+      "prior": 2,
+      "new": 4,
+      "pending": 37
+    },
+    {
+      "chapter": 6,
+      "title": "Objetivos, metas SMART e estratégia",
+      "total": 50,
+      "prior": 2,
+      "new": 4,
+      "pending": 44
+    },
+    {
+      "chapter": 7,
+      "title": "Composto de marketing — produto e preço",
+      "total": 73,
+      "prior": 2,
+      "new": 4,
+      "pending": 67
+    },
+    {
+      "chapter": 8,
+      "title": "Composto de marketing — praça, promoção e alinhamento",
+      "total": 74,
+      "prior": 1,
+      "new": 4,
+      "pending": 69
+    },
+    {
+      "chapter": 9,
+      "title": "Implantação, plano de ação e 5W2H",
+      "total": 94,
+      "prior": 2,
+      "new": 4,
+      "pending": 88
+    },
+    {
+      "chapter": 10,
+      "title": "Avaliação, controle e monitoramento",
+      "total": 80,
+      "prior": 2,
+      "new": 4,
+      "pending": 74
+    },
+    {
+      "chapter": 11,
+      "title": "PDCA e melhoria contínua",
+      "total": 76,
+      "prior": 1,
+      "new": 4,
+      "pending": 71
+    },
+    {
+      "chapter": 12,
+      "title": "Metodologia, interpretação e fechamento do plano",
+      "total": 19,
+      "prior": 2,
+      "new": 4,
+      "pending": 13
+    },
+    {
+      "chapter": 13,
+      "title": "Endomarketing aplicado à execução do plano",
+      "total": 80,
+      "prior": 1,
+      "new": 0,
+      "pending": 79
+    }
+  ],
+  "byFormat": {
+    "Questão objetiva": 38,
+    "Análise de afirmativas": 4,
+    "Asserção e razão": 5,
+    "Associação de conceitos": 1
+  },
+  "limitations": [
+    "A revisão é autoral e parcial, não homologação editorial independente.",
+    "Provas originais e complemento de endomarketing não foram recuperados; nenhum novo conteúdo específico de endomarketing nesta rodada.",
+    "Os 48 itens são propostas de substituição de posições existentes, não acréscimos às 840 questões. Identificadores novos; preservar histórico e revisão anterior.",
+    "Não importar até validar catálogo consolidado e regras de versionamento."
+  ],
+  "replacements": [
+    {
+      "targetId": "mkt26-0020",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 1,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-001",
+        "module": 0,
+        "chapter": 1,
+        "chapterTitle": "Estrutura do plano de marketing",
+        "topic": "Sumário executivo",
+        "stem": "Qual conjunto de informações é mais adequado ao sumário executivo de um plano de marketing?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Situação da empresa, oferta, objetivos, metas, direcionamento estratégico e síntese das ações.",
+          "Instrumentos de coleta, amostra, método e bibliografia, sem objetivos do plano.",
+          "Apenas histórico, CNPJ, endereço e sócios.",
+          "Somente a matriz SWOT e o quadro de fornecedores.",
+          "Cronograma e orçamento das ações, sem caracterização da situação empresarial."
+        ],
+        "correct": "Situação da empresa, oferta, objetivos, metas, direcionamento estratégico e síntese das ações.",
+        "why": "O roteiro apresenta esses elementos como a síntese do plano concluído.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Situação da empresa, oferta, objetivos, metas, direcionamento estratégico e síntese das ações.",
+            "rationale": "O roteiro apresenta esses elementos como a síntese do plano concluído.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Instrumentos de coleta, amostra, método e bibliografia, sem objetivos do plano.",
+            "rationale": "Esses elementos descrevem a metodologia e as referências, não sintetizam o direcionamento.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Apenas histórico, CNPJ, endereço e sócios.",
+            "rationale": "Os dados empresariais podem constar, mas não substituem objetivos, metas e ações.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Somente a matriz SWOT e o quadro de fornecedores.",
+            "rationale": "São componentes do diagnóstico, não a síntese de todo o plano.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Cronograma e orçamento das ações, sem caracterização da situação empresarial.",
+            "rationale": "O plano de ação é apenas uma parte das informações a resumir.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 3",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 3"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0075",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 1,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-002",
+        "module": 0,
+        "chapter": 1,
+        "chapterTitle": "Estrutura do plano de marketing",
+        "topic": "Introdução e histórico",
+        "stem": "Em relação ao histórico empresarial solicitado na introdução, assinale a alternativa correta.",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Deve limitar-se à data de fundação e ao nome dos sócios.",
+          "Deve explicar a evolução da empresa, destacando fatos relevantes e podendo ser complementado por uma linha do tempo.",
+          "Deve substituir os dados sobre a evolução do segmento econômico.",
+          "Deve apresentar as metas futuras como se fossem fatos já ocorridos.",
+          "Deve ser utilizado apenas para registrar as características da logomarca."
+        ],
+        "correct": "Deve explicar a evolução da empresa, destacando fatos relevantes e podendo ser complementado por uma linha do tempo.",
+        "why": "O roteiro solicita fatos que influenciaram os negócios e uma linha do tempo ilustrativa.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Deve limitar-se à data de fundação e ao nome dos sócios.",
+            "rationale": "A evolução e os acontecimentos relevantes não ficam contemplados por esses dados isolados.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Deve explicar a evolução da empresa, destacando fatos relevantes e podendo ser complementado por uma linha do tempo.",
+            "rationale": "O roteiro solicita fatos que influenciaram os negócios e uma linha do tempo ilustrativa.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Deve substituir os dados sobre a evolução do segmento econômico.",
+            "rationale": "Histórico da empresa e contextualização do setor são componentes distintos.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Deve apresentar as metas futuras como se fossem fatos já ocorridos.",
+            "rationale": "Metas são resultados pretendidos, não acontecimentos históricos.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Deve ser utilizado apenas para registrar as características da logomarca.",
+            "rationale": "A identidade visual pertence à apresentação e à definição da marca.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 4",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 4"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0173",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 1,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-003",
+        "module": 0,
+        "chapter": 1,
+        "chapterTitle": "Estrutura do plano de marketing",
+        "topic": "Objetivos do trabalho",
+        "stem": "O roteiro diferencia o objetivo geral e os objetivos específicos do trabalho acadêmico. Analise:\nI. Elaborar um plano de marketing para o lançamento da empresa pode constituir o objetivo geral.\nII. Identificar o público-alvo e realizar a análise ambiental podem constituir objetivos específicos.\nIII. Definir estratégias e plano de ação pode desdobrar o objetivo geral.\nIV. O objetivo geral deve ser substituído pela lista de informações cadastrais.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "difficulty": "Intermediária",
+        "options": [
+          "I e II, apenas.",
+          "II e IV, apenas.",
+          "I, II e III, apenas.",
+          "I, III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "As três primeiras seguem os exemplos da introdução; IV confunde finalidade do trabalho com apresentação da empresa.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "I e II, apenas.",
+            "rationale": "III também é indicada entre os objetivos específicos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "II e IV, apenas.",
+            "rationale": "II é verdadeira, mas IV é falsa; I e III também são corretas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "As três primeiras seguem os exemplos da introdução; IV confunde finalidade do trabalho com apresentação da empresa.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I, III e IV, apenas.",
+            "rationale": "IV é incorreta e II não pode ser excluída.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "Dados cadastrais não substituem o objetivo geral.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 4",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 4"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0330",
+      "bank": "simulado",
+      "caderno": 3,
+      "chapter": 1,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-004",
+        "module": 0,
+        "chapter": 1,
+        "chapterTitle": "Estrutura do plano de marketing",
+        "topic": "Ordem de elaboração",
+        "stem": "Qual afirmação representa corretamente a relação entre a análise ambiental e o sumário executivo?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "O sumário deve ser concluído antes de coletar dados ambientais.",
+          "Ambos devem ser elaborados após a implementação das ações.",
+          "A análise ambiental é a primeira informação apresentada, antes do sumário.",
+          "A análise ambiental é a primeira etapa a elaborar na fase de planejamento; o sumário aparece na abertura, mas é redigido ao final.",
+          "A análise ambiental é uma ferramenta exclusiva da fase de avaliação e controle."
+        ],
+        "correct": "A análise ambiental é a primeira etapa a elaborar na fase de planejamento; o sumário aparece na abertura, mas é redigido ao final.",
+        "why": "As páginas 3 e 5 distinguem a elaboração da análise e a apresentação da síntese.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "O sumário deve ser concluído antes de coletar dados ambientais.",
+            "rationale": "A síntese depende da estrutura e dos dados do plano já preparados.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Ambos devem ser elaborados após a implementação das ações.",
+            "rationale": "A análise integra o planejamento, e o sumário resume o plano elaborado.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "A análise ambiental é a primeira informação apresentada, antes do sumário.",
+            "rationale": "O roteiro coloca o sumário como a primeira informação do plano.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "A análise ambiental é a primeira etapa a elaborar na fase de planejamento; o sumário aparece na abertura, mas é redigido ao final.",
+            "rationale": "As páginas 3 e 5 distinguem a elaboração da análise e a apresentação da síntese.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A análise ambiental é uma ferramenta exclusiva da fase de avaliação e controle.",
+            "rationale": "O roteiro situa a análise na fase de planejamento.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 3–5",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 3–5"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0279",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 2,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-005",
+        "module": 1,
+        "chapter": 2,
+        "chapterTitle": "Análise do ambiente e SWOT",
+        "topic": "Ambiente externo",
+        "stem": "O roteiro inclui fatores legais, tecnológicos e ecológicos na análise do ambiente. Qual tratamento é adequado a esses fatores?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Classificá-los automaticamente como ameaças, qualquer que seja sua influência.",
+          "Classificá-los como forças por serem considerados na elaboração do plano.",
+          "Substituir sua análise pela avaliação dos recursos e competências da equipe.",
+          "Considerá-los exclusivamente na política de preços.",
+          "Examiná-los como condições do ambiente externo que podem influenciar o negócio."
+        ],
+        "correct": "Examiná-los como condições do ambiente externo que podem influenciar o negócio.",
+        "why": "São categorias externas enumeradas na análise ambiental.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Classificá-los automaticamente como ameaças, qualquer que seja sua influência.",
+            "rationale": "Uma condição externa pode favorecer ou prejudicar a empresa.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Classificá-los como forças por serem considerados na elaboração do plano.",
+            "rationale": "Considerar um fator não transforma sua origem externa em interna.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Substituir sua análise pela avaliação dos recursos e competências da equipe.",
+            "rationale": "Recursos internos não eliminam a necessidade de conhecer o ambiente externo.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Considerá-los exclusivamente na política de preços.",
+            "rationale": "Esses fatores compõem o diagnóstico e não se restringem à precificação.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Examiná-los como condições do ambiente externo que podem influenciar o negócio.",
+            "rationale": "São categorias externas enumeradas na análise ambiental.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0328",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 2,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-006",
+        "module": 1,
+        "chapter": 2,
+        "chapterTitle": "Análise do ambiente e SWOT",
+        "topic": "Aproveitamento de oportunidades",
+        "stem": "A respeito da análise de oportunidades, avalie as asserções.\nI. A existência de uma oportunidade de mercado não basta para decidir que a empresa deve explorá-la.\nPORQUE\nII. O roteiro orienta verificar se a oportunidade é real, se pode gerar resultados e como viabilizar seu atendimento.\nAssinale a alternativa correta.",
+        "format": "Asserção e razão",
+        "difficulty": "Difícil",
+        "options": [
+          "I e II são verdadeiras, e II justifica I.",
+          "I e II são verdadeiras, mas II não justifica I.",
+          "I é verdadeira e II é falsa.",
+          "I é falsa e II é verdadeira.",
+          "I e II são falsas."
+        ],
+        "correct": "I e II são verdadeiras, e II justifica I.",
+        "why": "As verificações propostas explicam por que identificar uma oportunidade não é suficiente.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "I e II são verdadeiras, e II justifica I.",
+            "rationale": "As verificações propostas explicam por que identificar uma oportunidade não é suficiente.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I e II são verdadeiras, mas II não justifica I.",
+            "rationale": "As verificações de realidade, resultados e viabilidade explicam diretamente I.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I é verdadeira e II é falsa.",
+            "rationale": "II corresponde às perguntas sobre oportunidades da análise SWOT.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I é falsa e II é verdadeira.",
+            "rationale": "I decorre da necessidade de investigar viabilidade e resultados.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I e II são falsas.",
+            "rationale": "Ambas refletem a orientação do roteiro sobre oportunidades.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0345",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 2,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-007",
+        "module": 1,
+        "chapter": 2,
+        "chapterTitle": "Análise do ambiente e SWOT",
+        "topic": "Ameaças e fraquezas",
+        "stem": "Na análise SWOT, qual decisão é coerente com o exame de ameaças?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Excluir as condições adversas quando a empresa possui pontos fortes.",
+          "Identificar cenários capazes de prejudicar a empresa e avaliar estratégias de defesa.",
+          "Tratar toda limitação interna como uma ameaça externa.",
+          "Considerar somente riscos que já causaram prejuízo financeiro.",
+          "Transferir a análise das ameaças para depois da conclusão do plano de ação."
+        ],
+        "correct": "Identificar cenários capazes de prejudicar a empresa e avaliar estratégias de defesa.",
+        "why": "O roteiro solicita examinar cenários adversos e pensar em estratégias de defesa.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Excluir as condições adversas quando a empresa possui pontos fortes.",
+            "rationale": "Forças não eliminam automaticamente a necessidade de analisar riscos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Identificar cenários capazes de prejudicar a empresa e avaliar estratégias de defesa.",
+            "rationale": "O roteiro solicita examinar cenários adversos e pensar em estratégias de defesa.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Tratar toda limitação interna como uma ameaça externa.",
+            "rationale": "Fraquezas dizem respeito a condições internas desfavoráveis.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Considerar somente riscos que já causaram prejuízo financeiro.",
+            "rationale": "O roteiro também pede a identificação de cenários que poderiam afetar a empresa.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Transferir a análise das ameaças para depois da conclusão do plano de ação.",
+            "rationale": "A análise de ambiente antecede a definição das estratégias.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0023",
+      "bank": "simulado",
+      "caderno": 2,
+      "chapter": 2,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-008",
+        "module": 1,
+        "chapter": 2,
+        "chapterTitle": "Análise do ambiente e SWOT",
+        "topic": "SWOT — classificação",
+        "stem": "Uma empresa dispõe de equipe capacitada, equipamentos insuficientes, expansão da demanda do setor e entrada de novos concorrentes. Considerando esses fatores respectivamente, assinale a classificação adequada.",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Oportunidade, ameaça, força e fraqueza.",
+          "Força, ameaça, oportunidade e fraqueza.",
+          "Força, fraqueza, oportunidade e ameaça.",
+          "Fraqueza, força, ameaça e oportunidade.",
+          "Força, fraqueza, ameaça e oportunidade."
+        ],
+        "correct": "Força, fraqueza, oportunidade e ameaça.",
+        "why": "Equipe e equipamentos são condições internas; expansão da demanda e novos concorrentes são externas, favorável e desfavorável respectivamente.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Oportunidade, ameaça, força e fraqueza.",
+            "rationale": "Inverte a origem interna e externa dos fatores.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Força, ameaça, oportunidade e fraqueza.",
+            "rationale": "Equipamentos insuficientes são uma limitação interna e novos concorrentes pertencem ao ambiente externo.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Força, fraqueza, oportunidade e ameaça.",
+            "rationale": "Equipe e equipamentos são condições internas; expansão da demanda e novos concorrentes são externas, favorável e desfavorável respectivamente.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Fraqueza, força, ameaça e oportunidade.",
+            "rationale": "Inverte o sentido favorável e desfavorável de cada situação.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Força, fraqueza, ameaça e oportunidade.",
+            "rationale": "A expansão da demanda é favorável; a nova concorrência representa um possível risco.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5, 7",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5, 7"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0113",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 3,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-009",
+        "module": 1,
+        "chapter": 3,
+        "chapterTitle": "Mercado consumidor, concorrência, fornecedores e pesquisa",
+        "topic": "Pesquisa de mercado",
+        "stem": "Como o roteiro orienta apresentar os resultados da pesquisa com potenciais clientes?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Apresentar somente gráficos, deixando a interpretação para a avaliação final.",
+          "Descrever o perfil ideal sem utilizar dados coletados.",
+          "Utilizar somente comparações entre fornecedores.",
+          "Apresentar gráficos ou tabelas acompanhados da interpretação de cada resultado.",
+          "Substituir todos os resultados por um slogan representativo."
+        ],
+        "correct": "Apresentar gráficos ou tabelas acompanhados da interpretação de cada resultado.",
+        "why": "A seção 3.2.2 solicita apresentação e interpretação dos resultados.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Apresentar somente gráficos, deixando a interpretação para a avaliação final.",
+            "rationale": "O roteiro pede interpretar cada gráfico ou tabela na apresentação dos resultados.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Descrever o perfil ideal sem utilizar dados coletados.",
+            "rationale": "O perfil deve ser fundamentado na pesquisa, não apenas imaginado.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Utilizar somente comparações entre fornecedores.",
+            "rationale": "A pesquisa indicada investiga clientes potenciais e interesse pela oferta.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Apresentar gráficos ou tabelas acompanhados da interpretação de cada resultado.",
+            "rationale": "A seção 3.2.2 solicita apresentação e interpretação dos resultados.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Substituir todos os resultados por um slogan representativo.",
+            "rationale": "O slogan comunica posicionamento; não constitui resultado de pesquisa.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0183",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 3,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-010",
+        "module": 1,
+        "chapter": 3,
+        "chapterTitle": "Mercado consumidor, concorrência, fornecedores e pesquisa",
+        "topic": "Análise concorrencial",
+        "stem": "Qual conjunto de critérios corresponde à análise da concorrência prevista no roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Apenas identificação dos fornecedores, matéria-prima e condições de negociação.",
+          "Apenas a renda, escolaridade e idade dos compradores.",
+          "Exclusivamente custo previsto e responsável por cada ação.",
+          "Somente faturamento e lucratividade da própria empresa.",
+          "Identificação e porte dos concorrentes, atuação física e virtual, pontos fortes e fracos, preços e diferenciais."
+        ],
+        "correct": "Identificação e porte dos concorrentes, atuação física e virtual, pontos fortes e fracos, preços e diferenciais.",
+        "why": "Esses critérios constam da análise da concorrência.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Apenas identificação dos fornecedores, matéria-prima e condições de negociação.",
+            "rationale": "O conjunto caracteriza a análise de fornecedores.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Apenas a renda, escolaridade e idade dos compradores.",
+            "rationale": "São variáveis demográficas do público consumidor.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Exclusivamente custo previsto e responsável por cada ação.",
+            "rationale": "São campos da implementação do plano.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Somente faturamento e lucratividade da própria empresa.",
+            "rationale": "São indicadores de avaliação e controle, insuficientes para comparar concorrentes.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Identificação e porte dos concorrentes, atuação física e virtual, pontos fortes e fracos, preços e diferenciais.",
+            "rationale": "Esses critérios constam da análise da concorrência.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5–6",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5–6"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0193",
+      "bank": "quiz",
+      "caderno": 2,
+      "chapter": 3,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-011",
+        "module": 1,
+        "chapter": 3,
+        "chapterTitle": "Mercado consumidor, concorrência, fornecedores e pesquisa",
+        "topic": "Quadro de fornecedores",
+        "stem": "No roteiro da professora, o quadro comparativo de fornecedores deve:",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Comparar pelo menos três fornecedores, considerando critérios como qualidade, preço, entrega, negociação e localização.",
+          "Selecionar três compradores e comparar frequência de compra e benefícios procurados.",
+          "Avaliar fornecedores somente por preço, eliminando os demais critérios.",
+          "Utilizar obrigatoriamente uma escala de 1 a 10.",
+          "Comparar exclusivamente as estratégias promocionais dos fornecedores."
+        ],
+        "correct": "Comparar pelo menos três fornecedores, considerando critérios como qualidade, preço, entrega, negociação e localização.",
+        "why": "A seção 3.2.4 determina o mínimo de três e fornece esses critérios no quadro.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Comparar pelo menos três fornecedores, considerando critérios como qualidade, preço, entrega, negociação e localização.",
+            "rationale": "A seção 3.2.4 determina o mínimo de três e fornece esses critérios no quadro.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Selecionar três compradores e comparar frequência de compra e benefícios procurados.",
+            "rationale": "Isso descreve consumidores, não alternativas de fornecimento.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Avaliar fornecedores somente por preço, eliminando os demais critérios.",
+            "rationale": "O roteiro inclui qualidade, entrega, negociação e localização.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Utilizar obrigatoriamente uma escala de 1 a 10.",
+            "rationale": "O exemplo estabelece uma escala de zero a cinco.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Comparar exclusivamente as estratégias promocionais dos fornecedores.",
+            "rationale": "Estratégias de promoção não substituem os critérios de fornecimento do quadro.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 6",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 6"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0545",
+      "bank": "simulado",
+      "caderno": 2,
+      "chapter": 3,
+      "module": 1,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-012",
+        "module": 1,
+        "chapter": 3,
+        "chapterTitle": "Mercado consumidor, concorrência, fornecedores e pesquisa",
+        "topic": "Integração dos três mercados",
+        "stem": "Avalie as asserções.\nI. Estudar apenas fornecedores não é suficiente para formular uma oferta diferenciada.\nPORQUE\nII. O roteiro adverte que deixar de analisar os concorrentes pode levar à oferta de produtos ou serviços semelhantes aos que já existem.\nAssinale a alternativa correta.",
+        "format": "Asserção e razão",
+        "difficulty": "Difícil",
+        "options": [
+          "I e II são verdadeiras, mas II não justifica I.",
+          "I e II são verdadeiras, e II justifica I.",
+          "I é verdadeira e II é falsa.",
+          "I é falsa e II é verdadeira.",
+          "I e II são falsas."
+        ],
+        "correct": "I e II são verdadeiras, e II justifica I.",
+        "why": "O risco de reproduzir ofertas existentes explica a necessidade de examinar também a concorrência.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "I e II são verdadeiras, mas II não justifica I.",
+            "rationale": "II explica diretamente uma limitação da análise isolada do fornecedor.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I e II são verdadeiras, e II justifica I.",
+            "rationale": "O risco de reproduzir ofertas existentes explica a necessidade de examinar também a concorrência.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I é verdadeira e II é falsa.",
+            "rationale": "O roteiro apresenta expressamente esse exemplo de risco.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I é falsa e II é verdadeira.",
+            "rationale": "A análise de fornecedores, isoladamente, não identifica o diferencial perante concorrentes.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I e II são falsas.",
+            "rationale": "A orientação expressa é analisar os três mercados.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5–6",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5–6"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0034",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 4,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-013",
+        "module": 2,
+        "chapter": 4,
+        "chapterTitle": "Segmentação de mercado, público-alvo e persona",
+        "topic": "Segmentação demográfica e psicográfica",
+        "stem": "Qual alternativa distingue corretamente variáveis demográficas e psicográficas?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Renda e estilo de vida são geográficas; idade e atitudes são comportamentais.",
+          "Profissão e educação são psicográficas; atitudes e estilo de vida são demográficos.",
+          "Faixa etária, renda e escolaridade são demográficas; estilos de vida e atitudes são psicográficas.",
+          "Escolaridade e renda são comportamentais; frequência de compra é demográfica.",
+          "Demográficas e psicográficas descrevem somente países e regiões."
+        ],
+        "correct": "Faixa etária, renda e escolaridade são demográficas; estilos de vida e atitudes são psicográficas.",
+        "why": "As categorias reproduzem as variáveis indicadas no roteiro.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Renda e estilo de vida são geográficas; idade e atitudes são comportamentais.",
+            "rationale": "Mistura categorias com origens distintas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Profissão e educação são psicográficas; atitudes e estilo de vida são demográficos.",
+            "rationale": "Inverte os dois conjuntos.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Faixa etária, renda e escolaridade são demográficas; estilos de vida e atitudes são psicográficas.",
+            "rationale": "As categorias reproduzem as variáveis indicadas no roteiro.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Escolaridade e renda são comportamentais; frequência de compra é demográfica.",
+            "rationale": "Frequência é comportamental; renda e escolaridade são demográficas.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Demográficas e psicográficas descrevem somente países e regiões.",
+            "rationale": "Países e regiões pertencem à segmentação geográfica.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 7",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 7"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0096",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 4,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-014",
+        "module": 2,
+        "chapter": 4,
+        "chapterTitle": "Segmentação de mercado, público-alvo e persona",
+        "topic": "Variáveis comportamentais",
+        "stem": "Qual conjunto pertence à análise comportamental do público-alvo no roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "País, estado, cidade e bairro.",
+          "Faixa etária, renda, profissão e escolaridade.",
+          "CNPJ, filiais, número de empregados e ramo de atividade.",
+          "Hábitos de consumo, benefícios procurados, frequência, ocasiões e estímulos de compra.",
+          "Nome, símbolo, legibilidade e aplicação da marca."
+        ],
+        "correct": "Hábitos de consumo, benefícios procurados, frequência, ocasiões e estímulos de compra.",
+        "why": "O roteiro relaciona esses aspectos ao comportamento de compra.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "País, estado, cidade e bairro.",
+            "rationale": "São aspectos geográficos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Faixa etária, renda, profissão e escolaridade.",
+            "rationale": "São aspectos demográficos.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "CNPJ, filiais, número de empregados e ramo de atividade.",
+            "rationale": "São elementos de caracterização do público de pessoas jurídicas.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Hábitos de consumo, benefícios procurados, frequência, ocasiões e estímulos de compra.",
+            "rationale": "O roteiro relaciona esses aspectos ao comportamento de compra.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Nome, símbolo, legibilidade e aplicação da marca.",
+            "rationale": "São critérios de definição da marca.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 7",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 7"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0122",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 4,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-015",
+        "module": 2,
+        "chapter": 4,
+        "chapterTitle": "Segmentação de mercado, público-alvo e persona",
+        "topic": "Público empresarial",
+        "stem": "Quando o público-alvo é constituído por pessoas jurídicas, quais critérios o roteiro recomenda examinar?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Exclusivamente idade, sexo e escolaridade dos compradores.",
+          "Somente nome, idade e hobbies de uma persona fictícia.",
+          "Somente qualidade e prazo de entrega de insumos.",
+          "Apenas custo de promoção e orçamento anual.",
+          "Ramo de atividade, produtos e serviços, número de empregados, filiais, tempo de mercado, localização e imagem."
+        ],
+        "correct": "Ramo de atividade, produtos e serviços, número de empregados, filiais, tempo de mercado, localização e imagem.",
+        "why": "Esses critérios compõem a caracterização empresarial indicada na página 8.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Exclusivamente idade, sexo e escolaridade dos compradores.",
+            "rationale": "Essas variáveis são indicadas para pessoas físicas, não descrevem adequadamente empresas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Somente nome, idade e hobbies de uma persona fictícia.",
+            "rationale": "A persona pode complementar a pesquisa, mas não substitui os critérios do público empresarial.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Somente qualidade e prazo de entrega de insumos.",
+            "rationale": "Esses são critérios da análise de fornecedores.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Apenas custo de promoção e orçamento anual.",
+            "rationale": "São dados insuficientes para caracterizar a organização cliente.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Ramo de atividade, produtos e serviços, número de empregados, filiais, tempo de mercado, localização e imagem.",
+            "rationale": "Esses critérios compõem a caracterização empresarial indicada na página 8.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 8",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 8"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0099",
+      "bank": "simulado",
+      "caderno": 2,
+      "chapter": 4,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-016",
+        "module": 2,
+        "chapter": 4,
+        "chapterTitle": "Segmentação de mercado, público-alvo e persona",
+        "topic": "Persona fundamentada em dados",
+        "stem": "Analise:\nI. A persona representa ficticiamente o cliente ideal.\nII. Sua elaboração deve apoiar-se em dados reais de comportamento e características demográficas.\nIII. Motivações, objetivos, desafios e preocupações podem compor a descrição.\nIV. A escolha de um nome e uma fotografia dispensa a pesquisa.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "difficulty": "Intermediária",
+        "options": [
+          "I, II e III, apenas.",
+          "I e IV, apenas.",
+          "II e III, apenas.",
+          "I, III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "As três primeiras estão no roteiro; IV ignora a exigência de base real.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "As três primeiras estão no roteiro; IV ignora a exigência de base real.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "IV é falsa; II e III são características essenciais.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "I também é verdadeira: a representação é fictícia.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I, III e IV, apenas.",
+            "rationale": "IV é incorreta e II não pode ser excluída.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "A criação fictícia não dispensa evidências reais.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 8",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 8"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0280",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 5,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-017",
+        "module": 2,
+        "chapter": 5,
+        "chapterTitle": "Posicionamento, marca e slogan",
+        "topic": "Posicionamento de mercado",
+        "stem": "Uma empresa pretende ser reconhecida por uma proposta de preço baixo e acessível. Segundo o roteiro, qual procedimento deve orientar a definição desse posicionamento?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Escolher um preço abaixo de todos os concorrentes sem analisar o público-alvo.",
+          "Comparar sua oferta com a dos concorrentes e estabelecer uma imagem clara e distinta perante os clientes.",
+          "Registrar um domínio e considerar o posicionamento concluído.",
+          "Criar uma logomarca independente da imagem que se deseja transmitir.",
+          "Adotar simultaneamente toda imagem usada pelos concorrentes."
+        ],
+        "correct": "Comparar sua oferta com a dos concorrentes e estabelecer uma imagem clara e distinta perante os clientes.",
+        "why": "O roteiro solicita análise comparativa e definição do diferencial competitivo.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Escolher um preço abaixo de todos os concorrentes sem analisar o público-alvo.",
+            "rationale": "Preço baixo pode integrar o posicionamento, mas a definição exige análise e coerência.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Comparar sua oferta com a dos concorrentes e estabelecer uma imagem clara e distinta perante os clientes.",
+            "rationale": "O roteiro solicita análise comparativa e definição do diferencial competitivo.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Registrar um domínio e considerar o posicionamento concluído.",
+            "rationale": "Registro de domínio não define a imagem competitiva.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Criar uma logomarca independente da imagem que se deseja transmitir.",
+            "rationale": "O roteiro exige alinhamento da marca ao posicionamento.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Adotar simultaneamente toda imagem usada pelos concorrentes.",
+            "rationale": "A proposta deve ser distinta, não uma cópia indistinta.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 8",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 8"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0469",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 5,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-018",
+        "module": 2,
+        "chapter": 5,
+        "chapterTitle": "Posicionamento, marca e slogan",
+        "topic": "Critérios de identidade visual",
+        "stem": "Quais critérios devem orientar a avaliação da logomarca, conforme o roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Frequência de compra, sensibilidade ao preço e cobertura de distribuição.",
+          "Prazo de entrega, localização e condições de negociação.",
+          "Memorização, visualização, aplicação em diferentes materiais, legibilidade e uso das cores em fundos distintos.",
+          "Apenas preferência pessoal do proprietário.",
+          "Quantidade de filiais, número de empregados e tempo de mercado."
+        ],
+        "correct": "Memorização, visualização, aplicação em diferentes materiais, legibilidade e uso das cores em fundos distintos.",
+        "why": "São os aspectos explicitamente listados na etapa de definição da marca.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Frequência de compra, sensibilidade ao preço e cobertura de distribuição.",
+            "rationale": "São aspectos de comportamento e distribuição, não critérios visuais.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Prazo de entrega, localização e condições de negociação.",
+            "rationale": "São critérios de fornecedores.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Memorização, visualização, aplicação em diferentes materiais, legibilidade e uso das cores em fundos distintos.",
+            "rationale": "São os aspectos explicitamente listados na etapa de definição da marca.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Apenas preferência pessoal do proprietário.",
+            "rationale": "O roteiro também exige pesquisa, legibilidade e aplicação prática.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Quantidade de filiais, número de empregados e tempo de mercado.",
+            "rationale": "São características do público empresarial.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 9",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 9"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0731",
+      "bank": "quiz",
+      "caderno": 3,
+      "chapter": 5,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-019",
+        "module": 2,
+        "chapter": 5,
+        "chapterTitle": "Posicionamento, marca e slogan",
+        "topic": "Padronização da marca",
+        "stem": "Avalie as asserções.\nI. Os materiais impressos, digitais e os espaços físicos da empresa devem transmitir uma identidade coerente.\nPORQUE\nII. A marca deve expressar a imagem que a empresa deseja comunicar e a padronização contribui para manter essa unidade.\nAssinale a alternativa correta.",
+        "format": "Asserção e razão",
+        "difficulty": "Difícil",
+        "options": [
+          "I e II são verdadeiras, mas II não justifica I.",
+          "I é verdadeira e II é falsa.",
+          "I é falsa e II é verdadeira.",
+          "I e II são verdadeiras, e II justifica I.",
+          "I e II são falsas."
+        ],
+        "correct": "I e II são verdadeiras, e II justifica I.",
+        "why": "A função comunicativa da marca fundamenta o alinhamento das diferentes aplicações.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "I e II são verdadeiras, mas II não justifica I.",
+            "rationale": "II explica por que os materiais precisam manter um padrão coerente.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I é verdadeira e II é falsa.",
+            "rationale": "II é consistente com a definição de marca e a orientação de padronização.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I é falsa e II é verdadeira.",
+            "rationale": "O roteiro cita expressamente materiais impressos, digitais, arquitetura e decoração.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I e II são verdadeiras, e II justifica I.",
+            "rationale": "A função comunicativa da marca fundamenta o alinhamento das diferentes aplicações.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I e II são falsas.",
+            "rationale": "As duas afirmações refletem a etapa de definição da marca.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 9–10",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 9–10"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0039",
+      "bank": "simulado",
+      "caderno": 3,
+      "chapter": 5,
+      "module": 2,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-020",
+        "module": 2,
+        "chapter": 5,
+        "chapterTitle": "Posicionamento, marca e slogan",
+        "topic": "Proteção e comunicação da marca",
+        "stem": "Qual alternativa distingue a finalidade do registro da marca da função do slogan?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "O registro transmite a imagem por uma frase curta; o slogan concede proteção jurídica.",
+          "Ambos substituem a pesquisa de mercado.",
+          "O slogan identifica o domínio eletrônico e o registro define a faixa etária dos compradores.",
+          "O registro determina a estratégia de preços e o slogan estabelece o cronograma de ações.",
+          "O registro busca proteger a marca contra aproveitamento indevido; o slogan é uma frase que reforça o posicionamento."
+        ],
+        "correct": "O registro busca proteger a marca contra aproveitamento indevido; o slogan é uma frase que reforça o posicionamento.",
+        "why": "O roteiro atribui ao registro função de proteção e ao slogan função de comunicação.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "O registro transmite a imagem por uma frase curta; o slogan concede proteção jurídica.",
+            "rationale": "As funções foram invertidas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Ambos substituem a pesquisa de mercado.",
+            "rationale": "Nenhum elimina a necessidade de pesquisa.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "O slogan identifica o domínio eletrônico e o registro define a faixa etária dos compradores.",
+            "rationale": "Essas não são as funções descritas.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "O registro determina a estratégia de preços e o slogan estabelece o cronograma de ações.",
+            "rationale": "Preço e cronograma pertencem a outras decisões do plano.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "O registro busca proteger a marca contra aproveitamento indevido; o slogan é uma frase que reforça o posicionamento.",
+            "rationale": "O roteiro atribui ao registro função de proteção e ao slogan função de comunicação.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 10",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 10"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0040",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 6,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-021",
+        "module": 3,
+        "chapter": 6,
+        "chapterTitle": "Objetivos, metas SMART e estratégia",
+        "topic": "Objetivos e metas",
+        "stem": "Qual alternativa expressa a relação entre objetivos e metas conforme o roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "As metas especificam, em termos mensuráveis e temporais, resultados que contribuem para alcançar um objetivo amplo.",
+          "Os objetivos devem sempre apresentar números e prazos; as metas são intenções genéricas.",
+          "As metas são independentes dos objetivos, desde que possam ser medidas.",
+          "Os objetivos correspondem apenas a atividades operacionais já executadas.",
+          "Uma estratégia é a mesma coisa que uma meta numérica."
+        ],
+        "correct": "As metas especificam, em termos mensuráveis e temporais, resultados que contribuem para alcançar um objetivo amplo.",
+        "why": "O roteiro descreve a meta como parte do caminho para atingir o objetivo.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "As metas especificam, em termos mensuráveis e temporais, resultados que contribuem para alcançar um objetivo amplo.",
+            "rationale": "O roteiro descreve a meta como parte do caminho para atingir o objetivo.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Os objetivos devem sempre apresentar números e prazos; as metas são intenções genéricas.",
+            "rationale": "Inverte as definições da etapa 6.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "As metas são independentes dos objetivos, desde que possam ser medidas.",
+            "rationale": "O roteiro recomenda desdobrar metas para cada objetivo.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Os objetivos correspondem apenas a atividades operacionais já executadas.",
+            "rationale": "Objetivos descrevem o que se pretende alcançar.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Uma estratégia é a mesma coisa que uma meta numérica.",
+            "rationale": "A estratégia indica como atingir a meta.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 10",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 10"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0072",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 6,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-022",
+        "module": 3,
+        "chapter": 6,
+        "chapterTitle": "Objetivos, metas SMART e estratégia",
+        "topic": "SMART",
+        "stem": "Associe os critérios SMART às descrições.\nI. Específica\nII. Mensurável\nIII. Alcançável\nIV. Relevante\nV. Temporal\n\n1. Tem prazo definido.\n2. Pode ser verificada por uma medida.\n3. Possui pertinência para o objetivo.\n4. Define claramente o resultado.\n5. É possível de alcançar.\nAssinale a associação correta.",
+        "format": "Associação de conceitos",
+        "difficulty": "Intermediária",
+        "options": [
+          "I–2; II–4; III–5; IV–3; V–1.",
+          "I–4; II–2; III–5; IV–3; V–1.",
+          "I–4; II–2; III–3; IV–5; V–1.",
+          "I–4; II–1; III–5; IV–3; V–2.",
+          "I–3; II–2; III–1; IV–4; V–5."
+        ],
+        "correct": "I–4; II–2; III–5; IV–3; V–1.",
+        "why": "Cada descrição corresponde ao critério indicado no roteiro.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "I–2; II–4; III–5; IV–3; V–1.",
+            "rationale": "Troca especificidade e mensurabilidade.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I–4; II–2; III–5; IV–3; V–1.",
+            "rationale": "Cada descrição corresponde ao critério indicado no roteiro.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I–4; II–2; III–3; IV–5; V–1.",
+            "rationale": "Troca relevância e possibilidade de alcance.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I–4; II–1; III–5; IV–3; V–2.",
+            "rationale": "Confunde mensurabilidade e prazo.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I–3; II–2; III–1; IV–4; V–5.",
+            "rationale": "Associa incorretamente especificidade, alcance, relevância e temporalidade.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 10",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 10"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0150",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 6,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-023",
+        "module": 3,
+        "chapter": 6,
+        "chapterTitle": "Objetivos, metas SMART e estratégia",
+        "topic": "Exemplo Uniformes Trabalhe Bem",
+        "stem": "No exemplo da Uniformes Trabalhe Bem, qual alternativa distingue corretamente objetivo, meta e estratégia?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Objetivo: oferecer preços promocionais; meta: vender e faturar mais; estratégia: atingir R$ 45 mil até 31/12.",
+          "Objetivo: atingir R$ 45 mil; meta: oferecer descontos; estratégia: vender e faturar mais.",
+          "Objetivo: vender e faturar mais; meta: atingir R$ 45 mil de faturamento até 31/12; estratégia: oferecer preços promocionais na baixa demanda.",
+          "Objetivo: criar protótipos; meta: manter atendimento personalizado; estratégia: vender mais.",
+          "Objetivo: analisar custos; meta: divulgar em jornais; estratégia: alcançar faturamento de R$ 45 mil."
+        ],
+        "correct": "Objetivo: vender e faturar mais; meta: atingir R$ 45 mil de faturamento até 31/12; estratégia: oferecer preços promocionais na baixa demanda.",
+        "why": "Os três elementos são exemplos indicados na página 11.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Objetivo: oferecer preços promocionais; meta: vender e faturar mais; estratégia: atingir R$ 45 mil até 31/12.",
+            "rationale": "A ação promocional é estratégia, a intenção ampla é objetivo e o valor com prazo é meta.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Objetivo: atingir R$ 45 mil; meta: oferecer descontos; estratégia: vender e faturar mais.",
+            "rationale": "Confunde as funções dos três elementos.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Objetivo: vender e faturar mais; meta: atingir R$ 45 mil de faturamento até 31/12; estratégia: oferecer preços promocionais na baixa demanda.",
+            "rationale": "Os três elementos são exemplos indicados na página 11.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Objetivo: criar protótipos; meta: manter atendimento personalizado; estratégia: vender mais.",
+            "rationale": "As duas primeiras são estratégias de produto no exemplo; vender mais é objetivo.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Objetivo: analisar custos; meta: divulgar em jornais; estratégia: alcançar faturamento de R$ 45 mil.",
+            "rationale": "Analisar custos e divulgar são estratégias; o faturamento com prazo constitui meta.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 11",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 11"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0460",
+      "bank": "simulado",
+      "caderno": 3,
+      "chapter": 6,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-024",
+        "module": 3,
+        "chapter": 6,
+        "chapterTitle": "Objetivos, metas SMART e estratégia",
+        "topic": "Estratégia e composto",
+        "stem": "Por que o roteiro relaciona a definição de estratégias ao composto de marketing?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Porque a promoção, isoladamente, determina todos os resultados do plano.",
+          "Porque as metas tornam desnecessária a escolha de estratégias.",
+          "Porque o composto substitui a análise ambiental e a definição do público.",
+          "Porque as estratégias envolvem decisões combinadas de produto, preço, praça e promoção para alcançar objetivos e metas.",
+          "Porque preço e produto devem ser definidos sem considerar distribuição e comunicação."
+        ],
+        "correct": "Porque as estratégias envolvem decisões combinadas de produto, preço, praça e promoção para alcançar objetivos e metas.",
+        "why": "A definição apresentada nas páginas 11 e 12 articula as estratégias aos quatro Ps.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Porque a promoção, isoladamente, determina todos os resultados do plano.",
+            "rationale": "O roteiro exige considerar os quatro elementos simultaneamente.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Porque as metas tornam desnecessária a escolha de estratégias.",
+            "rationale": "As estratégias definem o caminho prático para alcançar as metas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Porque o composto substitui a análise ambiental e a definição do público.",
+            "rationale": "O composto deve ser orientado pelo diagnóstico e pelas necessidades dos clientes.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Porque as estratégias envolvem decisões combinadas de produto, preço, praça e promoção para alcançar objetivos e metas.",
+            "rationale": "A definição apresentada nas páginas 11 e 12 articula as estratégias aos quatro Ps.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Porque preço e produto devem ser definidos sem considerar distribuição e comunicação.",
+            "rationale": "Isso contradiz a combinação simultânea dos quatro Ps.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 11–12",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 11–12"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0111",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 7,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-025",
+        "module": 3,
+        "chapter": 7,
+        "chapterTitle": "Composto de marketing — produto e preço",
+        "topic": "Conceito de produto",
+        "stem": "No composto de marketing, qual definição de produto está de acordo com o roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Somente mercadorias materiais, excluindo serviços e assistência.",
+          "A quantia que o consumidor paga pela oferta.",
+          "O local onde a oferta fica disponível para o comprador.",
+          "Os meios usados para comunicar a oferta ao mercado.",
+          "Uma oferta tangível ou intangível, cujas características devem atender às necessidades do consumidor."
+        ],
+        "correct": "Uma oferta tangível ou intangível, cujas características devem atender às necessidades do consumidor.",
+        "why": "O roteiro considera tanto bens quanto serviços como produto.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Somente mercadorias materiais, excluindo serviços e assistência.",
+            "rationale": "O conceito inclui ofertas intangíveis.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "A quantia que o consumidor paga pela oferta.",
+            "rationale": "Esse é um aspecto de preço.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "O local onde a oferta fica disponível para o comprador.",
+            "rationale": "Essa é uma decisão de praça.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Os meios usados para comunicar a oferta ao mercado.",
+            "rationale": "Essa é uma decisão de promoção.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Uma oferta tangível ou intangível, cujas características devem atender às necessidades do consumidor.",
+            "rationale": "O roteiro considera tanto bens quanto serviços como produto.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 12",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 12"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0135",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 7,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-026",
+        "module": 3,
+        "chapter": 7,
+        "chapterTitle": "Composto de marketing — produto e preço",
+        "topic": "Serviços agregados",
+        "stem": "Qual alternativa identifica uma decisão de produto sem confundi-la com outro elemento do composto?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Acrescentar assistência técnica e garantia à oferta.",
+          "Definir descontos por volume.",
+          "Selecionar os canais de distribuição.",
+          "Organizar a assessoria de imprensa.",
+          "Definir a região de cobertura das entregas."
+        ],
+        "correct": "Acrescentar assistência técnica e garantia à oferta.",
+        "why": "Assistência e garantia são exemplos de serviços agregados ao produto.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Acrescentar assistência técnica e garantia à oferta.",
+            "rationale": "Assistência e garantia são exemplos de serviços agregados ao produto.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Definir descontos por volume.",
+            "rationale": "É uma política de preço.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Selecionar os canais de distribuição.",
+            "rationale": "É uma decisão de praça.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Organizar a assessoria de imprensa.",
+            "rationale": "É uma ação de promoção.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Definir a região de cobertura das entregas.",
+            "rationale": "É uma decisão de praça.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 12",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 12"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0155",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 7,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-027",
+        "module": 3,
+        "chapter": 7,
+        "chapterTitle": "Composto de marketing — produto e preço",
+        "topic": "Preço e política comercial",
+        "stem": "Analise as decisões relativas ao preço:\nI. Formação do preço de venda.\nII. Modelos de cobrança e políticas de descontos.\nIII. Condições e formas de pagamento.\nIV. Design e características da embalagem.\nSão decisões de preço:",
+        "format": "Análise de afirmativas",
+        "difficulty": "Intermediária",
+        "options": [
+          "I e IV, apenas.",
+          "I, II e III, apenas.",
+          "II e III, apenas.",
+          "I, III e IV, apenas.",
+          "I, II, III e IV."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "As três primeiras aparecem na lista de decisões de preço; embalagem pertence ao produto.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "IV pertence a produto, enquanto II e III pertencem a preço.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "As três primeiras aparecem na lista de decisões de preço; embalagem pertence ao produto.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "A formação do preço também pertence à categoria.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I, III e IV, apenas.",
+            "rationale": "IV não pertence a preço e II é pertinente.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "O design da embalagem integra produto.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 12",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 12"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0297",
+      "bank": "simulado",
+      "caderno": 1,
+      "chapter": 7,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-028",
+        "module": 3,
+        "chapter": 7,
+        "chapterTitle": "Composto de marketing — produto e preço",
+        "topic": "Estratégias de produto e preço",
+        "stem": "Considerando o exemplo da Uniformes Trabalhe Bem, qual par apresenta respectivamente uma estratégia de produto e uma estratégia de preço?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Analisar custos para redução; criar protótipos virtuais.",
+          "Divulgar em jornais; participar de feiras.",
+          "Implantar serviço de reparo rápido; ofertar preços promocionais na baixa demanda.",
+          "Manter produção sob medida; criar lista de conferência de qualidade.",
+          "Oferecer descontos sazonais; analisar custos."
+        ],
+        "correct": "Implantar serviço de reparo rápido; ofertar preços promocionais na baixa demanda.",
+        "why": "O exemplo classifica reparo em produtos e preços promocionais em preços.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Analisar custos para redução; criar protótipos virtuais.",
+            "rationale": "O primeiro pertence à estratégia de preço no exemplo; o segundo, à de produto.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Divulgar em jornais; participar de feiras.",
+            "rationale": "Ambas são estratégias de promoção.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Implantar serviço de reparo rápido; ofertar preços promocionais na baixa demanda.",
+            "rationale": "O exemplo classifica reparo em produtos e preços promocionais em preços.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Manter produção sob medida; criar lista de conferência de qualidade.",
+            "rationale": "Ambas são estratégias de produto.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Oferecer descontos sazonais; analisar custos.",
+            "rationale": "Ambas pertencem ao conjunto de estratégias de preço.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 11–12",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 11–12"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0209",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 8,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-029",
+        "module": 3,
+        "chapter": 8,
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "topic": "Praça",
+        "stem": "Qual conjunto de decisões caracteriza a praça no composto de marketing?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Modelos de cobrança, condições e formas de pagamento.",
+          "Qualidade, linhas de produtos, assistência e design.",
+          "Propaganda, venda pessoal, publicidade e merchandising.",
+          "Canais e cobertura de distribuição, pontos e regiões de venda, estoque, frete e logística.",
+          "Posicionamento, slogan e registro da marca, exclusivamente."
+        ],
+        "correct": "Canais e cobertura de distribuição, pontos e regiões de venda, estoque, frete e logística.",
+        "why": "O roteiro inclui esses elementos nas decisões de praça.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Modelos de cobrança, condições e formas de pagamento.",
+            "rationale": "São decisões de preço.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Qualidade, linhas de produtos, assistência e design.",
+            "rationale": "São decisões de produto.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Propaganda, venda pessoal, publicidade e merchandising.",
+            "rationale": "São decisões de promoção.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Canais e cobertura de distribuição, pontos e regiões de venda, estoque, frete e logística.",
+            "rationale": "O roteiro inclui esses elementos nas decisões de praça.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Posicionamento, slogan e registro da marca, exclusivamente.",
+            "rationale": "São aspectos de identidade e posicionamento, não a definição de distribuição.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 12–13",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 12–13"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0300",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 8,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-030",
+        "module": 3,
+        "chapter": 8,
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "topic": "Promoção",
+        "stem": "Analise:\nI. Propaganda e publicidade integram as decisões de promoção.\nII. Venda pessoal e promoção de vendas integram as decisões de promoção.\nIII. Relações públicas, redes sociais e merchandising podem integrar a promoção.\nIV. Estoque e frete são classificados como promoção.\nÉ correto o que se afirma em:",
+        "format": "Análise de afirmativas",
+        "difficulty": "Intermediária",
+        "options": [
+          "I e IV, apenas.",
+          "II e III, apenas.",
+          "I, II e IV, apenas.",
+          "I, II, III e IV.",
+          "I, II e III, apenas."
+        ],
+        "correct": "I, II e III, apenas.",
+        "why": "A lista da página 13 inclui os três primeiros conjuntos; estoque e frete são de praça.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "I e IV, apenas.",
+            "rationale": "IV é falsa e II e III são verdadeiras.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "II e III, apenas.",
+            "rationale": "I também é verdadeira.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I, II e IV, apenas.",
+            "rationale": "IV é incorreta e III é verdadeira.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I, II, III e IV.",
+            "rationale": "Estoque e frete pertencem à distribuição.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "rationale": "A lista da página 13 inclui os três primeiros conjuntos; estoque e frete são de praça.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 13",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 13"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0331",
+      "bank": "quiz",
+      "caderno": 4,
+      "chapter": 8,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-031",
+        "module": 3,
+        "chapter": 8,
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "topic": "Alinhamento do composto",
+        "stem": "O roteiro exemplifica uma oficina com profissionais habilitados, mas com ambiente desorganizado e acesso difícil. Qual conceito o exemplo pretende ilustrar?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "A necessidade de alinhamento entre as decisões do composto de marketing e as expectativas dos clientes.",
+          "A necessidade de substituir produto por promoção.",
+          "A prioridade absoluta do preço sobre a qualidade do serviço.",
+          "A independência entre a qualidade do produto e as condições de distribuição.",
+          "A impossibilidade de melhorar a oferta quando a equipe possui qualificação."
+        ],
+        "correct": "A necessidade de alinhamento entre as decisões do composto de marketing e as expectativas dos clientes.",
+        "why": "A qualidade do serviço não compensa, por si só, incoerências de ambiente e acesso.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "A necessidade de alinhamento entre as decisões do composto de marketing e as expectativas dos clientes.",
+            "rationale": "A qualidade do serviço não compensa, por si só, incoerências de ambiente e acesso.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "A necessidade de substituir produto por promoção.",
+            "rationale": "O exemplo enfatiza a combinação dos elementos, não sua substituição.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "A prioridade absoluta do preço sobre a qualidade do serviço.",
+            "rationale": "O problema exemplificado envolve coerência da oferta e acesso, não supremacia do preço.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "A independência entre a qualidade do produto e as condições de distribuição.",
+            "rationale": "A situação demonstra precisamente a importância do alinhamento.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A impossibilidade de melhorar a oferta quando a equipe possui qualificação.",
+            "rationale": "O roteiro usa o caso para mostrar que outros elementos também devem ser ajustados.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 13",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 13"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0196",
+      "bank": "simulado",
+      "caderno": 4,
+      "chapter": 8,
+      "module": 3,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-032",
+        "module": 3,
+        "chapter": 8,
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "topic": "Distinção entre estratégias",
+        "stem": "No exemplo da empresa de uniformes, a participação em feiras e a divulgação em informativos de associações comerciais são classificadas como:",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Estratégias de produto.",
+          "Estratégias de promoção.",
+          "Estratégias de preço.",
+          "Estratégias de praça.",
+          "Indicadores de lucratividade."
+        ],
+        "correct": "Estratégias de promoção.",
+        "why": "O roteiro as inclui expressamente na lista de promoção.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Estratégias de produto.",
+            "rationale": "As ações comunicam a oferta; não descrevem suas características.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Estratégias de promoção.",
+            "rationale": "O roteiro as inclui expressamente na lista de promoção.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Estratégias de preço.",
+            "rationale": "Não definem valores, descontos ou condições de pagamento.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Estratégias de praça.",
+            "rationale": "Embora eventos possam ocorrer em locais físicos, o roteiro classifica essas ações de divulgação como promoção.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Indicadores de lucratividade.",
+            "rationale": "São ações de comunicação, não medidas econômicas de resultado.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 11, 13",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 11, 13"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0085",
+      "bank": "quiz",
+      "caderno": 5,
+      "chapter": 9,
+      "module": 4,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-033",
+        "module": 4,
+        "chapter": 9,
+        "chapterTitle": "Implantação, plano de ação e 5W2H",
+        "topic": "Plano de ação",
+        "stem": "Qual alternativa apresenta corretamente a função do plano de ação na implementação?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Descrever somente a situação do ambiente externo.",
+          "Substituir as metas por uma lista de intenções sem prazos.",
+          "Traduzir as estratégias planejadas em ações definidas, com responsáveis, períodos, meios e custos previstos.",
+          "Registrar exclusivamente os resultados após a execução.",
+          "Definir somente o nome e o símbolo da empresa."
+        ],
+        "correct": "Traduzir as estratégias planejadas em ações definidas, com responsáveis, períodos, meios e custos previstos.",
+        "why": "O roteiro coloca a implementação como execução das estratégias e apresenta quadros com esses elementos.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Descrever somente a situação do ambiente externo.",
+            "rationale": "A análise ambiental integra o diagnóstico anterior.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Substituir as metas por uma lista de intenções sem prazos.",
+            "rationale": "O plano de ação operacionaliza as estratégias orientadas pelas metas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Traduzir as estratégias planejadas em ações definidas, com responsáveis, períodos, meios e custos previstos.",
+            "rationale": "O roteiro coloca a implementação como execução das estratégias e apresenta quadros com esses elementos.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Registrar exclusivamente os resultados após a execução.",
+            "rationale": "O acompanhamento dos resultados pertence à avaliação e controle.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Definir somente o nome e o símbolo da empresa.",
+            "rationale": "Essa tarefa integra a definição da marca.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 13–14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 13–14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0119",
+      "bank": "quiz",
+      "caderno": 5,
+      "chapter": 9,
+      "module": 4,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-034",
+        "module": 4,
+        "chapter": 9,
+        "chapterTitle": "Implantação, plano de ação e 5W2H",
+        "topic": "5W2H — justificativa e procedimento",
+        "stem": "No quadro 5W2H, como se distinguem Why e How?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Why indica o responsável; How indica o local.",
+          "Why indica a data; How indica o custo.",
+          "Why descreve a tarefa; How apresenta o responsável.",
+          "Why explicita a justificativa da ação; How descreve a maneira ou os procedimentos para realizá-la.",
+          "Why e How indicam ambos a quantia prevista."
+        ],
+        "correct": "Why explicita a justificativa da ação; How descreve a maneira ou os procedimentos para realizá-la.",
+        "why": "Os cabeçalhos do quadro são, respectivamente, Por quê? e Como?.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Why indica o responsável; How indica o local.",
+            "rationale": "Responsável e local são Who e Where.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Why indica a data; How indica o custo.",
+            "rationale": "Data e custo são When e How much.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Why descreve a tarefa; How apresenta o responsável.",
+            "rationale": "A tarefa corresponde a What, e o responsável a Who.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Why explicita a justificativa da ação; How descreve a maneira ou os procedimentos para realizá-la.",
+            "rationale": "Os cabeçalhos do quadro são, respectivamente, Por quê? e Como?.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Why e How indicam ambos a quantia prevista.",
+            "rationale": "A quantia corresponde a How much.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0178",
+      "bank": "quiz",
+      "caderno": 5,
+      "chapter": 9,
+      "module": 4,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-035",
+        "module": 4,
+        "chapter": 9,
+        "chapterTitle": "Implantação, plano de ação e 5W2H",
+        "topic": "Aplicação do 5W2H",
+        "stem": "No quadro da professora, a ação de contratar um vendedor para a região Nordeste é justificada pela baixa participação de mercado na região. Em que campos devem ser registradas, respectivamente, a contratação e a justificativa?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Who e Where.",
+          "When e How much.",
+          "Why e What.",
+          "How e Who.",
+          "What e Why."
+        ],
+        "correct": "What e Why.",
+        "why": "A contratação é o que será realizado; a baixa participação é o motivo.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Who e Where.",
+            "rationale": "Esses campos identificam responsável e local ou área.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "When e How much.",
+            "rationale": "Esses campos identificam prazo e custo.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Why e What.",
+            "rationale": "Inverte a ação e sua justificativa.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "How e Who.",
+            "rationale": "Esses campos descrevem procedimento e responsável, não o motivo.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "What e Why.",
+            "rationale": "A contratação é o que será realizado; a baixa participação é o motivo.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0002",
+      "bank": "simulado",
+      "caderno": 1,
+      "chapter": 9,
+      "module": 4,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-036",
+        "module": 4,
+        "chapter": 9,
+        "chapterTitle": "Implantação, plano de ação e 5W2H",
+        "topic": "5W2H — leitura do quadro",
+        "stem": "Observe o exemplo de treinamento em técnicas de vendas. O quadro indica Fernando como responsável e 30/06/2021 como data. A quais campos correspondem esses dois registros?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Who e When.",
+          "Where e Why.",
+          "What e How.",
+          "How much e What.",
+          "When e Who."
+        ],
+        "correct": "Who e When.",
+        "why": "Who indica quem responde pela ação, e When indica quando.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Who e When.",
+            "rationale": "Who indica quem responde pela ação, e When indica quando.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Where e Why.",
+            "rationale": "Local e justificativa são outros campos.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "What e How.",
+            "rationale": "A ação e o procedimento são descritos em campos diferentes.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "How much e What.",
+            "rationale": "Custo e tarefa não identificam responsável e data.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "When e Who.",
+            "rationale": "Inverte a pessoa responsável e a data de execução.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0418",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 10,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-037",
+        "module": 5,
+        "chapter": 10,
+        "chapterTitle": "Avaliação, controle e monitoramento",
+        "topic": "Monitoramento por objetivo",
+        "stem": "Segundo o roteiro, a definição do controle deve estar associada a:",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Apenas uma medida geral, independentemente dos objetivos.",
+          "Medidas de acompanhamento para cada objetivo que se pretende alcançar.",
+          "Somente informações coletadas antes do planejamento.",
+          "Exclusivamente o custo da campanha publicitária.",
+          "A manutenção de todas as ações sem revisão."
+        ],
+        "correct": "Medidas de acompanhamento para cada objetivo que se pretende alcançar.",
+        "why": "A seção 6 solicita mensuração em cada objetivo.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Apenas uma medida geral, independentemente dos objetivos.",
+            "rationale": "A orientação é vincular mensuração aos resultados pretendidos.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Medidas de acompanhamento para cada objetivo que se pretende alcançar.",
+            "rationale": "A seção 6 solicita mensuração em cada objetivo.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Somente informações coletadas antes do planejamento.",
+            "rationale": "O controle acompanha os resultados da implementação.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Exclusivamente o custo da campanha publicitária.",
+            "rationale": "A avaliação envolve vários resultados, não só gastos com promoção.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A manutenção de todas as ações sem revisão.",
+            "rationale": "O roteiro prevê correções a tempo.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0434",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 10,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-038",
+        "module": 5,
+        "chapter": 10,
+        "chapterTitle": "Avaliação, controle e monitoramento",
+        "topic": "Ferramentas de controle",
+        "stem": "Qual alternativa contém somente instrumentos de avaliação e controle expressamente enumerados no roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Registro de marca, definição de slogan e escolha de logomarca.",
+          "Segmentação geográfica, demográfica e psicográfica.",
+          "Reuniões periódicas, relatórios de vendas, reclamações de clientes e evolução da lucratividade.",
+          "Canais de distribuição, estoque e formas de pagamento.",
+          "Capa, apresentação da empresa e sumário executivo."
+        ],
+        "correct": "Reuniões periódicas, relatórios de vendas, reclamações de clientes e evolução da lucratividade.",
+        "why": "Os quatro elementos integram a lista de controle.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Registro de marca, definição de slogan e escolha de logomarca.",
+            "rationale": "São atividades de definição e proteção da marca.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Segmentação geográfica, demográfica e psicográfica.",
+            "rationale": "São bases de definição do público-alvo.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Reuniões periódicas, relatórios de vendas, reclamações de clientes e evolução da lucratividade.",
+            "rationale": "Os quatro elementos integram a lista de controle.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Canais de distribuição, estoque e formas de pagamento.",
+            "rationale": "São decisões de praça e preço.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Capa, apresentação da empresa e sumário executivo.",
+            "rationale": "São elementos de organização do documento.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0456",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 10,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-039",
+        "module": 5,
+        "chapter": 10,
+        "chapterTitle": "Avaliação, controle e monitoramento",
+        "topic": "Controle e atualização",
+        "stem": "Avalie as asserções.\nI. A avaliação dos resultados pode orientar alterações nas estratégias implementadas.\nPORQUE\nII. O roteiro apresenta o plano de marketing como um processo em evolução constante e recomenda corrigir problemas a tempo.\nAssinale a alternativa correta.",
+        "format": "Asserção e razão",
+        "difficulty": "Difícil",
+        "options": [
+          "I e II são verdadeiras, mas II não justifica I.",
+          "I é verdadeira e II é falsa.",
+          "I é falsa e II é verdadeira.",
+          "I e II são verdadeiras, e II justifica I.",
+          "I e II são falsas."
+        ],
+        "correct": "I e II são verdadeiras, e II justifica I.",
+        "why": "A evolução contínua e a correção tempestiva fundamentam os ajustes.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "I e II são verdadeiras, mas II não justifica I.",
+            "rationale": "A possibilidade de ajustar estratégias decorre diretamente da orientação de melhoria contínua.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I é verdadeira e II é falsa.",
+            "rationale": "II corresponde à orientação explícita da seção de avaliação.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I é falsa e II é verdadeira.",
+            "rationale": "I é consequência da finalidade corretiva do controle.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I e II são verdadeiras, e II justifica I.",
+            "rationale": "A evolução contínua e a correção tempestiva fundamentam os ajustes.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I e II são falsas.",
+            "rationale": "O roteiro prevê acompanhamento e correções contínuas.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0094",
+      "bank": "simulado",
+      "caderno": 3,
+      "chapter": 10,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-040",
+        "module": 5,
+        "chapter": 10,
+        "chapterTitle": "Avaliação, controle e monitoramento",
+        "topic": "Escolha de indicadores",
+        "stem": "Uma meta prevê atingir determinado faturamento até o final do ano. Qual procedimento está mais diretamente alinhado à orientação de comparar planejado e realizado?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Acompanhar exclusivamente a quantidade de fornecedores cadastrados.",
+          "Verificar apenas se a logomarca foi padronizada.",
+          "Observar apenas o número de reuniões realizadas, sem analisar vendas.",
+          "Registrar o faturamento projetado sem verificar o efetivamente alcançado.",
+          "Acompanhar o faturamento realizado e compará-lo com o valor e o prazo da meta."
+        ],
+        "correct": "Acompanhar o faturamento realizado e compará-lo com o valor e o prazo da meta.",
+        "why": "A comparação deve usar uma medida correspondente ao resultado definido.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Acompanhar exclusivamente a quantidade de fornecedores cadastrados.",
+            "rationale": "Esse indicador não mede o faturamento pretendido.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Verificar apenas se a logomarca foi padronizada.",
+            "rationale": "A padronização não demonstra o atingimento da meta de faturamento.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Observar apenas o número de reuniões realizadas, sem analisar vendas.",
+            "rationale": "Reuniões são instrumentos de controle, mas não medem diretamente esse objetivo.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Registrar o faturamento projetado sem verificar o efetivamente alcançado.",
+            "rationale": "A avaliação exige confrontar a previsão com o realizado.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Acompanhar o faturamento realizado e compará-lo com o valor e o prazo da meta.",
+            "rationale": "A comparação deve usar uma medida correspondente ao resultado definido.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14–15",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14–15"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0028",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 11,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-041",
+        "module": 5,
+        "chapter": 11,
+        "chapterTitle": "PDCA e melhoria contínua",
+        "topic": "Plan e Do",
+        "stem": "Qual alternativa distingue corretamente as etapas Plan e Do do PDCA?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Plan estabelece objetivos e ações; Do implementa as ações necessárias.",
+          "Plan implementa ações; Do estabelece objetivos.",
+          "Plan monitora resultados; Do identifica correções.",
+          "Plan determina exclusivamente o custo; Do determina somente o responsável.",
+          "Plan e Do significam igualmente verificar os resultados finais."
+        ],
+        "correct": "Plan estabelece objetivos e ações; Do implementa as ações necessárias.",
+        "why": "São as definições apresentadas no roteiro.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Plan estabelece objetivos e ações; Do implementa as ações necessárias.",
+            "rationale": "São as definições apresentadas no roteiro.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Plan implementa ações; Do estabelece objetivos.",
+            "rationale": "Inverte planejamento e execução.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Plan monitora resultados; Do identifica correções.",
+            "rationale": "Essas funções pertencem a Check e Act.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Plan determina exclusivamente o custo; Do determina somente o responsável.",
+            "rationale": "Custo e responsável podem ser especificados em um plano de ação, mas não definem as etapas.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Plan e Do significam igualmente verificar os resultados finais.",
+            "rationale": "Verificação corresponde a Check.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 15",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 15"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0187",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 11,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-042",
+        "module": 5,
+        "chapter": 11,
+        "chapterTitle": "PDCA e melhoria contínua",
+        "topic": "Check e Act",
+        "stem": "No ciclo PDCA, o que diferencia Check de Act?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Check executa as ações planejadas; Act estabelece os objetivos iniciais.",
+          "Check monitora e mede os resultados frente aos padrões esperados; Act identifica e executa correções para melhorar o processo.",
+          "Check corrige os problemas; Act apenas registra indicadores.",
+          "Ambas correspondem à primeira etapa de planejamento.",
+          "Act encerra o processo de forma definitiva, impedindo novo planejamento."
+        ],
+        "correct": "Check monitora e mede os resultados frente aos padrões esperados; Act identifica e executa correções para melhorar o processo.",
+        "why": "O roteiro diferencia verificação e ação corretiva.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Check executa as ações planejadas; Act estabelece os objetivos iniciais.",
+            "rationale": "Essas funções correspondem a Do e Plan.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Check monitora e mede os resultados frente aos padrões esperados; Act identifica e executa correções para melhorar o processo.",
+            "rationale": "O roteiro diferencia verificação e ação corretiva.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Check corrige os problemas; Act apenas registra indicadores.",
+            "rationale": "Inverte as funções e reduz Act a um registro.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Ambas correspondem à primeira etapa de planejamento.",
+            "rationale": "São etapas posteriores à execução inicial.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Act encerra o processo de forma definitiva, impedindo novo planejamento.",
+            "rationale": "O roteiro descreve o ciclo como contínuo.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 15",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 15"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0257",
+      "bank": "quiz",
+      "caderno": 6,
+      "chapter": 11,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-043",
+        "module": 5,
+        "chapter": 11,
+        "chapterTitle": "PDCA e melhoria contínua",
+        "topic": "PDCA — caráter contínuo",
+        "stem": "Avalie as asserções.\nI. O PDCA não deve ser entendido como uma sequência que termina definitivamente após a primeira ação corretiva.\nPORQUE\nII. O roteiro recomenda aplicá-lo continuamente em busca de melhoria, seguindo um caminho cíclico.\nAssinale a alternativa correta.",
+        "format": "Asserção e razão",
+        "difficulty": "Difícil",
+        "options": [
+          "I e II são verdadeiras, mas II não justifica I.",
+          "I é verdadeira e II é falsa.",
+          "I e II são verdadeiras, e II justifica I.",
+          "I é falsa e II é verdadeira.",
+          "I e II são falsas."
+        ],
+        "correct": "I e II são verdadeiras, e II justifica I.",
+        "why": "A aplicação contínua explica por que o ciclo não termina definitivamente.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "I e II são verdadeiras, mas II não justifica I.",
+            "rationale": "O caráter cíclico de II é a justificativa direta de I.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "I é verdadeira e II é falsa.",
+            "rationale": "II é uma orientação explícita do texto.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "I e II são verdadeiras, e II justifica I.",
+            "rationale": "A aplicação contínua explica por que o ciclo não termina definitivamente.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "I é falsa e II é verdadeira.",
+            "rationale": "O caráter contínuo torna I verdadeira.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "I e II são falsas.",
+            "rationale": "Ambas reproduzem a orientação da página 15.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 15",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 15"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0033",
+      "bank": "simulado",
+      "caderno": 4,
+      "chapter": 11,
+      "module": 5,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-044",
+        "module": 5,
+        "chapter": 11,
+        "chapterTitle": "PDCA e melhoria contínua",
+        "topic": "Aplicação do PDCA",
+        "stem": "Uma empresa estabeleceu uma meta, executou as ações e constatou, ao medir os resultados, que a meta não foi alcançada. Qual etapa do PDCA deve orientar a identificação e execução de correções?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Plan (planejar), entendido apenas como definição inicial da meta.",
+          "Do (fazer), entendido apenas como execução inicial das ações previstas.",
+          "Check (checar), entendido apenas como medição dos resultados.",
+          "Act (agir).",
+          "Aguardar o final do ano sem ajustar as ações."
+        ],
+        "correct": "Act (agir).",
+        "why": "A etapa Act aplica as correções identificadas a partir da verificação.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Plan (planejar), entendido apenas como definição inicial da meta.",
+            "rationale": "O enunciado pergunta pela etapa de correção após verificar os resultados.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Do (fazer), entendido apenas como execução inicial das ações previstas.",
+            "rationale": "A execução inicial já ocorreu; a correção posterior corresponde a Act.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Check (checar), entendido apenas como medição dos resultados.",
+            "rationale": "A constatação já ocorreu em Check; o próximo tratamento é Act.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Act (agir).",
+            "rationale": "A etapa Act aplica as correções identificadas a partir da verificação.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Aguardar o final do ano sem ajustar as ações.",
+            "rationale": "Isso contraria a finalidade de corrigir problemas a tempo.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 14–15",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 14–15"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0224",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 12,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-045",
+        "module": 0,
+        "chapter": 12,
+        "chapterTitle": "Metodologia, interpretação e fechamento do plano",
+        "topic": "Tipo, método e técnica",
+        "stem": "O roteiro pede informar se a pesquisa é exploratória ou descritiva, qualitativa ou quantitativa, e como os dados foram coletados. Qual associação está correta?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Exploratória/descritiva: técnica; qualitativa/quantitativa: instrumento; questionário/entrevista: objetivo.",
+          "Exploratória/descritiva: estratégia de marketing; qualitativa/quantitativa: praça; questionário/entrevista: promoção.",
+          "Exploratória/descritiva: método de pagamento; qualitativa/quantitativa: tipo de meta; questionário/entrevista: controle financeiro.",
+          "Todos os termos são sinônimos de pesquisa bibliográfica.",
+          "Exploratória/descritiva: tipo de pesquisa; qualitativa/quantitativa: método; questionário/entrevista: técnicas de coleta."
+        ],
+        "correct": "Exploratória/descritiva: tipo de pesquisa; qualitativa/quantitativa: método; questionário/entrevista: técnicas de coleta.",
+        "why": "A associação segue a organização das perguntas da seção 7.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Exploratória/descritiva: técnica; qualitativa/quantitativa: instrumento; questionário/entrevista: objetivo.",
+            "rationale": "Confunde os grupos definidos pelo roteiro.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Exploratória/descritiva: estratégia de marketing; qualitativa/quantitativa: praça; questionário/entrevista: promoção.",
+            "rationale": "As categorias pertencem à metodologia de pesquisa, não ao composto.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Exploratória/descritiva: método de pagamento; qualitativa/quantitativa: tipo de meta; questionário/entrevista: controle financeiro.",
+            "rationale": "As categorias são metodológicas, não comerciais ou financeiras.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Todos os termos são sinônimos de pesquisa bibliográfica.",
+            "rationale": "O roteiro os apresenta como elementos distintos da metodologia.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Exploratória/descritiva: tipo de pesquisa; qualitativa/quantitativa: método; questionário/entrevista: técnicas de coleta.",
+            "rationale": "A associação segue a organização das perguntas da seção 7.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 16",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 16"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0595",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 12,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-046",
+        "module": 0,
+        "chapter": 12,
+        "chapterTitle": "Metodologia, interpretação e fechamento do plano",
+        "topic": "Pesquisa e apresentação de resultados",
+        "stem": "Qual alternativa diferencia a seção de metodologia da apresentação de resultados da pesquisa de mercado?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "A metodologia descreve o tipo, método e técnicas; a apresentação dos resultados expõe e interpreta os dados obtidos.",
+          "A metodologia apresenta somente gráficos; os resultados descrevem exclusivamente o tipo de pesquisa.",
+          "Ambas são substituídas pelo histórico da empresa.",
+          "A metodologia define o preço e os resultados determinam apenas o slogan.",
+          "A apresentação de resultados dispensa a interpretação das tabelas."
+        ],
+        "correct": "A metodologia descreve o tipo, método e técnicas; a apresentação dos resultados expõe e interpreta os dados obtidos.",
+        "why": "As seções 7 e 3.2.2 têm essas funções distintas.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "A metodologia descreve o tipo, método e técnicas; a apresentação dos resultados expõe e interpreta os dados obtidos.",
+            "rationale": "As seções 7 e 3.2.2 têm essas funções distintas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "A metodologia apresenta somente gráficos; os resultados descrevem exclusivamente o tipo de pesquisa.",
+            "rationale": "Inverte as funções indicadas.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Ambas são substituídas pelo histórico da empresa.",
+            "rationale": "O histórico descreve a evolução empresarial, não a pesquisa.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "A metodologia define o preço e os resultados determinam apenas o slogan.",
+            "rationale": "Preço e slogan pertencem a outras etapas.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A apresentação de resultados dispensa a interpretação das tabelas.",
+            "rationale": "A seção 3.2.2 exige interpretação de cada resultado apresentado.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 5, 16",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 5, 16"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0732",
+      "bank": "quiz",
+      "caderno": 1,
+      "chapter": 12,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-047",
+        "module": 0,
+        "chapter": 12,
+        "chapterTitle": "Metodologia, interpretação e fechamento do plano",
+        "topic": "Técnicas de pesquisa",
+        "stem": "Qual conjunto reúne apenas procedimentos de pesquisa mencionados na seção de metodologia?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "Propaganda, venda pessoal, publicidade e merchandising.",
+          "Questionário, pesquisa bibliográfica, observação científica e entrevistas.",
+          "Descontos, cobrança, condições e formas de pagamento.",
+          "Canais, estoque, logística e frete.",
+          "Registro de marca, slogan, logomarca e padronização."
+        ],
+        "correct": "Questionário, pesquisa bibliográfica, observação científica e entrevistas.",
+        "why": "Os quatro são listados na seção 7.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Propaganda, venda pessoal, publicidade e merchandising.",
+            "rationale": "São decisões de promoção.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "Questionário, pesquisa bibliográfica, observação científica e entrevistas.",
+            "rationale": "Os quatro são listados na seção 7.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Descontos, cobrança, condições e formas de pagamento.",
+            "rationale": "São decisões de preço.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "Canais, estoque, logística e frete.",
+            "rationale": "São decisões de praça.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "Registro de marca, slogan, logomarca e padronização.",
+            "rationale": "São elementos da definição de marca.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 16",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 16"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    },
+    {
+      "targetId": "mkt26-0604",
+      "bank": "simulado",
+      "caderno": 3,
+      "chapter": 12,
+      "module": 0,
+      "previousAction": "REVISAR_CONTEUDO",
+      "replacement": {
+        "id": "mkt-conc-r2-048",
+        "module": 0,
+        "chapter": 12,
+        "chapterTitle": "Metodologia, interpretação e fechamento do plano",
+        "topic": "Estrutura de fechamento",
+        "stem": "Em relação à parte final da estrutura do trabalho, qual afirmação reproduz corretamente a organização indicada no roteiro?",
+        "format": "Questão objetiva",
+        "difficulty": "Intermediária",
+        "options": [
+          "As referências devem substituir a metodologia.",
+          "As considerações finais aparecem antes da introdução.",
+          "Após a metodologia, o roteiro indica considerações finais e referências.",
+          "O roteiro exclui uma seção de referências.",
+          "A metodologia é apresentada como uma etapa do composto de marketing."
+        ],
+        "correct": "Após a metodologia, o roteiro indica considerações finais e referências.",
+        "why": "A sequência aparece no encerramento do documento.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "As referências devem substituir a metodologia.",
+            "rationale": "O roteiro mantém as duas partes distintas.",
+            "originalLetter": "A"
+          },
+          {
+            "option": "As considerações finais aparecem antes da introdução.",
+            "rationale": "O roteiro indica a seção 8 ao final.",
+            "originalLetter": "B"
+          },
+          {
+            "option": "Após a metodologia, o roteiro indica considerações finais e referências.",
+            "rationale": "A sequência aparece no encerramento do documento.",
+            "originalLetter": "C"
+          },
+          {
+            "option": "O roteiro exclui uma seção de referências.",
+            "rationale": "Referências são expressamente indicadas ao final.",
+            "originalLetter": "D"
+          },
+          {
+            "option": "A metodologia é apresentada como uma etapa do composto de marketing.",
+            "rationale": "Ela é uma seção do trabalho, distinta dos quatro Ps.",
+            "originalLetter": "E"
+          }
+        ],
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "slide": "p. 16",
+        "editorialReference": {
+          "arquivo": "Roteiro Plano de Marketing-Atualizado.docx",
+          "localizador": "p. 16"
+        },
+        "editorialLot": "conceitual-r2"
+      }
+    }
+  ]
+}
