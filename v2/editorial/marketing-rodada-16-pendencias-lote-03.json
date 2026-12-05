@@ -1,0 +1,1479 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 3,
+  "round": 16,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 25,
+  "rationaleCount": 125,
+  "scope": "Pendências de implementação e controle resolvidas por propostas baseadas nos quadros das páginas 14 e 16",
+  "limitations": [
+    "Quadros originais inspecionados nesta execução. Não se afirma que o gabarito original estava correto.",
+    "Posições propostas e formato devem ser conciliados antes da integração. Verificar redundância semântica com os demais itens.",
+    "Não importar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0160",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A planilha reúne o valor total estimado para a contratação de um serviço.",
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro de implementação, qual é a diferença entre custo previsto e desembolso nos meses?",
+      "correct": "O custo previsto indica o valor estimado da ação; o desembolso discrimina sua distribuição ao longo dos meses.",
+      "why": "O quadro apresenta colunas distintas para o custo total e os valores mensais.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Ambos registram exclusivamente a data-limite da ação.",
+        "Custo previsto indica o responsável; desembolso, o método.",
+        "O custo previsto indica o valor estimado da ação; o desembolso discrimina sua distribuição ao longo dos meses.",
+        "Desembolso representa o faturamento gerado pela ação.",
+        "Custo previsto representa apenas o valor do último mês."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambos registram exclusivamente a data-limite da ação.",
+          "originalLetter": "A",
+          "rationale": "O prazo consta na coluna período."
+        },
+        {
+          "option": "Custo previsto indica o responsável; desembolso, o método.",
+          "originalLetter": "B",
+          "rationale": "Responsável e como são colunas próprias."
+        },
+        {
+          "option": "O custo previsto indica o valor estimado da ação; o desembolso discrimina sua distribuição ao longo dos meses.",
+          "originalLetter": "C",
+          "rationale": "O quadro apresenta colunas distintas para o custo total e os valores mensais."
+        },
+        {
+          "option": "Desembolso representa o faturamento gerado pela ação.",
+          "originalLetter": "D",
+          "rationale": "O quadro trata da previsão de gastos da implantação."
+        },
+        {
+          "option": "Custo previsto representa apenas o valor do último mês.",
+          "originalLetter": "E",
+          "rationale": "O quadro apresenta um valor total, separado dos desembolsos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0174",
+      "chapter": 9,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A planilha reúne o valor total estimado para a contratação de um serviço.",
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No quadro 5W2H, a contratação de um vendedor para a região Nordeste é motivada por baixa participação de mercado nessa região. Qual é a relação entre os campos What e Why nesse caso?",
+      "correct": "What registra a contratação; Why registra a baixa participação que motiva a ação.",
+      "why": "O exemplo docente distingue a atividade a realizar de seu motivo.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "What registra a contratação; Why registra a baixa participação que motiva a ação.",
+        "What registra a baixa participação; Why registra a data de contratação.",
+        "What e Why registram o nome da responsável.",
+        "What informa o custo; Why informa o setor.",
+        "What define o procedimento; Why define o responsável."
+      ],
+      "optionRationales": [
+        {
+          "option": "What registra a contratação; Why registra a baixa participação que motiva a ação.",
+          "originalLetter": "A",
+          "rationale": "O exemplo docente distingue a atividade a realizar de seu motivo."
+        },
+        {
+          "option": "What registra a baixa participação; Why registra a data de contratação.",
+          "originalLetter": "B",
+          "rationale": "What identifica a atividade; a data pertence a When."
+        },
+        {
+          "option": "What e Why registram o nome da responsável.",
+          "originalLetter": "C",
+          "rationale": "A responsável é indicada em Who."
+        },
+        {
+          "option": "What informa o custo; Why informa o setor.",
+          "originalLetter": "D",
+          "rationale": "Custo é How much e setor é Where."
+        },
+        {
+          "option": "What define o procedimento; Why define o responsável.",
+          "originalLetter": "E",
+          "rationale": "Procedimento e responsável são How e Who."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0189",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O 5W2H identifica o que será feito e por que será feito. II. O campo How descreve o procedimento de execução. III. O campo Where informa o custo previsto da atividade. Quais afirmativas estão corretas?",
+      "correct": "Apenas I e II.",
+      "why": "What e Why indicam ação e motivo; How indica o procedimento; custo pertence a How much.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I.",
+        "Apenas II.",
+        "Apenas II e III.",
+        "Apenas I e II.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também é verdadeira."
+        },
+        {
+          "option": "Apenas II.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "D",
+          "rationale": "What e Why indicam ação e motivo; How indica o procedimento; custo pertence a How much."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde local e custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0461",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Relacione os campos 5W2H: I. When. II. Who. III. Where. IV. How much. 1. Custo estimado. 2. Local ou setor. 3. Data ou período. 4. Responsável. Qual é a sequência correta?",
+      "correct": "3 – 4 – 2 – 1.",
+      "why": "When é quando; Who, quem; Where, onde; How much, quanto.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "4 – 3 – 2 – 1.",
+        "3 – 4 – 2 – 1.",
+        "3 – 2 – 4 – 1.",
+        "3 – 4 – 1 – 2.",
+        "1 – 4 – 2 – 3."
+      ],
+      "optionRationales": [
+        {
+          "option": "4 – 3 – 2 – 1.",
+          "originalLetter": "A",
+          "rationale": "Troca prazo e responsável."
+        },
+        {
+          "option": "3 – 4 – 2 – 1.",
+          "originalLetter": "B",
+          "rationale": "When é quando; Who, quem; Where, onde; How much, quanto."
+        },
+        {
+          "option": "3 – 2 – 4 – 1.",
+          "originalLetter": "C",
+          "rationale": "Troca responsável e local."
+        },
+        {
+          "option": "3 – 4 – 1 – 2.",
+          "originalLetter": "D",
+          "rationale": "Troca local e custo."
+        },
+        {
+          "option": "1 – 4 – 2 – 3.",
+          "originalLetter": "E",
+          "rationale": "Troca prazo e custo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0497",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma equipe dispõe de uma descrição da atividade e da estimativa de seu custo, mas não definiu quando ela deve ocorrer. Qual campo precisa ser completado para que o 5W2H informe seu prazo?",
+      "correct": "When.",
+      "why": "When registra quando a atividade deverá ser executada.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Why.",
+        "What.",
+        "Who.",
+        "How.",
+        "When."
+      ],
+      "optionRationales": [
+        {
+          "option": "Why.",
+          "originalLetter": "A",
+          "rationale": "Registra a razão da atividade."
+        },
+        {
+          "option": "What.",
+          "originalLetter": "B",
+          "rationale": "Registra a atividade."
+        },
+        {
+          "option": "Who.",
+          "originalLetter": "C",
+          "rationale": "Registra a responsabilidade."
+        },
+        {
+          "option": "How.",
+          "originalLetter": "D",
+          "rationale": "Registra o modo de execução."
+        },
+        {
+          "option": "When.",
+          "originalLetter": "E",
+          "rationale": "When registra quando a atividade deverá ser executada."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0783",
+      "chapter": 9,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 4,
+      "previousRound": 8,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. No quadro de implementação, o responsável é identificado separadamente do período. II. O campo How much é destinado ao motivo estratégico. III. O quadro pode detalhar desembolsos por mês. Qual sequência está correta?",
+      "correct": "V – F – V.",
+      "why": "I e III descrevem o quadro; II confunde How much com Why.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "V – V – V.",
+        "F – F – V.",
+        "V – F – V.",
+        "V – V – F.",
+        "F – V – F."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – V – V.",
+          "originalLetter": "A",
+          "rationale": "II é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "originalLetter": "C",
+          "rationale": "I e III descrevem o quadro; II confunde How much com Why."
+        },
+        {
+          "option": "V – V – F.",
+          "originalLetter": "D",
+          "rationale": "II é falsa e III é verdadeira."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "E",
+          "rationale": "As três classificações estão incorretas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0100",
+      "chapter": 9,
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. No exemplo de treinamento em técnicas de vendas, aumentar a capacidade de argumentação é registrado em Why.\nPORQUE\nII. Why identifica o motivo ou a finalidade de realizar a ação.",
+      "correct": "As duas são verdadeiras, e II justifica I.",
+      "why": "A finalidade do treinamento corresponde precisamente à função do campo Why.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "As duas são verdadeiras, e II justifica I.",
+        "As duas são verdadeiras, mas II não justifica I.",
+        "I é verdadeira, e II é falsa.",
+        "I é falsa, e II é verdadeira.",
+        "As duas são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "As duas são verdadeiras, e II justifica I.",
+          "originalLetter": "A",
+          "rationale": "A finalidade do treinamento corresponde precisamente à função do campo Why."
+        },
+        {
+          "option": "As duas são verdadeiras, mas II não justifica I.",
+          "originalLetter": "B",
+          "rationale": "A função de Why explica a classificação da finalidade."
+        },
+        {
+          "option": "I é verdadeira, e II é falsa.",
+          "originalLetter": "C",
+          "rationale": "II é verdadeira."
+        },
+        {
+          "option": "I é falsa, e II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é verdadeira conforme a tabela."
+        },
+        {
+          "option": "As duas são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas correspondem ao quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0668",
+      "chapter": 9,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 4,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+        "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O quadro de implementação descreve os procedimentos da ação de criar e lançar uma coleção, incluindo pesquisa de modelos, elaboração de peças-piloto e apresentação aos clientes. Em qual coluna se registram esses procedimentos?",
+      "correct": "Como.",
+      "why": "A coluna Como detalha o modo de execução da ação, incluindo as tarefas descritas.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Ações (o quê).",
+        "Período (quando).",
+        "Responsável.",
+        "Como.",
+        "Custo previsto (quanto)."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ações (o quê).",
+          "originalLetter": "A",
+          "rationale": "Identifica a atividade geral, não seus procedimentos detalhados."
+        },
+        {
+          "option": "Período (quando).",
+          "originalLetter": "B",
+          "rationale": "Informa o prazo."
+        },
+        {
+          "option": "Responsável.",
+          "originalLetter": "C",
+          "rationale": "Identifica quem conduz a atividade."
+        },
+        {
+          "option": "Como.",
+          "originalLetter": "D",
+          "rationale": "A coluna Como detalha o modo de execução da ação, incluindo as tarefas descritas."
+        },
+        {
+          "option": "Custo previsto (quanto).",
+          "originalLetter": "E",
+          "rationale": "Informa o valor estimado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0043",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Um relatório de vendas discrimina os resultados por região e por representante. Segundo o quadro de avaliação, para que essas informações são utilizadas?",
+      "correct": "Examinar a evolução das vendas e os resultados comerciais em diferentes regiões e por representante.",
+      "why": "O objetivo dessa ação no quadro inclui exatamente essas análises.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Substituir a pesquisa do mercado consumidor.",
+        "Examinar a evolução das vendas e os resultados comerciais em diferentes regiões e por representante.",
+        "Definir a quantidade de produtos defeituosos antes do envio.",
+        "Determinar diretamente o custo de todas as ações promocionais.",
+        "Escolher a logomarca da empresa."
+      ],
+      "optionRationales": [
+        {
+          "option": "Substituir a pesquisa do mercado consumidor.",
+          "originalLetter": "A",
+          "rationale": "O relatório é instrumento de controle, não substituto do diagnóstico."
+        },
+        {
+          "option": "Examinar a evolução das vendas e os resultados comerciais em diferentes regiões e por representante.",
+          "originalLetter": "B",
+          "rationale": "O objetivo dessa ação no quadro inclui exatamente essas análises."
+        },
+        {
+          "option": "Definir a quantidade de produtos defeituosos antes do envio.",
+          "originalLetter": "C",
+          "rationale": "Esse é objeto de outro controle."
+        },
+        {
+          "option": "Determinar diretamente o custo de todas as ações promocionais.",
+          "originalLetter": "D",
+          "rationale": "O custo previsto integra o plano de ação."
+        },
+        {
+          "option": "Escolher a logomarca da empresa.",
+          "originalLetter": "E",
+          "rationale": "É uma decisão de marca."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0088",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. O quadro prevê examinar vendas por região e representante. II. A reunião com representantes pode avaliar volume de visitas e vendas realizadas. III. Ambos os controles se destinam exclusivamente a definir a identidade visual. Assinale as corretas.",
+      "correct": "Apenas I e II.",
+      "why": "As duas primeiras constam dos objetivos das ações de controle; a identidade visual pertence a outra etapa.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I.",
+        "Apenas II.",
+        "Apenas II e III.",
+        "I, II e III.",
+        "Apenas I e II."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também consta do quadro."
+        },
+        {
+          "option": "Apenas II.",
+          "originalLetter": "B",
+          "rationale": "I também consta do quadro."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "C",
+          "rationale": "III é incorreta e I é correta."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "D",
+          "rationale": "III é incompatível com as finalidades descritas."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "E",
+          "rationale": "As duas primeiras constam dos objetivos das ações de controle; a identidade visual pertence a outra etapa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0109",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual informação do exemplo docente permite comparar o desempenho comercial dos integrantes da equipe de vendas?",
+      "correct": "Vendas por representante.",
+      "why": "O objetivo do relatório de vendas e faturamento inclui a análise por representante.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Custo previsto da contratação de agência.",
+        "Número de fornecedores cadastrados.",
+        "Vendas por representante.",
+        "Quantidade de cores previstas na marca.",
+        "Área de atuação dos concorrentes."
+      ],
+      "optionRationales": [
+        {
+          "option": "Custo previsto da contratação de agência.",
+          "originalLetter": "A",
+          "rationale": "É informação do plano de ação."
+        },
+        {
+          "option": "Número de fornecedores cadastrados.",
+          "originalLetter": "B",
+          "rationale": "É informação do mercado fornecedor."
+        },
+        {
+          "option": "Vendas por representante.",
+          "originalLetter": "C",
+          "rationale": "O objetivo do relatório de vendas e faturamento inclui a análise por representante."
+        },
+        {
+          "option": "Quantidade de cores previstas na marca.",
+          "originalLetter": "D",
+          "rationale": "É atributo de identidade visual."
+        },
+        {
+          "option": "Área de atuação dos concorrentes.",
+          "originalLetter": "E",
+          "rationale": "É informação do diagnóstico concorrencial."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0289",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião.",
+        "Frequências do quadro de controle — São exemplos de programação segundo o tipo e o objetivo de cada verificação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe as colunas do quadro de controle às suas funções: I. Ação. II. Periodicidade. III. Responsáveis. IV. Objetivo. 1. Finalidade da verificação. 2. Frequência programada. 3. Atividade de acompanhamento. 4. Quem conduz a verificação. Qual é a sequência correta?",
+      "correct": "3 – 2 – 4 – 1.",
+      "why": "As quatro colunas distinguem atividade, frequência, responsáveis e finalidade.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "3 – 2 – 4 – 1.",
+        "3 – 4 – 2 – 1.",
+        "1 – 2 – 4 – 3.",
+        "2 – 3 – 4 – 1.",
+        "3 – 2 – 1 – 4."
+      ],
+      "optionRationales": [
+        {
+          "option": "3 – 2 – 4 – 1.",
+          "originalLetter": "A",
+          "rationale": "As quatro colunas distinguem atividade, frequência, responsáveis e finalidade."
+        },
+        {
+          "option": "3 – 4 – 2 – 1.",
+          "originalLetter": "B",
+          "rationale": "Troca frequência e responsáveis."
+        },
+        {
+          "option": "1 – 2 – 4 – 3.",
+          "originalLetter": "C",
+          "rationale": "Troca ação e objetivo."
+        },
+        {
+          "option": "2 – 3 – 4 – 1.",
+          "originalLetter": "D",
+          "rationale": "Troca ação e periodicidade."
+        },
+        {
+          "option": "3 – 2 – 1 – 4.",
+          "originalLetter": "E",
+          "rationale": "Troca responsáveis e objetivo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0323",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas.",
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual finalidade é explicitamente associada à análise de produtos com defeito identificados antes do envio aos clientes?",
+      "correct": "Investigar falhas que precisam ser corrigidas, verificar a qualidade do processo produtivo e identificar perdas.",
+      "why": "Esses objetivos estão na linha de controle de produtos com defeito.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Estabelecer o preço de venda de todos os produtos.",
+        "Escolher os veículos de propaganda.",
+        "Determinar exclusivamente as vendas de cada região.",
+        "Investigar falhas que precisam ser corrigidas, verificar a qualidade do processo produtivo e identificar perdas.",
+        "Criar um perfil fictício de cliente ideal."
+      ],
+      "optionRationales": [
+        {
+          "option": "Estabelecer o preço de venda de todos os produtos.",
+          "originalLetter": "A",
+          "rationale": "É decisão de preço."
+        },
+        {
+          "option": "Escolher os veículos de propaganda.",
+          "originalLetter": "B",
+          "rationale": "É decisão de promoção."
+        },
+        {
+          "option": "Determinar exclusivamente as vendas de cada região.",
+          "originalLetter": "C",
+          "rationale": "Pertence à análise de vendas e faturamento."
+        },
+        {
+          "option": "Investigar falhas que precisam ser corrigidas, verificar a qualidade do processo produtivo e identificar perdas.",
+          "originalLetter": "D",
+          "rationale": "Esses objetivos estão na linha de controle de produtos com defeito."
+        },
+        {
+          "option": "Criar um perfil fictício de cliente ideal.",
+          "originalLetter": "E",
+          "rationale": "É construção de persona."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0408",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Por que o quadro de controle prevê uma ação específica de análise de defeitos antes do envio, separada da análise de reclamações dos clientes?",
+      "correct": "Porque a primeira examina falhas e perdas do processo produtivo; a segunda examina reclamações, soluções e origem de problemas relatados.",
+      "why": "O quadro atribui objetivos distintos às duas ações.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Porque ambas registram apenas o mesmo volume de vendas.",
+        "Porque a primeira examina falhas e perdas do processo produtivo; a segunda examina reclamações, soluções e origem de problemas relatados.",
+        "Porque a primeira estabelece a logomarca, e a segunda define o slogan.",
+        "Porque a análise de defeitos determina apenas o custo de propaganda.",
+        "Porque as reclamações substituem a necessidade de avaliar a qualidade do processo."
+      ],
+      "optionRationales": [
+        {
+          "option": "Porque ambas registram apenas o mesmo volume de vendas.",
+          "originalLetter": "A",
+          "rationale": "Nenhuma é limitada ao volume de vendas."
+        },
+        {
+          "option": "Porque a primeira examina falhas e perdas do processo produtivo; a segunda examina reclamações, soluções e origem de problemas relatados.",
+          "originalLetter": "B",
+          "rationale": "O quadro atribui objetivos distintos às duas ações."
+        },
+        {
+          "option": "Porque a primeira estabelece a logomarca, e a segunda define o slogan.",
+          "originalLetter": "C",
+          "rationale": "Esses elementos pertencem à marca."
+        },
+        {
+          "option": "Porque a análise de defeitos determina apenas o custo de propaganda.",
+          "originalLetter": "D",
+          "rationale": "Seu objetivo está relacionado à qualidade e às perdas."
+        },
+        {
+          "option": "Porque as reclamações substituem a necessidade de avaliar a qualidade do processo.",
+          "originalLetter": "E",
+          "rationale": "O quadro prevê ambos os controles."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0485",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Verdadeiro ou falso",
+      "stem": "I. O quadro distingue produtos com defeito de reclamações dos clientes. II. O controle de defeitos examina a qualidade do processo produtivo. III. A análise de reclamações consiste apenas em registrar a quantidade vendida por região. Assinale a sequência.",
+      "correct": "V – V – F.",
+      "why": "I e II estão expressas no quadro; III atribui às reclamações um objetivo próprio do relatório de vendas.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "V – F – V.",
+        "F – V – F.",
+        "V – V – V.",
+        "F – F – V.",
+        "V – V – F."
+      ],
+      "optionRationales": [
+        {
+          "option": "V – F – V.",
+          "originalLetter": "A",
+          "rationale": "II é verdadeira e III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "originalLetter": "C",
+          "rationale": "III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "originalLetter": "D",
+          "rationale": "As três classificações estão incorretas."
+        },
+        {
+          "option": "V – V – F.",
+          "originalLetter": "E",
+          "rationale": "I e II estão expressas no quadro; III atribui às reclamações um objetivo próprio do relatório de vendas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0507",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Responsabilidade de controle — Atribui a alguém a condução da verificação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O quadro de controle informa o nome das pessoas encarregadas de cada verificação. Qual é a função desse registro na estrutura do quadro?",
+      "correct": "Indicar quem deve conduzir a atividade de acompanhamento.",
+      "why": "A coluna Responsáveis explicita quem acompanha cada ação.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Determinar o prazo de lançamento de novos produtos.",
+        "Definir a finalidade do controle.",
+        "Indicar quem deve conduzir a atividade de acompanhamento.",
+        "Estabelecer a frequência da verificação.",
+        "Determinar o valor de desembolso."
+      ],
+      "optionRationales": [
+        {
+          "option": "Determinar o prazo de lançamento de novos produtos.",
+          "originalLetter": "A",
+          "rationale": "Prazo de lançamento é uma informação distinta."
+        },
+        {
+          "option": "Definir a finalidade do controle.",
+          "originalLetter": "B",
+          "rationale": "A finalidade consta da coluna Objetivo."
+        },
+        {
+          "option": "Indicar quem deve conduzir a atividade de acompanhamento.",
+          "originalLetter": "C",
+          "rationale": "A coluna Responsáveis explicita quem acompanha cada ação."
+        },
+        {
+          "option": "Estabelecer a frequência da verificação.",
+          "originalLetter": "D",
+          "rationale": "Frequência consta na coluna Periodicidade."
+        },
+        {
+          "option": "Determinar o valor de desembolso.",
+          "originalLetter": "E",
+          "rationale": "Desembolso pertence ao quadro de implantação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0537",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de responsabilidade de controle — O quadro identifica quem analisa o relatório toda semana.",
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Qual combinação de ação e periodicidade reproduz corretamente o exemplo de avaliação e controle da Uniformes Trabalhe Bem?",
+      "correct": "Reunião com representantes comerciais — quinzenal.",
+      "why": "No quadro, essa reunião tem periodicidade quinzenal.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Reunião com representantes comerciais — quinzenal.",
+        "Relatório de vendas e faturamento — mensal.",
+        "Produtos com defeito — quinzenal.",
+        "Reclamações dos clientes — semanal.",
+        "Reunião com representantes — mensal."
+      ],
+      "optionRationales": [
+        {
+          "option": "Reunião com representantes comerciais — quinzenal.",
+          "originalLetter": "A",
+          "rationale": "No quadro, essa reunião tem periodicidade quinzenal."
+        },
+        {
+          "option": "Relatório de vendas e faturamento — mensal.",
+          "originalLetter": "B",
+          "rationale": "A frequência indicada é semanal."
+        },
+        {
+          "option": "Produtos com defeito — quinzenal.",
+          "originalLetter": "C",
+          "rationale": "A frequência indicada é semanal."
+        },
+        {
+          "option": "Reclamações dos clientes — semanal.",
+          "originalLetter": "D",
+          "rationale": "A frequência indicada é mensal."
+        },
+        {
+          "option": "Reunião com representantes — mensal.",
+          "originalLetter": "E",
+          "rationale": "A frequência indicada é quinzenal."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0541",
+      "chapter": 10,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Associação de conceitos",
+      "stem": "Associe as ações aos objetivos: I. Relatório de vendas. II. Controle de produtos com defeito. III. Análise de reclamações. 1. Investigar causas de reclamações e soluções encaminhadas. 2. Analisar vendas por região e representante. 3. Verificar qualidade produtiva e perdas por defeitos. Qual sequência corresponde a I, II e III?",
+      "correct": "2 – 3 – 1.",
+      "why": "O quadro vincula vendas à análise comercial, defeitos à qualidade produtiva e reclamações à investigação de causas e soluções.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "1 – 2 – 3.",
+        "2 – 1 – 3.",
+        "3 – 2 – 1.",
+        "2 – 3 – 1.",
+        "1 – 3 – 2."
+      ],
+      "optionRationales": [
+        {
+          "option": "1 – 2 – 3.",
+          "originalLetter": "A",
+          "rationale": "Troca os objetivos das três atividades."
+        },
+        {
+          "option": "2 – 1 – 3.",
+          "originalLetter": "B",
+          "rationale": "Acerta vendas, mas troca defeitos e reclamações."
+        },
+        {
+          "option": "3 – 2 – 1.",
+          "originalLetter": "C",
+          "rationale": "Acerta reclamações, mas troca vendas e defeitos."
+        },
+        {
+          "option": "2 – 3 – 1.",
+          "originalLetter": "D",
+          "rationale": "O quadro vincula vendas à análise comercial, defeitos à qualidade produtiva e reclamações à investigação de causas e soluções."
+        },
+        {
+          "option": "1 – 3 – 2.",
+          "originalLetter": "E",
+          "rationale": "Acerta defeitos, mas troca vendas e reclamações."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0553",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Análise de afirmativas",
+      "stem": "I. A periodicidade indica a frequência de uma ação de controle. II. O quadro identifica os responsáveis em coluna separada. III. A indicação de periodicidade informa necessariamente o nome de quem conduz a verificação. Assinale as corretas.",
+      "correct": "Apenas I e II.",
+      "why": "Periodicidade e responsável constituem campos distintos do quadro.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Apenas I.",
+        "Apenas I e II.",
+        "Apenas II.",
+        "Apenas II e III.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "Apenas I.",
+          "originalLetter": "A",
+          "rationale": "II também é correta."
+        },
+        {
+          "option": "Apenas I e II.",
+          "originalLetter": "B",
+          "rationale": "Periodicidade e responsável constituem campos distintos do quadro."
+        },
+        {
+          "option": "Apenas II.",
+          "originalLetter": "C",
+          "rationale": "I também é correta."
+        },
+        {
+          "option": "Apenas II e III.",
+          "originalLetter": "D",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde campos diferentes."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0606",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+        "Índice de produtos com defeito — Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "O relatório de vendas e o controle de produtos com defeito são exemplos de atividades distintas. Qual informação é comum à organização de ambas no quadro docente?",
+      "correct": "Ambas têm periodicidade semanal no exemplo apresentado.",
+      "why": "O quadro estabelece frequência semanal para essas duas verificações, embora tenham objetivos diferentes.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Ambas têm como objetivo exclusivo analisar reclamações.",
+        "Ambas são realizadas mensalmente.",
+        "Ambas são de responsabilidade exclusiva de Pedro.",
+        "Ambas têm por finalidade definir o preço de venda.",
+        "Ambas têm periodicidade semanal no exemplo apresentado."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambas têm como objetivo exclusivo analisar reclamações.",
+          "originalLetter": "A",
+          "rationale": "Os objetivos das duas ações são distintos da análise de reclamações."
+        },
+        {
+          "option": "Ambas são realizadas mensalmente.",
+          "originalLetter": "B",
+          "rationale": "O exemplo prevê periodicidade semanal."
+        },
+        {
+          "option": "Ambas são de responsabilidade exclusiva de Pedro.",
+          "originalLetter": "C",
+          "rationale": "O relatório é de Pedro e Paula; o controle de defeitos é de Paula."
+        },
+        {
+          "option": "Ambas têm por finalidade definir o preço de venda.",
+          "originalLetter": "D",
+          "rationale": "São ações de avaliação e controle."
+        },
+        {
+          "option": "Ambas têm periodicidade semanal no exemplo apresentado.",
+          "originalLetter": "E",
+          "rationale": "O quadro estabelece frequência semanal para essas duas verificações, embora tenham objetivos diferentes."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0614",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Na avaliação e controle da empresa exemplificada no roteiro, a análise do relatório de vendas é mais diretamente relacionada a qual grupo de dados?",
+      "correct": "Evolução das vendas, faturamento e resultados por região e representante.",
+      "why": "O quadro apresenta essas dimensões como objetivo da análise do relatório.",
+      "originalAnswer": "C",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Cores, letras e símbolo da logomarca.",
+        "Condições de pagamento dos fornecedores e matérias-primas disponíveis.",
+        "Evolução das vendas, faturamento e resultados por região e representante.",
+        "Hábitos e estilos de vida de potenciais consumidores.",
+        "Custos previstos de contratação e datas de desembolso."
+      ],
+      "optionRationales": [
+        {
+          "option": "Cores, letras e símbolo da logomarca.",
+          "originalLetter": "A",
+          "rationale": "São aspectos da identidade visual."
+        },
+        {
+          "option": "Condições de pagamento dos fornecedores e matérias-primas disponíveis.",
+          "originalLetter": "B",
+          "rationale": "São informações de fornecimento."
+        },
+        {
+          "option": "Evolução das vendas, faturamento e resultados por região e representante.",
+          "originalLetter": "C",
+          "rationale": "O quadro apresenta essas dimensões como objetivo da análise do relatório."
+        },
+        {
+          "option": "Hábitos e estilos de vida de potenciais consumidores.",
+          "originalLetter": "D",
+          "rationale": "São informações de segmentação."
+        },
+        {
+          "option": "Custos previstos de contratação e datas de desembolso.",
+          "originalLetter": "E",
+          "rationale": "São informações de implementação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0616",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 5,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Uma coordenação comercial deseja avaliar o trabalho dos representantes confrontando visitas realizadas e vendas obtidas, além de orientar dificuldades. Qual ação do quadro atende diretamente a esse objetivo?",
+      "correct": "Reunião periódica com os representantes comerciais.",
+      "why": "O objetivo da reunião inclui examinar visitas, vendas, metas e dificuldades do atendimento.",
+      "originalAnswer": "A",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Reunião periódica com os representantes comerciais.",
+        "Controle de produtos com defeito.",
+        "Definição da política de descontos.",
+        "Análise do mercado fornecedor.",
+        "Revisão da logomarca."
+      ],
+      "optionRationales": [
+        {
+          "option": "Reunião periódica com os representantes comerciais.",
+          "originalLetter": "A",
+          "rationale": "O objetivo da reunião inclui examinar visitas, vendas, metas e dificuldades do atendimento."
+        },
+        {
+          "option": "Controle de produtos com defeito.",
+          "originalLetter": "B",
+          "rationale": "Tem foco na qualidade e nas perdas do processo produtivo."
+        },
+        {
+          "option": "Definição da política de descontos.",
+          "originalLetter": "C",
+          "rationale": "É decisão de preço."
+        },
+        {
+          "option": "Análise do mercado fornecedor.",
+          "originalLetter": "D",
+          "rationale": "É etapa de planejamento."
+        },
+        {
+          "option": "Revisão da logomarca.",
+          "originalLetter": "E",
+          "rationale": "É atividade relacionada à identidade da empresa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0129",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Os responsáveis por um relatório devem estar explicitados no quadro de controle."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "No exemplo do quadro de controle, o relatório de vendas e faturamento é acompanhado por Pedro e Paula. Qual elemento do quadro essa informação exemplifica?",
+      "correct": "Responsáveis pela ação de controle.",
+      "why": "O quadro registra Pedro e Paula na coluna Responsáveis.",
+      "originalAnswer": "D",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Periodicidade.",
+        "Objetivo.",
+        "Custo previsto.",
+        "Responsáveis pela ação de controle.",
+        "Indicador de lucratividade."
+      ],
+      "optionRationales": [
+        {
+          "option": "Periodicidade.",
+          "originalLetter": "A",
+          "rationale": "Essa coluna registra a frequência."
+        },
+        {
+          "option": "Objetivo.",
+          "originalLetter": "B",
+          "rationale": "Essa coluna registra a finalidade."
+        },
+        {
+          "option": "Custo previsto.",
+          "originalLetter": "C",
+          "rationale": "Não é uma coluna do quadro de controle."
+        },
+        {
+          "option": "Responsáveis pela ação de controle.",
+          "originalLetter": "D",
+          "rationale": "O quadro registra Pedro e Paula na coluna Responsáveis."
+        },
+        {
+          "option": "Indicador de lucratividade.",
+          "originalLetter": "E",
+          "rationale": "Os nomes não representam um indicador econômico."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0147",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+        "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "I. O controle de produtos com defeito deve ser distinguido da análise de reclamações no exemplo docente.\nPORQUE\nII. O quadro prevê verificar produtos com defeito identificados antes do envio aos clientes, enquanto a análise de reclamações examina problemas relatados e soluções encaminhadas.",
+      "correct": "As duas são verdadeiras, e II justifica I.",
+      "why": "As finalidades e os objetos das duas ações, descritos no quadro, explicam a distinção.",
+      "originalAnswer": "B",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "As duas são verdadeiras, mas II não justifica I.",
+        "As duas são verdadeiras, e II justifica I.",
+        "I é verdadeira, e II é falsa.",
+        "I é falsa, e II é verdadeira.",
+        "As duas são falsas."
+      ],
+      "optionRationales": [
+        {
+          "option": "As duas são verdadeiras, mas II não justifica I.",
+          "originalLetter": "A",
+          "rationale": "II explica por que os controles não são equivalentes."
+        },
+        {
+          "option": "As duas são verdadeiras, e II justifica I.",
+          "originalLetter": "B",
+          "rationale": "As finalidades e os objetos das duas ações, descritos no quadro, explicam a distinção."
+        },
+        {
+          "option": "I é verdadeira, e II é falsa.",
+          "originalLetter": "C",
+          "rationale": "II corresponde às duas linhas do quadro."
+        },
+        {
+          "option": "I é falsa, e II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é verdadeira porque o quadro separa as ações."
+        },
+        {
+          "option": "As duas são falsas.",
+          "originalLetter": "E",
+          "rationale": "Ambas têm apoio direto no quadro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    },
+    {
+      "id": "mkt26-0298",
+      "chapter": 10,
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "previousRound": 11,
+      "previousStatus": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "previousIssues": [
+        "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes."
+      ],
+      "resolutionType": "SUBSTITUICAO_AUTORAL_FUNDAMENTADA_QUADRO_DOCENTE",
+      "status": "CANDIDATO_PARA_REVALIDACAO_NAO_IMPORTAR",
+      "format": "Questão objetiva",
+      "stem": "Segundo o quadro de avaliação, qual é a finalidade de orientar os representantes sobre dificuldades observadas nas reuniões periódicas?",
+      "correct": "Manter qualidade constante no atendimento, avaliando o trabalho realizado e estabelecendo metas.",
+      "why": "O quadro associa a orientação sobre dificuldades à manutenção da qualidade no atendimento.",
+      "originalAnswer": "E",
+      "answerPositionNote": "Posição proposta; chave original não confirmada no parecer de pendência.",
+      "options": [
+        "Estabelecer somente o custo da contratação de vendedores.",
+        "Determinar a quantidade de matérias-primas a comprar.",
+        "Substituir os relatórios de venda por material promocional.",
+        "Elaborar uma nova logomarca em cada reunião.",
+        "Manter qualidade constante no atendimento, avaliando o trabalho realizado e estabelecendo metas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Estabelecer somente o custo da contratação de vendedores.",
+          "originalLetter": "A",
+          "rationale": "O quadro trata de acompanhamento dos representantes."
+        },
+        {
+          "option": "Determinar a quantidade de matérias-primas a comprar.",
+          "originalLetter": "B",
+          "rationale": "É informação de fornecimento."
+        },
+        {
+          "option": "Substituir os relatórios de venda por material promocional.",
+          "originalLetter": "C",
+          "rationale": "O relatório permanece uma ação própria de controle."
+        },
+        {
+          "option": "Elaborar uma nova logomarca em cada reunião.",
+          "originalLetter": "D",
+          "rationale": "Não é objetivo dessa ação de controle."
+        },
+        {
+          "option": "Manter qualidade constante no atendimento, avaliando o trabalho realizado e estabelecendo metas.",
+          "originalLetter": "E",
+          "rationale": "O quadro associa a orientação sobre dificuldades à manutenção da qualidade no atendimento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16"
+      }
+    }
+  ]
+}
