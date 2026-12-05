@@ -1,0 +1,1215 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "61 candidatos dos capítulos 7–8",
+  "count": 61,
+  "difficultyDistribution": {
+    "Fácil": 37,
+    "Intermediária": 24
+  },
+  "reviewClusters": [
+    {
+      "key": "produto",
+      "note": "Reduzir repetição de classificação de design, embalagem e atributos.",
+      "ids": [
+        "mkt26-0058",
+        "mkt26-0612"
+      ]
+    },
+    {
+      "key": "mix",
+      "note": "0501, 0379, 0133 e outros itens de associação cobram o mesmo mapa dos Ps; variar objetivo.",
+      "ids": [
+        "mkt26-0501",
+        "mkt26-0475",
+        "mkt26-0087",
+        "mkt26-0379",
+        "mkt26-0462",
+        "mkt26-0402",
+        "mkt26-0621",
+        "mkt26-0061",
+        "mkt26-0133"
+      ]
+    },
+    {
+      "key": "tangivel",
+      "note": "Distinguir definição de produto de aplicação a serviços.",
+      "ids": [
+        "mkt26-0111",
+        "mkt26-0182",
+        "mkt26-0234"
+      ]
+    },
+    {
+      "key": "servicos",
+      "note": "0135 e 0474 quase equivalentes; 0217 também repete os serviços agregados.",
+      "ids": [
+        "mkt26-0135",
+        "mkt26-0474",
+        "mkt26-0217"
+      ]
+    },
+    {
+      "key": "preco",
+      "note": "Listagens e classificações repetidas; preservar limites documentais de formas, condições e cobrança.",
+      "ids": [
+        "mkt26-0155",
+        "mkt26-0365",
+        "mkt26-0780",
+        "mkt26-0284",
+        "mkt26-0343",
+        "mkt26-0355",
+        "mkt26-0404",
+        "mkt26-0607",
+        "mkt26-0003"
+      ]
+    },
+    {
+      "key": "exemplo",
+      "note": "0297 e 0428 usam reparo e preço no mesmo exemplo; verificar diversidade.",
+      "ids": [
+        "mkt26-0297",
+        "mkt26-0157",
+        "mkt26-0233",
+        "mkt26-0428"
+      ]
+    },
+    {
+      "key": "relacao",
+      "note": "Asserções sem relação justificativa natural devem ser reconsideradas.",
+      "ids": [
+        "mkt26-0423"
+      ]
+    },
+    {
+      "key": "distratores",
+      "note": "Falsas proposições demasiado distantes do conceito; revisar.",
+      "ids": [
+        "mkt26-0700",
+        "mkt26-0032",
+        "mkt26-0035",
+        "mkt26-0295"
+      ]
+    },
+    {
+      "key": "alinhamento",
+      "note": "Distinguir aplicação de princípios a preço, comunicação e ambiente.",
+      "ids": [
+        "mkt26-0011",
+        "mkt26-0026",
+        "mkt26-0031",
+        "mkt26-0331",
+        "mkt26-0527",
+        "mkt26-0709",
+        "mkt26-0090"
+      ]
+    },
+    {
+      "key": "praca",
+      "note": "Revisar repetição da distinção praça/promoção; definições além da lista são inferências.",
+      "ids": [
+        "mkt26-0136",
+        "mkt26-0209",
+        "mkt26-0502",
+        "mkt26-0625",
+        "mkt26-0062",
+        "mkt26-0167",
+        "mkt26-0201",
+        "mkt26-0181"
+      ]
+    },
+    {
+      "key": "promocao",
+      "note": "A fonte enumera instrumentos, sem desenvolver diferenças; não atribuir definições externas.",
+      "ids": [
+        "mkt26-0300",
+        "mkt26-0443",
+        "mkt26-0509",
+        "mkt26-0535",
+        "mkt26-0335"
+      ]
+    },
+    {
+      "key": "eventos",
+      "note": "0196, 0734, 0552 e 0361 repetem classificação das ações de promoção do exemplo.",
+      "ids": [
+        "mkt26-0196",
+        "mkt26-0734",
+        "mkt26-0552",
+        "mkt26-0060",
+        "mkt26-0231",
+        "mkt26-0361"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0058",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Qualidade",
+        "Design",
+        "Serviços agregados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer decisões de produto",
+      "reviewFlag": "produto",
+      "sourcePages": "p. 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0501",
+      "chapter": 7,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Composto de marketing",
+        "Produto",
+        "Preço",
+        "Praça",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro Ps às decisões",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0111",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Bem tangível",
+        "Serviço intangível",
+        "Necessidades do consumidor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer definição de oferta",
+      "reviewFlag": "tangivel",
+      "sourcePages": "p. 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0135",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Assistência técnica",
+        "Garantia"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar serviços agregados",
+      "reviewFlag": "servicos",
+      "sourcePages": "p. 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0155",
+      "chapter": 7,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Preço",
+        "Modelo de cobrança",
+        "Descontos",
+        "Condições e formas de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação de decisões comerciais",
+      "reviewFlag": "preco",
+      "sourcePages": "p. 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0297",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Produto",
+        "Preço",
+        "Serviço de reparo",
+        "Preço promocional"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar estratégias no exemplo",
+      "reviewFlag": "exemplo",
+      "sourcePages": "p. 11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0365",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Política de descontos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer classificação do desconto",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0474",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Assistência técnica",
+        "Serviços agregados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar assistência como produto",
+      "reviewFlag": "servicos",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0612",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Design da embalagem"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar decisão de embalagem",
+      "reviewFlag": "produto",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0780",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Modelo de cobrança",
+        "Política de descontos",
+        "Condições de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer conjunto de decisões de preço",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0182",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Serviço intangível",
+        "Necessidades do consumidor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar restrições indevidas à definição da oferta",
+      "reviewFlag": "tangivel",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0217",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Design da embalagem",
+        "Assistência técnica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação de atributos e serviços",
+      "reviewFlag": "servicos",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0284",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Variações regionais",
+        "Praça"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir preço regional de distribuição",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0423",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Produto",
+        "Linhas de produtos",
+        "Preço",
+        "Modelo de cobrança"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar proposições independentes de dois Ps",
+      "reviewFlag": "relacao",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0700",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto tangível",
+        "Linhas de produtos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer duas definições incorretas",
+      "reviewFlag": "distratores",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0343",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Política comercial",
+        "Formação do preço",
+        "Condições e formas de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer decisões de política comercial",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0355",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Análise de custos",
+        "Política comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar análise de custos e cobrança",
+      "reviewFlag": "preco",
+      "sourcePages": "11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0404",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Condições de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer uma decisão de política comercial",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0475",
+      "chapter": 7,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Preço",
+        "Garantia",
+        "Frete",
+        "Composto de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar decisões de três Ps",
+      "reviewFlag": "mix",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0607",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Preço",
+        "Modelo de cobrança"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar classificação expressa da cobrança",
+      "reviewFlag": "preco",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0003",
+      "chapter": 7,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Preço",
+        "Análise de custos",
+        "Garantia",
+        "Produto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar decisões de preço e produto",
+      "reviewFlag": "preco",
+      "sourcePages": "11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0011",
+      "chapter": 7,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Público-alvo",
+        "Sensibilidade ao preço",
+        "Prazo de pagamento",
+        "Política comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar diagnóstico do consumidor a preço",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "7, 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0026",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Concorrência",
+        "Preço",
+        "Formas de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar diagnóstico concorrencial a decisões de preço",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "6, 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0031",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Posicionamento",
+        "Preço",
+        "Política comercial"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar coerência do preço com imagem desejada",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "8, 12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0087",
+      "chapter": 7,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Segmentação comportamental",
+        "Preço"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir critérios de diagnóstico e decisões próprias",
+      "reviewFlag": "mix",
+      "sourcePages": "6–7, 12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0157",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Preço promocional",
+        "Promoção",
+        "Redes sociais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir definição de preço e comunicação da oferta",
+      "reviewFlag": "exemplo",
+      "sourcePages": "11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0233",
+      "chapter": 7,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Meta de faturamento",
+        "Preço promocional",
+        "Análise de custos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir meta e estratégia",
+      "reviewFlag": "exemplo",
+      "sourcePages": "10–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0234",
+      "chapter": 7,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Produto",
+        "Serviço intangível",
+        "Preço",
+        "Modelo de cobrança"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar abrangência do composto",
+      "reviewFlag": "tangivel",
+      "sourcePages": "12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0379",
+      "chapter": 7,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Preço",
+        "Praça",
+        "Produto",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro decisões a Ps",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0428",
+      "chapter": 7,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Produto",
+        "Serviço de reparo",
+        "Preço",
+        "Análise de custos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar decisões no exemplo",
+      "reviewFlag": "exemplo",
+      "sourcePages": "11–12",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0136",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Praça",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir distribuição e comunicação",
+      "reviewFlag": "praca",
+      "sourcePages": "p. 12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0209",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Praça",
+        "Distribuição",
+        "Estoque",
+        "Frete e logística"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer decisões de praça",
+      "reviewFlag": "praca",
+      "sourcePages": "p. 12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0300",
+      "chapter": 8,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Promoção",
+        "Propaganda",
+        "Publicidade",
+        "Venda pessoal",
+        "Merchandising"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação de instrumentos de promoção",
+      "reviewFlag": "promocao",
+      "sourcePages": "p. 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0331",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Alinhamento do composto",
+        "Praça",
+        "Produto",
+        "Expectativas dos clientes"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Interpretar exemplo da oficina",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "p. 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0196",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Feiras",
+        "Informativos setoriais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar estratégias do exemplo",
+      "reviewFlag": "eventos",
+      "sourcePages": "p. 11, 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0462",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Praça",
+        "Pontos de venda",
+        "Promoção",
+        "Redes sociais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar duas decisões complementares",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0502",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Cobertura de distribuição",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir alcance e comunicação",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0625",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Praça",
+        "Canais de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer função do canal",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0734",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Feiras",
+        "Rodadas de negócios"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar participação em eventos",
+      "reviewFlag": "eventos",
+      "sourcePages": "11",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0032",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Propaganda",
+        "Estoque",
+        "Alinhamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer erro de categoria e necessidade de coerência",
+      "reviewFlag": "distratores",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0035",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Estoque",
+        "Regiões de venda",
+        "Slogan",
+        "Publicidade"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar duas classificações sem sentido",
+      "reviewFlag": "distratores",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0062",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Estoque",
+        "Cobertura de distribuição",
+        "Praça"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir quantidade estocada e alcance",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0167",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção de vendas",
+        "Cobertura de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir promoção e alcance territorial",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0201",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Locais de estoque",
+        "Pontos de venda",
+        "Canais de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir elementos de praça",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0295",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Regiões de venda",
+        "Redes sociais",
+        "Canais de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir território, anúncio e distribuição",
+      "reviewFlag": "distratores",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0402",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Frete e logística",
+        "Preço",
+        "Praça",
+        "Condições de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar decisões de preço e praça",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0527",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Relações públicas",
+        "Alinhamento do composto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer erro de categoria e isolamento das estratégias",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0443",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Venda pessoal",
+        "Merchandising"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer classificação de instrumentos",
+      "reviewFlag": "promocao",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0509",
+      "chapter": 8,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Publicidade",
+        "Promoção de vendas",
+        "Merchandising"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação expressa de instrumentos",
+      "reviewFlag": "promocao",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0535",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Venda pessoal",
+        "Relações públicas",
+        "Assessoria de imprensa"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer conjunto de instrumentos",
+      "reviewFlag": "promocao",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0552",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Marketing de conteúdo",
+        "Informativos setoriais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar ações do exemplo",
+      "reviewFlag": "eventos",
+      "sourcePages": "11, 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0621",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Merchandising",
+        "Promoção",
+        "Preço",
+        "Condições de pagamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar duas decisões do composto",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0709",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Alinhamento do composto",
+        "Promoção",
+        "Expectativas dos clientes"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer princípio de coerência",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0060",
+      "chapter": 8,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Redes sociais",
+        "Eventos",
+        "Composto de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar ações do exemplo e abrangência do composto",
+      "reviewFlag": "eventos",
+      "sourcePages": "11–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0061",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Promoção de vendas",
+        "Política de descontos",
+        "Cobertura de distribuição"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir três categorias de decisão",
+      "reviewFlag": "mix",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0090",
+      "chapter": 8,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Promoção",
+        "Alinhamento do composto",
+        "Ambiente de atuação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar coerência da comunicação com o público",
+      "reviewFlag": "alinhamento",
+      "sourcePages": "11, 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0133",
+      "chapter": 8,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Praça",
+        "Promoção",
+        "Preço",
+        "Produto"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar grupos de decisões aos quatro Ps",
+      "reviewFlag": "mix",
+      "sourcePages": "13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0181",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Venda pessoal",
+        "Pontos de venda",
+        "Praça",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir classificação de dois termos",
+      "reviewFlag": "praca",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0231",
+      "chapter": 8,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Marketing de conteúdo",
+        "Redes sociais",
+        "Blog",
+        "Alinhamento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação e coerência da comunicação",
+      "reviewFlag": "eventos",
+      "sourcePages": "11–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0335",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Merchandising",
+        "Design da embalagem",
+        "Produto",
+        "Promoção"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir classificação expressa de dois termos",
+      "reviewFlag": "promocao",
+      "sourcePages": "12–13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0361",
+      "chapter": 8,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Promoção",
+        "Jornais",
+        "Informativos setoriais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar divulgação no exemplo",
+      "reviewFlag": "eventos",
+      "sourcePages": "11, 13",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "limitations": [
+    "Rótulos propostos, IDs oficiais pendentes. Dificuldade preliminar por demanda cognitiva, não aferida empiricamente.",
+    "Classificação dos enunciados e respostas; distratores ainda sujeitos a leitura completa.",
+    "43 questões de preço e promoção seguem bloqueadas por fonte complementar. Não confundir classificação dos candidatos com conclusão dos capítulos no catálogo completo.",
+    "Não importar."
+  ],
+  "productionChanges": 0
+}
