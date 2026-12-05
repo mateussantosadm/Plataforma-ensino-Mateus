@@ -1,0 +1,1918 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 15,
+  "stage": 2,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 38,
+  "rationaleCount": 190,
+  "limitations": [
+    "Propostas autorais de substituição, não edição do texto original ativo.",
+    "Gabarito na mesma posição do parecer anterior; formatos podem mudar. Metadados de dificuldade e conceitos precisam de validação antes da integração.",
+    "Não conferido contra todo o catálogo para duplicidade semântica. Provas originais indisponíveis.",
+    "Não importar; preservar catálogo ativo, demais disciplinas e histórico."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0725",
+      "chapter": 1,
+      "previousRound": 12,
+      "previousNote": "eliminar abertura desconexa; ordem do sumário",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Sobre a elaboração do sumário executivo, analise: I. Sintetiza a situação, os objetivos e as ações planejadas. II. Deve ser redigido antes da análise ambiental. III. É apresentado no início, embora elaborado por último. Assinale o conjunto correto.",
+      "format": "Análise de afirmativas",
+      "correct": "Apenas I e III",
+      "originalAnswer": "D",
+      "why": "I e III correspondem à função e à ordem indicadas no roteiro.",
+      "options": [
+        "Apenas I",
+        "Apenas II",
+        "Apenas II e III",
+        "Apenas I e III",
+        "I, II e III"
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Apenas I",
+          "rationale": "III também é verdadeira."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Apenas II",
+          "rationale": "II inverte a ordem de elaboração."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Apenas II e III",
+          "rationale": "II é falsa e I é verdadeira."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Apenas I e III",
+          "rationale": "I e III correspondem à função e à ordem indicadas no roteiro."
+        },
+        {
+          "originalLetter": "E",
+          "option": "I, II e III",
+          "rationale": "II é falsa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "3"
+      }
+    },
+    {
+      "id": "mkt26-0053",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "desloca foco de SWOT para controle",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Uma empresa identifica deficiência na capacitação de seus funcionários e crescimento da demanda no setor. Na SWOT, esses fatores representam, respectivamente:",
+      "format": "Questão objetiva",
+      "correct": "Fraqueza e oportunidade.",
+      "originalAnswer": "E",
+      "why": "A limitação é interna; a condição favorável de demanda é externa.",
+      "options": [
+        "Ameaça e força.",
+        "Oportunidade e fraqueza.",
+        "Força e ameaça.",
+        "Fraqueza e força.",
+        "Fraqueza e oportunidade."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Ameaça e força.",
+          "rationale": "A deficiência é interna e a demanda é externa."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Oportunidade e fraqueza.",
+          "rationale": "Inverte natureza e origem dos dois fatores."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Força e ameaça.",
+          "rationale": "A deficiência não é vantagem e o crescimento não é ameaça no cenário."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Fraqueza e força.",
+          "rationale": "O segundo fator não é interno."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Fraqueza e oportunidade.",
+          "rationale": "A limitação é interna; a condição favorável de demanda é externa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0302",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "perguntar fator legal diretamente",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual situação exemplifica um fator legal do ambiente externo de uma empresa?",
+      "format": "Questão objetiva",
+      "correct": "Alteração da legislação aplicável à atividade econômica.",
+      "originalAnswer": "D",
+      "why": "A legislação é uma condição externa de natureza legal.",
+      "options": [
+        "Mudança no estilo de vida dos consumidores.",
+        "Introdução de uma tecnologia no setor.",
+        "Variação na renda disponível das famílias.",
+        "Alteração da legislação aplicável à atividade econômica.",
+        "Redução da capacidade produtiva própria."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Mudança no estilo de vida dos consumidores.",
+          "rationale": "É fator social ou cultural."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Introdução de uma tecnologia no setor.",
+          "rationale": "É fator tecnológico."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Variação na renda disponível das famílias.",
+          "rationale": "É fator econômico."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Alteração da legislação aplicável à atividade econômica.",
+          "rationale": "A legislação é uma condição externa de natureza legal."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Redução da capacidade produtiva própria.",
+          "rationale": "É condição interna da empresa."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0400",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "leitura numérica simples",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "A distinção entre ambiente interno e externo na análise ambiental depende principalmente de qual critério?",
+      "format": "Questão objetiva",
+      "correct": "Origem do fator em relação à organização.",
+      "originalAnswer": "A",
+      "why": "Recursos e condições próprias são internos; condições do contexto são externas.",
+      "options": [
+        "Origem do fator em relação à organização.",
+        "Intensidade do efeito sobre as vendas.",
+        "Prazo de manifestação do fator.",
+        "Possibilidade de expressar o fator em números.",
+        "Ordem em que o fator foi identificado."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Origem do fator em relação à organização.",
+          "rationale": "Recursos e condições próprias são internos; condições do contexto são externas."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Intensidade do efeito sobre as vendas.",
+          "rationale": "A intensidade não determina a origem."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Prazo de manifestação do fator.",
+          "rationale": "Ambos os ambientes podem produzir efeitos imediatos ou futuros."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Possibilidade de expressar o fator em números.",
+          "rationale": "Ambos podem conter informações quantitativas ou qualitativas."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Ordem em que o fator foi identificado.",
+          "rationale": "A sequência da identificação não define sua origem."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0446",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "abertura desnecessária",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Uma alteração tecnológica no setor e uma deficiência na estrutura operacional da empresa devem ser examinadas, respectivamente, em quais ambientes?",
+      "format": "Questão objetiva",
+      "correct": "Externo e interno.",
+      "originalAnswer": "B",
+      "why": "A primeira ocorre no setor; a segunda caracteriza a organização.",
+      "options": [
+        "Interno e externo.",
+        "Externo e interno.",
+        "Interno e interno.",
+        "Externo e externo.",
+        "Somente no mercado consumidor."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Interno e externo.",
+          "rationale": "Inverte as origens dos fatores."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Externo e interno.",
+          "rationale": "A primeira ocorre no setor; a segunda caracteriza a organização."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Interno e interno.",
+          "rationale": "A alteração setorial é externa."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Externo e externo.",
+          "rationale": "A deficiência própria é interna."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Somente no mercado consumidor.",
+          "rationale": "A análise ambiental é mais ampla que o mercado consumidor."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0646",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "definição direta de força",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Na análise SWOT, uma força caracteriza-se por ser:",
+      "format": "Questão objetiva",
+      "correct": "Uma condição interna favorável ao desempenho da organização.",
+      "originalAnswer": "A",
+      "why": "Força designa capacidade ou condição favorável da própria empresa.",
+      "options": [
+        "Uma condição interna favorável ao desempenho da organização.",
+        "Uma condição externa favorável.",
+        "Uma condição interna desfavorável.",
+        "Uma condição externa desfavorável.",
+        "Uma meta numérica estabelecida para o futuro."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Uma condição interna favorável ao desempenho da organização.",
+          "rationale": "Força designa capacidade ou condição favorável da própria empresa."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Uma condição externa favorável.",
+          "rationale": "Corresponde a oportunidade."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Uma condição interna desfavorável.",
+          "rationale": "Corresponde a fraqueza."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Uma condição externa desfavorável.",
+          "rationale": "Corresponde a ameaça."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Uma meta numérica estabelecida para o futuro.",
+          "rationale": "Meta expressa um resultado pretendido, não um quadrante da SWOT."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0727",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "quadro repetido",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Ao analisar tendências do ambiente externo, qual cuidado é necessário antes de classificá-las como oportunidades?",
+      "format": "Questão objetiva",
+      "correct": "Avaliar se podem favorecer efetivamente o negócio e se o empreendimento pode aproveitá-las.",
+      "originalAnswer": "E",
+      "why": "O roteiro orienta verificar se a oportunidade é real e viável para o empreendimento.",
+      "options": [
+        "Classificar toda tendência como ameaça até que se concretize.",
+        "Considerar apenas os recursos internos existentes.",
+        "Tratar crescimento de mercado como garantia de vendas.",
+        "Substituir a análise ambiental pela definição de metas.",
+        "Avaliar se podem favorecer efetivamente o negócio e se o empreendimento pode aproveitá-las."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Classificar toda tendência como ameaça até que se concretize.",
+          "rationale": "Tendências podem ser favoráveis ou desfavoráveis."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Considerar apenas os recursos internos existentes.",
+          "rationale": "A avaliação também depende da condição externa."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Tratar crescimento de mercado como garantia de vendas.",
+          "rationale": "Uma condição favorável não garante resultados."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Substituir a análise ambiental pela definição de metas.",
+          "rationale": "As metas não substituem o diagnóstico."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Avaliar se podem favorecer efetivamente o negócio e se o empreendimento pode aproveitá-las.",
+          "rationale": "O roteiro orienta verificar se a oportunidade é real e viável para o empreendimento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0789",
+      "chapter": 2,
+      "previousRound": 12,
+      "previousNote": "definição de fator social/cultural",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual alternativa corresponde a um fator social e cultural do ambiente externo?",
+      "format": "Questão objetiva",
+      "correct": "Mudanças nos hábitos de consumo da população.",
+      "originalAnswer": "C",
+      "why": "Hábitos sociais e culturais integram o contexto externo.",
+      "options": [
+        "Mudança na legislação de rotulagem.",
+        "Variação de juros na economia.",
+        "Mudanças nos hábitos de consumo da população.",
+        "Falha na organização dos estoques próprios.",
+        "Desenvolvimento de uma nova tecnologia de produção no setor."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Mudança na legislação de rotulagem.",
+          "rationale": "É fator legal."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Variação de juros na economia.",
+          "rationale": "É fator econômico."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Mudanças nos hábitos de consumo da população.",
+          "rationale": "Hábitos sociais e culturais integram o contexto externo."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Falha na organização dos estoques próprios.",
+          "rationale": "É condição interna."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Desenvolvimento de uma nova tecnologia de produção no setor.",
+          "rationale": "É fator tecnológico."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0344",
+      "chapter": 3,
+      "previousRound": 12,
+      "previousNote": "leitura de máximo pouco conceitual",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual conjunto de informações é pertinente à análise do mercado consumidor segundo o roteiro?",
+      "format": "Questão objetiva",
+      "correct": "Distribuição geográfica, fatores decisivos de compra, tamanho e perspectivas de crescimento do mercado.",
+      "originalAnswer": "C",
+      "why": "Esses aspectos caracterizam a demanda e são expressamente indicados.",
+      "options": [
+        "Prazos de entrega, localização e condições de negociação dos fornecedores.",
+        "Porte, diferenciais e preços praticados pelos concorrentes.",
+        "Distribuição geográfica, fatores decisivos de compra, tamanho e perspectivas de crescimento do mercado.",
+        "Cronograma, responsáveis e custos de execução das ações.",
+        "Reuniões de acompanhamento e evolução da lucratividade."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Prazos de entrega, localização e condições de negociação dos fornecedores.",
+          "rationale": "Caracterizam o mercado fornecedor."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Porte, diferenciais e preços praticados pelos concorrentes.",
+          "rationale": "Caracterizam o mercado concorrente."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Distribuição geográfica, fatores decisivos de compra, tamanho e perspectivas de crescimento do mercado.",
+          "rationale": "Esses aspectos caracterizam a demanda e são expressamente indicados."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Cronograma, responsáveis e custos de execução das ações.",
+          "rationale": "Pertencem ao plano de ação."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Reuniões de acompanhamento e evolução da lucratividade.",
+          "rationale": "São instrumentos de avaliação e controle."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0565",
+      "chapter": 3,
+      "previousRound": 12,
+      "previousNote": "finalidade do quadro de fornecedores",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual é a principal finalidade do quadro comparativo de fornecedores no plano de marketing?",
+      "format": "Questão objetiva",
+      "correct": "Avaliar comparativamente condições de fornecimento, como qualidade, preço e prazo de entrega.",
+      "originalAnswer": "D",
+      "why": "O roteiro prevê comparação de diversos critérios de fornecimento.",
+      "options": [
+        "Identificar exclusivamente o fornecedor de menor preço.",
+        "Determinar o perfil demográfico dos consumidores.",
+        "Mensurar a participação dos concorrentes no mercado.",
+        "Avaliar comparativamente condições de fornecimento, como qualidade, preço e prazo de entrega.",
+        "Definir estratégias de comunicação com o público-alvo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Identificar exclusivamente o fornecedor de menor preço.",
+          "rationale": "Preço é apenas um dos critérios."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Determinar o perfil demográfico dos consumidores.",
+          "rationale": "É tarefa da análise do público."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Mensurar a participação dos concorrentes no mercado.",
+          "rationale": "Trata de concorrência, não fornecimento."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Avaliar comparativamente condições de fornecimento, como qualidade, preço e prazo de entrega.",
+          "rationale": "O roteiro prevê comparação de diversos critérios de fornecimento."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Definir estratégias de comunicação com o público-alvo.",
+          "rationale": "É uma decisão de promoção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "6"
+      }
+    },
+    {
+      "id": "mkt26-0578",
+      "chapter": 3,
+      "previousRound": 12,
+      "previousNote": "cenário repetido; fatores de compra",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Por que os fatores decisivos de compra devem ser investigados na análise do mercado consumidor?",
+      "format": "Questão objetiva",
+      "correct": "Porque ajudam a compreender os atributos e condições considerados pelos clientes ao escolher uma oferta.",
+      "originalAnswer": "A",
+      "why": "O roteiro inclui preço, qualidade, marca, atendimento e outras condições como estímulos relevantes.",
+      "options": [
+        "Porque ajudam a compreender os atributos e condições considerados pelos clientes ao escolher uma oferta.",
+        "Porque substituem a estimativa do tamanho do mercado.",
+        "Porque determinam o custo de aquisição de matérias-primas.",
+        "Porque identificam exclusivamente as empresas concorrentes.",
+        "Porque dispensam a delimitação do público-alvo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Porque ajudam a compreender os atributos e condições considerados pelos clientes ao escolher uma oferta.",
+          "rationale": "O roteiro inclui preço, qualidade, marca, atendimento e outras condições como estímulos relevantes."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Porque substituem a estimativa do tamanho do mercado.",
+          "rationale": "Tamanho de mercado é outra informação necessária."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Porque determinam o custo de aquisição de matérias-primas.",
+          "rationale": "Esse custo diz respeito ao fornecimento."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Porque identificam exclusivamente as empresas concorrentes.",
+          "rationale": "Fatores de compra se referem ao comportamento do consumidor."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Porque dispensam a delimitação do público-alvo.",
+          "rationale": "O público-alvo continua necessário à análise."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5, 7"
+      }
+    },
+    {
+      "id": "mkt26-0597",
+      "chapter": 3,
+      "previousRound": 12,
+      "previousNote": "distinguir crescimento e dimensão",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Na análise do mercado consumidor, qual é a distinção entre tamanho do mercado e perspectivas de crescimento?",
+      "format": "Questão objetiva",
+      "correct": "O tamanho indica a dimensão do mercado; as perspectivas dizem respeito à sua possível evolução.",
+      "originalAnswer": "E",
+      "why": "São aspectos distintos da demanda enumerados no roteiro.",
+      "options": [
+        "Ambos representam exclusivamente o faturamento atual da empresa.",
+        "O tamanho indica crescimento futuro e as perspectivas indicam dimensão atual.",
+        "O tamanho corresponde ao número de fornecedores; as perspectivas, à concorrência.",
+        "As perspectivas tornam desnecessário conhecer a dimensão atual.",
+        "O tamanho indica a dimensão do mercado; as perspectivas dizem respeito à sua possível evolução."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Ambos representam exclusivamente o faturamento atual da empresa.",
+          "rationale": "O mercado é mais amplo que o faturamento próprio."
+        },
+        {
+          "originalLetter": "B",
+          "option": "O tamanho indica crescimento futuro e as perspectivas indicam dimensão atual.",
+          "rationale": "Inverte os conceitos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "O tamanho corresponde ao número de fornecedores; as perspectivas, à concorrência.",
+          "rationale": "Confunde mercados distintos."
+        },
+        {
+          "originalLetter": "D",
+          "option": "As perspectivas tornam desnecessário conhecer a dimensão atual.",
+          "rationale": "Ambas são informações complementares."
+        },
+        {
+          "originalLetter": "E",
+          "option": "O tamanho indica a dimensão do mercado; as perspectivas dizem respeito à sua possível evolução.",
+          "rationale": "São aspectos distintos da demanda enumerados no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0739",
+      "chapter": 3,
+      "previousRound": 12,
+      "previousNote": "definição direta do concorrente",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Segundo o roteiro, o mercado concorrente é constituído por:",
+      "format": "Questão objetiva",
+      "correct": "Pessoas e empresas que oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo.",
+      "originalAnswer": "E",
+      "why": "A definição articula semelhança da oferta e público atendido.",
+      "options": [
+        "Empresas que fornecem insumos para a atividade.",
+        "Pessoas que manifestam interesse em adquirir produtos.",
+        "Organizações de qualquer setor, independentemente do público ou da oferta.",
+        "Apenas empresas com produtos idênticos e preços iguais.",
+        "Pessoas e empresas que oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Empresas que fornecem insumos para a atividade.",
+          "rationale": "São fornecedores."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Pessoas que manifestam interesse em adquirir produtos.",
+          "rationale": "São potenciais consumidores."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Organizações de qualquer setor, independentemente do público ou da oferta.",
+          "rationale": "Não respeita os critérios de concorrência do roteiro."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Apenas empresas com produtos idênticos e preços iguais.",
+          "rationale": "Ofertas semelhantes também podem concorrer."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Pessoas e empresas que oferecem produtos ou serviços iguais ou semelhantes ao mesmo público-alvo.",
+          "rationale": "A definição articula semelhança da oferta e público atendido."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5"
+      }
+    },
+    {
+      "id": "mkt26-0124",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "definição de benefício",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Na segmentação comportamental, o que significa benefício procurado pelo consumidor?",
+      "format": "Questão objetiva",
+      "correct": "A vantagem ou resultado que o cliente busca ao adquirir ou utilizar a oferta.",
+      "originalAnswer": "B",
+      "why": "Benefícios procurados são um dos aspectos comportamentais listados no roteiro.",
+      "options": [
+        "A faixa etária do comprador.",
+        "A vantagem ou resultado que o cliente busca ao adquirir ou utilizar a oferta.",
+        "A região de residência do cliente.",
+        "A profissão exercida pelo consumidor.",
+        "A localização da unidade fornecedora."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "A faixa etária do comprador.",
+          "rationale": "É aspecto demográfico."
+        },
+        {
+          "originalLetter": "B",
+          "option": "A vantagem ou resultado que o cliente busca ao adquirir ou utilizar a oferta.",
+          "rationale": "Benefícios procurados são um dos aspectos comportamentais listados no roteiro."
+        },
+        {
+          "originalLetter": "C",
+          "option": "A região de residência do cliente.",
+          "rationale": "É aspecto geográfico."
+        },
+        {
+          "originalLetter": "D",
+          "option": "A profissão exercida pelo consumidor.",
+          "rationale": "É aspecto demográfico no roteiro."
+        },
+        {
+          "originalLetter": "E",
+          "option": "A localização da unidade fornecedora.",
+          "rationale": "É uma condição de fornecimento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0154",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "retirar abertura; evidências da persona",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual procedimento é mais coerente com a construção de uma persona?",
+      "format": "Questão objetiva",
+      "correct": "Criar uma representação fictícia do cliente ideal fundamentada em dados reais de comportamento e características dos clientes.",
+      "originalAnswer": "C",
+      "why": "O roteiro exige base real para a representação fictícia.",
+      "options": [
+        "Inventar um perfil sem investigar o público.",
+        "Limitar o perfil à localização geográfica do mercado.",
+        "Criar uma representação fictícia do cliente ideal fundamentada em dados reais de comportamento e características dos clientes.",
+        "Copiar a descrição de um concorrente.",
+        "Substituir a persona pelo cadastro de um fornecedor."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Inventar um perfil sem investigar o público.",
+          "rationale": "Ausência de dados contraria o roteiro."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Limitar o perfil à localização geográfica do mercado.",
+          "rationale": "A persona inclui comportamento, história, motivações e outros elementos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Criar uma representação fictícia do cliente ideal fundamentada em dados reais de comportamento e características dos clientes.",
+          "rationale": "O roteiro exige base real para a representação fictícia."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Copiar a descrição de um concorrente.",
+          "rationale": "Não caracteriza necessariamente os clientes da empresa."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Substituir a persona pelo cadastro de um fornecedor.",
+          "rationale": "Descreve um agente distinto do cliente."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8"
+      }
+    },
+    {
+      "id": "mkt26-0219",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "foco em motivação",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Ao descrever as motivações de uma persona, quais elementos devem receber atenção?",
+      "format": "Questão objetiva",
+      "correct": "Preocupações, desafios e necessidades do cliente representado.",
+      "originalAnswer": "E",
+      "why": "São os componentes de motivação apresentados no roteiro.",
+      "options": [
+        "CNPJ e endereço comercial da própria empresa.",
+        "Número de filiais dos concorrentes.",
+        "Prazo de entrega e negociação do fornecedor.",
+        "Orçamento total e cronograma das ações promocionais.",
+        "Preocupações, desafios e necessidades do cliente representado."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "CNPJ e endereço comercial da própria empresa.",
+          "rationale": "Identificam a empresa."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Número de filiais dos concorrentes.",
+          "rationale": "Caracteriza organizações concorrentes."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Prazo de entrega e negociação do fornecedor.",
+          "rationale": "São critérios de fornecimento."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Orçamento total e cronograma das ações promocionais.",
+          "rationale": "Pertencem ao plano de ação."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Preocupações, desafios e necessidades do cliente representado.",
+          "rationale": "São os componentes de motivação apresentados no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8"
+      }
+    },
+    {
+      "id": "mkt26-0250",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "ramo de atividade",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual característica é indicada para definir um público-alvo composto por pessoas jurídicas?",
+      "format": "Questão objetiva",
+      "correct": "Ramo de atividade das organizações.",
+      "originalAnswer": "C",
+      "why": "O ramo de atividade consta dos critérios para público empresarial.",
+      "options": [
+        "Faixa etária dos consumidores individuais.",
+        "Hobbies pessoais do comprador.",
+        "Ramo de atividade das organizações.",
+        "História de vida fictícia de um consumidor.",
+        "Frequência de compra de um indivíduo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Faixa etária dos consumidores individuais.",
+          "rationale": "É critério de pessoas físicas."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Hobbies pessoais do comprador.",
+          "rationale": "É elemento de perfil individual."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Ramo de atividade das organizações.",
+          "rationale": "O ramo de atividade consta dos critérios para público empresarial."
+        },
+        {
+          "originalLetter": "D",
+          "option": "História de vida fictícia de um consumidor.",
+          "rationale": "É elemento de persona individual."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Frequência de compra de um indivíduo.",
+          "rationale": "É informação comportamental individual, não o critério empresarial pedido."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8"
+      }
+    },
+    {
+      "id": "mkt26-0432",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "trecho repetido",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual alternativa diferencia corretamente público-alvo e persona?",
+      "format": "Questão objetiva",
+      "correct": "Público-alvo delimita de modo mais geral quem se deseja atender; persona representa um perfil fictício fundamentado em dados reais.",
+      "originalAnswer": "C",
+      "why": "O roteiro distingue a definição genérica e a representação detalhada.",
+      "options": [
+        "Ambos exigem somente nome e endereço de um cliente.",
+        "Persona é o segmento amplo e público-alvo é o personagem fictício.",
+        "Público-alvo delimita de modo mais geral quem se deseja atender; persona representa um perfil fictício fundamentado em dados reais.",
+        "Público-alvo define fornecedores e persona define concorrentes.",
+        "Persona dispensa pesquisa quando o público-alvo está delimitado."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Ambos exigem somente nome e endereço de um cliente.",
+          "rationale": "Reduz indevidamente os conceitos."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Persona é o segmento amplo e público-alvo é o personagem fictício.",
+          "rationale": "Inverte os conceitos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Público-alvo delimita de modo mais geral quem se deseja atender; persona representa um perfil fictício fundamentado em dados reais.",
+          "rationale": "O roteiro distingue a definição genérica e a representação detalhada."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Público-alvo define fornecedores e persona define concorrentes.",
+          "rationale": "Ambos se referem ao cliente."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Persona dispensa pesquisa quando o público-alvo está delimitado.",
+          "rationale": "A persona deve apoiar-se em dados reais."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7–8"
+      }
+    },
+    {
+      "id": "mkt26-0762",
+      "chapter": 4,
+      "previousRound": 12,
+      "previousNote": "definição demográfica",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual grupo contém apenas variáveis demográficas, conforme a classificação do roteiro?",
+      "format": "Questão objetiva",
+      "correct": "Faixa etária, renda e escolaridade.",
+      "originalAnswer": "B",
+      "why": "Os três elementos constam do recorte demográfico.",
+      "options": [
+        "Bairro, cidade e região.",
+        "Faixa etária, renda e escolaridade.",
+        "Estilo de vida, atitudes e interesses.",
+        "Frequência, ocasião e benefícios de compra.",
+        "Renda, bairro e frequência de compra."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Bairro, cidade e região.",
+          "rationale": "São variáveis geográficas."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Faixa etária, renda e escolaridade.",
+          "rationale": "Os três elementos constam do recorte demográfico."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Estilo de vida, atitudes e interesses.",
+          "rationale": "São atributos psicográficos."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Frequência, ocasião e benefícios de compra.",
+          "rationale": "São comportamentais."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Renda, bairro e frequência de compra.",
+          "rationale": "Combina dimensões demográfica, geográfica e comportamental."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "7"
+      }
+    },
+    {
+      "id": "mkt26-0282",
+      "chapter": 6,
+      "previousRound": 13,
+      "previousNote": "relevância versus mensurabilidade",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Na formulação de metas SMART, qual distinção existe entre relevância e mensurabilidade?",
+      "format": "Questão objetiva",
+      "correct": "Relevância diz respeito à pertinência da meta ao objetivo; mensurabilidade permite verificar o resultado.",
+      "originalAnswer": "E",
+      "why": "São critérios distintos: pertinência e possibilidade de medir.",
+      "options": [
+        "Relevância determina o prazo; mensurabilidade determina a importância.",
+        "Ambas significam exclusivamente estabelecer uma data.",
+        "Relevância garante que a meta seja alcançável.",
+        "Mensurabilidade substitui a necessidade de relevância.",
+        "Relevância diz respeito à pertinência da meta ao objetivo; mensurabilidade permite verificar o resultado."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Relevância determina o prazo; mensurabilidade determina a importância.",
+          "rationale": "Confunde temporalidade com relevância e inverte o sentido de medir."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Ambas significam exclusivamente estabelecer uma data.",
+          "rationale": "Data corresponde à temporalidade."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Relevância garante que a meta seja alcançável.",
+          "rationale": "Pertinência não garante viabilidade."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Mensurabilidade substitui a necessidade de relevância.",
+          "rationale": "Uma meta mensurável pode ser pouco pertinente."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Relevância diz respeito à pertinência da meta ao objetivo; mensurabilidade permite verificar o resultado.",
+          "rationale": "São critérios distintos: pertinência e possibilidade de medir."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10"
+      }
+    },
+    {
+      "id": "mkt26-0334",
+      "chapter": 6,
+      "previousRound": 13,
+      "previousNote": "alcançabilidade",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Uma meta SMART é alcançável quando:",
+      "format": "Questão objetiva",
+      "correct": "É compatível com as condições e possibilidades de realização da empresa.",
+      "originalAnswer": "A",
+      "why": "O roteiro exige que as metas não sejam impossíveis de atingir.",
+      "options": [
+        "É compatível com as condições e possibilidades de realização da empresa.",
+        "Possui prazo definido, mesmo que inviável.",
+        "É expressa em números, independentemente da possibilidade de execução.",
+        "É importante para a empresa, ainda que impossível.",
+        "Pode ser compreendida sem especificar o resultado desejado."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "É compatível com as condições e possibilidades de realização da empresa.",
+          "rationale": "O roteiro exige que as metas não sejam impossíveis de atingir."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Possui prazo definido, mesmo que inviável.",
+          "rationale": "Prazo caracteriza temporalidade, não viabilidade."
+        },
+        {
+          "originalLetter": "C",
+          "option": "É expressa em números, independentemente da possibilidade de execução.",
+          "rationale": "A quantificação não torna a meta alcançável."
+        },
+        {
+          "originalLetter": "D",
+          "option": "É importante para a empresa, ainda que impossível.",
+          "rationale": "Relevância não elimina a exigência de viabilidade."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Pode ser compreendida sem especificar o resultado desejado.",
+          "rationale": "Clareza isolada não garante alcançabilidade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10"
+      }
+    },
+    {
+      "id": "mkt26-0694",
+      "chapter": 6,
+      "previousRound": 13,
+      "previousNote": "temporalidade",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual elemento evidencia especificamente o critério temporal de uma meta SMART?",
+      "format": "Questão objetiva",
+      "correct": "A definição de uma data ou prazo para alcançar o resultado.",
+      "originalAnswer": "C",
+      "why": "A temporalidade exige prazo explícito.",
+      "options": [
+        "A importância estratégica do resultado.",
+        "A possibilidade de realizar a meta com os recursos disponíveis.",
+        "A definição de uma data ou prazo para alcançar o resultado.",
+        "O indicador numérico adotado para medir o resultado.",
+        "A descrição precisa do resultado pretendido."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "A importância estratégica do resultado.",
+          "rationale": "Corresponde à relevância."
+        },
+        {
+          "originalLetter": "B",
+          "option": "A possibilidade de realizar a meta com os recursos disponíveis.",
+          "rationale": "Corresponde à alcançabilidade."
+        },
+        {
+          "originalLetter": "C",
+          "option": "A definição de uma data ou prazo para alcançar o resultado.",
+          "rationale": "A temporalidade exige prazo explícito."
+        },
+        {
+          "originalLetter": "D",
+          "option": "O indicador numérico adotado para medir o resultado.",
+          "rationale": "Corresponde à mensurabilidade."
+        },
+        {
+          "originalLetter": "E",
+          "option": "A descrição precisa do resultado pretendido.",
+          "rationale": "Corresponde à especificidade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0365",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousNote": "desconto no preço",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No composto de marketing, a definição de uma política de descontos pertence principalmente a qual elemento?",
+      "format": "Questão objetiva",
+      "correct": "Preço.",
+      "originalAnswer": "C",
+      "why": "O roteiro inclui políticas de desconto nas decisões de preço.",
+      "options": [
+        "Produto.",
+        "Praça.",
+        "Preço.",
+        "Promoção.",
+        "Posicionamento."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Produto.",
+          "rationale": "Produto envolve características, benefícios e serviços agregados."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Praça.",
+          "rationale": "Praça envolve distribuição e pontos de venda."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Preço.",
+          "rationale": "O roteiro inclui políticas de desconto nas decisões de preço."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Promoção.",
+          "rationale": "Comunicar uma oferta é promoção, mas definir a política de descontos é preço."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Posicionamento.",
+          "rationale": "É uma decisão de imagem e diferenciação, não o P solicitado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0474",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousNote": "classificação da assistência",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "A inclusão de assistência técnica como serviço agregado à oferta é uma decisão de qual elemento dos 4 Ps?",
+      "format": "Questão objetiva",
+      "correct": "Produto.",
+      "originalAnswer": "E",
+      "why": "O roteiro lista assistência e garantia entre os serviços agregados ao produto.",
+      "options": [
+        "Preço.",
+        "Praça.",
+        "Promoção.",
+        "Controle.",
+        "Produto."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Preço.",
+          "rationale": "Trata da política comercial e cobrança."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Praça.",
+          "rationale": "Trata da distribuição e da região de atuação."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Promoção.",
+          "rationale": "Trata da comunicação e ações promocionais."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Controle.",
+          "rationale": "É uma fase de acompanhamento, não um dos 4 Ps."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Produto.",
+          "rationale": "O roteiro lista assistência e garantia entre os serviços agregados ao produto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0612",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousNote": "classificação da embalagem",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No composto de marketing, a definição do design da embalagem é classificada principalmente como decisão de:",
+      "format": "Questão objetiva",
+      "correct": "Produto.",
+      "originalAnswer": "E",
+      "why": "O roteiro inclui o design do produto e da embalagem nesse elemento.",
+      "options": [
+        "Preço.",
+        "Praça.",
+        "Promoção.",
+        "Avaliação.",
+        "Produto."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Preço.",
+          "rationale": "Define a política comercial."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Praça.",
+          "rationale": "Define canais e logística de distribuição."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Promoção.",
+          "rationale": "Pode comunicar a marca, mas o design da embalagem está listado em produto."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Avaliação.",
+          "rationale": "Verifica resultados, não é um dos 4 Ps."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Produto.",
+          "rationale": "O roteiro inclui o design do produto e da embalagem nesse elemento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0780",
+      "chapter": 7,
+      "previousRound": 13,
+      "previousNote": "leitura numérica simples",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual alternativa contém apenas decisões de preço segundo o roteiro?",
+      "format": "Questão objetiva",
+      "correct": "Modelo de cobrança, política de descontos e condições de pagamento.",
+      "originalAnswer": "D",
+      "why": "As três decisões estão listadas no P de preço.",
+      "options": [
+        "Design da embalagem, garantia e descontos.",
+        "Canais, frete e condições de pagamento.",
+        "Propaganda, publicidade e descontos.",
+        "Modelo de cobrança, política de descontos e condições de pagamento.",
+        "Qualidade, linhas de produtos e modelo de cobrança."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Design da embalagem, garantia e descontos.",
+          "rationale": "Embalagem e garantia são produto."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Canais, frete e condições de pagamento.",
+          "rationale": "Canais e frete são praça."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Propaganda, publicidade e descontos.",
+          "rationale": "Propaganda e publicidade são promoção."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Modelo de cobrança, política de descontos e condições de pagamento.",
+          "rationale": "As três decisões estão listadas no P de preço."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Qualidade, linhas de produtos e modelo de cobrança.",
+          "rationale": "Qualidade e linhas são produto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0462",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousNote": "tabela repetida",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Uma empresa decide ampliar os pontos de venda e divulgar a oferta nas redes sociais. Essas ações pertencem, respectivamente, a:",
+      "format": "Questão objetiva",
+      "correct": "Praça e promoção.",
+      "originalAnswer": "D",
+      "why": "Pontos de venda dizem respeito à distribuição; redes sociais são instrumento promocional.",
+      "options": [
+        "Produto e preço.",
+        "Promoção e praça.",
+        "Praça e preço.",
+        "Praça e promoção.",
+        "Produto e promoção."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Produto e preço.",
+          "rationale": "As decisões não modificam a oferta nem a política comercial."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Promoção e praça.",
+          "rationale": "Inverte as classificações."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Praça e preço.",
+          "rationale": "Divulgação não determina preço."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Praça e promoção.",
+          "rationale": "Pontos de venda dizem respeito à distribuição; redes sociais são instrumento promocional."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Produto e promoção.",
+          "rationale": "Pontos de venda são praça."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0502",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousNote": "distinguir coberturas diretamente",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual distinção entre cobertura de distribuição e ações de promoção está de acordo com o roteiro?",
+      "format": "Questão objetiva",
+      "correct": "Cobertura define o alcance da distribuição; promoção organiza a comunicação e as ações promocionais.",
+      "originalAnswer": "A",
+      "why": "Cobertura pertence à praça, enquanto comunicação pertence à promoção.",
+      "options": [
+        "Cobertura define o alcance da distribuição; promoção organiza a comunicação e as ações promocionais.",
+        "Cobertura é o volume de propaganda e promoção é a escolha de canais logísticos.",
+        "Ambas se restringem à política de preço.",
+        "Cobertura significa definir embalagem e promoção significa definir garantia.",
+        "Promoção dispensa a definição de regiões de venda."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Cobertura define o alcance da distribuição; promoção organiza a comunicação e as ações promocionais.",
+          "rationale": "Cobertura pertence à praça, enquanto comunicação pertence à promoção."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Cobertura é o volume de propaganda e promoção é a escolha de canais logísticos.",
+          "rationale": "Inverte as funções."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Ambas se restringem à política de preço.",
+          "rationale": "Nenhuma se restringe ao preço."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Cobertura significa definir embalagem e promoção significa definir garantia.",
+          "rationale": "Embalagem e garantia integram produto."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Promoção dispensa a definição de regiões de venda.",
+          "rationale": "São decisões complementares do composto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0625",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousNote": "definição de canal",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "O que representa um canal de distribuição nas decisões de praça?",
+      "format": "Questão objetiva",
+      "correct": "O meio pelo qual a oferta chega ao mercado consumidor.",
+      "originalAnswer": "B",
+      "why": "Canais de distribuição integram a forma de disponibilização do produto ou serviço.",
+      "options": [
+        "O critério de definição do preço final.",
+        "O meio pelo qual a oferta chega ao mercado consumidor.",
+        "O benefício central da oferta.",
+        "O slogan utilizado para comunicar a marca.",
+        "O indicador utilizado para medir a lucratividade."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "O critério de definição do preço final.",
+          "rationale": "É uma decisão de preço."
+        },
+        {
+          "originalLetter": "B",
+          "option": "O meio pelo qual a oferta chega ao mercado consumidor.",
+          "rationale": "Canais de distribuição integram a forma de disponibilização do produto ou serviço."
+        },
+        {
+          "originalLetter": "C",
+          "option": "O benefício central da oferta.",
+          "rationale": "É decisão de produto."
+        },
+        {
+          "originalLetter": "D",
+          "option": "O slogan utilizado para comunicar a marca.",
+          "rationale": "É elemento de comunicação e identidade."
+        },
+        {
+          "originalLetter": "E",
+          "option": "O indicador utilizado para medir a lucratividade.",
+          "rationale": "É instrumento de avaliação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0734",
+      "chapter": 8,
+      "previousRound": 13,
+      "previousNote": "classificação de feiras no exemplo p.11",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No exemplo da empresa Uniformes Trabalhe Bem, a participação em feiras, palestras e rodadas de negócios está inserida em qual estratégia?",
+      "format": "Questão objetiva",
+      "correct": "Promoção.",
+      "originalAnswer": "E",
+      "why": "O roteiro apresenta expressamente essa ação no grupo de promoção.",
+      "options": [
+        "Produto.",
+        "Preço.",
+        "Praça.",
+        "Avaliação e controle.",
+        "Promoção."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Produto.",
+          "rationale": "No exemplo, produto reúne ações relativas à oferta e seus serviços."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Preço.",
+          "rationale": "No exemplo, preço reúne preços promocionais e análise de custos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Praça.",
+          "rationale": "A atividade descrita aparece em promoção no exemplo, não em distribuição."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Avaliação e controle.",
+          "rationale": "A participação é uma ação estratégica, não uma medida de acompanhamento."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Promoção.",
+          "rationale": "O roteiro apresenta expressamente essa ação no grupo de promoção."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11"
+      }
+    },
+    {
+      "id": "mkt26-0575",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousNote": "distinguir indicadores sem extrapolar",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual alternativa diferencia corretamente o acompanhamento do faturamento e do índice de lucratividade no controle de marketing?",
+      "format": "Questão objetiva",
+      "correct": "O faturamento acompanha a receita de vendas; a lucratividade é outro indicador do desempenho econômico do negócio.",
+      "originalAnswer": "B",
+      "why": "O roteiro lista a evolução do faturamento e do índice de lucratividade como controles distintos.",
+      "options": [
+        "São nomes diferentes para o mesmo indicador.",
+        "O faturamento acompanha a receita de vendas; a lucratividade é outro indicador do desempenho econômico do negócio.",
+        "Ambos medem exclusivamente reclamações de clientes.",
+        "Faturamento mede o prazo das ações e lucratividade mede o número de reuniões.",
+        "Acompanhá-los elimina a necessidade de avaliar vendas."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "São nomes diferentes para o mesmo indicador.",
+          "rationale": "O roteiro os apresenta separadamente."
+        },
+        {
+          "originalLetter": "B",
+          "option": "O faturamento acompanha a receita de vendas; a lucratividade é outro indicador do desempenho econômico do negócio.",
+          "rationale": "O roteiro lista a evolução do faturamento e do índice de lucratividade como controles distintos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Ambos medem exclusivamente reclamações de clientes.",
+          "rationale": "Reclamações constituem outro instrumento de controle."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Faturamento mede o prazo das ações e lucratividade mede o número de reuniões.",
+          "rationale": "Nenhum dos dois corresponde a essas medidas."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Acompanhá-los elimina a necessidade de avaliar vendas.",
+          "rationale": "Relatórios de vendas também são previstos no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0689",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousNote": "periodicidade",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Por que o roteiro recomenda reuniões periódicas da equipe na fase de avaliação e controle?",
+      "format": "Questão objetiva",
+      "correct": "Para acompanhar o andamento das estratégias e identificar correções necessárias em tempo oportuno.",
+      "originalAnswer": "E",
+      "why": "Reuniões periódicas são indicadas entre os mecanismos de avaliação e controle.",
+      "options": [
+        "Para substituir todas as demais formas de mensuração.",
+        "Para impedir alterações no plano inicialmente estabelecido.",
+        "Para definir somente a identidade visual da empresa.",
+        "Para eliminar a necessidade de estabelecer objetivos.",
+        "Para acompanhar o andamento das estratégias e identificar correções necessárias em tempo oportuno."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Para substituir todas as demais formas de mensuração.",
+          "rationale": "O roteiro lista vários mecanismos complementares."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Para impedir alterações no plano inicialmente estabelecido.",
+          "rationale": "O controle permite corrigir e atualizar o plano."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Para definir somente a identidade visual da empresa.",
+          "rationale": "Identidade é uma decisão de marca."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Para eliminar a necessidade de estabelecer objetivos.",
+          "rationale": "Os objetivos são referência para o controle."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Para acompanhar o andamento das estratégias e identificar correções necessárias em tempo oportuno.",
+          "rationale": "Reuniões periódicas são indicadas entre os mecanismos de avaliação e controle."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14"
+      }
+    },
+    {
+      "id": "mkt26-0778",
+      "chapter": 10,
+      "previousRound": 14,
+      "previousNote": "leitura numérica repetida",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual é a função de comparar os resultados observados com os objetivos do plano de marketing?",
+      "format": "Questão objetiva",
+      "correct": "Identificar desvios e orientar correções nas estratégias e ações.",
+      "originalAnswer": "E",
+      "why": "A avaliação permite verificar o andamento e corrigir o necessário.",
+      "options": [
+        "Garantir que toda meta tenha sido cumprida apenas pela execução.",
+        "Substituir os objetivos por tarefas administrativas.",
+        "Encerrar o acompanhamento após a primeira medição.",
+        "Avaliar somente o custo das ações, sem considerar resultados.",
+        "Identificar desvios e orientar correções nas estratégias e ações."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Garantir que toda meta tenha sido cumprida apenas pela execução.",
+          "rationale": "Executar não equivale a alcançar o resultado."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Substituir os objetivos por tarefas administrativas.",
+          "rationale": "Objetivos permanecem referências."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Encerrar o acompanhamento após a primeira medição.",
+          "rationale": "O roteiro prevê evolução constante."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Avaliar somente o custo das ações, sem considerar resultados.",
+          "rationale": "O controle deve considerar os objetivos e os resultados."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Identificar desvios e orientar correções nas estratégias e ações.",
+          "rationale": "A avaliação permite verificar o andamento e corrigir o necessário."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15"
+      }
+    },
+    {
+      "id": "mkt26-0278",
+      "chapter": 11,
+      "previousRound": 14,
+      "previousNote": "referência e resultado",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "No PDCA, qual é a relação entre o planejado e o realizado na etapa Check?",
+      "format": "Questão objetiva",
+      "correct": "O planejado estabelece a referência; o realizado é medido e comparado com ela.",
+      "originalAnswer": "B",
+      "why": "Check verifica os resultados em relação a objetivos e padrões esperados.",
+      "options": [
+        "O realizado deve ser ignorado se as ações foram executadas.",
+        "O planejado estabelece a referência; o realizado é medido e comparado com ela.",
+        "O planejado substitui os dados observados.",
+        "Ambos devem ser definidos somente em Act.",
+        "A comparação pertence exclusivamente a Do."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "O realizado deve ser ignorado se as ações foram executadas.",
+          "rationale": "Check exige medição dos resultados."
+        },
+        {
+          "originalLetter": "B",
+          "option": "O planejado estabelece a referência; o realizado é medido e comparado com ela.",
+          "rationale": "Check verifica os resultados em relação a objetivos e padrões esperados."
+        },
+        {
+          "originalLetter": "C",
+          "option": "O planejado substitui os dados observados.",
+          "rationale": "A verificação depende da comparação."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Ambos devem ser definidos somente em Act.",
+          "rationale": "Plan estabelece objetivos; Check mede e compara."
+        },
+        {
+          "originalLetter": "E",
+          "option": "A comparação pertence exclusivamente a Do.",
+          "rationale": "Do implementa ações; Check verifica."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0369",
+      "chapter": 11,
+      "previousRound": 14,
+      "previousNote": "Check e Act",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual alternativa distingue corretamente Check e Act no ciclo PDCA?",
+      "format": "Questão objetiva",
+      "correct": "Check verifica os resultados; Act identifica e executa correções para a melhoria contínua.",
+      "originalAnswer": "E",
+      "why": "A distinção corresponde às etapas descritas no roteiro.",
+      "options": [
+        "Check executa as ações iniciais; Act define os objetivos.",
+        "Check corrige os desvios; Act mede os resultados.",
+        "Check e Act são etapas de elaboração do sumário.",
+        "Check encerra o ciclo e torna Act dispensável.",
+        "Check verifica os resultados; Act identifica e executa correções para a melhoria contínua."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Check executa as ações iniciais; Act define os objetivos.",
+          "rationale": "Essas funções correspondem a Do e Plan."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Check corrige os desvios; Act mede os resultados.",
+          "rationale": "Inverte as funções."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Check e Act são etapas de elaboração do sumário.",
+          "rationale": "Não se relacionam à redação do sumário."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Check encerra o ciclo e torna Act dispensável.",
+          "rationale": "O ciclo inclui correções e aplicação contínua."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Check verifica os resultados; Act identifica e executa correções para a melhoria contínua.",
+          "rationale": "A distinção corresponde às etapas descritas no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0448",
+      "chapter": 11,
+      "previousRound": 14,
+      "previousNote": "continuidade do ciclo",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Por que o PDCA deve ser aplicado de maneira contínua ao plano de marketing?",
+      "format": "Questão objetiva",
+      "correct": "Porque a verificação e as correções alimentam a melhoria contínua do processo.",
+      "originalAnswer": "D",
+      "why": "O roteiro destaca o caráter cíclico e a evolução constante.",
+      "options": [
+        "Porque a primeira execução elimina a necessidade de avaliar resultados.",
+        "Porque os objetivos devem permanecer indefinidos.",
+        "Porque as correções devem ser evitadas após a implantação.",
+        "Porque a verificação e as correções alimentam a melhoria contínua do processo.",
+        "Porque a execução é a única etapa necessária."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Porque a primeira execução elimina a necessidade de avaliar resultados.",
+          "rationale": "Contraria a etapa Check."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Porque os objetivos devem permanecer indefinidos.",
+          "rationale": "Plan exige objetivos."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Porque as correções devem ser evitadas após a implantação.",
+          "rationale": "Act prevê correções."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Porque a verificação e as correções alimentam a melhoria contínua do processo.",
+          "rationale": "O roteiro destaca o caráter cíclico e a evolução constante."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Porque a execução é a única etapa necessária.",
+          "rationale": "O PDCA possui quatro etapas complementares."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15"
+      }
+    },
+    {
+      "id": "mkt26-0638",
+      "chapter": 11,
+      "previousRound": 14,
+      "previousNote": "definição de Check",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual atividade caracteriza a etapa Check do PDCA?",
+      "format": "Questão objetiva",
+      "correct": "Monitorar e medir os resultados em relação aos objetivos e padrões esperados.",
+      "originalAnswer": "C",
+      "why": "É a função de verificação descrita no roteiro.",
+      "options": [
+        "Estabelecer os objetivos e as ações.",
+        "Implementar as ações necessárias.",
+        "Monitorar e medir os resultados em relação aos objetivos e padrões esperados.",
+        "Executar correções para promover melhoria.",
+        "Definir a identidade visual da empresa."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Estabelecer os objetivos e as ações.",
+          "rationale": "É Plan."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Implementar as ações necessárias.",
+          "rationale": "É Do."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Monitorar e medir os resultados em relação aos objetivos e padrões esperados.",
+          "rationale": "É a função de verificação descrita no roteiro."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Executar correções para promover melhoria.",
+          "rationale": "É Act."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Definir a identidade visual da empresa.",
+          "rationale": "É uma decisão de marketing, não a definição de Check."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    },
+    {
+      "id": "mkt26-0661",
+      "chapter": 11,
+      "previousRound": 14,
+      "previousNote": "definição de Do",
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "stem": "Qual atividade caracteriza a etapa Do do ciclo PDCA?",
+      "format": "Questão objetiva",
+      "correct": "Implementar as ações planejadas.",
+      "originalAnswer": "B",
+      "why": "Do corresponde a fazer ou executar.",
+      "options": [
+        "Estabelecer objetivos e ações.",
+        "Implementar as ações planejadas.",
+        "Medir os resultados em relação ao padrão.",
+        "Identificar e executar correções.",
+        "Encerrar definitivamente o processo."
+      ],
+      "optionRationales": [
+        {
+          "originalLetter": "A",
+          "option": "Estabelecer objetivos e ações.",
+          "rationale": "É Plan."
+        },
+        {
+          "originalLetter": "B",
+          "option": "Implementar as ações planejadas.",
+          "rationale": "Do corresponde a fazer ou executar."
+        },
+        {
+          "originalLetter": "C",
+          "option": "Medir os resultados em relação ao padrão.",
+          "rationale": "É Check."
+        },
+        {
+          "originalLetter": "D",
+          "option": "Identificar e executar correções.",
+          "rationale": "É Act."
+        },
+        {
+          "originalLetter": "E",
+          "option": "Encerrar definitivamente o processo.",
+          "rationale": "O PDCA é contínuo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15"
+      }
+    }
+  ]
+}
