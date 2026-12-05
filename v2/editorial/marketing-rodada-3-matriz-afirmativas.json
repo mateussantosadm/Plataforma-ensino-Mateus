@@ -7,7 +7,8 @@
   "source": "Roteiro Plano de Marketing-Atualizado.docx",
   "scope": "Análise de afirmativas e verdadeiro/falso; matriz de proposições julgada diretamente pelo roteiro. Exemplos são interpretações pedagógicas, não transcrições. U indica insuficiência de fonte ou ambiguidade.",
   "counts": {
-    "PENDENTE_CORRESPONDENCIA_COM_CATALOGO": 84
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 81,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 3
   },
   "matrices": [
     {
@@ -804,422 +805,3809 @@
     {
       "id": "mkt26-0080",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FVVVF",
+      "statementIndices": [
+        3,
+        4,
+        21,
+        6,
+        16
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Avaliação dos resultados — É concluída assim que a última tarefa prevista recebe baixa, mesmo sem medir resultados.\nII. Exemplo de apresentação da empresa — Uma ficha inclui nome, logomarca, endereço, CNPJ e sócios.\nIII. Ordem de redação — Coloca a síntese executiva depois de consolidadas as decisões do plano.\nIV. Exemplo de introdução do plano — O estudo apresenta as tendências da área e a dificuldade que motivou o plano.\nV. Objetivo geral do trabalho — Consiste em repetir o faturamento esperado como se fosse a entrega do trabalho.",
+      "correct": "I e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0172",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "VFFV",
+      "statementIndices": [
+        28,
+        14,
+        19,
+        9
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Sumário executivo — Sintetiza a situação, a direção estratégica e as ações do plano concluído.\nII. Introdução do plano — É a seção destinada a listar CNPJ, sócios e endereço como conteúdo central.\nIII. Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.\nIV. Exemplo de ordem de leitura — A gestora encontra a visão geral antes de ler os quadros detalhados.",
+      "correct": "I e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0265",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "VFVVV",
+      "statementIndices": [
+        21,
+        19,
+        23,
+        8,
+        26
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ordem de redação — Coloca a síntese executiva depois de consolidadas as decisões do plano.\nII. Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.\nIII. Planejamento de marketing — Diagnostica a situação e define o público, os objetivos e as estratégias.\nIV. Exemplo de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento.\nV. Problema de marketing — Delimita a dificuldade ou decisão que motiva a elaboração do plano.",
+      "correct": "I, III, IV e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III, IV e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0405",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        12,
+        7,
+        18,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Histórico empresarial — Seleciona acontecimentos que influenciaram a evolução do negócio.\nII. Exemplo de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.\nIII. Objetivos específicos do trabalho — Desdobram a finalidade do estudo em entregas que orientam a investigação.\nIV. Introdução do plano — É a seção destinada a listar CNPJ, sócios e endereço como conteúdo central.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0425",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FFFV",
+      "statementIndices": [
+        22,
+        1,
+        20,
+        5
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ordem de redação — Determina que toda seção seja escrita na ordem em que aparece ao leitor.\nII. Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.\nIII. Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva.\nIV. Exemplo de implementação de marketing — Uma oficina executa as tarefas de divulgação e ajusta a agenda conforme o plano.",
+      "correct": "F – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0478",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        14,
+        24,
+        2,
+        20
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Introdução do plano — É a seção destinada a listar CNPJ, sócios e endereço como conteúdo central.\nII. Planejamento de marketing — Limita-se a reduzir as diferenças já observadas depois da execução.\nIII. Avaliação dos resultados — Compara o observado com a referência planejada para decidir ajustes.\nIV. Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva.",
+      "correct": "F – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0523",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FFV",
+      "statementIndices": [
+        11,
+        1,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Histórico empresarial — Deve incluir toda data administrativa, independentemente do efeito sobre o negócio.\nII. Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.\nIII. Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico.",
+      "correct": "F – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0550",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "VVVFV",
+      "statementIndices": [
+        26,
+        10,
+        23,
+        15,
+        13
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Problema de marketing — Delimita a dificuldade ou decisão que motiva a elaboração do plano.\nII. Exemplo de sumário executivo — Uma página abre o relatório com seus achados e decisões centrais.\nIII. Planejamento de marketing — Diagnostica a situação e define o público, os objetivos e as estratégias.\nIV. Linha do tempo — Comprova a causa de cada mudança pela simples proximidade entre datas.\nV. Implementação de marketing — Coloca as estratégias planejadas em prática.",
+      "correct": "I, II, III e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II, III e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0623",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FFVFV",
+      "statementIndices": [
+        14,
+        27,
+        17,
+        25,
+        13
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Introdução do plano — É a seção destinada a listar CNPJ, sócios e endereço como conteúdo central.\nII. Sumário executivo — Funciona como diagnóstico preliminar e é concluído antes das outras seções.\nIII. Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico.\nIV. Problema de marketing — Corresponde a uma lista de peças de divulgação já aprovadas.\nV. Implementação de marketing — Coloca as estratégias planejadas em prática.",
+      "correct": "F – F – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "F – F – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0642",
       "chapter": 1,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 0,
+      "pages": "3–5, 13–15",
+      "truthVector": "FVVF",
+      "statementIndices": [
+        1,
+        5,
+        2,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.\nII. Exemplo de implementação de marketing — Uma oficina executa as tarefas de divulgação e ajusta a agenda conforme o plano.\nIII. Avaliação dos resultados — Compara o observado com a referência planejada para decidir ajustes.\nIV. Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0048",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFVV",
+      "statementIndices": [
+        37,
+        3,
+        1,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Resposta a uma ameaça — Prepara ações para reduzir a exposição ao fator adverso identificado.\nII. Ambiente interno — Abrange exclusivamente leis, tendências e decisões de outras empresas.\nIII. Ambiente externo — Reúne condições do contexto da empresa e dos mercados que a cercam.\nIV. Exemplo de oportunidade — Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.",
+      "correct": "I, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0121",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFVV",
+      "statementIndices": [
+        24,
+        35,
+        38,
+        13
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Fator legal — Abrange normas e requisitos aplicáveis à atividade.\nII. Oportunidade — É qualquer recurso interno bem avaliado pelos gestores.\nIII. Tendência de mercado — Indica uma direção de mudança que merece investigação.\nIV. Exemplo de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+      "correct": "II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0134",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FVVF",
+      "statementIndices": [
+        41,
+        16,
+        8,
+        36
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.\nII. Exemplo de fator político-econômico — Uma mudança de política econômica altera as despesas percebidas no setor.\nIII. Diagnóstico SWOT — Combina a origem do fator com seu efeito sobre a empresa.\nIV. Resposta a uma ameaça — Exige registrar o risco externo como fraqueza para que ele entre no plano de ação.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0149",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVFV",
+      "statementIndices": [
+        31,
+        15,
+        36,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Força — É uma condição interna favorável ao objetivo em análise.\nII. Exemplo de fator legal — Uma exigência do setor modifica a documentação necessária para operar.\nIII. Resposta a uma ameaça — Exige registrar o risco externo como fraqueza para que ele entre no plano de ação.\nIV. Exemplo de ambiente externo — Uma alteração no transporte regional afeta o abastecimento do setor.",
+      "correct": "I, II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0152",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        7,
+        14,
+        33,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Diagnóstico SWOT — Classifica todas as condições favoráveis como forças.\nII. Exemplo de fator ecológico — Um período prolongado de baixa chuva afeta a oferta local de um insumo.\nIII. Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.\nIV. Exemplo de ambiente externo — Uma alteração no transporte regional afeta o abastecimento do setor.",
+      "correct": "II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0163",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        2,
+        41,
+        5,
+        20
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ambiente externo — É composto apenas por decisões tomadas pela administração da empresa.\nII. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.\nIII. Ameaça — É uma condição externa desfavorável capaz de afetar o negócio.\nIV. Exemplo de tendência de mercado — Registros de vários períodos apontam uso crescente de retirada em loja.",
+      "correct": "F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0188",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        35,
+        6,
+        37,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Oportunidade — É qualquer recurso interno bem avaliado pelos gestores.\nII. Ameaça — É uma limitação da própria equipe classificada pelo seu grau de urgência.\nIII. Resposta a uma ameaça — Prepara ações para reduzir a exposição ao fator adverso identificado.\nIV. Exemplo de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região.",
+      "correct": "F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; III é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0190",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFVF",
+      "statementIndices": [
+        24,
+        36,
+        31,
+        30
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Fator legal — Abrange normas e requisitos aplicáveis à atividade.\nII. Resposta a uma ameaça — Exige registrar o risco externo como fraqueza para que ele entre no plano de ação.\nIII. Força — É uma condição interna favorável ao objetivo em análise.\nIV. Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+      "correct": "V – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; IV é falsa."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0244",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        28,
+        13,
+        34,
+        36
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Fator social e cultural — Abrange hábitos, costumes e práticas do público que afetam a demanda.\nII. Exemplo de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.\nIII. Fraqueza — É uma condição interna desfavorável ao objetivo.\nIV. Resposta a uma ameaça — Exige registrar o risco externo como fraqueza para que ele entre no plano de ação.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0276",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVVFF",
+      "statementIndices": [
+        8,
+        18,
+        34,
+        35,
+        30
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Diagnóstico SWOT — Combina a origem do fator com seu efeito sobre a empresa.\nII. Exemplo de força — A equipe consegue personalizar e entregar pequenos pedidos dentro do prazo.\nIII. Fraqueza — É uma condição interna desfavorável ao objetivo.\nIV. Oportunidade — É qualquer recurso interno bem avaliado pelos gestores.\nV. Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+      "correct": "IV e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0308",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFVVF",
+      "statementIndices": [
+        4,
+        39,
+        22,
+        16,
+        32
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ambiente interno — Reúne condições da estrutura, dos recursos e do funcionamento do próprio empreendimento.\nII. Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.\nIII. Fator ecológico — Abrange condições e preocupações ambientais com efeito sobre a atividade.\nIV. Exemplo de fator político-econômico — Uma mudança de política econômica altera as despesas percebidas no setor.\nV. Força — É uma mudança favorável de origem externa, como a nova procura do setor.",
+      "correct": "I, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0313",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        2,
+        12,
+        41,
+        18
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ambiente externo — É composto apenas por decisões tomadas pela administração da empresa.\nII. Exemplo de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.\nIII. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.\nIV. Exemplo de força — A equipe consegue personalizar e entregar pequenos pedidos dentro do prazo.",
+      "correct": "F – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira; III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0317",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        9,
+        32,
+        26,
+        20
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Evidência da SWOT — Autoriza registrar uma condição em qualquer quadrante quando não há dado.\nII. Força — É uma mudança favorável de origem externa, como a nova procura do setor.\nIII. Fator político-econômico — Relaciona decisões públicas e condições econômicas que podem afetar o negócio.\nIV. Exemplo de tendência de mercado — Registros de vários períodos apontam uso crescente de retirada em loja.",
+      "correct": "F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; III é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0326",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFVV",
+      "statementIndices": [
+        24,
+        33,
+        8,
+        12
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Fator legal — Abrange normas e requisitos aplicáveis à atividade.\nII. Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.\nIII. Diagnóstico SWOT — Combina a origem do fator com seu efeito sobre a empresa.\nIV. Exemplo de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.",
+      "correct": "V – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0385",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFV",
+      "statementIndices": [
+        7,
+        6,
+        10
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Diagnóstico SWOT — Classifica todas as condições favoráveis como forças.\nII. Ameaça — É uma limitação da própria equipe classificada pelo seu grau de urgência.\nIII. Evidência da SWOT — Registra fatos e seus efeitos para sustentar a classificação.",
+      "correct": "III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0433",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVFV",
+      "statementIndices": [
+        4,
+        15,
+        33,
+        21
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Ambiente interno — Reúne condições da estrutura, dos recursos e do funcionamento do próprio empreendimento.\nII. Exemplo de fator legal — Uma exigência do setor modifica a documentação necessária para operar.\nIII. Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.\nIV. Exemplo de viabilidade da oportunidade — A loja revisa estoque e equipe antes de tentar atender à procura adicional.",
+      "correct": "III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0489",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        27,
+        19,
+        41,
+        15
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Fator político-econômico — É definido pela quantidade de modelos disponíveis no estoque próprio.\nII. Exemplo de oportunidade — Um grupo de consumidores manifesta procura crescente por um serviço compatível com a oferta.\nIII. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.\nIV. Exemplo de fator legal — Uma exigência do setor modifica a documentação necessária para operar.",
+      "correct": "F – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira; III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0538",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVF",
+      "statementIndices": [
+        37,
+        10,
+        7
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Resposta a uma ameaça — Prepara ações para reduzir a exposição ao fator adverso identificado.\nII. Evidência da SWOT — Registra fatos e seus efeitos para sustentar a classificação.\nIII. Diagnóstico SWOT — Classifica todas as condições favoráveis como forças.",
+      "correct": "V – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0581",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVF",
+      "statementIndices": [
+        10,
+        31,
+        6
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Evidência da SWOT — Registra fatos e seus efeitos para sustentar a classificação.\nII. Força — É uma condição interna favorável ao objetivo em análise.\nIII. Ameaça — É uma limitação da própria equipe classificada pelo seu grau de urgência.",
+      "correct": "V – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0649",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VVFV",
+      "statementIndices": [
+        31,
+        14,
+        29,
+        16
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Força — É uma condição interna favorável ao objetivo em análise.\nII. Exemplo de fator ecológico — Um período prolongado de baixa chuva afeta a oferta local de um insumo.\nIII. Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.\nIV. Exemplo de fator político-econômico — Uma mudança de política econômica altera as despesas percebidas no setor.",
+      "correct": "V – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira; III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0685",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFFF",
+      "statementIndices": [
+        5,
+        23,
+        29,
+        35
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ameaça — É uma condição externa desfavorável capaz de afetar o negócio.\nII. Fator ecológico — É medido pela legibilidade das letras na logomarca.\nIII. Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.\nIV. Oportunidade — É qualquer recurso interno bem avaliado pelos gestores.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0691",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        25,
+        29,
+        1,
+        16
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Fator legal — É registrado como ação promocional porque afeta igualmente o mercado.\nII. Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.\nIII. Ambiente externo — Reúne condições do contexto da empresa e dos mercados que a cercam.\nIV. Exemplo de fator político-econômico — Uma mudança de política econômica altera as despesas percebidas no setor.",
+      "correct": "I e II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0730",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFFFF",
+      "statementIndices": [
+        26,
+        29,
+        30,
+        33,
+        41
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Fator político-econômico — Relaciona decisões públicas e condições econômicas que podem afetar o negócio.\nII. Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.\nIII. Fator tecnológico — Se restringe ao resultado de vendas do último mês.\nIV. Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.\nV. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.",
+      "correct": "V – F – F – F – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa."
+        },
+        {
+          "option": "V – V – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0743",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        30,
+        41,
+        10,
+        2
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Fator tecnológico — Se restringe ao resultado de vendas do último mês.\nII. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.\nIII. Evidência da SWOT — Registra fatos e seus efeitos para sustentar a classificação.\nIV. Ambiente externo — É composto apenas por decisões tomadas pela administração da empresa.",
+      "correct": "III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0769",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFV",
+      "statementIndices": [
+        1,
+        30,
+        28
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ambiente externo — Reúne condições do contexto da empresa e dos mercados que a cercam.\nII. Fator tecnológico — Se restringe ao resultado de vendas do último mês.\nIII. Fator social e cultural — Abrange hábitos, costumes e práticas do público que afetam a demanda.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0791",
       "chapter": 2,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5, 7",
+      "truthVector": "VFV",
+      "statementIndices": [
+        40,
+        9,
+        31
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Viabilidade da oportunidade — Exige verificar condições práticas de aproveitar a situação favorável e gerar resultados.\nII. Evidência da SWOT — Autoriza registrar uma condição em qualquer quadrante quando não há dado.\nIII. Força — É uma condição interna favorável ao objetivo em análise.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0042",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVVFV",
+      "statementIndices": [
+        40,
+        12,
+        2,
+        33,
+        16
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Tamanho do mercado — Indica o motivo individual que faz cada cliente escolher um fornecedor.\nII. Exemplo de quadro de concorrentes — As linhas recebem notas de qualidade, preço, promoção e localização pela mesma regra.\nIII. Diferencial competitivo — É um atributo distintivo relevante para o público e sustentado na comparação.\nIV. Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.\nV. Integração dos três mercados — Confronta o que o público valoriza, o que já existe e o que é viável entregar.",
+      "correct": "F – V – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "V – V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – V – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "F – V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0110",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        17,
+        33,
+        20,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Integração dos três mercados — Considera suficiente conhecer a qualidade do insumo para definir a proposta de mercado.\nII. Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.\nIII. Interpretação de um resultado — Explica o significado do dado para a decisão e delimita o que ele sustenta.\nIV. Exemplo de prazo de entrega do fornecedor — Uma loja que promete reposição rápida compara as datas possíveis para receber o insumo.",
+      "correct": "I e II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0132",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVVVV",
+      "statementIndices": [
+        21,
+        11,
+        26,
+        7,
+        38
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Interpretação de um resultado — Pode garantir a demanda futura com base em uma opinião favorável isolada.\nII. Exemplo de prazo de entrega do fornecedor — Uma loja que promete reposição rápida compara as datas possíveis para receber o insumo.\nIII. Mercado consumidor — Reúne pessoas ou empresas que compram o tipo de oferta analisado.\nIV. Exemplo de mercado concorrente — Uma loja digital entrega na mesma região e disputa compradores com o comércio físico.\nV. Quadro de fornecedores — Compara alternativas de fornecimento por qualidade, preço, entrega, negociação e localização.",
+      "correct": "F – V – V – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "F – V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – V – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0258",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVF",
+      "statementIndices": [
+        28,
+        16,
+        3
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Mercado fornecedor — Reúne os clientes que adquirem os produtos finais da empresa.\nII. Integração dos três mercados — Confronta o que o público valoriza, o que já existe e o que é viável entregar.\nIII. Escala de avaliação de zero a cinco — Atribui cinco a inexistente e zero a excelente para facilitar o preenchimento.",
+      "correct": "II, apenas.",
+      "optionChecks": [
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0321",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        4,
+        10,
+        20,
+        1
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Escala de avaliação de zero a cinco — Ordena inexistente, ruim, regular, bom, ótimo e excelente.\nII. Exemplo de perspectiva de crescimento — A gestão compara a evolução dos pedidos por período para planejar capacidade.\nIII. Interpretação de um resultado — Explica o significado do dado para a decisão e delimita o que ele sustenta.\nIV. Diferencial competitivo — É qualquer elogio à empresa, mesmo quando o benefício é comum às alternativas.",
+      "correct": "V – V – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é verdadeira; IV é falsa."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; IV é falsa."
+        },
+        {
+          "option": "V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira; IV é falsa."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira; III é verdadeira."
+        },
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0351",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VVFU",
+      "statementIndices": [
+        31,
+        9,
+        22,
+        13
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de tamanho do mercado — O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ]
     },
     {
       "id": "mkt26-0352",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VFVFF",
+      "statementIndices": [
+        34,
+        30,
+        2,
+        39,
+        37
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Prazo de entrega do fornecedor — Indica em quanto tempo o suprimento pode chegar à operação.\nII. Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.\nIII. Diferencial competitivo — É um atributo distintivo relevante para o público e sustentado na comparação.\nIV. Quadro de fornecedores — Resolve a escolha apenas pelo preço, ainda que o prazo inviabilize o lançamento.\nV. Quadro de concorrentes — Permite usar uma definição de qualidade para a empresa e outra para o concorrente.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0362",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VFF",
+      "statementIndices": [
+        38,
+        17,
+        24
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Quadro de fornecedores — Compara alternativas de fornecimento por qualidade, preço, entrega, negociação e localização.\nII. Integração dos três mercados — Considera suficiente conhecer a qualidade do insumo para definir a proposta de mercado.\nIII. Mercado concorrente — Inclui apenas lojas com o mesmo formato de operação e endereço próximo.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0449",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVVF",
+      "statementIndices": [
+        22,
+        8,
+        16,
+        37
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Localização do fornecedor — Determina por si só a qualidade do material fornecido.\nII. Exemplo de mercado consumidor — O estudo descreve quem procura um serviço de conserto, quando e por quê.\nIII. Integração dos três mercados — Confronta o que o público valoriza, o que já existe e o que é viável entregar.\nIV. Quadro de concorrentes — Permite usar uma definição de qualidade para a empresa e outra para o concorrente.",
+      "correct": "I e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão incorretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0452",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        37,
+        19,
+        15,
+        39
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Quadro de concorrentes — Permite usar uma definição de qualidade para a empresa e outra para o concorrente.\nII. Intenção declarada — Registra compras já concluídas e pode ser somada ao faturamento.\nIII. Fator decisivo de compra — Explica o atributo ou condição que pesa na escolha do consumidor.\nIV. Quadro de fornecedores — Resolve a escolha apenas pelo preço, ainda que o prazo inviabilize o lançamento.",
+      "correct": "F – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; III é verdadeira; IV é falsa."
+        },
+        {
+          "option": "F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira; IV é falsa."
+        },
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira; IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0529",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFFUV",
+      "statementIndices": [
+        1,
+        22,
+        19,
+        13,
+        25
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de tamanho do mercado — O estudo estima a quantidade de empresas do ramo instaladas na região de atuação."
+      ]
     },
     {
       "id": "mkt26-0591",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFVFV",
+      "statementIndices": [
+        21,
+        40,
+        38,
+        27,
+        4
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Interpretação de um resultado — Pode garantir a demanda futura com base em uma opinião favorável isolada.\nII. Tamanho do mercado — Indica o motivo individual que faz cada cliente escolher um fornecedor.\nIII. Quadro de fornecedores — Compara alternativas de fornecimento por qualidade, preço, entrega, negociação e localização.\nIV. Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.\nV. Escala de avaliação de zero a cinco — Ordena inexistente, ruim, regular, bom, ótimo e excelente.",
+      "correct": "III e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0663",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        14,
+        35,
+        23,
+        5
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada.\nII. Prazo de entrega do fornecedor — Representa unicamente o prazo concedido para pagar a compra.\nIII. Localização do fornecedor — É um dado da análise de fornecimento que pode afetar a logística.\nIV. Exemplo de escala de avaliação de zero a cinco — Um recurso ausente recebe zero e um recurso avaliado como ótimo recebe quatro.",
+      "correct": "III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0666",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVVV",
+      "statementIndices": [
+        27,
+        9,
+        18,
+        6
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.\nII. Exemplo de mercado fornecedor — O estudo compara quem pode entregar matéria-prima e prestar manutenção.\nIII. Intenção declarada — Expressa o interesse relatado nas condições da pesquisa.\nIV. Exemplo de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0671",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VFVFF",
+      "statementIndices": [
+        32,
+        3,
+        15,
+        35,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Pesquisa de mercado — Levanta e interpreta evidências para orientar decisões sobre o mercado.\nII. Escala de avaliação de zero a cinco — Atribui cinco a inexistente e zero a excelente para facilitar o preenchimento.\nIII. Fator decisivo de compra — Explica o atributo ou condição que pesa na escolha do consumidor.\nIV. Prazo de entrega do fornecedor — Representa unicamente o prazo concedido para pagar a compra.\nV. Localização do fornecedor — Determina por si só a qualidade do material fornecido.",
+      "correct": "V – F – V – F – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "V – F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa."
+        },
+        {
+          "option": "V – F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0678",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FVV",
+      "statementIndices": [
+        35,
+        36,
+        29
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Prazo de entrega do fornecedor — Representa unicamente o prazo concedido para pagar a compra.\nII. Quadro de concorrentes — Compara empresa e concorrentes pelos mesmos critérios observáveis.\nIII. Mercado fornecedor — Reúne quem disponibiliza os insumos e serviços necessários à atividade.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0741",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        14,
+        37,
+        25,
+        33
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada.\nII. Quadro de concorrentes — Permite usar uma definição de qualidade para a empresa e outra para o concorrente.\nIII. Mercado concorrente — Reúne ofertantes de soluções iguais ou semelhantes dirigidas a um público em comum.\nIV. Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.",
+      "correct": "I, II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0747",
       "chapter": 3,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 2,
+      "module": 1,
+      "pages": "5–6",
+      "truthVector": "VFFVF",
+      "statementIndices": [
+        15,
+        27,
+        17,
+        10,
+        3
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Fator decisivo de compra — Explica o atributo ou condição que pesa na escolha do consumidor.\nII. Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.\nIII. Integração dos três mercados — Considera suficiente conhecer a qualidade do insumo para definir a proposta de mercado.\nIV. Exemplo de perspectiva de crescimento — A gestão compara a evolução dos pedidos por período para planejar capacidade.\nV. Escala de avaliação de zero a cinco — Atribui cinco a inexistente e zero a excelente para facilitar o preenchimento.",
+      "correct": "V – F – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0037",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVFV",
+      "statementIndices": [
+        38,
+        31,
+        29,
+        41,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Recorte geográfico — É definido principalmente pela frequência com que o público compra.\nII. Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.\nIII. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.\nIV. Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.\nV. Frequência de compra — Indica com que regularidade o consumidor adquire a oferta.",
+      "correct": "F – F – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – F – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0044",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFFFV",
+      "statementIndices": [
+        44,
+        24,
+        19,
+        20,
+        34
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.\nII. Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.\nIII. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nIV. Local habitual de compra — Define a região em que todos os compradores residem.\nV. Recorte comportamental — Considera hábitos, frequência, benefícios, ocasiões, locais e estímulos de compra.",
+      "correct": "F – F – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0106",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        21,
+        15,
+        25,
+        4
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra.\nII. Exemplo de segmentação de mercado — A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.\nIII. Perfil da pessoa jurídica — Descreve o cliente empresarial por ramo, porte, filiais, tempo, localização e imagem.\nIV. Evidência da persona — Pode ser substituída pela escolha de um nome e de uma foto plausíveis.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0131",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVFF",
+      "statementIndices": [
+        22,
+        7,
+        20,
+        44
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.\nII. Exemplo de estímulo de compra — Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.\nIII. Local habitual de compra — Define a região em que todos os compradores residem.\nIV. Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.",
+      "correct": "II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0194",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        2,
+        38,
+        29,
+        10
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Benefício procurado — É o custo estimado da ação de distribuição.\nII. Recorte geográfico — É definido principalmente pela frequência com que o público compra.\nIII. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.\nIV. Exemplo de motivação da persona — A personagem precisa comprar depois do trabalho e quer reduzir tempo de espera.",
+      "correct": "III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0206",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVF",
+      "statementIndices": [
+        3,
+        37,
+        18
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.\nII. Recorte geográfico — Agrupa por região, cidade, bairro ou outra unidade espacial.\nIII. Frequência de compra — Indica necessariamente onde o comprador mora.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0214",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFVF",
+      "statementIndices": [
+        42,
+        38,
+        23,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.\nII. Recorte geográfico — É definido principalmente pela frequência com que o público compra.\nIII. Ocasião de compra — Identifica a situação que motiva uma compra específica.\nIV. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+      "correct": "V – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; IV é falsa."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa."
+        },
+        {
+          "option": "V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira; IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0252",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFFF",
+      "statementIndices": [
+        39,
+        38,
+        31,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Recorte psicográfico — Considera estilo de vida e atitudes do consumidor.\nII. Recorte geográfico — É definido principalmente pela frequência com que o público compra.\nIII. Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.\nIV. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.",
+      "correct": "V – F – F – F.",
+      "optionChecks": [
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; III é falsa; IV é falsa."
+        },
+        {
+          "option": "V – F – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0255",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFF",
+      "statementIndices": [
+        25,
+        19,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Perfil da pessoa jurídica — Descreve o cliente empresarial por ramo, porte, filiais, tempo, localização e imagem.\nII. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nIII. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0337",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        19,
+        36,
+        42,
+        13
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nII. Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.\nIII. Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.\nIV. Exemplo de recorte comportamental — Os clientes compram determinado item para presentear e preferem retirada rápida.",
+      "correct": "F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa."
+        },
+        {
+          "option": "F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0347",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFVFF",
+      "statementIndices": [
+        5,
+        19,
+        1,
+        44,
+        18
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Evidência da persona — Sustenta os detalhes relevantes da representação com dados observados.\nII. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nIII. Benefício procurado — É a vantagem que o cliente busca na oferta ou no atendimento.\nIV. Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.\nV. Frequência de compra — Indica necessariamente onde o comprador mora.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0348",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFFFV",
+      "statementIndices": [
+        1,
+        27,
+        36,
+        3,
+        29
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Benefício procurado — É a vantagem que o cliente busca na oferta ou no atendimento.\nII. Persona — É uma pessoa inventada livremente e usada como prova do perfil do público.\nIII. Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.\nIV. Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.\nV. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.",
+      "correct": "V – F – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0397",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VVF",
+      "statementIndices": [
+        43,
+        39,
+        38
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Sensibilidade ao preço — Refere-se ao peso do preço na escolha e à disposição a pagar.\nII. Recorte psicográfico — Considera estilo de vida e atitudes do consumidor.\nIII. Recorte geográfico — É definido principalmente pela frequência com que o público compra.",
+      "correct": "I e II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0398",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVF",
+      "statementIndices": [
+        33,
+        39,
+        3
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.\nII. Recorte psicográfico — Considera estilo de vida e atitudes do consumidor.\nIII. Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.",
+      "correct": "II, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0406",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VVFF",
+      "statementIndices": [
+        1,
+        9,
+        31,
+        44
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Benefício procurado — É a vantagem que o cliente busca na oferta ou no atendimento.\nII. Exemplo de local habitual de compra — Clientes de vários bairros finalizam pedidos por um aplicativo específico.\nIII. Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.\nIV. Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.",
+      "correct": "V – V – F – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; IV é falsa."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0427",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFFF",
+      "statementIndices": [
+        17,
+        33,
+        20,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Frequência de compra — Indica com que regularidade o consumidor adquire a oferta.\nII. Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.\nIII. Local habitual de compra — Define a região em que todos os compradores residem.\nIV. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+      "correct": "V – F – F – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa; IV é falsa."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; III é falsa."
+        },
+        {
+          "option": "V – F – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa; IV é falsa."
+        },
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0437",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FUFF",
+      "statementIndices": [
+        26,
+        16,
+        33,
+        30
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de sensibilidade ao preço — Parte dos clientes adia a compra quando a condição comercial muda."
+      ]
     },
     {
       "id": "mkt26-0547",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVVF",
+      "statementIndices": [
+        20,
+        33,
+        35,
+        14,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Local habitual de compra — Define a região em que todos os compradores residem.\nII. Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.\nIII. Recorte demográfico — Agrupa por idade, renda, profissão, escolaridade e outros dados do perfil.\nIV. Exemplo de recorte geográfico — O plano descreve moradores de dois bairros próximos entre si.\nV. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.",
+      "correct": "III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0568",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFF",
+      "statementIndices": [
+        28,
+        31,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Persona — É uma representação fictícia do cliente ideal baseada em dados reais.\nII. Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.\nIII. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+      "correct": "V – F – F.",
+      "optionChecks": [
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0572",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVF",
+      "statementIndices": [
+        40,
+        29,
+        44
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.\nII. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.\nIII. Sensibilidade ao preço — É medida diretamente pela profissão, sem observar a reação a preços.",
+      "correct": "F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0600",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFFFV",
+      "statementIndices": [
+        24,
+        19,
+        40,
+        4,
+        29
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.\nII. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nIII. Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.\nIV. Evidência da persona — Pode ser substituída pela escolha de um nome e de uma foto plausíveis.\nV. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.",
+      "correct": "V, apenas.",
+      "optionChecks": [
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0626",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        18,
+        33,
+        23,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Frequência de compra — Indica necessariamente onde o comprador mora.\nII. Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.\nIII. Ocasião de compra — Identifica a situação que motiva uma compra específica.\nIV. Motivação da persona — É um atributo de design da embalagem usada para atrair o grupo.",
+      "correct": "I, II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0669",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVVV",
+      "statementIndices": [
+        26,
+        6,
+        28,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Perfil da pessoa jurídica — Deve ser descrito apenas pela idade e pelo hobby do comprador individual.\nII. Exemplo de benefício procurado — Os clientes preferem a opção que lhes permite retirar o pedido sem esperar.\nIII. Persona — É uma representação fictícia do cliente ideal baseada em dados reais.\nIV. Exemplo de ocasião de compra — O consumidor procura o produto com mais frequência quando tem um aniversário.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão incorretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0681",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        19,
+        27,
+        42,
+        7
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nII. Persona — É uma pessoa inventada livremente e usada como prova do perfil do público.\nIII. Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.\nIV. Exemplo de estímulo de compra — Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.",
+      "correct": "I e II, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0695",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VVFVF",
+      "statementIndices": [
+        23,
+        12,
+        2,
+        7,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ocasião de compra — Identifica a situação que motiva uma compra específica.\nII. Exemplo de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.\nIII. Benefício procurado — É o custo estimado da ação de distribuição.\nIV. Exemplo de estímulo de compra — Uma pessoa escolhe a loja porque ela oferece atendimento mais ágil.\nV. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.",
+      "correct": "V – V – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – V – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – V – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0718",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVVV",
+      "statementIndices": [
+        20,
+        12,
+        32,
+        8
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Local habitual de compra — Define a região em que todos os compradores residem.\nII. Exemplo de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.\nIII. Ramo de atividade — Indica em qual atividade o cliente empresarial opera.\nIV. Exemplo de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual.",
+      "correct": "II, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0750",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "VFFFV",
+      "statementIndices": [
+        42,
+        40,
+        3,
+        4,
+        21
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.\nII. Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.\nIII. Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.\nIV. Evidência da persona — Pode ser substituída pela escolha de um nome e de uma foto plausíveis.\nV. Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra.",
+      "correct": "V – F – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "V – F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0768",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVF",
+      "statementIndices": [
+        19,
+        32,
+        26
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Integração de variáveis de segmentação — Permite usar o endereço como prova da disposição a pagar.\nII. Ramo de atividade — Indica em qual atividade o cliente empresarial opera.\nIII. Perfil da pessoa jurídica — Deve ser descrito apenas pela idade e pelo hobby do comprador individual.",
+      "correct": "II, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0770",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVVVF",
+      "statementIndices": [
+        26,
+        15,
+        29,
+        9,
+        27
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Perfil da pessoa jurídica — Deve ser descrito apenas pela idade e pelo hobby do comprador individual.\nII. Exemplo de segmentação de mercado — A pesquisa distingue grupos com necessidades e rotinas de compra diferentes.\nIII. Público-alvo — É o grupo ou conjunto de grupos que a empresa escolhe atender.\nIV. Exemplo de local habitual de compra — Clientes de vários bairros finalizam pedidos por um aplicativo específico.\nV. Persona — É uma pessoa inventada livremente e usada como prova do perfil do público.",
+      "correct": "F – V – V – V – F.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "F – V – V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0794",
       "chapter": 4,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "pages": "7–8",
+      "truthVector": "FVV",
+      "statementIndices": [
+        38,
+        42,
+        43
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Recorte geográfico — É definido principalmente pela frequência com que o público compra.\nII. Segmentação de mercado — Identifica grupos de compradores segundo características relevantes à decisão.\nIII. Sensibilidade ao preço — Refere-se ao peso do preço na escolha e à disposição a pagar.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Todas as afirmativas estão incorretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 1,
+      "rows": 12
+    },
+    {
+      "chapter": 2,
+      "rows": 26
+    },
+    {
+      "chapter": 3,
+      "rows": 19
+    },
+    {
+      "chapter": 4,
+      "rows": 31
     }
   ]
 }
