@@ -1,0 +1,37 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "inventory": 840,
+  "authorialReplacementCandidates": 73,
+  "authorialOptionRationales": 365,
+  "existingItemsWithKeyConfirmedNoRewriteFlag": 351,
+  "existingItemsWithKeyConfirmedRewriteFlag": 141,
+  "existingItemsWithSourceAmbiguityOrDeliverableCorrection": 196,
+  "remainingEndomarketingAwaitingOriginalSource": 79,
+  "positionsExamined": 761,
+  "remarks": [
+    "Contagem disjunta: 73 + 351 + 141 + 196 + 79 = 840.",
+    "Gabarito conferido não significa revisão textual integral das justificativas.",
+    "73 substituições autorais propostas, ainda não homologadas; não somar a 840.",
+    "As 196 pendências incluem 195 itens com insuficiência de fonte/ambiguidade e 1 correção de entregável.",
+    "Quadros originais p.9 e p.16 recuperados durante as rodadas 12–14; alguns pareceres conservadores anteriores podem ser reavaliados com eles.",
+    "Provas originais e fonte docente específica de endomarketing não recuperadas. O material autoral do catálogo não substitui fonte docente.",
+    "Sem alterações no banco de produção. Não importar estes arquivos parciais."
+  ],
+  "files": [
+    "marketing-13-lotes-candidato-r1.json",
+    "marketing-12-lotes-conceituais-r2.json",
+    "marketing-rodada-3-matriz-afirmativas.json",
+    "marketing-rodada-4-matriz-afirmativas.json",
+    "marketing-rodada-5-matriz-afirmativas.json",
+    "marketing-rodada-6-matriz-associacoes.json",
+    "marketing-rodada-7-matriz-associacoes.json",
+    "marketing-rodada-8-matriz-associacoes.json",
+    "marketing-rodada-9-matriz-assercoes.json",
+    "marketing-rodada-10-matriz-assercoes.json",
+    "marketing-rodada-11-matriz-assercoes.json",
+    "marketing-rodadas-12-14-parecer-consolidado.json"
+  ]
+}
