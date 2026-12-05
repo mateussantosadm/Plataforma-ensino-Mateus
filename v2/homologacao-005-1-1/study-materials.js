@@ -11,9 +11,11 @@ const final=[...primary];while(final.length<30&&(comparisons.length||extra.lengt
 for(const n of st.mindmap||[])if(final.length<30)add(final,`Como resumir “${n.label}” neste módulo?`,[n.text],'Resumo do módulo',st.title,'','Síntese');
 const generated=final.slice(0,30).map((c,j)=>({...c,id:'slide2:'+i+':'+j}));
 const authored=Array.isArray(st.flashcards)?st.flashcards:[];
-return generated.concat(authored.filter(c=>typeof c?.id==='string'&&typeof c.front==='string'&&Array.isArray(c.points)&&c.points.length)
+const imported=authored.filter(c=>typeof c?.id==='string'&&typeof c.front==='string'&&Array.isArray(c.points)&&c.points.length)
  .map(c=>({front:c.front,points:c.points,source:c.source||'',topic:c.topic||st.title||payload.modules[i].title,
-  tip:c.tip||'',kind:c.kind||'Flashcard',module:i,id:'importado:'+c.id})));}
+  tip:c.tip||'',kind:c.kind||'Flashcard',module:i,id:'importado:'+c.id}));
+// Opt-in apenas para catálogo novo com baralho autoral integral. Não ativar em catálogo com progresso legado sem migração.
+return st.flashcardMode==='authorial-only'&&imported.length ? imported : generated.concat(imported);}
 
 function metrics(payload){
  const result={modules:payload.modules.length,simulations:payload.simulations.length,questions:0,
