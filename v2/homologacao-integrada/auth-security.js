@@ -1,7 +1,7 @@
 'use strict';
 
 const OsmAuthSecurity = (() => {
-  const minimumPasswordLength = 12;
+  const minimumPasswordLength = 8;
   const recoveryUrl = new URL(window.location.href);
   const recoveryIntent = recoveryUrl.searchParams.get('recuperar') === '1';
   const recoveryCallback = recoveryIntent && recoveryUrl.searchParams.has('code');
@@ -206,13 +206,13 @@ const OsmAuthSecurity = (() => {
       const password = field(form, 'Nova senha', 'new-password', 'password', 'new-password');
       const confirmation = field(form, 'Confirmar nova senha', 'confirm-password', 'password', 'new-password');
       const save = submit(form, 'Salvar nova senha');
-      node.insertBefore(el('p', 'Use 12 ou mais caracteres em uma senha exclusiva para a plataforma.'), status);
+      node.insertBefore(el('p', 'Use 8 ou mais caracteres em uma senha exclusiva para a plataforma.'), status);
       node.insertBefore(form, status);
       form.onsubmit = async event => {
         event.preventDefault();
         if (save.disabled) return;
         if (!validPassword(password.value) || password.value !== confirmation.value) {
-          status.textContent = 'As senhas devem coincidir e ter pelo menos 12 caracteres e no máximo 72 bytes.';
+          status.textContent = 'As senhas devem coincidir e ter pelo menos 8 caracteres e no máximo 72 bytes.';
           return;
         }
         save.disabled = true;
