@@ -1,0 +1,157 @@
+{
+  "status": "CLASSIFICACAO_PRELIMINAR_CONSOLIDADA_COM_BLOQUEIO_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "targetCandidates": 359,
+  "classified": 358,
+  "scopeBlocked": 1,
+  "examined": 359,
+  "missingUnaccounted": 0,
+  "difficultyDistribution": {
+    "Fácil": 201,
+    "Intermediária": 157
+  },
+  "conceptNamesProposed": 358,
+  "canonicalConceptBindingsValidated": 0,
+  "reviewGroups": 70,
+  "byChapter": [
+    {
+      "chapter": 1,
+      "classified": 14,
+      "easy": 8,
+      "intermediate": 6,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 2,
+      "classified": 26,
+      "easy": 11,
+      "intermediate": 15,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 3,
+      "classified": 26,
+      "easy": 11,
+      "intermediate": 15,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 4,
+      "classified": 32,
+      "easy": 26,
+      "intermediate": 6,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 5,
+      "classified": 18,
+      "easy": 8,
+      "intermediate": 10,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 6,
+      "classified": 20,
+      "easy": 9,
+      "intermediate": 11,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 7,
+      "classified": 30,
+      "easy": 16,
+      "intermediate": 14,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 8,
+      "classified": 31,
+      "easy": 21,
+      "intermediate": 10,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 9,
+      "classified": 36,
+      "easy": 23,
+      "intermediate": 13,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 10,
+      "classified": 68,
+      "easy": 39,
+      "intermediate": 29,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 11,
+      "classified": 46,
+      "easy": 22,
+      "intermediate": 24,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 12,
+      "classified": 11,
+      "easy": 7,
+      "intermediate": 4,
+      "hard": 0,
+      "blocked": 0
+    },
+    {
+      "chapter": 13,
+      "classified": 0,
+      "easy": 0,
+      "intermediate": 0,
+      "hard": 0,
+      "blocked": 1
+    }
+  ],
+  "files": [
+    "marketing-rodada-18-metadados-lote-01.json",
+    "marketing-rodada-18-metadados-lote-02.json",
+    "marketing-rodada-18-metadados-lote-03.json",
+    "marketing-rodada-18-metadados-lote-04.json",
+    "marketing-rodada-18-metadados-lote-05.json",
+    "marketing-rodada-18-metadados-lote-06.json"
+  ],
+  "blockedCandidate": {
+    "id": "mkt-endo-r2-001",
+    "chapter": 13,
+    "format": "Questão objetiva",
+    "proposedDifficultyForQuestionAsWritten": "Fácil",
+    "conceptNamesForQuestionAsWritten": [
+      "5W2H",
+      "Why",
+      "Treinamento em técnicas de vendas"
+    ],
+    "learningObjective": "Identificar finalidade do treinamento no quadro docente.",
+    "decision": "BLOQUEIO_DE_ADERENCIA_A_ENDOMARKETING_NAO_HOMOLOGAR",
+    "sourcePages": "14",
+    "reason": "A pergunta está fundamentada no quadro 5W2H, mas não demonstra conteúdo específico de endomarketing. É quase duplicata das questões 0199 e 0100 do capítulo 9. Requer fonte própria e eventual substituição ou realocação sem alterar quantidades ou histórico antes de validação."
+  },
+  "limitations": [
+    "Classificações preliminares não são homologações.",
+    "79 questões restantes de Endomarketing ainda sem fonte específica, e o candidato inspecionado tem conteúdo de 5W2H; capítulo 13 não homologável.",
+    "51 pendências conceituais documentais permanecem bloqueadas.",
+    "Ainda necessário avaliar integralmente distratores, justificativas, redundâncias e taxonomia oficial, e recuperar provas originais.",
+    "Não importar; nenhuma modificação do catálogo ativo."
+  ],
+  "nextAction": "Revisão individual de redundâncias e distratores, priorizando grupos com maior sobreposição."
+}
