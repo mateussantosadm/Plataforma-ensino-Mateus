@@ -1,0 +1,2466 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 11,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Asserções verificadas individualmente, com julgamento causal específico dos pares verdadeiros. Itens formalmente corretos mas artificialmente desconexos marcados para reescrita.",
+  "counts": {
+    "GABARITO_CONFERIDO_MAS_REESCREVER": 28,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 20,
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 7
+  },
+  "matrices": [
+    {
+      "chapter": 9,
+      "pages": "13–14, quadros de ação",
+      "propositions": [
+        {
+          "text": "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+          "truth": "U"
+        },
+        {
+          "text": "A baixa participação em uma região pode motivar a contratação de um vendedor regional.",
+          "truth": "V"
+        },
+        {
+          "text": "A entrega de uma peça-piloto permite verificar uma tarefa da implantação.",
+          "truth": "V"
+        },
+        {
+          "text": "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ação de lançamento da coleção — O plano desdobra uma meta de coleção em tarefas com sequência observável.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ação de reunião com clientes do quadro 5w2h — A área elabora a lista de clientes a visitar e agenda os encontros.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de data-limite da ação — A equipe corrige um prazo inválido após confirmar a data com o responsável.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de when, quando — A seleção de modelos tem prazo até o final do mês.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de where, onde — A revisão de disponibilidade será feita no canal de pedidos online.",
+          "truth": "V"
+        },
+        {
+          "text": "As parcelas informam quando os recursos precisarão estar disponíveis para realizar os compromissos assumidos.",
+          "truth": "V"
+        },
+        {
+          "text": "How much estima o custo da tarefa indicada no quadro.",
+          "truth": "V"
+        },
+        {
+          "text": "Indicar uma área de implantação é insuficiente para deixar clara a responsabilidade se várias equipes trabalham nela.",
+          "truth": "V"
+        },
+        {
+          "text": "Levantar empresas com potencial de crescimento pode fazer parte do método de agendamento de visitas.",
+          "truth": "V"
+        },
+        {
+          "text": "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos.",
+          "truth": "U"
+        },
+        {
+          "text": "No 5W2H, When indica data ou período da ação.",
+          "truth": "V"
+        },
+        {
+          "text": "No quadro de ação, é adequado separar a necessidade de melhorar argumentação da sequência de selecionar um curso.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo What registra a ação a executar.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo de responsável identifica quem responde pela ação, enquanto a área indica onde ela ocorre.",
+          "truth": "V"
+        },
+        {
+          "text": "O quadro de implementação pode reservar uma coluna para o gasto total estimado de uma contratação.",
+          "truth": "V"
+        },
+        {
+          "text": "Um gasto com contratação pode ser distribuído em mais de um mês.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma planilha pode precisar de programação mensal mesmo quando já traz o custo total estimado da ação.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0038",
+          "ss": [
+            "Aplicação de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+            "Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0100",
+          "ss": [
+            "No quadro de ação, é adequado separar a necessidade de melhorar argumentação da sequência de selecionar um curso.",
+            "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0158",
+          "ss": [
+            "O quadro de implementação pode reservar uma coluna para o gasto total estimado de uma contratação.",
+            "No 5W2H, When indica data ou período da ação."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0198",
+          "ss": [
+            "Indicar uma área de implantação é insuficiente para deixar clara a responsabilidade se várias equipes trabalham nela.",
+            "O campo de responsável identifica quem responde pela ação, enquanto a área indica onde ela ocorre."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0227",
+          "ss": [
+            "Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.",
+            "Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0247",
+          "ss": [
+            "O campo How much mede o índice de satisfação do público após o lançamento.",
+            "Aplicação de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0333",
+          "ss": [
+            "Aplicação de where, onde — A revisão de disponibilidade será feita no canal de pedidos online.",
+            "O campo How much mede o índice de satisfação do público após o lançamento."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0358",
+          "ss": [
+            "A baixa participação em uma região pode motivar a contratação de um vendedor regional.",
+            "Um gasto com contratação pode ser distribuído em mais de um mês."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0414",
+          "ss": [
+            "Aplicação de data-limite da ação — A equipe corrige um prazo inválido após confirmar a data com o responsável.",
+            "Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0451",
+          "ss": [
+            "O campo What nomeia a tarefa que deve ser executada.",
+            "O campo How registra o valor a pagar pelo procedimento."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0455",
+          "ss": [
+            "Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.",
+            "Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0503",
+          "ss": [
+            "Aplicação de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.",
+            "O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0554",
+          "ss": [
+            "Uma planilha pode precisar de programação mensal mesmo quando já traz o custo total estimado da ação.",
+            "As parcelas informam quando os recursos precisarão estar disponíveis para realizar os compromissos assumidos."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0599",
+          "ss": [
+            "Aplicação de when, quando — A seleção de modelos tem prazo até o final do mês.",
+            "O campo Why indica quem recebeu a incumbência de realizar a ação."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0620",
+          "ss": [
+            "O campo How registra o valor a pagar pelo procedimento.",
+            "Aplicação de ação de reunião com clientes do quadro 5w2h — A área elabora a lista de clientes a visitar e agenda os encontros."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0636",
+          "ss": [
+            "Aplicação de ação de lançamento da coleção — O plano desdobra uma meta de coleção em tarefas com sequência observável.",
+            "Ação de capacitação no quadro 5W2H — Tem por objetivo principal comparar a qualidade dos produtos antes do envio."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0645",
+          "ss": [
+            "A entrega de uma peça-piloto permite verificar uma tarefa da implantação.",
+            "How much estima o custo da tarefa indicada no quadro."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0668",
+          "ss": [
+            "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+            "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0703",
+          "ss": [
+            "Levantar empresas com potencial de crescimento pode fazer parte do método de agendamento de visitas.",
+            "O campo What registra a ação a executar."
+          ],
+          "vector": "VV"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "pages": "14–15",
+      "propositions": [
+        {
+          "text": "A análise de reclamações pode registrar o encaminhamento de uma solução ao cliente.",
+          "truth": "V"
+        },
+        {
+          "text": "A comparação planejado e realizado perde clareza se os períodos medidos não são equivalentes.",
+          "truth": "V"
+        },
+        {
+          "text": "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+          "truth": "U"
+        },
+        {
+          "text": "A lucratividade é uma medida relativa ao resultado econômico e à receita.",
+          "truth": "U"
+        },
+        {
+          "text": "A periodicidade deve ser escolhida considerando quando será possível agir sobre os desvios.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de qualidade antes da entrega — A empresa descobre defeitos em produtos retidos antes que clientes os recebam.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+          "truth": "U"
+        },
+        {
+          "text": "As vendas podem ser examinadas por representante.",
+          "truth": "U"
+        },
+        {
+          "text": "Na avaliação de vendas, a equipe deve investigar causas antes de mudar todas as ações de uma região.",
+          "truth": "V"
+        },
+        {
+          "text": "O faturamento acompanha o valor das vendas em determinado período.",
+          "truth": "V"
+        },
+        {
+          "text": "Os responsáveis por um relatório devem estar explicitados no quadro de controle.",
+          "truth": "U"
+        },
+        {
+          "text": "Um relatório por região identifica onde apareceu o desvio, mas o contexto da execução é necessário para explicar sua origem.",
+          "truth": "U"
+        },
+        {
+          "text": "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação.",
+          "truth": "U"
+        },
+        {
+          "text": "Uma meta de vendas semanal precisa de relatório apurado em base temporal compatível.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0129",
+          "ss": [
+            "Os responsáveis por um relatório devem estar explicitados no quadro de controle.",
+            "O faturamento acompanha o valor das vendas em determinado período."
+          ],
+          "vector": "UV"
+        },
+        {
+          "id": "mkt26-0144",
+          "ss": [
+            "Na avaliação de vendas, a equipe deve investigar causas antes de mudar todas as ações de uma região.",
+            "Um relatório por região identifica onde apareceu o desvio, mas o contexto da execução é necessário para explicar sua origem."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0147",
+          "ss": [
+            "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+            "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0165",
+          "ss": [
+            "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+            "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0298",
+          "ss": [
+            "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes.",
+            "Qualidade antes da entrega — É conhecida integralmente pela análise de reclamações do mês."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0318",
+          "ss": [
+            "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+            "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0505",
+          "ss": [
+            "A periodicidade deve ser escolhida considerando quando será possível agir sobre os desvios.",
+            "As vendas podem ser examinadas por representante."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0571",
+          "ss": [
+            "Relatório de vendas — É a ferramenta que identifica somente defeitos do produto antes do envio.",
+            "Reunião periódica com a equipe — É usada exclusivamente para somar os valores de desembolso da campanha."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0589",
+          "ss": [
+            "Aplicação de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+            "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0596",
+          "ss": [
+            "Uma meta de vendas semanal precisa de relatório apurado em base temporal compatível.",
+            "A comparação planejado e realizado perde clareza se os períodos medidos não são equivalentes."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0610",
+          "ss": [
+            "A análise de reclamações pode registrar o encaminhamento de uma solução ao cliente.",
+            "A lucratividade é uma medida relativa ao resultado econômico e à receita."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0662",
+          "ss": [
+            "Ação corretiva — É qualquer anotação em relatório, ainda que não gere mudança no procedimento.",
+            "Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0677",
+          "ss": [
+            "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0708",
+          "ss": [
+            "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0710",
+          "ss": [
+            "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+            "Aplicação de qualidade antes da entrega — A empresa descobre defeitos em produtos retidos antes que clientes os recebam."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0721",
+          "ss": [
+            "Comparação planejado versus realizado — Autoriza avaliar a meta de um mês por meio de vendas de outro mês sem ajuste.",
+            "Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "pages": "14–15, diagrama PDCA",
+      "propositions": [
+        {
+          "text": "A checagem compara os resultados do que foi realmente executado com a referência definida.",
+          "truth": "V"
+        },
+        {
+          "text": "A equipe deve escolher a referência de comparação antes de medir resultados.",
+          "truth": "V"
+        },
+        {
+          "text": "A etapa Do pode consistir em testar um procedimento com a equipe.",
+          "truth": "V"
+        },
+        {
+          "text": "A passagem de Act para Plan usa informações da rodada concluída.",
+          "truth": "V"
+        },
+        {
+          "text": "A solução eficaz pode ser incorporada à rotina depois do teste.",
+          "truth": "V"
+        },
+        {
+          "text": "Act usa a evidência da checagem para adotar a melhor resposta disponível e corrigir o que ainda precisa de ajuste.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+          "truth": "V"
+        },
+        {
+          "text": "O 5W2H pode indicar quem será responsável por uma ação de correção.",
+          "truth": "U"
+        },
+        {
+          "text": "O PDCA é contínuo e utiliza a informação produzida em uma rodada para revisar suas ações.",
+          "truth": "V"
+        },
+        {
+          "text": "O desvio residual identificado após aplicar uma correção pode orientar um novo Plan.",
+          "truth": "V"
+        },
+        {
+          "text": "Planejar no PDCA inclui estabelecer objetivos para um problema.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma solução que apresentou melhora pode ser incorporada em Act após a equipe verificar seus resultados.",
+          "truth": "V"
+        },
+        {
+          "text": "É pertinente manter registros da aplicação do teste para a passagem de Do a Check.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0012",
+          "ss": [
+            "Planejar no PDCA inclui estabelecer objetivos para um problema.",
+            "O 5W2H pode indicar quem será responsável por uma ação de correção."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0019",
+          "ss": [
+            "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0030",
+          "ss": [
+            "É pertinente manter registros da aplicação do teste para a passagem de Do a Check.",
+            "A checagem compara os resultados do que foi realmente executado com a referência definida."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0203",
+          "ss": [
+            "Aplicação de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+            "A etapa Plan implementa a solução escolhida depois que o teste já foi checado."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0253",
+          "ss": [
+            "Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0382",
+          "ss": [
+            "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+            "5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0384",
+          "ss": [
+            "Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+            "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0429",
+          "ss": [
+            "Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+            "Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0517",
+          "ss": [
+            "A etapa Do pode consistir em testar um procedimento com a equipe.",
+            "A passagem de Act para Plan usa informações da rodada concluída."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0536",
+          "ss": [
+            "Uma solução que apresentou melhora pode ser incorporada em Act após a equipe verificar seus resultados.",
+            "Act usa a evidência da checagem para adotar a melhor resposta disponível e corrigir o que ainda precisa de ajuste."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0566",
+          "ss": [
+            "A equipe deve escolher a referência de comparação antes de medir resultados.",
+            "A solução eficaz pode ser incorporada à rotina depois do teste."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0593",
+          "ss": [
+            "A etapa Plan implementa a solução escolhida depois que o teste já foi checado.",
+            "Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0622",
+          "ss": [
+            "O desvio residual identificado após aplicar uma correção pode orientar um novo Plan.",
+            "O PDCA é contínuo e utiliza a informação produzida em uma rodada para revisar suas ações."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0637",
+          "ss": [
+            "PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.",
+            "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0767",
+          "ss": [
+            "PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.",
+            "A etapa Check aprova e implementa a solução definitiva antes de estudar os dados."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0784",
+          "ss": [
+            "Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+            "Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la."
+          ],
+          "vector": "VF"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "pages": "5, 16",
+      "propositions": [
+        {
+          "text": "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+          "truth": "U"
+        },
+        {
+          "text": "A pesquisa bibliográfica usa materiais já publicados.",
+          "truth": "U"
+        },
+        {
+          "text": "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados.",
+          "truth": "U"
+        },
+        {
+          "text": "O registro da observação descreve ocorrências de um contexto definido.",
+          "truth": "U"
+        },
+        {
+          "text": "Observação científica — Pode ser substituída por suposição prévia sem registro do que aconteceu.",
+          "truth": "F"
+        },
+        {
+          "text": "Pesquisa bibliográfica — É definida pela coleta direta de depoimentos novos junto ao público.",
+          "truth": "F"
+        },
+        {
+          "text": "Um questionário pode registrar preferências entre horários de compra.",
+          "truth": "U"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0054",
+          "ss": [
+            "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados.",
+            "Observação científica — Pode ser substituída por suposição prévia sem registro do que aconteceu."
+          ],
+          "vector": "UF"
+        },
+        {
+          "id": "mkt26-0171",
+          "ss": [
+            "Um questionário pode registrar preferências entre horários de compra.",
+            "A pesquisa bibliográfica usa materiais já publicados."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0338",
+          "ss": [
+            "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+            "O registro da observação descreve ocorrências de um contexto definido."
+          ],
+          "vector": "UU"
+        },
+        {
+          "id": "mkt26-0391",
+          "ss": [
+            "Pesquisa bibliográfica — É definida pela coleta direta de depoimentos novos junto ao público.",
+            "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta."
+          ],
+          "vector": "FU"
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0038",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 1,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.\n\nPORQUE\n\nII. Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0100",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A primeira informação explica por que a capacitação foi escolhida e a segunda informa como será preparada."
+      ]
+    },
+    {
+      "id": "mkt26-0158",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O quadro de implementação pode reservar uma coluna para o gasto total estimado de uma contratação.\n\nPORQUE\n\nII. No 5W2H, When indica data ou período da ação.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0198",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Indicar uma área de implantação é insuficiente para deixar clara a responsabilidade se várias equipes trabalham nela.\n\nPORQUE\n\nII. O campo de responsável identifica quem responde pela ação, enquanto a área indica onde ela ocorre.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0227",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.\n\nPORQUE\n\nII. Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0247",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O campo How much mede o índice de satisfação do público após o lançamento.\n\nPORQUE\n\nII. Aplicação de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0333",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de where, onde — A revisão de disponibilidade será feita no canal de pedidos online.\n\nPORQUE\n\nII. O campo How much mede o índice de satisfação do público após o lançamento.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0358",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A baixa participação em uma região pode motivar a contratação de um vendedor regional.\n\nPORQUE\n\nII. Um gasto com contratação pode ser distribuído em mais de um mês.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0414",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de data-limite da ação — A equipe corrige um prazo inválido após confirmar a data com o responsável.\n\nPORQUE\n\nII. Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0451",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O campo What nomeia a tarefa que deve ser executada.\n\nPORQUE\n\nII. O campo How registra o valor a pagar pelo procedimento.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0455",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.\n\nPORQUE\n\nII. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0503",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.\n\nPORQUE\n\nII. O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0554",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 3,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma planilha pode precisar de programação mensal mesmo quando já traz o custo total estimado da ação.\n\nPORQUE\n\nII. As parcelas informam quando os recursos precisarão estar disponíveis para realizar os compromissos assumidos.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0599",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de when, quando — A seleção de modelos tem prazo até o final do mês.\n\nPORQUE\n\nII. O campo Why indica quem recebeu a incumbência de realizar a ação.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0620",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O campo How registra o valor a pagar pelo procedimento.\n\nPORQUE\n\nII. Aplicação de ação de reunião com clientes do quadro 5w2h — A área elabora a lista de clientes a visitar e agenda os encontros.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0636",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de ação de lançamento da coleção — O plano desdobra uma meta de coleção em tarefas com sequência observável.\n\nPORQUE\n\nII. Ação de capacitação no quadro 5W2H — Tem por objetivo principal comparar a qualidade dos produtos antes do envio.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0645",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A entrega de uma peça-piloto permite verificar uma tarefa da implantação.\n\nPORQUE\n\nII. How much estima o custo da tarefa indicada no quadro.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0668",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 1,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A arte que descreve os modelos da coleção deve ser aprovada depois de existir uma seleção dos modelos que serão lançados.",
+        "Nesse caso, a descrição da arte depende dos atributos e das imagens dos modelos escolhidos."
+      ]
+    },
+    {
+      "id": "mkt26-0703",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Levantar empresas com potencial de crescimento pode fazer parte do método de agendamento de visitas.\n\nPORQUE\n\nII. O campo What registra a ação a executar.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0129",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UV",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Os responsáveis por um relatório devem estar explicitados no quadro de controle."
+      ]
+    },
+    {
+      "id": "mkt26-0144",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Um relatório por região identifica onde apareceu o desvio, mas o contexto da execução é necessário para explicar sua origem."
+      ]
+    },
+    {
+      "id": "mkt26-0147",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A empresa deve manter controle de defeitos internos mesmo com poucas queixas de clientes.",
+        "Uma falha percebida antes do envio pode impedir que o item chegue ao cliente e apareça como reclamação."
+      ]
+    },
+    {
+      "id": "mkt26-0165",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 1,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
+    },
+    {
+      "id": "mkt26-0298",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UF",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Aplicação de reunião periódica com a equipe — Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes."
+      ]
+    },
+    {
+      "id": "mkt26-0318",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+        "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+      ]
+    },
+    {
+      "id": "mkt26-0505",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A periodicidade deve ser escolhida considerando quando será possível agir sobre os desvios.",
+        "As vendas podem ser examinadas por representante."
+      ]
+    },
+    {
+      "id": "mkt26-0571",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Relatório de vendas — É a ferramenta que identifica somente defeitos do produto antes do envio.\n\nPORQUE\n\nII. Reunião periódica com a equipe — É usada exclusivamente para somar os valores de desembolso da campanha.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0589",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Aplicação de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
+    },
+    {
+      "id": "mkt26-0596",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma meta de vendas semanal precisa de relatório apurado em base temporal compatível.\n\nPORQUE\n\nII. A comparação planejado e realizado perde clareza se os períodos medidos não são equivalentes.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0610",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A lucratividade é uma medida relativa ao resultado econômico e à receita."
+      ]
+    },
+    {
+      "id": "mkt26-0662",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 4,
+      "pages": "14–15",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Ação corretiva — É qualquer anotação em relatório, ainda que não gere mudança no procedimento.\n\nPORQUE\n\nII. Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0677",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 2,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+      ]
+    },
+    {
+      "id": "mkt26-0708",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Aplicação de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+      ]
+    },
+    {
+      "id": "mkt26-0710",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+        "Aplicação de qualidade antes da entrega — A empresa descobre defeitos em produtos retidos antes que clientes os recebam."
+      ]
+    },
+    {
+      "id": "mkt26-0721",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Comparação planejado versus realizado — Autoriza avaliar a meta de um mês por meio de vendas de outro mês sem ajuste.\n\nPORQUE\n\nII. Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0012",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 1,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O 5W2H pode indicar quem será responsável por uma ação de correção."
+      ]
+    },
+    {
+      "id": "mkt26-0019",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "UF",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Aplicação de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ]
+    },
+    {
+      "id": "mkt26-0030",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. É pertinente manter registros da aplicação do teste para a passagem de Do a Check.\n\nPORQUE\n\nII. A checagem compara os resultados do que foi realmente executado com a referência definida.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0203",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.\n\nPORQUE\n\nII. A etapa Plan implementa a solução escolhida depois que o teste já foi checado.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0253",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 2,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.\n\nPORQUE\n\nII. Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0382",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.\n\nPORQUE\n\nII. 5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0384",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.\n\nPORQUE\n\nII. Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0429",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.\n\nPORQUE\n\nII. Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0517",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A etapa Do pode consistir em testar um procedimento com a equipe.\n\nPORQUE\n\nII. A passagem de Act para Plan usa informações da rodada concluída.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0536",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma solução que apresentou melhora pode ser incorporada em Act após a equipe verificar seus resultados.\n\nPORQUE\n\nII. Act usa a evidência da checagem para adotar a melhor resposta disponível e corrigir o que ainda precisa de ajuste.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0566",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A equipe deve escolher a referência de comparação antes de medir resultados.\n\nPORQUE\n\nII. A solução eficaz pode ser incorporada à rotina depois do teste.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0593",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A etapa Plan implementa a solução escolhida depois que o teste já foi checado.\n\nPORQUE\n\nII. Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0622",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O desvio residual identificado após aplicar uma correção pode orientar um novo Plan.\n\nPORQUE\n\nII. O PDCA é contínuo e utiliza a informação produzida em uma rodada para revisar suas ações.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0637",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.\n\nPORQUE\n\nII. Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0767",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 4,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.\n\nPORQUE\n\nII. A etapa Check aprova e implementa a solução definitiva antes de estudar os dados.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0784",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.\n\nPORQUE\n\nII. Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0054",
+      "chapter": 12,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "truthVector": "UF",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Aplicação de pesquisa descritiva — O grupo descreve a distribuição de horários preferidos pelos entrevistados."
+      ]
+    },
+    {
+      "id": "mkt26-0171",
+      "chapter": 12,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Um questionário pode registrar preferências entre horários de compra.",
+        "A pesquisa bibliográfica usa materiais já publicados."
+      ]
+    },
+    {
+      "id": "mkt26-0338",
+      "chapter": 12,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "truthVector": "UU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A conclusão de um estudo observacional deve delimitar o período e as situações a que se aplicam seus achados.",
+        "O registro da observação descreve ocorrências de um contexto definido."
+      ]
+    },
+    {
+      "id": "mkt26-0391",
+      "chapter": 12,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "truthVector": "FU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta."
+      ]
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 9,
+      "rows": 19
+    },
+    {
+      "chapter": 10,
+      "rows": 16
+    },
+    {
+      "chapter": 11,
+      "rows": 16
+    },
+    {
+      "chapter": 12,
+      "rows": 4
+    }
+  ]
+}
