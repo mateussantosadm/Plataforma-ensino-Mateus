@@ -1,0 +1,1220 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 5,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Análise de afirmativas e verdadeiro/falso; matriz de proposições julgada diretamente pelo roteiro. Exemplos são interpretações pedagógicas, não transcrições. U indica insuficiência de fonte ou ambiguidade.",
+  "counts": {
+    "PENDENTE_CORRESPONDENCIA_COM_CATALOGO": 96
+  },
+  "matrices": [
+    {
+      "chapter": 9,
+      "pages": "13–14, quadros de ação",
+      "propositions": [
+        {
+          "text": "Ação de capacitação no quadro 5W2H — Especifica o treinamento para aprimorar a capacidade de argumentação em vendas.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Ação de capacitação no quadro 5W2H — Tem por objetivo principal comparar a qualidade dos produtos antes do envio.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.",
+          "truth": "F",
+          "index": 3
+        },
+        {
+          "text": "Ação de lançamento da coleção — Está concluída assim que a área de criação começa a pesquisar tecidos.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "Ação de lançamento da coleção — Inclui pesquisa de modelos, peças-piloto, seleção e divulgação antes do lançamento.",
+          "truth": "V",
+          "index": 5
+        },
+        {
+          "text": "Ação de reunião com clientes do quadro 5W2H — Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Conferência de execução — Comprova o efeito sobre vendas sempre que a tarefa foi concluída.",
+          "truth": "F",
+          "index": 7
+        },
+        {
+          "text": "Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Conferência do orçamento da ação — Compara custo estimado, parcelas previstas e prazos para localizar divergências.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.",
+          "truth": "F",
+          "index": 10
+        },
+        {
+          "text": "Custo previsto — Indica o valor já pago em uma data específica por definição.",
+          "truth": "F",
+          "index": 11
+        },
+        {
+          "text": "Custo previsto — É o gasto estimado para realizar a ação.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes.",
+          "truth": "F",
+          "index": 13
+        },
+        {
+          "text": "Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Dependência entre ações — Indica que uma tarefa depende da conclusão ou de uma entrega de outra.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência.",
+          "truth": "F",
+          "index": 16
+        },
+        {
+          "text": "Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.",
+          "truth": "F",
+          "index": 17
+        },
+        {
+          "text": "Entregável da ação — É o resultado verificável da tarefa executada.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Exemplo de ação de contratação no quadro 5w2h — O motivo registra participação de mercado baixa e o método prevê apoio de recrutamento.",
+          "truth": "V",
+          "index": 20
+        },
+        {
+          "text": "Exemplo de conferência do orçamento da ação — O quadro lista um total e parcelas cuja soma é diferente, exigindo confirmação.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Exemplo de dependência entre ações — A agência precisa ser escolhida antes de validar com ela a arte da campanha.",
+          "truth": "V",
+          "index": 22
+        },
+        {
+          "text": "Exemplo de how much, quanto — A planilha indica o valor previsto para desenvolver e testar peças-piloto.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Exemplo de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.",
+          "truth": "V",
+          "index": 24
+        },
+        {
+          "text": "Exemplo de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+          "truth": "V",
+          "index": 25
+        },
+        {
+          "text": "Exemplo de programação de desembolsos — Uma despesa é separada em parcelas registradas nos meses em que vencerão.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "Exemplo de what, o que — A área registra que vai contratar um profissional para a comunicação.",
+          "truth": "V",
+          "index": 27
+        },
+        {
+          "text": "Exemplo de when, quando — A seleção de modelos tem prazo até o final do mês.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Exemplo de who, quem — A supervisora comercial assume a verificação da agenda.",
+          "truth": "V",
+          "index": 29
+        },
+        {
+          "text": "O campo How descreve o método e os passos para executar a ação.",
+          "truth": "V",
+          "index": 30
+        },
+        {
+          "text": "O campo How much estima o custo de realizar a ação.",
+          "truth": "V",
+          "index": 31
+        },
+        {
+          "text": "O campo How much mede o índice de satisfação do público após o lançamento.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "O campo How registra o valor a pagar pelo procedimento.",
+          "truth": "F",
+          "index": 33
+        },
+        {
+          "text": "O campo What nomeia a tarefa que deve ser executada.",
+          "truth": "V",
+          "index": 34
+        },
+        {
+          "text": "O campo What é preenchido com o motivo estratégico da tarefa, sem dizer qual será a ação.",
+          "truth": "F",
+          "index": 35
+        },
+        {
+          "text": "O campo When define a data ou o período de execução.",
+          "truth": "V",
+          "index": 36
+        },
+        {
+          "text": "O campo When descreve a rotina de pedir referências e selecionar propostas.",
+          "truth": "F",
+          "index": 37
+        },
+        {
+          "text": "O campo Where localiza a execução da tarefa em um lugar, canal ou área.",
+          "truth": "V",
+          "index": 38
+        },
+        {
+          "text": "O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender.",
+          "truth": "F",
+          "index": 39
+        },
+        {
+          "text": "O campo Who identifica a pessoa ou equipe responsável pela ação.",
+          "truth": "V",
+          "index": 40
+        },
+        {
+          "text": "O campo Who limita-se a indicar o setor em que a tarefa ocorre, ainda que ninguém seja designado.",
+          "truth": "F",
+          "index": 41
+        },
+        {
+          "text": "O campo Why explica a razão que justifica a ação planejada.",
+          "truth": "V",
+          "index": 42
+        },
+        {
+          "text": "O campo Why indica quem recebeu a incumbência de realizar a ação.",
+          "truth": "F",
+          "index": 43
+        },
+        {
+          "text": "Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.",
+          "truth": "F",
+          "index": 44
+        },
+        {
+          "text": "Plano de ação — Organiza quais tarefas serão executadas e sob que condições de prazo, método, responsabilidade e custo.",
+          "truth": "V",
+          "index": 45
+        },
+        {
+          "text": "Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.",
+          "truth": "F",
+          "index": 46
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "pages": "14–15",
+      "propositions": [
+        {
+          "text": "Análise de reclamações — Examina problemas sinalizados pelos clientes, suas causas e soluções encaminhadas.",
+          "truth": "V",
+          "index": 1
+        },
+        {
+          "text": "Análise de reclamações — Mede somente itens que foram rejeitados internamente antes da entrega.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "Ação corretiva — É o ajuste implantado após examinar problemas encontrados no monitoramento.",
+          "truth": "V",
+          "index": 3
+        },
+        {
+          "text": "Ação corretiva — É qualquer anotação em relatório, ainda que não gere mudança no procedimento.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "Comparação planejado versus realizado — Autoriza avaliar a meta de um mês por meio de vendas de outro mês sem ajuste.",
+          "truth": "F",
+          "index": 5
+        },
+        {
+          "text": "Comparação planejado versus realizado — Confronta uma meta ou padrão com o resultado observado em bases equivalentes.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "Exemplo de análise de reclamações — O quadro de controle registra motivos de queixa e o atendimento prestado.",
+          "truth": "V",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de ação corretiva — A empresa corrige o procedimento que gerava pedidos sem a confirmação de estoque.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de faturamento — A equipe examina se a receita de vendas atingiu o valor previsto para o trimestre.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Exemplo de mensuração por objetivo — O plano acompanha quantidade de modelos lançados para verificar a meta de lançamento.",
+          "truth": "V",
+          "index": 10
+        },
+        {
+          "text": "Exemplo de registro de origem do desvio — A equipe confronta relatos de atrasos e registros de estoque para localizar a falha.",
+          "truth": "V",
+          "index": 11
+        },
+        {
+          "text": "Exemplo de relatório de vendas — A coordenação identifica que uma área vendeu menos no período de referência.",
+          "truth": "V",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de responsabilidade de controle — O quadro identifica quem analisa o relatório toda semana.",
+          "truth": "U",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de resultado comercial e resultado econômico — O faturamento cresce enquanto o indicador de lucratividade cai.",
+          "truth": "U",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+          "truth": "U",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+          "truth": "U",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas.",
+          "truth": "U",
+          "index": 17
+        },
+        {
+          "text": "Faturamento — Acompanha a evolução do valor das vendas do período.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+          "truth": "U",
+          "index": 19
+        },
+        {
+          "text": "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+          "truth": "U",
+          "index": 20
+        },
+        {
+          "text": "Frequências do quadro de controle — São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+          "truth": "U",
+          "index": 21
+        },
+        {
+          "text": "Mensuração por objetivo — Recomenda usar um indicador genérico para qualquer tipo de objetivo.",
+          "truth": "F",
+          "index": 22
+        },
+        {
+          "text": "Mensuração por objetivo — Vincula uma medida adequada a cada resultado pretendido.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Periodicidade de controle — Define com que intervalo a verificação será feita.",
+          "truth": "V",
+          "index": 24
+        },
+        {
+          "text": "Periodicidade de controle — Define o nome da pessoa que deve acompanhar as vendas.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+          "truth": "U",
+          "index": 26
+        },
+        {
+          "text": "Qualidade antes da entrega — É conhecida integralmente pela análise de reclamações do mês.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Registro de origem do desvio — Ajuda a investigar causas antes de escolher correções.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Registro de origem do desvio — Pode ser dispensado quando um indicador fica abaixo da meta.",
+          "truth": "F",
+          "index": 29
+        },
+        {
+          "text": "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+          "truth": "U",
+          "index": 30
+        },
+        {
+          "text": "Relatório de vendas — É a ferramenta que identifica somente defeitos do produto antes do envio.",
+          "truth": "F",
+          "index": 31
+        },
+        {
+          "text": "Responsabilidade de controle — Atribui a alguém a condução da verificação.",
+          "truth": "U",
+          "index": 32
+        },
+        {
+          "text": "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião.",
+          "truth": "U",
+          "index": 33
+        },
+        {
+          "text": "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês.",
+          "truth": "U",
+          "index": 34
+        },
+        {
+          "text": "Resultado comercial e resultado econômico — Podem evoluir de formas diferentes e requerem medidas específicas.",
+          "truth": "U",
+          "index": 35
+        },
+        {
+          "text": "Reunião periódica com a equipe — Permite examinar trabalho realizado, dificuldades, metas e orientações de execução.",
+          "truth": "V",
+          "index": 36
+        },
+        {
+          "text": "Reunião periódica com a equipe — É usada exclusivamente para somar os valores de desembolso da campanha.",
+          "truth": "F",
+          "index": 37
+        },
+        {
+          "text": "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos.",
+          "truth": "U",
+          "index": 38
+        },
+        {
+          "text": "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes.",
+          "truth": "U",
+          "index": 39
+        },
+        {
+          "text": "Índice de produtos com defeito — Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro.",
+          "truth": "U",
+          "index": 40
+        },
+        {
+          "text": "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+          "truth": "U",
+          "index": 41
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "pages": "14–15, diagrama PDCA",
+      "propositions": [
+        {
+          "text": "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo.",
+          "truth": "U",
+          "index": 1
+        },
+        {
+          "text": "5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.",
+          "truth": "F",
+          "index": 2
+        },
+        {
+          "text": "A etapa Act implanta correções e aproveita as soluções indicadas pela checagem.",
+          "truth": "V",
+          "index": 3
+        },
+        {
+          "text": "A etapa Act restringe-se a descrever o problema sem executar ajustes.",
+          "truth": "F",
+          "index": 4
+        },
+        {
+          "text": "A etapa Check aprova e implementa a solução definitiva antes de estudar os dados.",
+          "truth": "F",
+          "index": 5
+        },
+        {
+          "text": "A etapa Check mede resultados e os compara com objetivos e padrões esperados.",
+          "truth": "V",
+          "index": 6
+        },
+        {
+          "text": "A etapa Do consiste em analisar a diferença entre o resultado e o padrão sem executar a ação.",
+          "truth": "F",
+          "index": 7
+        },
+        {
+          "text": "A etapa Do executa as ações planejadas, inclusive o teste de uma solução.",
+          "truth": "V",
+          "index": 8
+        },
+        {
+          "text": "A etapa Plan estabelece o problema, os objetivos e as ações que precisam ser realizadas.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "A etapa Plan implementa a solução escolhida depois que o teste já foi checado.",
+          "truth": "F",
+          "index": 10
+        },
+        {
+          "text": "Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.",
+          "truth": "F",
+          "index": 11
+        },
+        {
+          "text": "Execução incompleta no PDCA — É um fator a considerar antes de atribuir o resultado às características da solução.",
+          "truth": "U",
+          "index": 12
+        },
+        {
+          "text": "Exemplo de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+          "truth": "U",
+          "index": 13
+        },
+        {
+          "text": "Exemplo de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+          "truth": "V",
+          "index": 14
+        },
+        {
+          "text": "Exemplo de do, fazer — O grupo usa o novo procedimento em um período de teste e registra a aplicação.",
+          "truth": "V",
+          "index": 15
+        },
+        {
+          "text": "Exemplo de execução incompleta no pdca — A análise identifica que o procedimento foi aplicado só em parte do período de teste.",
+          "truth": "U",
+          "index": 16
+        },
+        {
+          "text": "Exemplo de padrão de comparação no pdca — O grupo estabelece previamente o prazo de atendimento que deseja cumprir.",
+          "truth": "V",
+          "index": 17
+        },
+        {
+          "text": "Exemplo de passagem de act a plan — Um desvio residual observado após o ajuste entra no próximo planejamento.",
+          "truth": "V",
+          "index": 18
+        },
+        {
+          "text": "Exemplo de passagem de check a act — A equipe identifica que uma correção é necessária depois de verificar o desvio.",
+          "truth": "V",
+          "index": 19
+        },
+        {
+          "text": "Exemplo de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+          "truth": "V",
+          "index": 20
+        },
+        {
+          "text": "Exemplo de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+          "truth": "V",
+          "index": 21
+        },
+        {
+          "text": "Exemplo de pdca contínuo — O ajuste gera uma nova referência e outros resultados passam a ser observados.",
+          "truth": "U",
+          "index": 22
+        },
+        {
+          "text": "Exemplo de plan, planejar — A equipe define o atraso a reduzir e o padrão que usará para avaliar o teste.",
+          "truth": "V",
+          "index": 23
+        },
+        {
+          "text": "Melhoria apoiada pelos dados — Adota ou ajusta as ações de acordo com as evidências estudadas.",
+          "truth": "V",
+          "index": 24
+        },
+        {
+          "text": "Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+          "truth": "F",
+          "index": 25
+        },
+        {
+          "text": "PDCA contínuo — Conecta o efeito da ação realizada ao planejamento de um novo ciclo.",
+          "truth": "V",
+          "index": 26
+        },
+        {
+          "text": "PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.",
+          "truth": "F",
+          "index": 27
+        },
+        {
+          "text": "Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada.",
+          "truth": "V",
+          "index": 28
+        },
+        {
+          "text": "Padrão de comparação no PDCA — É escolhido apenas depois de ver o resultado, de modo a coincidir com ele.",
+          "truth": "F",
+          "index": 29
+        },
+        {
+          "text": "Passagem de Act a Plan — Dispensa examinar novos resultados porque a primeira correção já ocorreu.",
+          "truth": "F",
+          "index": 30
+        },
+        {
+          "text": "Passagem de Act a Plan — Transforma as informações novas em objetivos e ações do ciclo seguinte.",
+          "truth": "V",
+          "index": 31
+        },
+        {
+          "text": "Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão.",
+          "truth": "F",
+          "index": 32
+        },
+        {
+          "text": "Passagem de Check a Act — Usa a avaliação para selecionar e aplicar ajustes.",
+          "truth": "V",
+          "index": 33
+        },
+        {
+          "text": "Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada.",
+          "truth": "F",
+          "index": 34
+        },
+        {
+          "text": "Passagem de Do a Check — Leva o registro da execução e os dados observados à comparação com o padrão.",
+          "truth": "V",
+          "index": 35
+        },
+        {
+          "text": "Passagem de Plan a Do — Leva ações e objetivos definidos para a execução observável.",
+          "truth": "V",
+          "index": 36
+        },
+        {
+          "text": "Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.",
+          "truth": "F",
+          "index": 37
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "pages": "5, 16",
+      "propositions": [
+        {
+          "text": "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta.",
+          "truth": "U",
+          "index": 1
+        },
+        {
+          "text": "Abordagem quantitativa — Examina exclusivamente o significado atribuído pelos entrevistados sem qualquer medida.",
+          "truth": "U",
+          "index": 2
+        },
+        {
+          "text": "Considerações finais — Devem apresentar conclusões que ultrapassem o alcance dos dados para reforçar o plano.",
+          "truth": "U",
+          "index": 3
+        },
+        {
+          "text": "Considerações finais — Retomam problema e objetivos relacionando achados, decisões e evidências.",
+          "truth": "U",
+          "index": 4
+        },
+        {
+          "text": "Entrevista — Indica o canal pelo qual o pedido será distribuído.",
+          "truth": "F",
+          "index": 5
+        },
+        {
+          "text": "Entrevista — É uma técnica de coleta por perguntas dirigidas a participantes.",
+          "truth": "U",
+          "index": 6
+        },
+        {
+          "text": "Exemplo de abordagem quantitativa — A equipe contabiliza as respostas de preferência por cada região de venda.",
+          "truth": "U",
+          "index": 7
+        },
+        {
+          "text": "Exemplo de entrevista — A equipe conversa com compradores para esclarecer razões da escolha de um serviço.",
+          "truth": "U",
+          "index": 8
+        },
+        {
+          "text": "Exemplo de referências do plano — O relatório lista a fonte de uma informação sobre a evolução do setor.",
+          "truth": "V",
+          "index": 9
+        },
+        {
+          "text": "Observação científica — Registra acontecimentos ou comportamentos segundo a investigação proposta.",
+          "truth": "U",
+          "index": 10
+        },
+        {
+          "text": "Pesquisa bibliográfica — Consulta materiais já publicados para contextualizar o problema.",
+          "truth": "U",
+          "index": 11
+        },
+        {
+          "text": "Pesquisa descritiva — Equivale a resolver o problema pela execução de uma campanha experimental.",
+          "truth": "U",
+          "index": 12
+        },
+        {
+          "text": "Pesquisa exploratória — Ajuda a aprofundar a compreensão inicial de um problema pouco delimitado.",
+          "truth": "U",
+          "index": 13
+        },
+        {
+          "text": "Pesquisa exploratória — Tem por finalidade exclusiva contar a frequência de opções já definidas.",
+          "truth": "U",
+          "index": 14
+        },
+        {
+          "text": "Questionário — É uma estratégia de promoção sempre que menciona o produto avaliado.",
+          "truth": "F",
+          "index": 15
+        },
+        {
+          "text": "Referências do plano — São substituídas pelo nome da empresa apresentado na capa.",
+          "truth": "F",
+          "index": 16
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0046",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0052",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0086",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0091",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0104",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0245",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0256",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0263",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0270",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0316",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0322",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0354",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0364",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0383",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0450",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0473",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0493",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0511",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0516",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0519",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0530",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0573",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0580",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0643",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0653",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0674",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0693",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0701",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0713",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0720",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0726",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0765",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0786",
+      "chapter": 9,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0043",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0063",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0079",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0088",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0098",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0109",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0168",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0289",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0293",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0299",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0323",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0346",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0408",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0476",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0485",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0507",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0520",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0537",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0541",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0553",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0556",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0588",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0606",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0608",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0614",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0616",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0634",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0656",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0704",
+      "chapter": 10,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0022",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0050",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0068",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0101",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0141",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0192",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0195",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0205",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0212",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0215",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0225",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0239",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0296",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0301",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0324",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0409",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0424",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0441",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0468",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0484",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0555",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0563",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0630",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0644",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0682",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0719",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0746",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0797",
+      "chapter": 11,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0017",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0066",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0162",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0286",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0327",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    },
+    {
+      "id": "mkt26-0752",
+      "chapter": 12,
+      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+    }
+  ]
+}
