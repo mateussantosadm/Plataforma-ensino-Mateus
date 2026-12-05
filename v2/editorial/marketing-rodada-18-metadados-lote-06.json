@@ -1,0 +1,1401 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "57 candidatos dos capítulos 11–12 e parecer de escopo de um candidato do capítulo 13",
+  "count": 57,
+  "difficultyDistribution": {
+    "Fácil": 29,
+    "Intermediária": 28
+  },
+  "reviewClusters": [
+    {
+      "key": "ciclo",
+      "note": "0177, 0369 e 0296 cobram sequência em graus distintos; 0257, 0448 e 0800 repetem continuidade.",
+      "ids": [
+        "mkt26-0177",
+        "mkt26-0257",
+        "mkt26-0369",
+        "mkt26-0448",
+        "mkt26-0517",
+        "mkt26-0637",
+        "mkt26-0767",
+        "mkt26-0296",
+        "mkt26-0746",
+        "mkt26-0242",
+        "mkt26-0800",
+        "mkt26-0019"
+      ]
+    },
+    {
+      "key": "plan",
+      "note": "Revisar confusão entre definir e executar; avaliar conjunto de questões sobre etapas.",
+      "ids": [
+        "mkt26-0028",
+        "mkt26-0369",
+        "mkt26-0203",
+        "mkt26-0382",
+        "mkt26-0593",
+        "mkt26-0767",
+        "mkt26-0784",
+        "mkt26-0296"
+      ]
+    },
+    {
+      "key": "do",
+      "note": "0022, 0239, 0797 e 0275 sobrepõem execução e resultado.",
+      "ids": [
+        "mkt26-0028",
+        "mkt26-0369",
+        "mkt26-0661",
+        "mkt26-0203",
+        "mkt26-0382",
+        "mkt26-0384",
+        "mkt26-0517",
+        "mkt26-0637",
+        "mkt26-0784",
+        "mkt26-0022",
+        "mkt26-0239",
+        "mkt26-0296",
+        "mkt26-0797",
+        "mkt26-0237",
+        "mkt26-0275"
+      ]
+    },
+    {
+      "key": "check",
+      "note": "0278 e 0638 repetem definição de checagem; cruzar com capítulo 10.",
+      "ids": [
+        "mkt26-0187",
+        "mkt26-0033",
+        "mkt26-0278",
+        "mkt26-0369",
+        "mkt26-0638",
+        "mkt26-0253",
+        "mkt26-0382",
+        "mkt26-0384",
+        "mkt26-0429",
+        "mkt26-0566",
+        "mkt26-0593",
+        "mkt26-0637",
+        "mkt26-0767",
+        "mkt26-0784",
+        "mkt26-0022",
+        "mkt26-0215",
+        "mkt26-0239",
+        "mkt26-0296",
+        "mkt26-0441",
+        "mkt26-0797",
+        "mkt26-0237",
+        "mkt26-0275",
+        "mkt26-0359",
+        "mkt26-0445",
+        "mkt26-0521",
+        "mkt26-0781"
+      ]
+    },
+    {
+      "key": "act",
+      "note": "0033, 0292 e 0445 cobram correção após checagem; diversificar aplicações.",
+      "ids": [
+        "mkt26-0187",
+        "mkt26-0033",
+        "mkt26-0369",
+        "mkt26-0203",
+        "mkt26-0253",
+        "mkt26-0384",
+        "mkt26-0429",
+        "mkt26-0566",
+        "mkt26-0767",
+        "mkt26-0141",
+        "mkt26-0239",
+        "mkt26-0296",
+        "mkt26-0301",
+        "mkt26-0242",
+        "mkt26-0267",
+        "mkt26-0292",
+        "mkt26-0445",
+        "mkt26-0494",
+        "mkt26-0521",
+        "mkt26-0526",
+        "mkt26-0624",
+        "mkt26-0012"
+      ]
+    },
+    {
+      "key": "w2h",
+      "note": "Vários itens repetem identificação de campos do capítulo 9; a integração com PDCA é autoral, não relação explicitamente formulada no Word.",
+      "ids": [
+        "mkt26-0141",
+        "mkt26-0215",
+        "mkt26-0301",
+        "mkt26-0441",
+        "mkt26-0049",
+        "mkt26-0267",
+        "mkt26-0359",
+        "mkt26-0494",
+        "mkt26-0624",
+        "mkt26-0781",
+        "mkt26-0012",
+        "mkt26-0019"
+      ]
+    },
+    {
+      "key": "metodo",
+      "note": "0018, 0224, 0017, 0066 e outros retomam a mesma enumeração; não inventar definições ausentes.",
+      "ids": [
+        "mkt26-0018",
+        "mkt26-0057",
+        "mkt26-0224",
+        "mkt26-0595",
+        "mkt26-0017",
+        "mkt26-0066",
+        "mkt26-0162",
+        "mkt26-0286",
+        "mkt26-0327"
+      ]
+    },
+    {
+      "key": "tecnicas",
+      "note": "O documento enumera técnicas, mas não desenvolve suas diferenças.",
+      "ids": [
+        "mkt26-0057",
+        "mkt26-0224",
+        "mkt26-0732",
+        "mkt26-0017",
+        "mkt26-0066",
+        "mkt26-0327"
+      ]
+    },
+    {
+      "key": "resultados",
+      "note": "0595 e 0162 possuem objetivo praticamente igual; diversificar.",
+      "ids": [
+        "mkt26-0595",
+        "mkt26-0162"
+      ]
+    },
+    {
+      "key": "fechamento",
+      "note": "A página 16 apresenta apenas títulos de considerações finais e referências; não atribuir definições ao texto.",
+      "ids": [
+        "mkt26-0604"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0177",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer sequência e funções",
+      "reviewFlags": [
+        "ciclo"
+      ],
+      "sourcePages": "p. 15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0028",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir planejamento e execução",
+      "reviewFlags": [
+        "plan",
+        "do"
+      ],
+      "sourcePages": "p. 15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0187",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir verificação de correção",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "p. 15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0257",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar continuidade do método",
+      "reviewFlags": [
+        "ciclo"
+      ],
+      "sourcePages": "p. 15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0033",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar transição da medição à correção",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "p. 14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0278",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer referência planejada",
+      "reviewFlags": [
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0369",
+      "chapter": 11,
+      "format": "Estudo de caso",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua",
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar quatro atividades de um caso hipotético",
+      "reviewFlags": [
+        "ciclo",
+        "plan",
+        "do",
+        "check",
+        "act"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0448",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da aplicação contínua",
+      "reviewFlags": [
+        "ciclo"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0638",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar função de checagem",
+      "reviewFlags": [
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0661",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar função de execução",
+      "reviewFlags": [
+        "do"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0203",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas",
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir funções de etapas",
+      "reviewFlags": [
+        "act",
+        "plan",
+        "do"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0253",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer erros na verificação e correção",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0382",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar sequência e necessidade de verificação",
+      "reviewFlags": [
+        "plan",
+        "do",
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0384",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar execução e correção após desvio",
+      "reviewFlags": [
+        "do",
+        "check",
+        "act"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0429",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar erros de avaliação e escolha de correção",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0517",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar proposições independentes",
+      "reviewFlags": [
+        "do",
+        "ciclo"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0566",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir duas funções sem confundir relação explicativa",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0593",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir objetivo e medição",
+      "reviewFlags": [
+        "plan",
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0637",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua",
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer continuidade após execução",
+      "reviewFlags": [
+        "ciclo",
+        "do",
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0767",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua",
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar erros na sequência",
+      "reviewFlags": [
+        "ciclo",
+        "plan",
+        "check",
+        "act"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0784",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir executar e atingir padrão",
+      "reviewFlags": [
+        "plan",
+        "do",
+        "check"
+      ],
+      "sourcePages": "15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0022",
+      "chapter": 11,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar evidência de execução parcial",
+      "reviewFlags": [
+        "do",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0141",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Relacionar prazo e responsável à organização de melhoria",
+      "reviewFlags": [
+        "w2h",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0215",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar referência de resultado ausente",
+      "reviewFlags": [
+        "check",
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0239",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir execução incompleta e resultado",
+      "reviewFlags": [
+        "do",
+        "check",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0296",
+      "chapter": 11,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua",
+        "Plan",
+        "Planejamento de objetivos e ações",
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro atividades a etapas",
+      "reviewFlags": [
+        "ciclo",
+        "plan",
+        "do",
+        "check",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0301",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas",
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campos de responsabilidade e custo",
+      "reviewFlags": [
+        "act",
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0441",
+      "chapter": 11,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir procedimento e referência de resultado",
+      "reviewFlags": [
+        "check",
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0746",
+      "chapter": 11,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar finalidade e continuidade",
+      "reviewFlags": [
+        "ciclo"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0797",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar ausência de evidência de resultado",
+      "reviewFlags": [
+        "do",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0049",
+      "chapter": 11,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar quatro campos do quadro de implementação",
+      "reviewFlags": [
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0237",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir teste e estudo de resultados no diagrama",
+      "reviewFlags": [
+        "do",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0242",
+      "chapter": 11,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas",
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar continuidade após correção",
+      "reviewFlags": [
+        "act",
+        "ciclo"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0267",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas",
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar sete campos de organização de correção",
+      "reviewFlags": [
+        "act",
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0275",
+      "chapter": 11,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Do",
+        "Implementação de ações",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir conclusão de tarefa e alcance de padrão",
+      "reviewFlags": [
+        "do",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0292",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da ação corretiva",
+      "reviewFlags": [
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0359",
+      "chapter": 11,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prazo e medição de efeito",
+      "reviewFlags": [
+        "w2h",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0445",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar transição da checagem à ação corretiva",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0494",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campo de procedimento",
+      "reviewFlags": [
+        "w2h",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0521",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Check",
+        "Comparação planejado e realizado",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Justificar uso de checagem para correção",
+      "reviewFlags": [
+        "check",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0526",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar etapa no diagrama",
+      "reviewFlags": [
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0624",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campos de finalidade e prazo",
+      "reviewFlags": [
+        "w2h",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0781",
+      "chapter": 11,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Check",
+        "Comparação planejado e realizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir organização de execução e avaliação",
+      "reviewFlags": [
+        "w2h",
+        "check"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0800",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer melhoria contínua",
+      "reviewFlags": [
+        "ciclo"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0012",
+      "chapter": 11,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "Act",
+        "Ações corretivas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar campo de responsável",
+      "reviewFlags": [
+        "w2h",
+        "act"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0019",
+      "chapter": 11,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "PDCA",
+        "Melhoria contínua",
+        "5W2H",
+        "Plano de ação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir funções complementares dos instrumentos",
+      "reviewFlags": [
+        "ciclo",
+        "w2h"
+      ],
+      "sourcePages": "14–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0018",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer elementos solicitados na seção",
+      "reviewFlags": [
+        "metodo"
+      ],
+      "sourcePages": "p. 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0057",
+      "chapter": 12,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar elementos da metodologia",
+      "reviewFlags": [
+        "metodo",
+        "tecnicas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0224",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar tipos, abordagens e técnicas",
+      "reviewFlags": [
+        "metodo",
+        "tecnicas"
+      ],
+      "sourcePages": "p. 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0595",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Pesquisa de mercado",
+        "Interpretação dos resultados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir escolhas metodológicas e apresentação de resultados",
+      "reviewFlags": [
+        "metodo",
+        "resultados"
+      ],
+      "sourcePages": "p. 5, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0732",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer procedimentos enumerados",
+      "reviewFlags": [
+        "tecnicas"
+      ],
+      "sourcePages": "p. 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0604",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Considerações finais",
+        "Referências"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer ordem da parte final",
+      "reviewFlags": [
+        "fechamento"
+      ],
+      "sourcePages": "p. 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0017",
+      "chapter": 12,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar três categorias a exemplos",
+      "reviewFlags": [
+        "metodo",
+        "tecnicas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0066",
+      "chapter": 12,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar escolhas em uma descrição de pesquisa",
+      "reviewFlags": [
+        "metodo",
+        "tecnicas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0162",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Pesquisa de mercado",
+        "Interpretação dos resultados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir processo de investigação e interpretação",
+      "reviewFlags": [
+        "metodo",
+        "resultados"
+      ],
+      "sourcePages": "5, 16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0286",
+      "chapter": 12,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar categoria omitida",
+      "reviewFlags": [
+        "metodo"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0327",
+      "chapter": 12,
+      "format": "Verdadeiro ou falso",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Tipo de pesquisa",
+        "Método utilizado",
+        "Técnicas de coleta de dados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar organização de categorias do roteiro",
+      "reviewFlags": [
+        "metodo",
+        "tecnicas"
+      ],
+      "sourcePages": "16",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "blockedCandidate": {
+    "id": "mkt-endo-r2-001",
+    "chapter": 13,
+    "format": "Questão objetiva",
+    "proposedDifficultyForQuestionAsWritten": "Fácil",
+    "conceptNamesForQuestionAsWritten": [
+      "5W2H",
+      "Why",
+      "Treinamento em técnicas de vendas"
+    ],
+    "learningObjective": "Identificar finalidade do treinamento no quadro docente.",
+    "decision": "BLOQUEIO_DE_ADERENCIA_A_ENDOMARKETING_NAO_HOMOLOGAR",
+    "sourcePages": "14",
+    "reason": "A pergunta está fundamentada no quadro 5W2H, mas não demonstra conteúdo específico de endomarketing. É quase duplicata das questões 0199 e 0100 do capítulo 9. Requer fonte própria e eventual substituição ou realocação sem alterar quantidades ou histórico antes de validação."
+  },
+  "limitations": [
+    "Classificação preliminar de enunciado e resposta; não auditoria de todos os distratores.",
+    "Rótulos conceituais sem IDs oficiais e dificuldade não calibrada.",
+    "8 pendências de metodologia e 79 questões de Endomarketing sem fonte específica permanecem bloqueadas, além da aderência temática do candidato de Endomarketing aqui inspecionado.",
+    "Não importar."
+  ],
+  "productionChanges": 0
+}
