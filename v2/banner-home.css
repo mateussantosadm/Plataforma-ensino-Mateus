@@ -1,0 +1,45 @@
+/* Banner principal V2: fotografia estática e vapor independente. */
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero[data-visual-art=home].banner-photo-ready {
+  display:flex; flex-direction:column; position:relative; isolation:isolate; overflow:hidden; width:100%;
+  aspect-ratio:16/9; height:auto; min-height:190px; max-height:440px;
+  padding:clamp(16px,4.6cqw,44px); align-items:flex-start; justify-content:center;
+  background:var(--visual-dark,#071b29); border-radius:var(--v8-radius,16px);
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready > .banner-home-art {
+  position:absolute; inset:0; display:block; width:100%; height:100%; z-index:0; pointer-events:none;
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready > .visual-copy {
+  position:relative; z-index:2; width:48%; max-width:48%; padding:0; margin:0;
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready .visual-copy h1 {
+  font-size:clamp(24px,6.7cqw,55px); font-weight:750; line-height:1.06; letter-spacing:-.035em; margin:0 0 .18em; color:white; text-shadow:0 1px 3px #0004;
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready .visual-copy h1::before {
+  content:''; display:block; width:clamp(35px,12cqw,100px); height:3px; background:var(--accent); border-radius:3px; margin-bottom:clamp(8px,1.5cqw,15px);
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready .visual-copy h1 span {color:var(--accent);display:block;}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready .hero-welcome {
+  color:#fff; font-size:clamp(12px,3cqw,23px); line-height:1.35; max-width:100%; margin:0 0 6px; font-weight:450; text-shadow:0 1px 3px #0008;
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready #account-role:not([hidden]) {
+  font-size:clamp(10px,2.5cqw,15px)!important; color:#fff!important; font-weight:550!important;
+  padding:4px 8px!important; margin:6px 0 0!important; background:#08121e60!important; border:1px solid var(--accent)!important; border-radius:99px!important; gap:5px;
+}
+html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready .visual-copy::before {display:none;}
+.banner-home-art .coffee-wisp {opacity:0;transform-box:view-box;transform-origin:0 0;animation:banner-coffee-steam 9s linear infinite;}
+.banner-home-art .coffee-wisp:nth-child(2){animation-delay:-3s;animation-duration:9.7s;}
+.banner-home-art .coffee-wisp:nth-child(3){animation-delay:-6s;animation-duration:10.4s;}
+@keyframes banner-coffee-steam {
+  0%{opacity:0;transform:translate(0,10px) scale(.68,.62)}
+  13%{opacity:.48;}
+  34%{opacity:.60;transform:translate(-4px,-36px) scale(.95,.86)}
+  58%{opacity:.38;transform:translate(8px,-74px) scale(1.12,1.10)}
+  83%{opacity:.12;}
+  100%{opacity:0;transform:translate(-9px,-130px) scale(1.42,1.24)}
+}
+@media(max-width:375px){
+ html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero[data-visual-art=home].banner-photo-ready{padding:14px;min-height:185px;}
+ html.structure-v8.structure-v8.structure-v8[data-theme=dark][data-visual][data-screen=home] body #app .hero.hero-multi.visual-hero.banner-photo-ready > .visual-copy{width:49%;max-width:49%;}
+}
+@media(prefers-reduced-motion:reduce){.banner-home-art .coffee-wisp{animation:none!important;opacity:0!important;}}
+#app .hero:not(.banner-photo-ready) > .banner-home-art {display:none;}
