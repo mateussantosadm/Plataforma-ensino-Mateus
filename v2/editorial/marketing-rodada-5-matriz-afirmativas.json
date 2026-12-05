@@ -7,7 +7,8 @@
   "source": "Roteiro Plano de Marketing-Atualizado.docx",
   "scope": "Análise de afirmativas e verdadeiro/falso; matriz de proposições julgada diretamente pelo roteiro. Exemplos são interpretações pedagógicas, não transcrições. U indica insuficiência de fonte ou ambiguidade.",
   "counts": {
-    "PENDENTE_CORRESPONDENCIA_COM_CATALOGO": 96
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 54,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 42
   },
   "matrices": [
     {
@@ -739,482 +740,3352 @@
     {
       "id": "mkt26-0046",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVFFV",
+      "statementIndices": [
+        40,
+        23,
+        43,
+        44,
+        8
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo Who identifica a pessoa ou equipe responsável pela ação.\nII. Exemplo de how much, quanto — A planilha indica o valor previsto para desenvolver e testar peças-piloto.\nIII. O campo Why indica quem recebeu a incumbência de realizar a ação.\nIV. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.\nV. Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.",
+      "correct": "V – V – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – V – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "V – V – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0052",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVV",
+      "statementIndices": [
+        3,
+        9,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.\nII. Conferência do orçamento da ação — Compara custo estimado, parcelas previstas e prazos para localizar divergências.\nIII. Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.",
+      "correct": "F – V – V.",
+      "optionChecks": [
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0086",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFFV",
+      "statementIndices": [
+        6,
+        7,
+        46,
+        13,
+        5
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Ação de reunião com clientes do quadro 5W2H — Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.\nII. Conferência de execução — Comprova o efeito sobre vendas sempre que a tarefa foi concluída.\nIII. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nIV. Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes.\nV. Ação de lançamento da coleção — Inclui pesquisa de modelos, peças-piloto, seleção e divulgação antes do lançamento.",
+      "correct": "II, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0091",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFVV",
+      "statementIndices": [
+        18,
+        13,
+        10,
+        29,
+        30
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Entregável da ação — É o resultado verificável da tarefa executada.\nII. Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes.\nIII. Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.\nIV. Exemplo de who, quem — A supervisora comercial assume a verificação da agenda.\nV. O campo How descreve o método e os passos para executar a ação.",
+      "correct": "I, IV e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0104",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FFVF",
+      "statementIndices": [
+        7,
+        11,
+        31,
+        10
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Conferência de execução — Comprova o efeito sobre vendas sempre que a tarefa foi concluída.\nII. Custo previsto — Indica o valor já pago em uma data específica por definição.\nIII. O campo How much estima o custo de realizar a ação.\nIV. Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.",
+      "correct": "I, II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão incorretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0245",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        3,
+        19,
+        43,
+        27
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.\nII. Exemplo de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.\nIII. O campo Why indica quem recebeu a incumbência de realizar a ação.\nIV. Exemplo de what, o que — A área registra que vai contratar um profissional para a comunicação.",
+      "correct": "II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0256",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFFF",
+      "statementIndices": [
+        31,
+        39,
+        11,
+        46,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo How much estima o custo de realizar a ação.\nII. O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender.\nIII. Custo previsto — Indica o valor já pago em uma data específica por definição.\nIV. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nV. Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.",
+      "correct": "V – F – F – F – F.",
+      "optionChecks": [
+        {
+          "option": "F – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "V – F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – V – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0263",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVFVV",
+      "statementIndices": [
+        37,
+        24,
+        7,
+        25,
+        15
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo When descreve a rotina de pedir referências e selecionar propostas.\nII. Exemplo de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.\nIII. Conferência de execução — Comprova o efeito sobre vendas sempre que a tarefa foi concluída.\nIV. Exemplo de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.\nV. Dependência entre ações — Indica que uma tarefa depende da conclusão ou de uma entrega de outra.",
+      "correct": "F – V – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "V – V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "F – V – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0270",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVFFF",
+      "statementIndices": [
+        32,
+        19,
+        41,
+        33,
+        3
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo How much mede o índice de satisfação do público após o lançamento.\nII. Exemplo de ação de capacitação no quadro 5w2h — A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.\nIII. O campo Who limita-se a indicar o setor em que a tarefa ocorre, ainda que ninguém seja designado.\nIV. O campo How registra o valor a pagar pelo procedimento.\nV. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.",
+      "correct": "F – V – F – F – F.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa."
+        },
+        {
+          "option": "F – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – F – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0316",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFFF",
+      "statementIndices": [
+        6,
+        16,
+        3,
+        10,
+        2
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ação de reunião com clientes do quadro 5W2H — Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.\nII. Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência.\nIII. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.\nIV. Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.\nV. Ação de capacitação no quadro 5W2H — Tem por objetivo principal comparar a qualidade dos produtos antes do envio.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0322",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVFVF",
+      "statementIndices": [
+        42,
+        26,
+        35,
+        21,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. O campo Why explica a razão que justifica a ação planejada.\nII. Exemplo de programação de desembolsos — Uma despesa é separada em parcelas registradas nos meses em que vencerão.\nIII. O campo What é preenchido com o motivo estratégico da tarefa, sem dizer qual será a ação.\nIV. Exemplo de conferência do orçamento da ação — O quadro lista um total e parcelas cuja soma é diferente, exigindo confirmação.\nV. Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.",
+      "correct": "I, II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0354",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVV",
+      "statementIndices": [
+        44,
+        15,
+        8
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.\nII. Dependência entre ações — Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\nIII. Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0364",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFVV",
+      "statementIndices": [
+        14,
+        16,
+        42,
+        23
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.\nII. Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência.\nIII. O campo Why explica a razão que justifica a ação planejada.\nIV. Exemplo de how much, quanto — A planilha indica o valor previsto para desenvolver e testar peças-piloto.",
+      "correct": "V – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é verdadeira; IV é verdadeira."
+        },
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0383",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFVVF",
+      "statementIndices": [
+        36,
+        3,
+        5,
+        23,
+        33
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. O campo When define a data ou o período de execução.\nII. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.\nIII. Ação de lançamento da coleção — Inclui pesquisa de modelos, peças-piloto, seleção e divulgação antes do lançamento.\nIV. Exemplo de how much, quanto — A planilha indica o valor previsto para desenvolver e testar peças-piloto.\nV. O campo How registra o valor a pagar pelo procedimento.",
+      "correct": "II e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0450",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        6,
+        20,
+        18,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ação de reunião com clientes do quadro 5W2H — Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.\nII. Exemplo de ação de contratação no quadro 5w2h — O motivo registra participação de mercado baixa e o método prevê apoio de recrutamento.\nIII. Entregável da ação — É o resultado verificável da tarefa executada.\nIV. Custo previsto — Indica o valor já pago em uma data específica por definição.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0473",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        5,
+        25,
+        1,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Ação de lançamento da coleção — Inclui pesquisa de modelos, peças-piloto, seleção e divulgação antes do lançamento.\nII. Exemplo de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.\nIII. Ação de capacitação no quadro 5W2H — Especifica o treinamento para aprimorar a capacidade de argumentação em vendas.\nIV. Custo previsto — Indica o valor já pago em uma data específica por definição.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0493",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        46,
+        39,
+        36,
+        25
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nII. O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender.\nIII. O campo When define a data ou o período de execução.\nIV. Exemplo de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+      "correct": "III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0511",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFV",
+      "statementIndices": [
+        8,
+        46,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.\nII. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nIII. Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.",
+      "correct": "V – F – V.",
+      "optionChecks": [
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0516",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFVV",
+      "statementIndices": [
+        42,
+        39,
+        11,
+        22,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. O campo Why explica a razão que justifica a ação planejada.\nII. O campo Where registra exclusivamente o grupo de clientes que a empresa pretende atender.\nIII. Custo previsto — Indica o valor já pago em uma data específica por definição.\nIV. Exemplo de dependência entre ações — A agência precisa ser escolhida antes de validar com ela a arte da campanha.\nV. Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.",
+      "correct": "I, IV e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0519",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVF",
+      "statementIndices": [
+        43,
+        38,
+        33
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo Why indica quem recebeu a incumbência de realizar a ação.\nII. O campo Where localiza a execução da tarefa em um lugar, canal ou área.\nIII. O campo How registra o valor a pagar pelo procedimento.",
+      "correct": "F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0530",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FFVFV",
+      "statementIndices": [
+        7,
+        41,
+        30,
+        11,
+        34
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Conferência de execução — Comprova o efeito sobre vendas sempre que a tarefa foi concluída.\nII. O campo Who limita-se a indicar o setor em que a tarefa ocorre, ainda que ninguém seja designado.\nIII. O campo How descreve o método e os passos para executar a ação.\nIV. Custo previsto — Indica o valor já pago em uma data específica por definição.\nV. O campo What nomeia a tarefa que deve ser executada.",
+      "correct": "III e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0573",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FFVFV",
+      "statementIndices": [
+        17,
+        35,
+        8,
+        16,
+        38
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.\nII. O campo What é preenchido com o motivo estratégico da tarefa, sem dizer qual será a ação.\nIII. Conferência de execução — Verifica se o executado atende à descrição e ao prazo da tarefa.\nIV. Dependência entre ações — É demonstrada quando as ações têm o mesmo custo, qualquer que seja a sequência.\nV. O campo Where localiza a execução da tarefa em um lugar, canal ou área.",
+      "correct": "III e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0580",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFVVV",
+      "statementIndices": [
+        31,
+        43,
+        6,
+        29,
+        5
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. O campo How much estima o custo de realizar a ação.\nII. O campo Why indica quem recebeu a incumbência de realizar a ação.\nIII. Ação de reunião com clientes do quadro 5W2H — Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.\nIV. Exemplo de who, quem — A supervisora comercial assume a verificação da agenda.\nV. Ação de lançamento da coleção — Inclui pesquisa de modelos, peças-piloto, seleção e divulgação antes do lançamento.",
+      "correct": "I, III, IV e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III, IV e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0643",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVFV",
+      "statementIndices": [
+        14,
+        25,
+        32,
+        27
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Data-limite da ação — Marca o prazo até o qual a tarefa deve estar concluída.\nII. Exemplo de plano de ação — A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.\nIII. O campo How much mede o índice de satisfação do público após o lançamento.\nIV. Exemplo de what, o que — A área registra que vai contratar um profissional para a comunicação.",
+      "correct": "III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão incorretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e não deve integrar o conjunto solicitado; IV é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0653",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVV",
+      "statementIndices": [
+        17,
+        45,
+        12
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Entregável da ação — Equivale à melhoria de faturamento esperada após a conclusão de todas as ações.\nII. Plano de ação — Organiza quais tarefas serão executadas e sob que condições de prazo, método, responsabilidade e custo.\nIII. Custo previsto — É o gasto estimado para realizar a ação.",
+      "correct": "F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0674",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVF",
+      "statementIndices": [
+        36,
+        34,
+        41
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. O campo When define a data ou o período de execução.\nII. O campo What nomeia a tarefa que deve ser executada.\nIII. O campo Who limita-se a indicar o setor em que a tarefa ocorre, ainda que ninguém seja designado.",
+      "correct": "I e II, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0693",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVF",
+      "statementIndices": [
+        4,
+        15,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ação de lançamento da coleção — Está concluída assim que a área de criação começa a pesquisar tecidos.\nII. Dependência entre ações — Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\nIII. Custo previsto — Indica o valor já pago em uma data específica por definição.",
+      "correct": "F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa."
+        },
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0701",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFVF",
+      "statementIndices": [
+        15,
+        46,
+        40,
+        32
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Dependência entre ações — Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\nII. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nIII. O campo Who identifica a pessoa ou equipe responsável pela ação.\nIV. O campo How much mede o índice de satisfação do público após o lançamento.",
+      "correct": "II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está incorreta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0713",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "FVV",
+      "statementIndices": [
+        44,
+        38,
+        40
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.\nII. O campo Where localiza a execução da tarefa em um lugar, canal ou área.\nIII. O campo Who identifica a pessoa ou equipe responsável pela ação.",
+      "correct": "F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0720",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFVFF",
+      "statementIndices": [
+        1,
+        46,
+        45,
+        10,
+        4
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ação de capacitação no quadro 5W2H — Especifica o treinamento para aprimorar a capacidade de argumentação em vendas.\nII. Programação de desembolsos — Substitui a informação de quem responde pela execução da tarefa.\nIII. Plano de ação — Organiza quais tarefas serão executadas e sob que condições de prazo, método, responsabilidade e custo.\nIV. Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.\nV. Ação de lançamento da coleção — Está concluída assim que a área de criação começa a pesquisar tecidos.",
+      "correct": "V – F – V – F – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "V – V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – V – F – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0726",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFF",
+      "statementIndices": [
+        30,
+        44,
+        43,
+        10
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. O campo How descreve o método e os passos para executar a ação.\nII. Plano de ação — Consiste apenas em repetir a declaração ampla do objetivo.\nIII. O campo Why indica quem recebeu a incumbência de realizar a ação.\nIV. Conferência do orçamento da ação — Permite assumir qual dos valores está correto sem verificar a origem da diferença.",
+      "correct": "I, apenas.",
+      "optionChecks": [
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0765",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 5,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VVFFV",
+      "statementIndices": [
+        38,
+        28,
+        4,
+        3,
+        34
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. O campo Where localiza a execução da tarefa em um lugar, canal ou área.\nII. Exemplo de when, quando — A seleção de modelos tem prazo até o final do mês.\nIII. Ação de lançamento da coleção — Está concluída assim que a área de criação começa a pesquisar tecidos.\nIV. Ação de contratação no quadro 5W2H — Orienta medir reclamações mensais antes de preparar o plano de ação.\nV. O campo What nomeia a tarefa que deve ser executada.",
+      "correct": "V – V – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira."
+        },
+        {
+          "option": "V – V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        },
+        {
+          "option": "V – V – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – V – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "V – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0786",
       "chapter": 9,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 4,
+      "pages": "13–14, quadros de ação",
+      "truthVector": "VFFVF",
+      "statementIndices": [
+        18,
+        13,
+        37,
+        24,
+        41
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Entregável da ação — É o resultado verificável da tarefa executada.\nII. Data-limite da ação — Iguala-se sempre à data de cada parcela, mesmo quando há pagamentos em meses diferentes.\nIII. O campo When descreve a rotina de pedir referências e selecionar propostas.\nIV. Exemplo de how, como — A equipe compara propostas, pede referências e seleciona uma prestadora.\nV. O campo Who limita-se a indicar o setor em que a tarefa ocorre, ainda que ninguém seja designado.",
+      "correct": "V – F – F – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "V – F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "V – F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0043",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FUVF",
+      "statementIndices": [
+        31,
+        38,
+        1,
+        25
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
     },
     {
       "id": "mkt26-0063",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUU",
+      "statementIndices": [
+        36,
+        19,
+        34
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês."
+      ]
     },
     {
       "id": "mkt26-0079",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FFVUU",
+      "statementIndices": [
+        5,
+        27,
+        28,
+        15,
+        34
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês."
+      ]
     },
     {
       "id": "mkt26-0088",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UFVF",
+      "statementIndices": [
+        38,
+        37,
+        23,
+        27
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
     },
     {
       "id": "mkt26-0098",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VFV",
+      "statementIndices": [
+        3,
+        5,
+        24
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Ação corretiva — É o ajuste implantado após examinar problemas encontrados no monitoramento.\nII. Comparação planejado versus realizado — Autoriza avaliar a meta de um mês por meio de vendas de outro mês sem ajuste.\nIII. Periodicidade de controle — Define com que intervalo a verificação será feita.",
+      "correct": "V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira."
+        },
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0109",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FUVV",
+      "statementIndices": [
+        29,
+        38,
+        18,
+        12
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
     },
     {
       "id": "mkt26-0168",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UVUU",
+      "statementIndices": [
+        38,
+        8,
+        21,
+        16
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos.",
+        "Frequências do quadro de controle — São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ]
     },
     {
       "id": "mkt26-0289",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FFUUU",
+      "statementIndices": [
+        4,
+        31,
+        26,
+        33,
+        21
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião.",
+        "Frequências do quadro de controle — São exemplos de programação segundo o tipo e o objetivo de cada verificação."
+      ]
     },
     {
       "id": "mkt26-0293",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UUV",
+      "statementIndices": [
+        35,
+        41,
+        36
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Resultado comercial e resultado econômico — Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores."
+      ]
     },
     {
       "id": "mkt26-0299",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UVFUF",
+      "statementIndices": [
+        34,
+        8,
+        2,
+        20,
+        27
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês.",
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade."
+      ]
     },
     {
       "id": "mkt26-0323",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUFUU",
+      "statementIndices": [
+        24,
+        20,
+        37,
+        17,
+        39
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas.",
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ]
     },
     {
       "id": "mkt26-0346",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUVFV",
+      "statementIndices": [
+        18,
+        16,
+        3,
+        5,
+        36
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ]
     },
     {
       "id": "mkt26-0408",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UVFU",
+      "statementIndices": [
+        26,
+        9,
+        25,
+        17
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ]
     },
     {
       "id": "mkt26-0476",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VVF",
+      "statementIndices": [
+        6,
+        28,
+        22
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Comparação planejado versus realizado — Confronta uma meta ou padrão com o resultado observado em bases equivalentes.\nII. Registro de origem do desvio — Ajuda a investigar causas antes de escolher correções.\nIII. Mensuração por objetivo — Recomenda usar um indicador genérico para qualquer tipo de objetivo.",
+      "correct": "V – V – F.",
+      "optionChecks": [
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0485",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VVVU",
+      "statementIndices": [
+        1,
+        12,
+        6,
+        41
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores."
+      ]
     },
     {
       "id": "mkt26-0507",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FUV",
+      "statementIndices": [
+        22,
+        32,
+        6
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Responsabilidade de controle — Atribui a alguém a condução da verificação."
+      ]
     },
     {
       "id": "mkt26-0520",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UUUUV",
+      "statementIndices": [
+        33,
+        41,
+        35,
+        15,
+        3
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião.",
+        "Índice de produtos com defeito — Corresponde à contagem de reclamações registradas pelos compradores.",
+        "Resultado comercial e resultado econômico — Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "Exemplo de vendas por representante — A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+      ]
     },
     {
       "id": "mkt26-0537",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUVVU",
+      "statementIndices": [
+        36,
+        13,
+        6,
+        11,
+        20
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de responsabilidade de controle — O quadro identifica quem analisa o relatório toda semana.",
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade."
+      ]
     },
     {
       "id": "mkt26-0541",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VFVUF",
+      "statementIndices": [
+        18,
+        4,
+        28,
+        17,
+        22
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de índice de produtos com defeito — Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ]
     },
     {
       "id": "mkt26-0553",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VVU",
+      "statementIndices": [
+        3,
+        23,
+        33
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Responsabilidade de controle — Pode ser inferida apenas pela frequência adotada na reunião."
+      ]
     },
     {
       "id": "mkt26-0556",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UUFUV",
+      "statementIndices": [
+        19,
+        13,
+        25,
+        14,
+        1
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita.",
+        "Exemplo de responsabilidade de controle — O quadro identifica quem analisa o relatório toda semana.",
+        "Exemplo de resultado comercial e resultado econômico — O faturamento cresce enquanto o indicador de lucratividade cai."
+      ]
     },
     {
       "id": "mkt26-0588",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUUUF",
+      "statementIndices": [
+        1,
+        20,
+        26,
+        19,
+        22
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Frequências do quadro de controle — Obrigam toda empresa a adotar o mesmo calendário, qualquer que seja sua necessidade.",
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Faturamento — É o percentual que expressa a relação do resultado econômico com a receita."
+      ]
     },
     {
       "id": "mkt26-0606",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UVUF",
+      "statementIndices": [
+        30,
+        10,
+        40,
+        25
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+        "Índice de produtos com defeito — Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro."
+      ]
     },
     {
       "id": "mkt26-0608",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUUU",
+      "statementIndices": [
+        23,
+        34,
+        30,
+        16
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Resultado comercial e resultado econômico — Devem ser considerados iguais sempre que se referem ao mesmo mês.",
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante.",
+        "Exemplo de índice de lucratividade — A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ]
     },
     {
       "id": "mkt26-0614",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UVVF",
+      "statementIndices": [
+        30,
+        7,
+        3,
+        5
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Relatório de vendas — Permite comparar vendas por período, região ou representante."
+      ]
     },
     {
       "id": "mkt26-0616",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VFFU",
+      "statementIndices": [
+        36,
+        22,
+        2,
+        38
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas por representante — Provam, isoladamente, por que determinada região gerou menos pedidos."
+      ]
     },
     {
       "id": "mkt26-0634",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "FFVU",
+      "statementIndices": [
+        27,
+        25,
+        28,
+        39
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ]
     },
     {
       "id": "mkt26-0656",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "UUFVF",
+      "statementIndices": [
+        26,
+        39,
+        37,
+        11,
+        31
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Qualidade antes da entrega — É avaliada por evidências internas complementares às queixas do consumidor.",
+        "Índice de lucratividade — Corresponde à contagem de contatos feitos por representantes."
+      ]
     },
     {
       "id": "mkt26-0704",
       "chapter": 10,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15",
+      "truthVector": "VUVF",
+      "statementIndices": [
+        3,
+        14,
+        28,
+        2
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de resultado comercial e resultado econômico — O faturamento cresce enquanto o indicador de lucratividade cai."
+      ]
     },
     {
       "id": "mkt26-0022",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFFU",
+      "statementIndices": [
+        34,
+        30,
+        10,
+        16
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de execução incompleta no pdca — A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ]
     },
     {
       "id": "mkt26-0050",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFFF",
+      "statementIndices": [
+        28,
+        27,
+        2,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada.\nII. PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.\nIII. 5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.\nIV. Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.",
+      "correct": "II, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; II é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; III é falsa e deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e não deve integrar o conjunto solicitado; IV é falsa e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0068",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFFV",
+      "statementIndices": [
+        5,
+        4,
+        11,
+        17
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Check aprova e implementa a solução definitiva antes de estudar os dados.\nII. A etapa Act restringe-se a descrever o problema sem executar ajustes.\nIII. Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.\nIV. Exemplo de padrão de comparação no pdca — O grupo estabelece previamente o prazo de atendimento que deseja cumprir.",
+      "correct": "IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0101",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFVF",
+      "statementIndices": [
+        8,
+        4,
+        33,
+        10
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Do executa as ações planejadas, inclusive o teste de uma solução.\nII. A etapa Act restringe-se a descrever o problema sem executar ajustes.\nIII. Passagem de Check a Act — Usa a avaliação para selecionar e aplicar ajustes.\nIV. A etapa Plan implementa a solução escolhida depois que o teste já foi checado.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0141",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFUV",
+      "statementIndices": [
+        11,
+        5,
+        1,
+        20
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ]
     },
     {
       "id": "mkt26-0192",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFFV",
+      "statementIndices": [
+        34,
+        32,
+        10,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada.\nII. Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão.\nIII. A etapa Plan implementa a solução escolhida depois que o teste já foi checado.\nIV. Exemplo de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+      "correct": "F – F – F – V.",
+      "optionChecks": [
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "V – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; IV é verdadeira."
+        },
+        {
+          "option": "V – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa; III é falsa."
+        },
+        {
+          "option": "F – F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – F – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0195",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        31,
+        19,
+        28,
+        34
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Passagem de Act a Plan — Transforma as informações novas em objetivos e ações do ciclo seguinte.\nII. Exemplo de passagem de check a act — A equipe identifica que uma correção é necessária depois de verificar o desvio.\nIII. Padrão de comparação no PDCA — Oferece referência para medir o desempenho da ação testada.\nIV. Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0205",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVVF",
+      "statementIndices": [
+        7,
+        17,
+        36,
+        4
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Do consiste em analisar a diferença entre o resultado e o padrão sem executar a ação.\nII. Exemplo de padrão de comparação no pdca — O grupo estabelece previamente o prazo de atendimento que deseja cumprir.\nIII. Passagem de Plan a Do — Leva ações e objetivos definidos para a execução observável.\nIV. A etapa Act restringe-se a descrever o problema sem executar ajustes.",
+      "correct": "II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0212",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        30,
+        14,
+        11,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Passagem de Act a Plan — Dispensa examinar novos resultados porque a primeira correção já ocorreu.\nII. Exemplo de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.\nIII. Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.\nIV. Exemplo de passagem de check a act — A equipe identifica que uma correção é necessária depois de verificar o desvio.",
+      "correct": "F – V – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira; III é falsa; IV é verdadeira."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0215",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "UFVV",
+      "statementIndices": [
+        1,
+        25,
+        3,
+        17
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ]
     },
     {
       "id": "mkt26-0225",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        11,
+        15,
+        2,
+        20
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.\nII. Exemplo de do, fazer — O grupo usa o novo procedimento em um período de teste e registra a aplicação.\nIII. 5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.\nIV. Exemplo de passagem de do a check — O responsável reúne evidências do teste para verificar seu efeito.",
+      "correct": "II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0239",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFUF",
+      "statementIndices": [
+        8,
+        37,
+        12,
+        5
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Execução incompleta no PDCA — É um fator a considerar antes de atribuir o resultado às características da solução."
+      ]
     },
     {
       "id": "mkt26-0296",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VUFVF",
+      "statementIndices": [
+        26,
+        16,
+        30,
+        15,
+        25
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de execução incompleta no pdca — A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ]
     },
     {
       "id": "mkt26-0301",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FUVFF",
+      "statementIndices": [
+        25,
+        13,
+        9,
+        5,
+        34
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de 5w2h aplicado ao pdca — A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ]
     },
     {
       "id": "mkt26-0324",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVFFV",
+      "statementIndices": [
+        27,
+        19,
+        37,
+        29,
+        6
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.\nII. Exemplo de passagem de check a act — A equipe identifica que uma correção é necessária depois de verificar o desvio.\nIII. Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.\nIV. Padrão de comparação no PDCA — É escolhido apenas depois de ver o resultado, de modo a coincidir com ele.\nV. A etapa Check mede resultados e os compara com objetivos e padrões esperados.",
+      "correct": "II e V, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II, III e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e V, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, IV e V, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa e não deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0409",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VVVF",
+      "statementIndices": [
+        26,
+        23,
+        33,
+        11
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. PDCA contínuo — Conecta o efeito da ação realizada ao planejamento de um novo ciclo.\nII. Exemplo de plan, planejar — A equipe define o atraso a reduzir e o padrão que usará para avaliar o teste.\nIII. Passagem de Check a Act — Usa a avaliação para selecionar e aplicar ajustes.\nIV. Execução incompleta no PDCA — Comprova automaticamente que a solução era inadequada mesmo quando pouco aplicada.",
+      "correct": "I, II e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0424",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVVF",
+      "statementIndices": [
+        27,
+        21,
+        31,
+        4
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. PDCA contínuo — É encerrado de forma definitiva depois que o teste inicial foi executado.\nII. Exemplo de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.\nIII. Passagem de Act a Plan — Transforma as informações novas em objetivos e ações do ciclo seguinte.\nIV. A etapa Act restringe-se a descrever o problema sem executar ajustes.",
+      "correct": "F – V – V – F.",
+      "optionChecks": [
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira."
+        },
+        {
+          "option": "F – V – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira; IV é falsa."
+        },
+        {
+          "option": "V – V – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0441",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "UVFF",
+      "statementIndices": [
+        1,
+        18,
+        27,
+        29
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "5W2H aplicado ao PDCA — Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ]
     },
     {
       "id": "mkt26-0468",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFFV",
+      "statementIndices": [
+        3,
+        25,
+        2,
+        18
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Act implanta correções e aproveita as soluções indicadas pela checagem.\nII. Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.\nIII. 5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.\nIV. Exemplo de passagem de act a plan — Um desvio residual observado após o ajuste entra no próximo planejamento.",
+      "correct": "I e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0484",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVFV",
+      "statementIndices": [
+        7,
+        18,
+        5,
+        19
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Do consiste em analisar a diferença entre o resultado e o padrão sem executar a ação.\nII. Exemplo de passagem de act a plan — Um desvio residual observado após o ajuste entra no próximo planejamento.\nIII. A etapa Check aprova e implementa a solução definitiva antes de estudar os dados.\nIV. Exemplo de passagem de check a act — A equipe identifica que uma correção é necessária depois de verificar o desvio.",
+      "correct": "II e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "Nenhuma afirmativa está correta.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; II é verdadeira e deve integrar o conjunto solicitado; III é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0555",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVF",
+      "statementIndices": [
+        30,
+        35,
+        25
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Passagem de Act a Plan — Dispensa examinar novos resultados porque a primeira correção já ocorreu.\nII. Passagem de Do a Check — Leva o registro da execução e os dados observados à comparação com o padrão.\nIII. Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.",
+      "correct": "F – V – F.",
+      "optionChecks": [
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é falsa."
+        },
+        {
+          "option": "F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é verdadeira; III é falsa."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0563",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 4,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFV",
+      "statementIndices": [
+        2,
+        32,
+        36
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. 5W2H aplicado ao PDCA — Substitui a medição dos resultados na etapa de checagem.\nII. Passagem de Check a Act — Emprega o diagnóstico apenas para arquivar os dados sem tomar uma decisão.\nIII. Passagem de Plan a Do — Leva ações e objetivos definidos para a execução observável.",
+      "correct": "F – F – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "V – F – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa."
+        },
+        {
+          "option": "V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0630",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFVV",
+      "statementIndices": [
+        7,
+        34,
+        3,
+        21
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. A etapa Do consiste em analisar a diferença entre o resultado e o padrão sem executar a ação.\nII. Passagem de Do a Check — Define novos objetivos sem considerar como a ação anterior foi executada.\nIII. A etapa Act implanta correções e aproveita as soluções indicadas pela checagem.\nIV. Exemplo de passagem de plan a do — Um teste começa com procedimento, prazo e referência já organizados.",
+      "correct": "F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – V – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa; III é verdadeira."
+        },
+        {
+          "option": "F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "V – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; III é verdadeira."
+        },
+        {
+          "option": "V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa."
+        },
+        {
+          "option": "F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0644",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFVV",
+      "statementIndices": [
+        26,
+        37,
+        35,
+        14
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. PDCA contínuo — Conecta o efeito da ação realizada ao planejamento de um novo ciclo.\nII. Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.\nIII. Passagem de Do a Check — Leva o registro da execução e os dados observados à comparação com o padrão.\nIV. Exemplo de act, agir — A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+      "correct": "I, III e IV, apenas.",
+      "optionChecks": [
+        {
+          "option": "I, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é verdadeira e deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0682",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FFFVV",
+      "statementIndices": [
+        25,
+        37,
+        29,
+        23,
+        6
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Melhoria apoiada pelos dados — É definida por escolher a opção mais rápida, independentemente da checagem.\nII. Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.\nIII. Padrão de comparação no PDCA — É escolhido apenas depois de ver o resultado, de modo a coincidir com ele.\nIV. Exemplo de plan, planejar — A equipe define o atraso a reduzir e o padrão que usará para avaliar o teste.\nV. A etapa Check mede resultados e os compara com objetivos e padrões esperados.",
+      "correct": "F – F – F – V – V.",
+      "optionChecks": [
+        {
+          "option": "F – F – F – V – F.",
+          "classificationCorrect": false,
+          "classificationFeedback": "V é verdadeira."
+        },
+        {
+          "option": "F – F – V – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é falsa."
+        },
+        {
+          "option": "F – V – F – V – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa."
+        },
+        {
+          "option": "F – F – F – F – V.",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV é verdadeira."
+        },
+        {
+          "option": "F – F – F – V – V.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0719",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VFVF",
+      "statementIndices": [
+        9,
+        5,
+        31,
+        37
+      ],
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Identifique o conjunto formado pelas afirmativas corretas.\n\nI. A etapa Plan estabelece o problema, os objetivos e as ações que precisam ser realizadas.\nII. A etapa Check aprova e implementa a solução definitiva antes de estudar os dados.\nIII. Passagem de Act a Plan — Transforma as informações novas em objetivos e ações do ciclo seguinte.\nIV. Passagem de Plan a Do — Leva diretamente à adoção definitiva de uma solução sem testá-la.",
+      "correct": "I e III, apenas.",
+      "optionChecks": [
+        {
+          "option": "II, III e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "Todas as afirmativas estão corretas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "II é falsa e não deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e IV, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "III é verdadeira e deve integrar o conjunto solicitado; IV é falsa e não deve integrar o conjunto solicitado."
+        },
+        {
+          "option": "I e III, apenas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "Classificação integralmente compatível com as afirmativas avaliadas."
+        },
+        {
+          "option": "II, apenas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira e deve integrar o conjunto solicitado; II é falsa e não deve integrar o conjunto solicitado; III é verdadeira e deve integrar o conjunto solicitado."
+        }
+      ],
+      "notes": "Conferência conceitual das afirmativas e chave; exemplos são aplicações interpretativas do roteiro. Feedback classificatório não substitui revisão textual das justificativas originais."
     },
     {
       "id": "mkt26-0746",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "VUFF",
+      "statementIndices": [
+        24,
+        22,
+        10,
+        7
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de pdca contínuo — O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ]
     },
     {
       "id": "mkt26-0797",
       "chapter": 11,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 6,
+      "module": 5,
+      "pages": "14–15, diagrama PDCA",
+      "truthVector": "FVU",
+      "statementIndices": [
+        37,
+        24,
+        12
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Execução incompleta no PDCA — É um fator a considerar antes de atribuir o resultado às características da solução."
+      ]
     },
     {
       "id": "mkt26-0017",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "FUUU",
+      "statementIndices": [
+        16,
+        7,
+        3,
+        8
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Exemplo de abordagem quantitativa — A equipe contabiliza as respostas de preferência por cada região de venda.",
+        "Considerações finais — Devem apresentar conclusões que ultrapassem o alcance dos dados para reforçar o plano.",
+        "Exemplo de entrevista — A equipe conversa com compradores para esclarecer razões da escolha de um serviço."
+      ]
     },
     {
       "id": "mkt26-0066",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "UUU",
+      "statementIndices": [
+        2,
+        11,
+        10
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Abordagem quantitativa — Examina exclusivamente o significado atribuído pelos entrevistados sem qualquer medida.",
+        "Pesquisa bibliográfica — Consulta materiais já publicados para contextualizar o problema.",
+        "Observação científica — Registra acontecimentos ou comportamentos segundo a investigação proposta."
+      ]
     },
     {
       "id": "mkt26-0162",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "UUUV",
+      "statementIndices": [
+        4,
+        14,
+        10,
+        9
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Considerações finais — Retomam problema e objetivos relacionando achados, decisões e evidências.",
+        "Pesquisa exploratória — Tem por finalidade exclusiva contar a frequência de opções já definidas.",
+        "Observação científica — Registra acontecimentos ou comportamentos segundo a investigação proposta."
+      ]
     },
     {
       "id": "mkt26-0286",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "FFU",
+      "statementIndices": [
+        15,
+        5,
+        13
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Pesquisa exploratória — Ajuda a aprofundar a compreensão inicial de um problema pouco delimitado."
+      ]
     },
     {
       "id": "mkt26-0327",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "UFUUU",
+      "statementIndices": [
+        11,
+        16,
+        12,
+        2,
+        14
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Pesquisa bibliográfica — Consulta materiais já publicados para contextualizar o problema.",
+        "Pesquisa descritiva — Equivale a resolver o problema pela execução de uma campanha experimental.",
+        "Abordagem quantitativa — Examina exclusivamente o significado atribuído pelos entrevistados sem qualquer medida.",
+        "Pesquisa exploratória — Tem por finalidade exclusiva contar a frequência de opções já definidas."
+      ]
     },
     {
       "id": "mkt26-0752",
       "chapter": 12,
-      "status": "PENDENTE_CORRESPONDENCIA_COM_CATALOGO"
+      "bank": "quiz",
+      "caderno": 1,
+      "module": 0,
+      "pages": "5, 16",
+      "truthVector": "UUUUU",
+      "statementIndices": [
+        4,
+        1,
+        6,
+        12,
+        11
+      ],
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Considerações finais — Retomam problema e objetivos relacionando achados, decisões e evidências.",
+        "Abordagem qualitativa — Se define sempre por calcular proporções, qualquer que seja a pergunta.",
+        "Entrevista — É uma técnica de coleta por perguntas dirigidas a participantes.",
+        "Pesquisa descritiva — Equivale a resolver o problema pela execução de uma campanha experimental.",
+        "Pesquisa bibliográfica — Consulta materiais já publicados para contextualizar o problema."
+      ]
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 9,
+      "rows": 33
+    },
+    {
+      "chapter": 10,
+      "rows": 29
+    },
+    {
+      "chapter": 11,
+      "rows": 28
+    },
+    {
+      "chapter": 12,
+      "rows": 6
     }
   ]
 }
