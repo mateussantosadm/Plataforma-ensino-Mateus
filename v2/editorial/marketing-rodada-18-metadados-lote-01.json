@@ -1,0 +1,1283 @@
+{
+  "status": "TRIAGEM_PEDAGOGICA_METADADOS_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 18,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "scope": "66 candidatos dos capítulos 1–3, com os ajustes da rodada 17 considerados",
+  "count": 66,
+  "criteria": {
+    "Fácil": "Reconhecimento direto de conceitos ou distinção simples; proposições falsas evidentes podem reduzir a dificuldade.",
+    "Intermediária": "Aplicação, comparação ou julgamento de múltiplas proposições com discriminação conceitual.",
+    "Difícil": "Exige integração de conceitos ou análise de evidências com distratores plausíveis; nenhum item deste lote recebeu essa classificação preliminar."
+  },
+  "conceptBinding": "Rótulos textuais propostos a partir da questão e do roteiro; não foram atribuídos IDs de conceitos sem taxonomia canônica.",
+  "difficultyDistribution": {
+    "Fácil": 30,
+    "Intermediária": 36
+  },
+  "reviewClusters": [
+    {
+      "key": "ordem",
+      "note": "Revisar repetição da ordem do sumário; preservar itens com distinção entre fases e ordem de elaboração somente se objetivos diferentes.",
+      "ids": [
+        "mkt26-0006",
+        "mkt26-0330",
+        "mkt26-0725",
+        "mkt26-0601"
+      ]
+    },
+    {
+      "key": "historico",
+      "note": "Consolidar questões sobre histórico e função complementar da linha do tempo.",
+      "ids": [
+        "mkt26-0075",
+        "mkt26-0083",
+        "mkt26-0569"
+      ]
+    },
+    {
+      "key": "objetivos",
+      "note": "Diferenciar reconhecimento de exemplos e julgamento de objetivos gerais/específicos.",
+      "ids": [
+        "mkt26-0173",
+        "mkt26-0531"
+      ]
+    },
+    {
+      "key": "swot",
+      "note": "Verificar progressão entre definição e classificação de fatores, evitando repetição.",
+      "ids": [
+        "mkt26-0027",
+        "mkt26-0023",
+        "mkt26-0053",
+        "mkt26-0646",
+        "mkt26-0281"
+      ]
+    },
+    {
+      "key": "externo",
+      "note": "Distribuir categorias externas e reduzir questões de classificação redundantes.",
+      "ids": [
+        "mkt26-0078",
+        "mkt26-0279",
+        "mkt26-0302",
+        "mkt26-0789",
+        "mkt26-0114",
+        "mkt26-0325"
+      ]
+    },
+    {
+      "key": "oportunidade",
+      "note": "Revisar excesso de questões sobre viabilidade e ausência de garantia de resultados.",
+      "ids": [
+        "mkt26-0328",
+        "mkt26-0727",
+        "mkt26-0067",
+        "mkt26-0549",
+        "mkt26-0723"
+      ]
+    },
+    {
+      "key": "origem",
+      "note": "Separar definição da origem e aplicação a fatores específicos.",
+      "ids": [
+        "mkt26-0400",
+        "mkt26-0446",
+        "mkt26-0223"
+      ]
+    },
+    {
+      "key": "fraqueza",
+      "note": "Verificar repetição da distinção entre fraqueza e ameaça.",
+      "ids": [
+        "mkt26-0728",
+        "mkt26-0788",
+        "mkt26-0548"
+      ]
+    },
+    {
+      "key": "relacao",
+      "note": "Revisar necessidade do formato asserção e razão quando proposições não apresentam vínculo lógico natural.",
+      "ids": [
+        "mkt26-0283",
+        "mkt26-0010",
+        "mkt26-0116",
+        "mkt26-0717"
+      ]
+    },
+    {
+      "key": "distratores",
+      "note": "Distratores e proposições falsas muito distantes do assunto ou absolutas; revisar antes de aprovar.",
+      "ids": [
+        "mkt26-0353",
+        "mkt26-0488"
+      ]
+    },
+    {
+      "key": "mercados",
+      "note": "Verificar diferenças entre identificação, associação e análise conjunta dos três mercados.",
+      "ids": [
+        "mkt26-0197",
+        "mkt26-0545",
+        "mkt26-0529",
+        "mkt26-0357"
+      ]
+    },
+    {
+      "key": "pesquisa",
+      "note": "Redundância provável entre 0113, 0151 e 0683; revisar para diversificar interpretação e decisões.",
+      "ids": [
+        "mkt26-0113",
+        "mkt26-0151",
+        "mkt26-0683"
+      ]
+    },
+    {
+      "key": "fornecedor",
+      "note": "Separar critérios, finalidade e avaliação de múltiplos critérios.",
+      "ids": [
+        "mkt26-0193",
+        "mkt26-0565",
+        "mkt26-0652"
+      ]
+    },
+    {
+      "key": "dimensao",
+      "note": "Diferenciar tamanho, evolução e dimensionamento do público potencial.",
+      "ids": [
+        "mkt26-0597",
+        "mkt26-0349",
+        "mkt26-0351"
+      ]
+    },
+    {
+      "key": "concorrencia",
+      "note": "Preservar distinção entre definição e aplicação se houver ganho de aprendizagem.",
+      "ids": [
+        "mkt26-0739",
+        "mkt26-0490"
+      ]
+    },
+    {
+      "key": "interpretacao",
+      "note": "Revisar se interpretação de dados e distinção interesse/compra oferecem objetivos diferentes.",
+      "ids": [
+        "mkt26-0344",
+        "mkt26-0760"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt26-0006",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Sumário executivo",
+        "Ordem de redação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a ordem de apresentação e elaboração",
+      "reviewFlag": "ordem",
+      "sourcePages": "3",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0169",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Introdução",
+        "Problema de marketing",
+        "Objetivos do trabalho"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a função da introdução",
+      "reviewFlag": null,
+      "sourcePages": "p. 4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0213",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fases do plano de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a sequência das fases",
+      "reviewFlag": null,
+      "sourcePages": "4, 13–15",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0020",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Sumário executivo",
+        "Direcionamento estratégico",
+        "Metas"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar o conteúdo da síntese",
+      "reviewFlag": null,
+      "sourcePages": "p. 3",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0075",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Histórico empresarial",
+        "Linha do tempo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar a função complementar da linha do tempo",
+      "reviewFlag": "historico",
+      "sourcePages": "p. 4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0173",
+      "chapter": 1,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Objetivo geral do trabalho",
+        "Objetivos específicos do trabalho"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir a finalidade geral de seus desdobramentos",
+      "reviewFlag": "objetivos",
+      "sourcePages": "p. 4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0330",
+      "chapter": 1,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Sumário executivo",
+        "Ordem de redação",
+        "Análise ambiental"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir sequência de escrita e apresentação",
+      "reviewFlag": "ordem",
+      "sourcePages": "p. 3–5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0725",
+      "chapter": 1,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Sumário executivo",
+        "Ordem de redação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar afirmações sobre conteúdo e sequência",
+      "reviewFlag": "ordem",
+      "sourcePages": "3",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0083",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Histórico empresarial",
+        "Linha do tempo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar duas funções sem inferir causalidade",
+      "reviewFlag": "historico",
+      "sourcePages": "4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0283",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Sumário executivo",
+        "Introdução",
+        "Problema de marketing"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir funções de seções do plano",
+      "reviewFlag": "relacao",
+      "sourcePages": "3–4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0467",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Apresentação da empresa",
+        "Pesquisa de mercado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir identificação e apresentação de resultados",
+      "reviewFlag": null,
+      "sourcePages": "4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0531",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Objetivo geral do trabalho",
+        "Objetivos específicos do trabalho"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar a distinção entre finalidade e tarefas",
+      "reviewFlag": "objetivos",
+      "sourcePages": "4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0569",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Histórico empresarial",
+        "Linha do tempo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer que a ilustração não substitui a narrativa",
+      "reviewFlag": "historico",
+      "sourcePages": "4",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0601",
+      "chapter": 1,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fases do plano de marketing",
+        "Ordem de redação"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer dois erros de sequência",
+      "reviewFlag": "ordem",
+      "sourcePages": "3–5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0027",
+      "chapter": 2,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Análise SWOT",
+        "Ambiente interno",
+        "Ambiente externo",
+        "Ameaças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar classificação e resposta a ameaças",
+      "reviewFlag": "swot",
+      "sourcePages": "5, 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0078",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ambiente externo",
+        "Fatores político-econômicos",
+        "Fatores sociais e culturais",
+        "Fatores legais",
+        "Fatores tecnológicos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer fatores externos",
+      "reviewFlag": "externo",
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0279",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ambiente externo",
+        "Fatores legais",
+        "Fatores tecnológicos",
+        "Fatores ecológicos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar condições ambientais",
+      "reviewFlag": "externo",
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0328",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar por que uma oportunidade exige avaliação",
+      "reviewFlag": "oportunidade",
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0345",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ameaças",
+        "Estratégias de defesa"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da análise de ameaças",
+      "reviewFlag": null,
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0023",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Forças",
+        "Fraquezas",
+        "Oportunidades",
+        "Ameaças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar quatro fatores pela origem e efeito",
+      "reviewFlag": "swot",
+      "sourcePages": "p. 5, 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0053",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fraquezas",
+        "Oportunidades"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar deficiência interna e demanda crescente",
+      "reviewFlag": "swot",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0302",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ambiente externo",
+        "Fatores legais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar exemplo de fator legal",
+      "reviewFlag": "externo",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0400",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ambiente interno",
+        "Ambiente externo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir a origem dos fatores",
+      "reviewFlag": "origem",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0446",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fatores tecnológicos",
+        "Ambiente interno",
+        "Ambiente externo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar a distinção interno e externo",
+      "reviewFlag": "origem",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0646",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Forças",
+        "Ambiente interno"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer definição de força",
+      "reviewFlag": "swot",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0727",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tendências",
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Avaliar condições para aproveitar oportunidade",
+      "reviewFlag": "oportunidade",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0789",
+      "chapter": 2,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fatores sociais e culturais",
+        "Ambiente externo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar mudança de hábitos",
+      "reviewFlag": "externo",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0010",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Ambiente interno",
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir duas proposições independentes",
+      "reviewFlag": "relacao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0067",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Ameaças",
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir risco externo e capacidade de aproveitamento",
+      "reviewFlag": "oportunidade",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0114",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fatores sociais e culturais",
+        "Fatores legais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir duas categorias externas",
+      "reviewFlag": "externo",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0223",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Ambiente interno",
+        "Fatores político-econômicos"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir estoque próprio e contexto externo",
+      "reviewFlag": "origem",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0281",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Forças",
+        "Ameaças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar fatores e distinguir relação lógica",
+      "reviewFlag": "swot",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0325",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fatores legais",
+        "Fatores tecnológicos",
+        "Ambiente externo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer duas categorias sem confundir explicação com enumeração",
+      "reviewFlag": "externo",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0353",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fatores ecológicos",
+        "Fatores legais",
+        "Logomarca"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir diagnóstico externo de decisões de marca",
+      "reviewFlag": "distratores",
+      "sourcePages": "5, 9",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0488",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fatores tecnológicos",
+        "Tendências",
+        "Forças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar duas restrições indevidas à análise externa",
+      "reviewFlag": "distratores",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0549",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Ambiente interno",
+        "Ambiente externo",
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir origem e capacidade de aproveitamento",
+      "reviewFlag": "oportunidade",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0723",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tendências",
+        "Oportunidades",
+        "Viabilidade do empreendimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Avaliar se tendência favorável garante resultado",
+      "reviewFlag": "oportunidade",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0728",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fraquezas",
+        "Ameaças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir condição interna e externa desfavorável",
+      "reviewFlag": "fraqueza",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0788",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fraquezas",
+        "Ameaças"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir condição interna e cenário externo",
+      "reviewFlag": "fraqueza",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0548",
+      "chapter": 2,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fraquezas",
+        "Ambiente interno"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar a classificação de deficiência interna",
+      "reviewFlag": "fraqueza",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0025",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Público-alvo",
+        "Distribuição geográfica",
+        "Fatores decisivos de compra",
+        "Tamanho do mercado",
+        "Perspectivas de crescimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar dimensões do diagnóstico da demanda",
+      "reviewFlag": null,
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0197",
+      "chapter": 3,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Mercado concorrente",
+        "Mercado fornecedor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar a complementaridade dos três mercados",
+      "reviewFlag": "mercados",
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0498",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado concorrente",
+        "Mercado fornecedor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir agentes por sua função",
+      "reviewFlag": null,
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0113",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Gráficos e tabelas",
+        "Interpretação dos resultados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer apresentação e interpretação exigidas",
+      "reviewFlag": "pesquisa",
+      "sourcePages": "p. 5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0183",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado concorrente",
+        "Diferenciais",
+        "Porte",
+        "Atuação física e virtual"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar critérios de concorrência",
+      "reviewFlag": null,
+      "sourcePages": "p. 5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0193",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Quadro comparativo de fornecedores"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer número mínimo e critérios do quadro",
+      "reviewFlag": "fornecedor",
+      "sourcePages": "p. 6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0545",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Mercado concorrente",
+        "Diferenciais"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar a importância da análise conjunta",
+      "reviewFlag": "mercados",
+      "sourcePages": "p. 5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0344",
+      "chapter": 3,
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Interpretação dos resultados",
+        "Potenciais clientes"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Interpretar preferência declarada sem extrapolar a amostra",
+      "reviewFlag": "interpretacao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0565",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Quadro comparativo de fornecedores"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer finalidade da comparação",
+      "reviewFlag": "fornecedor",
+      "sourcePages": "6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0578",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Fatores decisivos de compra",
+        "Mercado consumidor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Explicar a finalidade de investigar critérios de escolha",
+      "reviewFlag": null,
+      "sourcePages": "5, 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0597",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tamanho do mercado",
+        "Perspectivas de crescimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir dimensão atual e evolução",
+      "reviewFlag": "dimensao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0739",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado concorrente",
+        "Público-alvo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a definição de concorrência",
+      "reviewFlag": "concorrencia",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0108",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado concorrente",
+        "Diferenciais",
+        "Preço"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar a insuficiência da comparação apenas por preço",
+      "reviewFlag": null,
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0116",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Mercado concorrente"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir prestação de serviços e atuação virtual",
+      "reviewFlag": "relacao",
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0264",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Mercado concorrente",
+        "Pesquisa de mercado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir compradores de concorrentes",
+      "reviewFlag": null,
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0349",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Interpretação dos resultados",
+        "Tamanho do mercado",
+        "Perspectivas de crescimento"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Identificar dois erros de diagnóstico",
+      "reviewFlag": "dimensao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0415",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Fatores decisivos de compra",
+        "Prazo de entrega",
+        "Tamanho do mercado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir critérios de escolha e dimensão do mercado",
+      "reviewFlag": null,
+      "sourcePages": "5, 7",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0652",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Fácil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado fornecedor",
+        "Qualidade",
+        "Preço",
+        "Prazo de entrega"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Julgar a insuficiência do preço isolado",
+      "reviewFlag": "fornecedor",
+      "sourcePages": "6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0717",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tamanho do mercado",
+        "Distribuição geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir dimensões da análise da demanda",
+      "reviewFlag": "relacao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0760",
+      "chapter": 3,
+      "format": "Asserção e razão",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Potenciais clientes",
+        "Interesse declarado"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Distinguir interesse de compra efetivada",
+      "reviewFlag": "interpretacao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0351",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Tamanho do mercado",
+        "Público-alvo",
+        "Distribuição geográfica"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Delimitar universo potencial de compradores empresariais",
+      "reviewFlag": "dimensao",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0529",
+      "chapter": 3,
+      "format": "Análise de afirmativas",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Mercado concorrente",
+        "Mercado fornecedor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Classificar critérios nos três mercados",
+      "reviewFlag": "mercados",
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0151",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Gráficos e tabelas",
+        "Interpretação dos resultados"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer apresentação interpretada",
+      "reviewFlag": "pesquisa",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0357",
+      "chapter": 3,
+      "format": "Associação de conceitos",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado consumidor",
+        "Mercado concorrente",
+        "Mercado fornecedor"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Associar cada mercado ao critério correspondente",
+      "reviewFlag": "mercados",
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0490",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Difícil",
+      "proposedDifficulty": "Intermediária",
+      "conceptNames": [
+        "Mercado concorrente",
+        "Público-alvo"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Aplicar definição à identificação de concorrentes",
+      "reviewFlag": "concorrencia",
+      "sourcePages": "5–6",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    },
+    {
+      "id": "mkt26-0683",
+      "chapter": 3,
+      "format": "Questão objetiva",
+      "previousDifficulty": "Intermediária",
+      "proposedDifficulty": "Fácil",
+      "conceptNames": [
+        "Pesquisa de mercado",
+        "Interpretação dos resultados",
+        "Potenciais clientes"
+      ],
+      "conceptBindingStatus": "ROTULOS_PROPOSTOS_IDS_CANONICOS_PENDENTES",
+      "learningObjective": "Reconhecer a interpretação como etapa após organização",
+      "reviewFlag": "pesquisa",
+      "sourcePages": "5",
+      "decision": "CLASSIFICACAO_PEDAGOGICA_PRELIMINAR_NAO_HOMOLOGAR"
+    }
+  ],
+  "limitations": [
+    "Leitura de enunciados e respostas corretas e comparação com o roteiro; não certifica individualmente todos os distratores e justificativas.",
+    "Classificações propostas por demanda cognitiva, não calibradas com desempenho de alunos.",
+    "Asserções de SWOT interpretam o quadro e a seção de análise ambiental; aplicações autorais não são citações literais.",
+    "Sinalizações por agrupamento temático não são contagem de duplicatas confirmadas.",
+    "Sem homologação e sem alteração na produção."
+  ],
+  "productionChanges": 0
+}
