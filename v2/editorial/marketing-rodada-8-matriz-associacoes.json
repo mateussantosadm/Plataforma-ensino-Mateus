@@ -1,0 +1,1720 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 8,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Associação de conceitos. Confirmação por pares de descrições e conceitos explicitamente examinados, incluindo aplicações interpretativas. Não assume como correto o gabarito preexistente.",
+  "counts": {
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 15,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 37
+  },
+  "matrices": [
+    {
+      "chapter": 9,
+      "pages": "13–14, quadros de ação",
+      "propositions": [
+        {
+          "description": "A agência precisa ser escolhida antes de validar com ela a arte da campanha.",
+          "concept": "Dependência entre ações",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A coordenação compara o material entregue com o que o plano de ação previa.",
+          "concept": "Conferência de execução",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.",
+          "concept": "Plano de ação",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe compara propostas, pede referências e seleciona uma prestadora.",
+          "concept": "How, como",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe corrige um prazo inválido após confirmar a data com o responsável.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.",
+          "concept": "Ação de capacitação no quadro 5W2H",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A planilha indica o valor previsto para desenvolver e testar peças-piloto.",
+          "concept": "How much, quanto",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A planilha reúne o valor total estimado para a contratação de um serviço.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A revisão de disponibilidade será feita no canal de pedidos online.",
+          "concept": "Where, onde",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A seleção de modelos tem prazo até o final do mês.",
+          "concept": "When, quando",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A supervisora comercial assume a verificação da agenda.",
+          "concept": "Who, quem",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A área elabora a lista de clientes a visitar e agenda os encontros.",
+          "concept": "Ação de reunião com clientes do quadro 5W2H",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A área encerra a atividade quando as peças-piloto ficam disponíveis para avaliação.",
+          "concept": "Entregável da ação",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A área registra que vai contratar um profissional para a comunicação.",
+          "concept": "What, o que",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Define a data ou o período de execução.",
+          "concept": "When, quando",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Descreve o método e os passos para executar a ação.",
+          "concept": "How, como",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Distribui os pagamentos estimados ao longo dos períodos previstos.",
+          "concept": "Programação de desembolsos",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Estima o custo de realizar a ação.",
+          "concept": "How much, quanto",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Localiza a execução da tarefa em um lugar, canal ou área.",
+          "concept": "Where, onde",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Nomeia a tarefa que deve ser executada.",
+          "concept": "What, o que",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O motivo registra participação de mercado baixa e o método prevê apoio de recrutamento.",
+          "concept": "Ação de contratação no quadro 5W2H",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O plano desdobra uma meta de coleção em tarefas com sequência observável.",
+          "concept": "Ação de lançamento da coleção",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O quadro lista um total e parcelas cuja soma é diferente, exigindo confirmação.",
+          "concept": "Conferência do orçamento da ação",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Uma despesa é separada em parcelas registradas nos meses em que vencerão.",
+          "concept": "Programação de desembolsos",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "pages": "14–15",
+      "propositions": [
+        {
+          "description": "A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A coordenação identifica que uma área vendeu menos no período de referência.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A empresa corrige o procedimento que gerava pedidos sem a confirmação de estoque.",
+          "concept": "Ação corretiva",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A empresa descobre defeitos em produtos retidos antes que clientes os recebam.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe compara pedidos efetuados no mês com o número previsto para o mesmo mês.",
+          "concept": "Comparação planejado versus realizado",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe confronta relatos de atrasos e registros de estoque para localizar a falha.",
+          "concept": "Registro de origem do desvio",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe examina se a receita de vendas atingiu o valor previsto para o trimestre.",
+          "concept": "Faturamento",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Acompanha a relação do resultado econômico com a receita.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Ajudam a comparar resultados comerciais entre participantes da equipe.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Atribui a alguém a condução da verificação.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O faturamento cresce enquanto o indicador de lucratividade cai.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O plano acompanha quantidade de modelos lançados para verificar a meta de lançamento.",
+          "concept": "Mensuração por objetivo",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O quadro de controle registra motivos de queixa e o atendimento prestado.",
+          "concept": "Análise de reclamações",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O quadro identifica quem analisa o relatório toda semana.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O quadro prevê pormenorizar a evolução das vendas a cada semana.",
+          "concept": "Periodicidade de controle",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Os responsáveis confrontam visitas e vendas com os representantes e combinam ajustes.",
+          "concept": "Reunião periódica com a equipe",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Paula reúne registros de falhas e investiga o processo produtivo e perdas.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Podem evoluir de formas diferentes e requerem medidas específicas.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Vendas e defeitos são revistos semanalmente, reuniões quinzenalmente e reclamações mensalmente no exemplo.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "É avaliada por evidências internas complementares às queixas do consumidor.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "pages": "14–15, diagrama PDCA",
+      "propositions": [
+        {
+          "description": "A análise identifica que o procedimento foi aplicado só em parte do período de teste.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A coordenação ajusta o procedimento e inicia nova avaliação dos pontos persistentes.",
+          "concept": "Act, agir",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe compara atrasos após o teste com a referência definida.",
+          "concept": "Check, checar",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe define o atraso a reduzir e o padrão que usará para avaliar o teste.",
+          "concept": "Plan, planejar",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A equipe documenta as responsabilidades e os gastos de uma correção de processo.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe identifica que uma correção é necessária depois de verificar o desvio.",
+          "concept": "Passagem de Check a Act",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Executa as ações planejadas, inclusive o teste de uma solução.",
+          "concept": "Do, fazer",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Implanta correções e aproveita as soluções indicadas pela checagem.",
+          "concept": "Act, agir",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Mede resultados e os compara com objetivos e padrões esperados.",
+          "concept": "Check, checar",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O ajuste gera uma nova referência e outros resultados passam a ser observados.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "O grupo estabelece previamente o prazo de atendimento que deseja cumprir.",
+          "concept": "Padrão de comparação no PDCA",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O grupo usa o novo procedimento em um período de teste e registra a aplicação.",
+          "concept": "Do, fazer",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O responsável reúne evidências do teste para verificar seu efeito.",
+          "concept": "Passagem de Do a Check",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um desvio residual observado após o ajuste entra no próximo planejamento.",
+          "concept": "Passagem de Act a Plan",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "Um teste começa com procedimento, prazo e referência já organizados.",
+          "concept": "Passagem de Plan a Do",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "É um fator a considerar antes de atribuir o resultado às características da solução.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "pages": "5, 16",
+      "propositions": [
+        {
+          "description": "A análise procura entender por que os clientes relatam insegurança no prazo.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe contabiliza as respostas de preferência por cada região de venda.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe conversa com compradores para esclarecer razões da escolha de um serviço.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "A equipe entrevista clientes para descobrir por onde começar a investigar dificuldades na retirada.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Caracteriza as ocorrências e os perfis investigados.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Identificam os materiais usados e permitem localizar sua origem.",
+          "concept": "Referências do plano",
+          "assessment": "ASSOCIACAO_COERENTE_COM_ROTEIRO"
+        },
+        {
+          "description": "O grupo registra em que ponto ocorrem demoras no fluxo de retirada.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "Retomam problema e objetivos relacionando achados, decisões e evidências.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        },
+        {
+          "description": "É uma técnica de coleta que utiliza perguntas definidas para obter respostas.",
+          "concept": null,
+          "assessment": "PENDENTE_FONTE_OU_AMBIGUIDADE"
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0005",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Conferência do orçamento da ação\nII. Programação de desembolsos\nIII. Conferência de execução\n\nColuna II — descrições\n1. Compara custo estimado, parcelas previstas e prazos para localizar divergências.\n2. Verifica se o executado atende à descrição e ao prazo da tarefa.\n3. Distribui os pagamentos estimados ao longo dos períodos previstos.",
+      "correct": "I–1  II–3  III–2",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência do orçamento da ação) corresponde a 1; II (Programação de desembolsos) corresponde a 3; III (Conferência de execução) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência do orçamento da ação) corresponde a 1; II (Programação de desembolsos) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência do orçamento da ação) corresponde a 1; II (Programação de desembolsos) corresponde a 3; III (Conferência de execução) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Conferência do orçamento da ação) corresponde a 1; III (Conferência de execução) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0007",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. How much, quanto\nII. When, quando\nIII. Where, onde\n\nColuna II — descrições\n1. Define a data ou o período de execução.\n2. Estima o custo de realizar a ação.\n3. Localiza a execução da tarefa em um lugar, canal ou área.",
+      "correct": "I–2  II–1  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How much, quanto) corresponde a 2; II (When, quando) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How much, quanto) corresponde a 2; II (When, quando) corresponde a 1; III (Where, onde) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (When, quando) corresponde a 1; III (Where, onde) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How much, quanto) corresponde a 2; III (Where, onde) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0014",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Plano de ação\nII. Dependência entre ações\nIII. Conferência do orçamento da ação\n\nColuna II — descrições\n1. Organiza quais tarefas serão executadas e sob que condições de prazo, método, responsabilidade e custo.\n2. Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\n3. Compara custo estimado, parcelas previstas e prazos para localizar divergências.",
+      "correct": "I–1  II–2  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Dependência entre ações) corresponde a 2; III (Conferência do orçamento da ação) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Plano de ação) corresponde a 1; II (Dependência entre ações) corresponde a 2; III (Conferência do orçamento da ação) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Plano de ação) corresponde a 1; II (Dependência entre ações) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Plano de ação) corresponde a 1; III (Conferência do orçamento da ação) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0125",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 4,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. What, o que\nII. How much, quanto\nIII. How, como\n\nColuna II — descrições\n1. Estima o custo de realizar a ação.\n2. Descreve o método e os passos para executar a ação.\n3. Nomeia a tarefa que deve ser executada.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (What, o que) corresponde a 3; III (How, como) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (What, o que) corresponde a 3; II (How much, quanto) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (What, o que) corresponde a 3; II (How much, quanto) corresponde a 1; III (How, como) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (What, o que) corresponde a 3; II (How much, quanto) corresponde a 1; III (How, como) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0160",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A planilha reúne o valor total estimado para a contratação de um serviço.",
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "observedMappings": [
+        "what o que",
+        "where onde",
+        null,
+        null,
+        "conferencia do orcamento da acao"
+      ]
+    },
+    {
+      "id": "mkt26-0174",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 4,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A planilha reúne o valor total estimado para a contratação de um serviço.",
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "observedMappings": [
+        "programacao de desembolsos",
+        "what o que",
+        null,
+        null,
+        "who quem"
+      ]
+    },
+    {
+      "id": "mkt26-0189",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "observedMappings": [
+        "acao de reuniao com clientes do quadro 5w2h",
+        "acao de capacitacao no quadro 5w2h",
+        null,
+        "when quando",
+        "where onde"
+      ]
+    },
+    {
+      "id": "mkt26-0230",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Ação de lançamento da coleção\nII. Conferência do orçamento da ação\nIII. Entregável da ação\nIV. Ação de reunião com clientes do quadro 5W2H\nV. Plano de ação\n\nColuna II — descrições\n1. A coordenação registra etapas para contratar comunicação digital e aprovar seus gastos.\n2. A área elabora a lista de clientes a visitar e agenda os encontros.\n3. A área encerra a atividade quando as peças-piloto ficam disponíveis para avaliação.\n4. O plano desdobra uma meta de coleção em tarefas com sequência observável.\n5. O quadro lista um total e parcelas cuja soma é diferente, exigindo confirmação.",
+      "correct": "I–4  II–5  III–3  IV–2  V–1",
+      "optionChecks": [
+        {
+          "option": "I–4  II–5  III–3  IV–1  V–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV (Ação de reunião com clientes do quadro 5W2H) corresponde a 2; V (Plano de ação) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–5  III–3  IV–2  V–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–5  III–3  IV–4  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de lançamento da coleção) corresponde a 4; IV (Ação de reunião com clientes do quadro 5W2H) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–5  III–1  IV–2  V–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Entregável da ação) corresponde a 3; V (Plano de ação) corresponde a 1."
+        },
+        {
+          "option": "I–1  II–5  III–3  IV–2  V–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de lançamento da coleção) corresponde a 4; V (Plano de ação) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0307",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 1,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. How, como\nII. When, quando\nIII. Dependência entre ações\nIV. Programação de desembolsos\n\nColuna II — descrições\n1. A seleção de modelos tem prazo até o final do mês.\n2. Uma despesa é separada em parcelas registradas nos meses em que vencerão.\n3. Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\n4. Descreve o método e os passos para executar a ação.",
+      "correct": "I–4  II–1  III–3  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (When, quando) corresponde a 1; III (Dependência entre ações) corresponde a 3; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–3  III–4  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How, como) corresponde a 4; II (When, quando) corresponde a 1; III (Dependência entre ações) corresponde a 3; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–4  III–2  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How, como) corresponde a 4; II (When, quando) corresponde a 1; III (Dependência entre ações) corresponde a 3; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–4  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (How, como) corresponde a 4; III (Dependência entre ações) corresponde a 3; IV (Programação de desembolsos) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0392",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 2,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. When, quando\nII. Who, quem\nIII. Ação de capacitação no quadro 5W2H\nIV. What, o que\nV. Ação de reunião com clientes do quadro 5W2H\n\nColuna II — descrições\n1. A equipe levanta prestadores, pede referências e seleciona quem ministrará a atividade.\n2. A área registra que vai contratar um profissional para a comunicação.\n3. A seleção de modelos tem prazo até o final do mês.\n4. A supervisora comercial assume a verificação da agenda.\n5. A área elabora a lista de clientes a visitar e agenda os encontros.",
+      "correct": "I–3  II–4  III–1  IV–2  V–5",
+      "optionChecks": [
+        {
+          "option": "I–3  II–4  III–5  IV–2  V–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Ação de capacitação no quadro 5W2H) corresponde a 1; V (Ação de reunião com clientes do quadro 5W2H) corresponde a 5."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–5  V–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "IV (What, o que) corresponde a 2; V (Ação de reunião com clientes do quadro 5W2H) corresponde a 5."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2  V–5",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (When, quando) corresponde a 3; III (Ação de capacitação no quadro 5W2H) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3  V–5",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (When, quando) corresponde a 3; IV (What, o que) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–2  V–5",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0461",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "observedMappings": [
+        "entregavel da acao",
+        null,
+        "acao de capacitacao no quadro 5w2h",
+        "acao de lancamento da colecao",
+        "conferencia de execucao"
+      ]
+    },
+    {
+      "id": "mkt26-0497",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A equipe corrige um prazo inválido após confirmar a data com o responsável."
+      ],
+      "observedMappings": [
+        "plano de acao",
+        null,
+        "programacao de desembolsos",
+        "acao de contratacao no quadro 5w2h",
+        "acao de reuniao com clientes do quadro 5w2h"
+      ]
+    },
+    {
+      "id": "mkt26-0659",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Ação de capacitação no quadro 5W2H\nII. Entregável da ação\nIII. Dependência entre ações\nIV. Programação de desembolsos\n\nColuna II — descrições\n1. Indica que uma tarefa depende da conclusão ou de uma entrega de outra.\n2. Uma despesa é separada em parcelas registradas nos meses em que vencerão.\n3. Especifica o treinamento para aprimorar a capacidade de argumentação em vendas.\n4. A área encerra a atividade quando as peças-piloto ficam disponíveis para avaliação.",
+      "correct": "I–3  II–4  III–1  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–2  II–4  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de capacitação no quadro 5W2H) corresponde a 3; III (Dependência entre ações) corresponde a 1; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Entregável da ação) corresponde a 4; III (Dependência entre ações) corresponde a 1; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Ação de capacitação no quadro 5W2H) corresponde a 3; II (Entregável da ação) corresponde a 4; III (Dependência entre ações) corresponde a 1; IV (Programação de desembolsos) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Entregável da ação) corresponde a 4; III (Dependência entre ações) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–4  III–1  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0680",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Where, onde\nII. How much, quanto\nIII. Ação de reunião com clientes do quadro 5W2H\nIV. How, como\n\nColuna II — descrições\n1. Prevê agendar conversas com empresas de maior potencial de crescimento em vendas.\n2. A equipe compara propostas, pede referências e seleciona uma prestadora.\n3. A planilha indica o valor previsto para desenvolver e testar peças-piloto.\n4. Localiza a execução da tarefa em um lugar, canal ou área.",
+      "correct": "I–4  II–3  III–1  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Where, onde) corresponde a 4; IV (How, como) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Where, onde) corresponde a 4; II (How much, quanto) corresponde a 3; III (Ação de reunião com clientes do quadro 5W2H) corresponde a 1; IV (How, como) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (How much, quanto) corresponde a 3; III (Ação de reunião com clientes do quadro 5W2H) corresponde a 1."
+        },
+        {
+          "option": "I–4  II–1  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (How much, quanto) corresponde a 3; III (Ação de reunião com clientes do quadro 5W2H) corresponde a 1; IV (How, como) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0714",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Dependência entre ações\nII. Entregável da ação\nIII. Custo previsto\n\nColuna II — descrições\n1. É o gasto estimado para realizar a ação.\n2. É o resultado verificável da tarefa executada.\n3. Indica que uma tarefa depende da conclusão ou de uma entrega de outra.",
+      "correct": "I–3  II–2  III–1",
+      "optionChecks": [
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Dependência entre ações) corresponde a 3; II (Entregável da ação) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Dependência entre ações) corresponde a 3; II (Entregável da ação) corresponde a 2; III (Custo previsto) corresponde a 1."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Dependência entre ações) corresponde a 3; II (Entregável da ação) corresponde a 2; III (Custo previsto) corresponde a 1."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Entregável da ação) corresponde a 2; III (Custo previsto) corresponde a 1."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0761",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Custo previsto\nII. Conferência de execução\nIII. Ação de capacitação no quadro 5W2H\nIV. Ação de contratação no quadro 5W2H\n\nColuna II — descrições\n1. A coordenação compara o material entregue com o que o plano de ação previa.\n2. O motivo registra participação de mercado baixa e o método prevê apoio de recrutamento.\n3. É o gasto estimado para realizar a ação.\n4. Especifica o treinamento para aprimorar a capacidade de argumentação em vendas.",
+      "correct": "I–3  II–1  III–4  IV–2",
+      "optionChecks": [
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Custo previsto) corresponde a 3; II (Conferência de execução) corresponde a 1; III (Ação de capacitação no quadro 5W2H) corresponde a 4; IV (Ação de contratação no quadro 5W2H) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2  IV–4",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Ação de capacitação no quadro 5W2H) corresponde a 4; IV (Ação de contratação no quadro 5W2H) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–4  III–2  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Custo previsto) corresponde a 3; II (Conferência de execução) corresponde a 1; III (Ação de capacitação no quadro 5W2H) corresponde a 4; IV (Ação de contratação no quadro 5W2H) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–4  IV–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–4  II–1  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Custo previsto) corresponde a 3; III (Ação de capacitação no quadro 5W2H) corresponde a 4."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0783",
+      "chapter": 9,
+      "bank": "simulado",
+      "module": 4,
+      "caderno": 3,
+      "pages": "13–14, quadros de ação",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O embarque precisa ser revisto porque o atraso compromete o prazo da oferta."
+      ],
+      "observedMappings": [
+        "conferencia de execucao",
+        "when quando",
+        "entregavel da acao",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0787",
+      "chapter": 9,
+      "bank": "quiz",
+      "module": 4,
+      "caderno": 5,
+      "pages": "13–14, quadros de ação",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. When, quando\nII. How much, quanto\nIII. Conferência do orçamento da ação\nIV. Dependência entre ações\n\nColuna II — descrições\n1. Compara custo estimado, parcelas previstas e prazos para localizar divergências.\n2. A planilha indica o valor previsto para desenvolver e testar peças-piloto.\n3. A agência precisa ser escolhida antes de validar com ela a arte da campanha.\n4. Define a data ou o período de execução.",
+      "correct": "I–4  II–2  III–1  IV–3",
+      "optionChecks": [
+        {
+          "option": "I–4  II–3  III–1  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (How much, quanto) corresponde a 2; IV (Dependência entre ações) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–4  III–1  IV–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (When, quando) corresponde a 4; II (How much, quanto) corresponde a 2."
+        },
+        {
+          "option": "I–4  II–2  III–3  IV–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "III (Conferência do orçamento da ação) corresponde a 1; IV (Dependência entre ações) corresponde a 3."
+        },
+        {
+          "option": "I–4  II–2  III–1  IV–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–1  II–4  III–3  IV–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (When, quando) corresponde a 4; II (How much, quanto) corresponde a 2; III (Conferência do orçamento da ação) corresponde a 1; IV (Dependência entre ações) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0051",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Podem evoluir de formas diferentes e requerem medidas específicas.",
+        "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "observedMappings": [
+        "faturamento",
+        "comparacao planejado versus realizado",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0115",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Atribui a alguém a condução da verificação."
+      ],
+      "observedMappings": [
+        null,
+        "mensuracao por objetivo",
+        "periodicidade de controle"
+      ]
+    },
+    {
+      "id": "mkt26-0184",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O quadro identifica quem analisa o relatório toda semana.",
+        "A coordenação identifica que uma área vendeu menos no período de referência."
+      ],
+      "observedMappings": [
+        "reuniao periodica com a equipe",
+        null,
+        null,
+        "periodicidade de controle",
+        "faturamento"
+      ]
+    },
+    {
+      "id": "mkt26-0235",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A empresa descobre defeitos em produtos retidos antes que clientes os recebam.",
+        "O quadro identifica quem analisa o relatório toda semana.",
+        "A coordenação desagrega o total de vendas antes de discutir dificuldades individuais.",
+        "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null,
+        null,
+        "analise de reclamacoes"
+      ]
+    },
+    {
+      "id": "mkt26-0291",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Ajudam a comparar resultados comerciais entre participantes da equipe.",
+        "A coordenação identifica que uma área vendeu menos no período de referência.",
+        "Paula reúne registros de falhas e investiga o processo produtivo e perdas."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null,
+        "comparacao planejado versus realizado"
+      ]
+    },
+    {
+      "id": "mkt26-0341",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+        "A coordenação desagrega o total de vendas antes de discutir dificuldades individuais."
+      ],
+      "observedMappings": [
+        null,
+        "registro de origem do desvio",
+        "faturamento",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0356",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas e defeitos são revistos semanalmente, reuniões quinzenalmente e reclamações mensalmente no exemplo.",
+        "Atribui a alguém a condução da verificação."
+      ],
+      "observedMappings": [
+        null,
+        "comparacao planejado versus realizado",
+        "reuniao periodica com a equipe",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0363",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "É avaliada por evidências internas complementares às queixas do consumidor."
+      ],
+      "observedMappings": [
+        "comparacao planejado versus realizado",
+        "acao corretiva",
+        null,
+        "periodicidade de controle"
+      ]
+    },
+    {
+      "id": "mkt26-0411",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O quadro identifica quem analisa o relatório toda semana.",
+        "Paula reúne registros de falhas e investiga o processo produtivo e perdas.",
+        "A equipe observa se vender mais em valor também melhorou o desempenho econômico relativo."
+      ],
+      "observedMappings": [
+        null,
+        "registro de origem do desvio",
+        null,
+        "mensuracao por objetivo",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0413",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Vendas e defeitos são revistos semanalmente, reuniões quinzenalmente e reclamações mensalmente no exemplo.",
+        "O faturamento cresce enquanto o indicador de lucratividade cai."
+      ],
+      "observedMappings": [
+        null,
+        "periodicidade de controle",
+        null,
+        "mensuracao por objetivo"
+      ]
+    },
+    {
+      "id": "mkt26-0534",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 4,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Ajudam a comparar resultados comerciais entre participantes da equipe."
+      ],
+      "observedMappings": [
+        null,
+        "mensuracao por objetivo",
+        "reuniao periodica com a equipe",
+        "acao corretiva"
+      ]
+    },
+    {
+      "id": "mkt26-0632",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro.",
+        "São exemplos de programação segundo o tipo e o objetivo de cada verificação."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        "analise de reclamacoes"
+      ]
+    },
+    {
+      "id": "mkt26-0647",
+      "chapter": 10,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 4,
+      "pages": "14–15",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Periodicidade de controle\nII. Registro de origem do desvio\nIII. Ação corretiva\n\nColuna II — descrições\n1. Define com que intervalo a verificação será feita.\n2. É o ajuste implantado após examinar problemas encontrados no monitoramento.\n3. Ajuda a investigar causas antes de escolher correções.",
+      "correct": "I–1  II–3  III–2",
+      "optionChecks": [
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Periodicidade de controle) corresponde a 1; II (Registro de origem do desvio) corresponde a 3; III (Ação corretiva) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Registro de origem do desvio) corresponde a 3; III (Ação corretiva) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Periodicidade de controle) corresponde a 1; II (Registro de origem do desvio) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Periodicidade de controle) corresponde a 1; II (Registro de origem do desvio) corresponde a 3; III (Ação corretiva) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0670",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Acompanha a relação do resultado econômico com a receita.",
+        "São exemplos de programação segundo o tipo e o objetivo de cada verificação.",
+        "A coordenação identifica que uma área vendeu menos no período de referência.",
+        "O faturamento cresce enquanto o indicador de lucratividade cai."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0782",
+      "chapter": 10,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Acompanha falhas detectadas nos produtos antes de envio, no exemplo do roteiro."
+      ],
+      "observedMappings": [
+        "registro de origem do desvio",
+        null,
+        "reuniao periodica com a equipe",
+        "analise de reclamacoes"
+      ]
+    },
+    {
+      "id": "mkt26-0049",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "observedMappings": [
+        "melhoria apoiada pelos dados",
+        "passagem de plan a do",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0237",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "observedMappings": [
+        "passagem de plan a do",
+        "plan planejar",
+        "padrao de comparacao no pdca",
+        "passagem de act a plan",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0242",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 4,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ],
+      "observedMappings": [
+        "act agir",
+        "plan planejar",
+        null,
+        "do fazer",
+        "padrao de comparacao no pdca"
+      ]
+    },
+    {
+      "id": "mkt26-0267",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados.",
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "observedMappings": [
+        null,
+        "act agir",
+        "check checar",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0275",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A análise identifica que o procedimento foi aplicado só em parte do período de teste."
+      ],
+      "observedMappings": [
+        "act agir",
+        "check checar",
+        null,
+        "passagem de do a check"
+      ]
+    },
+    {
+      "id": "mkt26-0292",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 3,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O ajuste gera uma nova referência e outros resultados passam a ser observados."
+      ],
+      "observedMappings": [
+        "passagem de do a check",
+        null,
+        "passagem de plan a do",
+        "passagem de check a act"
+      ]
+    },
+    {
+      "id": "mkt26-0359",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "É um fator a considerar antes de atribuir o resultado às características da solução.",
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "observedMappings": [
+        "do fazer",
+        "passagem de check a act",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0445",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 1,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "observedMappings": [
+        "melhoria apoiada pelos dados",
+        null,
+        "passagem de check a act"
+      ]
+    },
+    {
+      "id": "mkt26-0494",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 1,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "observedMappings": [
+        "check checar",
+        null,
+        "plan planejar",
+        "passagem de act a plan",
+        "passagem de check a act"
+      ]
+    },
+    {
+      "id": "mkt26-0521",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade.",
+        "É um fator a considerar antes de atribuir o resultado às características da solução."
+      ],
+      "observedMappings": [
+        "act agir",
+        null,
+        "passagem de act a plan",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0526",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade."
+      ],
+      "observedMappings": [
+        "pdca continuo",
+        "check checar",
+        "do fazer",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0609",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Passagem de Plan a Do\nII. Passagem de Check a Act\nIII. Melhoria apoiada pelos dados\n\nColuna II — descrições\n1. Leva ações e objetivos definidos para a execução observável.\n2. Usa a avaliação para selecionar e aplicar ajustes.\n3. Adota ou ajusta as ações de acordo com as evidências estudadas.",
+      "correct": "I–1  II–2  III–3",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Passagem de Plan a Do) corresponde a 1; II (Passagem de Check a Act) corresponde a 2."
+        },
+        {
+          "option": "I–1  II–3  III–2",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Passagem de Check a Act) corresponde a 2; III (Melhoria apoiada pelos dados) corresponde a 3."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Passagem de Plan a Do) corresponde a 1; III (Melhoria apoiada pelos dados) corresponde a 3."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Passagem de Plan a Do) corresponde a 1; II (Passagem de Check a Act) corresponde a 2; III (Melhoria apoiada pelos dados) corresponde a 3."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0624",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Detalha quem executa uma ação escolhida, por que, como, quando, onde e com que custo."
+      ],
+      "observedMappings": [
+        "passagem de act a plan",
+        null,
+        "passagem de plan a do"
+      ]
+    },
+    {
+      "id": "mkt26-0715",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 2,
+      "pages": "14–15, diagrama PDCA",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Padrão de comparação no PDCA\nII. Check, checar\nIII. Do, fazer\n\nColuna II — descrições\n1. Mede resultados e os compara com objetivos e padrões esperados.\n2. Executa as ações planejadas, inclusive o teste de uma solução.\n3. Oferece referência para medir o desempenho da ação testada.",
+      "correct": "I–3  II–1  III–2",
+      "optionChecks": [
+        {
+          "option": "I–1  II–2  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Padrão de comparação no PDCA) corresponde a 3; II (Check, checar) corresponde a 1; III (Do, fazer) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–1  III–2",
+          "classificationCorrect": true,
+          "classificationFeedback": "Todas as associações correspondem às descrições avaliadas."
+        },
+        {
+          "option": "I–2  II–3  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Padrão de comparação no PDCA) corresponde a 3; II (Check, checar) corresponde a 1; III (Do, fazer) corresponde a 2."
+        },
+        {
+          "option": "I–2  II–1  III–3",
+          "classificationCorrect": false,
+          "classificationFeedback": "I (Padrão de comparação no PDCA) corresponde a 3; III (Do, fazer) corresponde a 2."
+        },
+        {
+          "option": "I–3  II–2  III–1",
+          "classificationCorrect": false,
+          "classificationFeedback": "II (Check, checar) corresponde a 1; III (Do, fazer) corresponde a 2."
+        }
+      ],
+      "notes": "Associações verificadas contra descrições classificadas editorialmente; o feedback classificatório não substitui revisão textual das justificativas originais."
+    },
+    {
+      "id": "mkt26-0781",
+      "chapter": 11,
+      "bank": "quiz",
+      "module": 5,
+      "caderno": 6,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A equipe documenta as responsabilidades e os gastos de uma correção de processo."
+      ],
+      "observedMappings": [
+        "passagem de do a check",
+        "padrao de comparacao no pdca",
+        null,
+        "do fazer"
+      ]
+    },
+    {
+      "id": "mkt26-0800",
+      "chapter": 11,
+      "bank": "simulado",
+      "module": 5,
+      "caderno": 1,
+      "pages": "14–15, diagrama PDCA",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A loja incorpora o procedimento que reduziu a falha e monitora sua continuidade."
+      ],
+      "observedMappings": [
+        "passagem de check a act",
+        null,
+        "passagem de do a check",
+        "padrao de comparacao no pdca"
+      ]
+    },
+    {
+      "id": "mkt26-0481",
+      "chapter": 12,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A equipe conversa com compradores para esclarecer razões da escolha de um serviço.",
+        "O grupo registra em que ponto ocorrem demoras no fluxo de retirada.",
+        "A equipe contabiliza as respostas de preferência por cada região de venda.",
+        "A análise procura entender por que os clientes relatam insegurança no prazo.",
+        "A equipe entrevista clientes para descobrir por onde começar a investigar dificuldades na retirada."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0567",
+      "chapter": 12,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "5, 16",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "A análise procura entender por que os clientes relatam insegurança no prazo.",
+        "É uma técnica de coleta que utiliza perguntas definidas para obter respostas.",
+        "O grupo registra em que ponto ocorrem demoras no fluxo de retirada."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        "referencias do plano",
+        null
+      ]
+    },
+    {
+      "id": "mkt26-0605",
+      "chapter": 12,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 4,
+      "pages": "5, 16",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "Caracteriza as ocorrências e os perfis investigados.",
+        "É uma técnica de coleta que utiliza perguntas definidas para obter respostas.",
+        "Retomam problema e objetivos relacionando achados, decisões e evidências."
+      ],
+      "observedMappings": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 9,
+      "rows": 19
+    },
+    {
+      "chapter": 10,
+      "rows": 16
+    },
+    {
+      "chapter": 11,
+      "rows": 16
+    },
+    {
+      "chapter": 12,
+      "rows": 3
+    }
+  ]
+}
