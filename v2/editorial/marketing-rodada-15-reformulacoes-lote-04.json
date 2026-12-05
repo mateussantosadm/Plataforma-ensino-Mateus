@@ -1,0 +1,1500 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "round": 15,
+  "stage": 2,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 28,
+  "rationaleCount": 140,
+  "limitations": [
+    "Reformulações autorais; conservam formato e posição do gabarito. Redundância semântica e dificuldade pendentes de revisão final.",
+    "Não importar."
+  ],
+  "items": [
+    {
+      "id": "mkt26-0001",
+      "chapter": 5,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A ativação da marca se resume ao registro de seu domínio na internet.\n\nPORQUE\n\nII. A ativação deve estar alinhada àquilo que a empresa deseja comunicar.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Registrar domínio não substitui as ações de ativação. II é verdadeira: O roteiro vincula a ativação à comunicação pretendida."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "9–10"
+      }
+    },
+    {
+      "id": "mkt26-0015",
+      "chapter": 5,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Posicionamento equivale à localização física dos estoques da empresa.\n\nPORQUE\n\nII. A imagem desejada pode ser definida sem examinar o público ou a concorrência.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Posicionamento diz respeito à imagem e ao reconhecimento no mercado. II é falsa: O roteiro orienta análise comparativa da concorrência e pesquisa do público."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–9"
+      }
+    },
+    {
+      "id": "mkt26-0077",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A logomarca é definida como uma frase curta que ressalta o posicionamento.\n\nPORQUE\n\nII. O slogan pode expressar a imagem que a empresa pretende transmitir.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A frase descrita é o slogan, não a logomarca. II é verdadeira: O roteiro atribui essa função ao slogan."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "9–10"
+      }
+    },
+    {
+      "id": "mkt26-0143",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O registro de domínio está relacionado ao endereço do site da empresa.\n\nPORQUE\n\nII. A legibilidade da identidade visual é garantida automaticamente pelo registro da marca.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro distingue domínio de registro de marca. II é falsa: A legibilidade exige análise das letras e das aplicações, independentemente do registro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "9–10"
+      }
+    },
+    {
+      "id": "mkt26-0243",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma empresa pode buscar reconhecimento por sua tradição no mercado.\n\nPORQUE\n\nII. A aplicação da logomarca em fundos diferentes deve ser considerada na gestão da marca.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Tradição é um exemplo de posicionamento. II é verdadeira: A aplicação visual é uma preocupação de marca; não explica diretamente a escolha de tradição."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–9"
+      }
+    },
+    {
+      "id": "mkt26-0350",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O registro da marca no INPI é apresentado como medida de proteção.\n\nPORQUE\n\nII. O slogan deve ser curto e fácil de memorizar.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro apresenta o registro como proteção da marca. II é verdadeira: As características do slogan não justificam diretamente o registro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10"
+      }
+    },
+    {
+      "id": "mkt26-0598",
+      "chapter": 5,
+      "bank": "quiz",
+      "caderno": 3,
+      "module": 2,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A marca corresponde exclusivamente ao domínio do site.\n\nPORQUE\n\nII. Somente empresas com o mesmo CNPJ podem ser consideradas concorrentes.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Marca é identidade e reputação, não apenas um endereço eletrônico. II é falsa: A concorrência é definida por ofertas semelhantes ao mesmo público, não por identidade cadastral."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "8–10"
+      }
+    },
+    {
+      "id": "mkt26-0146",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A meta de faturamento é medida exclusivamente pela quantidade de modelos criados.\n\nPORQUE\n\nII. Uma meta de lançamento pode estabelecer uma data-limite para a oferta de novos modelos.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Faturamento é resultado monetário, não contagem de modelos. II é verdadeira: O roteiro exemplifica lançamento de cinco modelos até uma data."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0161",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O enunciado melhorar as vendas, sem indicador nem prazo, atende integralmente ao método SMART.\n\nPORQUE\n\nII. A especificidade exige definir claramente o resultado pretendido.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: A meta precisa ser específica, mensurável e temporal, entre outros requisitos. II é verdadeira: A especificidade delimita o resultado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10"
+      }
+    },
+    {
+      "id": "mkt26-0240",
+      "chapter": 6,
+      "bank": "simulado",
+      "caderno": 2,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma meta de lançamento pode estabelecer quantidade mínima de modelos.\n\nPORQUE\n\nII. Uma meta de faturamento pode ser expressa em reais.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O exemplo estabelece pelo menos cinco modelos. II é verdadeira: O faturamento pode ser medido monetariamente, mas isso não explica a quantidade da meta de lançamento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0306",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O objetivo amplo de aumentar as vendas já é uma meta SMART completa.\n\nPORQUE\n\nII. A estratégia de marketing é apenas a repetição literal do objetivo.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Faltam quantificação e prazo, entre outros critérios. II é falsa: A estratégia define como atingir objetivos e metas."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0403",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Uma meta pode estabelecer o final do trimestre como prazo para sua realização.\n\nPORQUE\n\nII. Uma estratégia pode prever alteração dos canais de distribuição.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O prazo atende à dimensão temporal. II é verdadeira: Canais são decisões de praça; a escolha do canal não explica diretamente o prazo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–12"
+      }
+    },
+    {
+      "id": "mkt26-0470",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A mensurabilidade de uma meta dispensa critérios que permitam verificar seu cumprimento.\n\nPORQUE\n\nII. O número de modelos efetivamente lançados é pertinente à verificação de uma meta de lançamento.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Mensurar pressupõe uma referência verificável. II é verdadeira: O exemplo do roteiro exige criar e lançar uma quantidade de modelos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0619",
+      "chapter": 6,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A meta de lançar cinco modelos está cumprida quando existem cinco desenhos ainda não lançados.\n\nPORQUE\n\nII. Uma meta SMART pode dispensar prazo desde que seja relevante.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Criar modelos não equivale a lançá-los. II é falsa: Temporalidade é requisito distinto da relevância."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–11"
+      }
+    },
+    {
+      "id": "mkt26-0673",
+      "chapter": 6,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A implementação transforma as estratégias do planejamento em ações concretas.\n\nPORQUE\n\nII. A realização de uma tarefa preparatória comprova necessariamente o alcance da meta final.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: A fase de implementação coloca as estratégias em prática. II é falsa: A conclusão de uma tarefa não comprova, por si só, o resultado pretendido."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "10–14"
+      }
+    },
+    {
+      "id": "mkt26-0182",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Um serviço intangível não integra as decisões de produto.\n\nPORQUE\n\nII. As necessidades do consumidor podem ser ignoradas quando o produto apresenta boa qualidade técnica.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O roteiro inclui bens tangíveis e serviços intangíveis. II é falsa: A oferta deve dispor de características essenciais às necessidades do consumidor."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0217",
+      "chapter": 7,
+      "bank": "simulado",
+      "caderno": 1,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O design da embalagem integra as decisões de produto.\n\nPORQUE\n\nII. A assistência agregada à oferta está fora do composto por ser um serviço.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: O roteiro inclui expressamente o design da embalagem. II é falsa: Assistência é um serviço agregado classificado em produto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0284",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A política de preço pode estabelecer variações regionais.\n\nPORQUE\n\nII. Uma variação regional de preço deve ser classificada exclusivamente como decisão de praça.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "originalAnswer": "C",
+      "why": "I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço.",
+      "truthVector": "VF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Variações regionais são listadas entre decisões de preço. II é falsa: A região de atuação integra praça, mas a variação do valor cobrado integra preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0423",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A definição das linhas ofertadas integra as decisões de produto.\n\nPORQUE\n\nII. O modelo de cobrança integra as decisões de preço.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "originalAnswer": "B",
+      "why": "I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto.",
+      "truthVector": "VV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: atribui uma relação justificativa direta inexistente. I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica II incorretamente. I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica I incorretamente. I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é verdadeira: Linhas de produtos são listadas no primeiro P. II é verdadeira: A cobrança é decisão de preço, não uma justificativa direta para classificar linhas como produto."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0700",
+      "chapter": 7,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Um produto tangível caracteriza-se por não possuir existência física.\n\nPORQUE\n\nII. Uma linha de produtos corresponde ao cronograma de visitas dos vendedores.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Tangibilidade refere-se ao caráter físico do bem. II é falsa: Linha de produtos refere-se à organização da oferta."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12"
+      }
+    },
+    {
+      "id": "mkt26-0032",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Propaganda consiste em armazenar mercadorias até a retirada.\n\nPORQUE\n\nII. A comunicação deve ser coerente com as condições efetivas de atendimento.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Propaganda é uma decisão de promoção, não logística. II é verdadeira: O roteiro exige alinhamento entre as estratégias dos quatro Ps."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    },
+    {
+      "id": "mkt26-0035",
+      "chapter": 8,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A seleção de locais de estoque constitui uma decisão de slogan.\n\nPORQUE\n\nII. A região de venda indica o responsável pela publicidade.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Locais de estoque pertencem à praça. II é falsa: Região de venda descreve o território de atuação, não o responsável."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0062",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. O volume de estoque determina, por si só, a cobertura geográfica de distribuição.\n\nPORQUE\n\nII. A cobertura de distribuição pertence ao P de promoção.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Quantidade armazenada não equivale ao alcance da distribuição. II é falsa: Cobertura é decisão de praça."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0167",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A promoção de vendas consiste em definir os territórios permanentes de atendimento.\n\nPORQUE\n\nII. A cobertura de distribuição diz respeito ao alcance da oferta no mercado.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "originalAnswer": "D",
+      "why": "I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição.",
+      "truthVector": "FV",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Territórios de venda pertencem à praça. II é verdadeira: Cobertura é uma decisão de distribuição."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0201",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Um local de estoque deve ser necessariamente classificado como ponto de venda ao consumidor.\n\nPORQUE\n\nII. O número de itens armazenados basta para definir os canais de distribuição.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O roteiro distingue locais de estoque e pontos de venda. II é falsa: Canais dizem respeito à forma de disponibilizar a oferta."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0295",
+      "chapter": 8,
+      "bank": "simulado",
+      "caderno": 3,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. A região de venda é definida pelo nome do profissional que publica anúncios.\n\nPORQUE\n\nII. Um anúncio em rede social constitui necessariamente um canal de distribuição.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Região descreve onde se vende. II é falsa: Um anúncio é comunicação; não é necessariamente um meio de realizar a distribuição."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0402",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Frete e logística pertencem exclusivamente ao P de preço.\n\nPORQUE\n\nII. Condições de parcelamento definem a região de venda da empresa.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: O roteiro classifica frete e logística em praça. II é falsa: Condições de pagamento integram preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13"
+      }
+    },
+    {
+      "id": "mkt26-0527",
+      "chapter": 8,
+      "bank": "quiz",
+      "caderno": 4,
+      "module": 3,
+      "previousRound": 10,
+      "status": "REFORMULACAO_AUTORAL_CANDIDATA_NAO_IMPORTAR",
+      "format": "Asserção e razão",
+      "stem": "Analise as asserções e a relação proposta entre elas.\n\nI. Relações públicas são critérios de segmentação do público empresarial.\n\nPORQUE\n\nII. O alinhamento do composto exige que cada área decida isoladamente e tenha exatamente o mesmo gasto.",
+      "options": [
+        "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+        "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+        "A asserção I é verdadeira, e a II é falsa.",
+        "A asserção I é falsa, e a II é verdadeira.",
+        "As asserções I e II são falsas."
+      ],
+      "correct": "As asserções I e II são falsas.",
+      "originalAnswer": "E",
+      "why": "I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos.",
+      "truthVector": "FF",
+      "optionRationales": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "originalLetter": "A",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "originalLetter": "B",
+          "rationale": "Incorreta: classifica I incorretamente e classifica II incorretamente. I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "originalLetter": "C",
+          "rationale": "Incorreta: classifica I incorretamente. I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "originalLetter": "D",
+          "rationale": "Incorreta: classifica II incorretamente. I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "originalLetter": "E",
+          "rationale": "I é falsa: Relações públicas integram promoção. II é falsa: O alinhamento exige coerência das decisões com o público e o ambiente, não igualdade aritmética de gastos."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13"
+      }
+    }
+  ]
+}
