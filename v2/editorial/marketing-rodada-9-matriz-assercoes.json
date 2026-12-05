@@ -1,0 +1,2625 @@
+{
+  "status": "CANDIDATO_PARCIAL_NAO_IMPORTAR",
+  "round": 9,
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "source": "Roteiro Plano de Marketing-Atualizado.docx",
+  "scope": "Asserções verificadas individualmente, com julgamento causal específico dos pares verdadeiros. Itens formalmente corretos mas artificialmente desconexos marcados para reescrita.",
+  "counts": {
+    "GABARITO_CONFERIDO_MAS_REESCREVER": 40,
+    "GABARITO_CONFERIDO_PELA_MATRIZ": 7,
+    "PENDENTE_FONTE_OU_AMBIGUIDADE": 2
+  },
+  "matrices": [
+    {
+      "chapter": 1,
+      "pages": "3–5, 13–15",
+      "propositions": [
+        {
+          "text": "A abertura precisa sintetizar dados, metas e ações que de fato constam do documento terminado.",
+          "truth": "V"
+        },
+        {
+          "text": "A avaliação dos resultados pode usar registros de vendas do período.",
+          "truth": "V"
+        },
+        {
+          "text": "A contextualização no início do plano situa o problema da empresa no segmento em que ela atua.",
+          "truth": "V"
+        },
+        {
+          "text": "A introdução pode usar tendências do setor para delimitar o problema em estudo.",
+          "truth": "V"
+        },
+        {
+          "text": "A revisão do sumário executivo deve ocorrer depois que as decisões do plano tiverem sido consolidadas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento.",
+          "truth": "V"
+        },
+        {
+          "text": "O breve histórico seleciona acontecimentos com influência no negócio.",
+          "truth": "V"
+        },
+        {
+          "text": "O campo de contatos ajuda a identificar a empresa na sua apresentação.",
+          "truth": "V"
+        },
+        {
+          "text": "O sumário executivo deve retomar a direção estratégica escolhida.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0083",
+          "ss": [
+            "O breve histórico seleciona acontecimentos com influência no negócio.",
+            "A avaliação dos resultados pode usar registros de vendas do período."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0283",
+          "ss": [
+            "O sumário executivo deve retomar a direção estratégica escolhida.",
+            "O campo de contatos ajuda a identificar a empresa na sua apresentação."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0373",
+          "ss": [
+            "A introdução pode usar tendências do setor para delimitar o problema em estudo.",
+            "A contextualização no início do plano situa o problema da empresa no segmento em que ela atua."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0412",
+          "ss": [
+            "A revisão do sumário executivo deve ocorrer depois que as decisões do plano tiverem sido consolidadas.",
+            "A abertura precisa sintetizar dados, metas e ações que de fato constam do documento terminado."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0467",
+          "ss": [
+            "Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.",
+            "Aplicação de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0531",
+          "ss": [
+            "Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.",
+            "Aplicação de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0569",
+          "ss": [
+            "Linha do tempo — Comprova a causa de cada mudança pela simples proximidade entre datas.",
+            "Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0601",
+          "ss": [
+            "Planejamento de marketing — Limita-se a reduzir as diferenças já observadas depois da execução.",
+            "Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva."
+          ],
+          "vector": "FF"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "pages": "5, 7",
+      "propositions": [
+        {
+          "text": "Aplicação de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fraqueza — O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+          "truth": "V"
+        },
+        {
+          "text": "Condições ambientais podem afetar a disponibilidade de insumos do setor.",
+          "truth": "V"
+        },
+        {
+          "text": "O problema do sistema é uma condição interna desfavorável ao atendimento.",
+          "truth": "U"
+        },
+        {
+          "text": "Um sistema interno desatualizado que atrasa pedidos deve constar entre as fraquezas, mesmo que os efeitos sejam percebidos fora da empresa.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma ameaça externa pede ação que reduza a exposição do negócio ao efeito desfavorável.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma condição externa favorável só é aproveitada quando a empresa dispõe de condições para atendê-la de forma viável.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa deve verificar seus recursos antes de incluir uma ação para atender à nova procura de seu setor.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma equipe própria capaz de atender pedidos complexos no prazo pode ser uma força.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma ferramenta de agendamento que se difunde no setor constitui evidência tecnológica.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma interrupção externa de abastecimento pode ser uma ameaça.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma nova exigência aplicável à atividade integra o exame de fatores legais.",
+          "truth": "V"
+        },
+        {
+          "text": "É adequado procurar evidências para justificar os pontos fortes do negócio.",
+          "truth": "V"
+        },
+        {
+          "text": "É coerente preparar fornecedor alternativo quando uma interrupção externa ameaça o abastecimento da operação.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0008",
+          "ss": [
+            "Uma empresa deve verificar seus recursos antes de incluir uma ação para atender à nova procura de seu setor.",
+            "Uma condição externa favorável só é aproveitada quando a empresa dispõe de condições para atendê-la de forma viável."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0010",
+          "ss": [
+            "É adequado procurar evidências para justificar os pontos fortes do negócio.",
+            "Condições ambientais podem afetar a disponibilidade de insumos do setor."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0067",
+          "ss": [
+            "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.",
+            "Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0114",
+          "ss": [
+            "Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.",
+            "Aplicação de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0223",
+          "ss": [
+            "Fator político-econômico — É definido pela quantidade de modelos disponíveis no estoque próprio.",
+            "Aplicação de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0262",
+          "ss": [
+            "É coerente preparar fornecedor alternativo quando uma interrupção externa ameaça o abastecimento da operação.",
+            "Uma ameaça externa pede ação que reduza a exposição do negócio ao efeito desfavorável."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0281",
+          "ss": [
+            "Uma equipe própria capaz de atender pedidos complexos no prazo pode ser uma força.",
+            "Uma interrupção externa de abastecimento pode ser uma ameaça."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0325",
+          "ss": [
+            "Uma nova exigência aplicável à atividade integra o exame de fatores legais.",
+            "Uma ferramenta de agendamento que se difunde no setor constitui evidência tecnológica."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0353",
+          "ss": [
+            "Fator ecológico — É medido pela legibilidade das letras na logomarca.",
+            "Fator legal — É registrado como ação promocional porque afeta igualmente o mercado."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0488",
+          "ss": [
+            "Fator ecológico — É medido pela legibilidade das letras na logomarca.",
+            "Fator tecnológico — Se restringe ao resultado de vendas do último mês."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0548",
+          "ss": [
+            "Um sistema interno desatualizado que atrasa pedidos deve constar entre as fraquezas, mesmo que os efeitos sejam percebidos fora da empresa.",
+            "O problema do sistema é uma condição interna desfavorável ao atendimento."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0549",
+          "ss": [
+            "Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+            "Ambiente interno — Abrange exclusivamente leis, tendências e decisões de outras empresas."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0723",
+          "ss": [
+            "Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.",
+            "Aplicação de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0728",
+          "ss": [
+            "Aplicação de fraqueza — O ponto próprio possui baixa capacidade de atendimento no horário procurado.",
+            "Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0788",
+          "ss": [
+            "Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.",
+            "Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco."
+          ],
+          "vector": "FV"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "pages": "5–6",
+      "propositions": [
+        {
+          "text": "A escala só permite uma comparação consistente quando as notas expressam o mesmo significado em todas as linhas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de diferencial competitivo — A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de interpretação de um resultado — A equipe usa a preferência por retirada à noite para propor um teste de horário.",
+          "truth": "V"
+        },
+        {
+          "text": "Lojas físicas e digitais podem disputar o mesmo público.",
+          "truth": "V"
+        },
+        {
+          "text": "O prazo de entrega pode influenciar a escolha da oferta.",
+          "truth": "V"
+        },
+        {
+          "text": "O tamanho do mercado interessa à análise da demanda potencial.",
+          "truth": "V"
+        },
+        {
+          "text": "Um prestador de manutenção pode ser analisado como fornecedor de uma empresa.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa deve manter o mesmo critério quando atribui notas aos próprios serviços e aos da concorrência.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0108",
+          "ss": [
+            "Aplicação de diferencial competitivo — A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.",
+            "Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0116",
+          "ss": [
+            "Um prestador de manutenção pode ser analisado como fornecedor de uma empresa.",
+            "Lojas físicas e digitais podem disputar o mesmo público."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0229",
+          "ss": [
+            "Uma empresa deve manter o mesmo critério quando atribui notas aos próprios serviços e aos da concorrência.",
+            "A escala só permite uma comparação consistente quando as notas expressam o mesmo significado em todas as linhas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0264",
+          "ss": [
+            "Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.",
+            "Pesquisa de mercado — Levanta e interpreta evidências para orientar decisões sobre o mercado."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0349",
+          "ss": [
+            "Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.",
+            "Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0415",
+          "ss": [
+            "Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.",
+            "Aplicação de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0652",
+          "ss": [
+            "Localização do fornecedor — Determina por si só a qualidade do material fornecido.",
+            "Mercado fornecedor — Reúne quem disponibiliza os insumos e serviços necessários à atividade."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0717",
+          "ss": [
+            "O tamanho do mercado interessa à análise da demanda potencial.",
+            "O prazo de entrega pode influenciar a escolha da oferta."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0760",
+          "ss": [
+            "Aplicação de interpretação de um resultado — A equipe usa a preferência por retirada à noite para propor um teste de horário.",
+            "Intenção declarada — Registra compras já concluídas e pode ser somada ao faturamento."
+          ],
+          "vector": "VF"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "pages": "7–8",
+      "propositions": [
+        {
+          "text": "A faixa de renda, isolada, é insuficiente para conhecer a reação do público a um aumento de preço.",
+          "truth": "V"
+        },
+        {
+          "text": "A persona representa um cliente ideal de forma fictícia apoiando suas características relevantes em dados reais.",
+          "truth": "V"
+        },
+        {
+          "text": "Ao escrever que sua persona teme atrasos, a empresa deve vincular a preocupação às evidências coletadas.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de persona — Uma personagem tem rotina e desafios que correspondem aos relatos coletados.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de recorte demográfico — Os questionários mostram uma concentração de profissionais de determinada faixa etária.",
+          "truth": "V"
+        },
+        {
+          "text": "Aplicação de recorte psicográfico — O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+          "truth": "V"
+        },
+        {
+          "text": "Atitudes e estilos de vida podem integrar um recorte psicográfico de pessoas físicas.",
+          "truth": "V"
+        },
+        {
+          "text": "Escolaridade e profissão podem descrever o perfil demográfico de pessoas físicas.",
+          "truth": "V"
+        },
+        {
+          "text": "Frequência de compra é uma variável de natureza comportamental.",
+          "truth": "V"
+        },
+        {
+          "text": "Nome e história podem tornar uma persona mais concreta.",
+          "truth": "V"
+        },
+        {
+          "text": "Número de filiais é um dado pertinente no recorte de pessoas jurídicas.",
+          "truth": "V"
+        },
+        {
+          "text": "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra.",
+          "truth": "U"
+        },
+        {
+          "text": "Renda descreve perfil demográfico, enquanto sensibilidade expressa como o preço influencia a decisão de compra.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma empresa pode escolher mais de um segmento como público-alvo.",
+          "truth": "V"
+        },
+        {
+          "text": "Uma pesquisa deve registrar separadamente onde seus participantes moram e por onde costumam comprar.",
+          "truth": "V"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mkt26-0097",
+          "ss": [
+            "Nome e história podem tornar uma persona mais concreta.",
+            "Frequência de compra é uma variável de natureza comportamental."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0112",
+          "ss": [
+            "Frequência de compra — Indica necessariamente onde o comprador mora.",
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0123",
+          "ss": [
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.",
+            "Ocasião de compra — Trata apenas do número de vezes que o produto é comprado."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0191",
+          "ss": [
+            "Aplicação de recorte psicográfico — O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.",
+            "Frequência de compra — Indica necessariamente onde o comprador mora."
+          ],
+          "vector": "VF"
+        },
+        {
+          "id": "mkt26-0290",
+          "ss": [
+            "Benefício procurado — É o custo estimado da ação de distribuição.",
+            "Recorte psicográfico — Considera estilo de vida e atitudes do consumidor."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0375",
+          "ss": [
+            "Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.",
+            "Aplicação de recorte demográfico — Os questionários mostram uma concentração de profissionais de determinada faixa etária."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0393",
+          "ss": [
+            "Número de filiais é um dado pertinente no recorte de pessoas jurídicas.",
+            "Atitudes e estilos de vida podem integrar um recorte psicográfico de pessoas físicas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0438",
+          "ss": [
+            "Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.",
+            "Aplicação de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0483",
+          "ss": [
+            "Uma empresa pode escolher mais de um segmento como público-alvo.",
+            "Escolaridade e profissão podem descrever o perfil demográfico de pessoas físicas."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0542",
+          "ss": [
+            "Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.",
+            "Aplicação de persona — Uma personagem tem rotina e desafios que correspondem aos relatos coletados."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0603",
+          "ss": [
+            "A faixa de renda, isolada, é insuficiente para conhecer a reação do público a um aumento de preço.",
+            "Renda descreve perfil demográfico, enquanto sensibilidade expressa como o preço influencia a decisão de compra."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0672",
+          "ss": [
+            "Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.",
+            "Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0722",
+          "ss": [
+            "Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.",
+            "Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente."
+          ],
+          "vector": "FF"
+        },
+        {
+          "id": "mkt26-0749",
+          "ss": [
+            "Uma pesquisa deve registrar separadamente onde seus participantes moram e por onde costumam comprar.",
+            "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra."
+          ],
+          "vector": "VU"
+        },
+        {
+          "id": "mkt26-0758",
+          "ss": [
+            "Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.",
+            "Aplicação de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual."
+          ],
+          "vector": "FV"
+        },
+        {
+          "id": "mkt26-0773",
+          "ss": [
+            "Ao escrever que sua persona teme atrasos, a empresa deve vincular a preocupação às evidências coletadas.",
+            "A persona representa um cliente ideal de forma fictícia apoiando suas características relevantes em dados reais."
+          ],
+          "vector": "VV"
+        },
+        {
+          "id": "mkt26-0793",
+          "ss": [
+            "Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.",
+            "Benefício procurado — É o custo estimado da ação de distribuição."
+          ],
+          "vector": "FF"
+        }
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "id": "mkt26-0083",
+      "chapter": 1,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 2,
+      "pages": "3–5, 13–15",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O breve histórico seleciona acontecimentos com influência no negócio.\n\nPORQUE\n\nII. A avaliação dos resultados pode usar registros de vendas do período.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0283",
+      "chapter": 1,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 4,
+      "pages": "3–5, 13–15",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O sumário executivo deve retomar a direção estratégica escolhida.\n\nPORQUE\n\nII. O campo de contatos ajuda a identificar a empresa na sua apresentação.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0373",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A introdução pode usar tendências do setor para delimitar o problema em estudo.\n\nPORQUE\n\nII. A contextualização no início do plano situa o problema da empresa no segmento em que ela atua.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0412",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A revisão do sumário executivo deve ocorrer depois que as decisões do plano tiverem sido consolidadas.\n\nPORQUE\n\nII. A abertura precisa sintetizar dados, metas e ações que de fato constam do documento terminado.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0467",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Apresentação da empresa — Apresenta apenas resultados da pesquisa, sem caracterizar a organização.\n\nPORQUE\n\nII. Aplicação de linha do tempo — Um quadro ordena a fundação, a introdução do delivery e a abertura da loja.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0531",
+      "chapter": 1,
+      "bank": "simulado",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Objetivos específicos do trabalho — Precisam ser substituídos pelas notas dadas aos concorrentes.\n\nPORQUE\n\nII. Aplicação de objetivo geral do trabalho — A equipe se propõe a elaborar um plano para lançamento.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0569",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Linha do tempo — Comprova a causa de cada mudança pela simples proximidade entre datas.\n\nPORQUE\n\nII. Objetivo geral do trabalho — Indica a finalidade ampla do próprio estudo acadêmico.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0601",
+      "chapter": 1,
+      "bank": "quiz",
+      "module": 0,
+      "caderno": 1,
+      "pages": "3–5, 13–15",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Planejamento de marketing — Limita-se a reduzir as diferenças já observadas depois da execução.\n\nPORQUE\n\nII. Ordem de leitura — Exige que a análise ambiental apareça antes da síntese executiva.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0008",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma empresa deve verificar seus recursos antes de incluir uma ação para atender à nova procura de seu setor.\n\nPORQUE\n\nII. Uma condição externa favorável só é aproveitada quando a empresa dispõe de condições para atendê-la de forma viável.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0010",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. É adequado procurar evidências para justificar os pontos fortes do negócio.\n\nPORQUE\n\nII. Condições ambientais podem afetar a disponibilidade de insumos do setor.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0067",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.\n\nPORQUE\n\nII. Viabilidade da oportunidade — É demonstrada automaticamente pela existência da procura, qualquer que seja a capacidade.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0114",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 1,
+      "pages": "5, 7",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fator social e cultural — Trata da existência de sanções e prazos previstos em norma aplicável.\n\nPORQUE\n\nII. Aplicação de ambiente interno — O estoque registrado pela loja diverge do que existe no depósito.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0223",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fator político-econômico — É definido pela quantidade de modelos disponíveis no estoque próprio.\n\nPORQUE\n\nII. Aplicação de evidência da swot — A equipe usa observações de tempo de atendimento para justificar um ponto fraco.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0262",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. É coerente preparar fornecedor alternativo quando uma interrupção externa ameaça o abastecimento da operação.\n\nPORQUE\n\nII. Uma ameaça externa pede ação que reduza a exposição do negócio ao efeito desfavorável.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0281",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma equipe própria capaz de atender pedidos complexos no prazo pode ser uma força.\n\nPORQUE\n\nII. Uma interrupção externa de abastecimento pode ser uma ameaça.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0325",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 1,
+      "pages": "5, 7",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma nova exigência aplicável à atividade integra o exame de fatores legais.\n\nPORQUE\n\nII. Uma ferramenta de agendamento que se difunde no setor constitui evidência tecnológica.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0353",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fator ecológico — É medido pela legibilidade das letras na logomarca.\n\nPORQUE\n\nII. Fator legal — É registrado como ação promocional porque afeta igualmente o mercado.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0488",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fator ecológico — É medido pela legibilidade das letras na logomarca.\n\nPORQUE\n\nII. Fator tecnológico — Se restringe ao resultado de vendas do último mês.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0548",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O problema do sistema é uma condição interna desfavorável ao atendimento."
+      ]
+    },
+    {
+      "id": "mkt26-0549",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fator tecnológico — Se restringe ao resultado de vendas do último mês.\n\nPORQUE\n\nII. Ambiente interno — Abrange exclusivamente leis, tendências e decisões de outras empresas.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0723",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 4,
+      "pages": "5, 7",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.\n\nPORQUE\n\nII. Aplicação de fator tecnológico — Uma tecnologia de agendamento se torna acessível aos estabelecimentos da região.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0728",
+      "chapter": 2,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5, 7",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de fraqueza — O ponto próprio possui baixa capacidade de atendimento no horário procurado.\n\nPORQUE\n\nII. Tendência de mercado — Pode ser considerada comprovada por um comentário isolado sem outros dados.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0788",
+      "chapter": 2,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 1,
+      "pages": "5, 7",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Fraqueza — É toda condição desfavorável do mercado, independentemente da origem.\n\nPORQUE\n\nII. Aplicação de ameaça — Uma interrupção na rota regional coloca as entregas em risco.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0108",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de diferencial competitivo — A empresa comprova que entrega mais rápido que as opções similares para aquele grupo.\n\nPORQUE\n\nII. Fator decisivo de compra — Descreve obrigatoriamente o endereço em que a empresa está cadastrada.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0116",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Um prestador de manutenção pode ser analisado como fornecedor de uma empresa.\n\nPORQUE\n\nII. Lojas físicas e digitais podem disputar o mesmo público.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0229",
+      "chapter": 3,
+      "bank": "simulado",
+      "module": 1,
+      "caderno": 1,
+      "pages": "5–6",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma empresa deve manter o mesmo critério quando atribui notas aos próprios serviços e aos da concorrência.\n\nPORQUE\n\nII. A escala só permite uma comparação consistente quando as notas expressam o mesmo significado em todas as linhas.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0264",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Mercado consumidor — É constituído pelos estabelecimentos que vendem a oferta semelhante.\n\nPORQUE\n\nII. Pesquisa de mercado — Levanta e interpreta evidências para orientar decisões sobre o mercado.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0349",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Pesquisa de mercado — Serve somente para ilustrar o relatório, sem relação com o plano.\n\nPORQUE\n\nII. Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0415",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Perspectiva de crescimento — Equivale ao total atual de consumidores sem considerar a evolução.\n\nPORQUE\n\nII. Aplicação de fator decisivo de compra — Os entrevistados citam o prazo como motivo para escolher a oferta.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0652",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Localização do fornecedor — Determina por si só a qualidade do material fornecido.\n\nPORQUE\n\nII. Mercado fornecedor — Reúne quem disponibiliza os insumos e serviços necessários à atividade.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0717",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. O tamanho do mercado interessa à análise da demanda potencial.\n\nPORQUE\n\nII. O prazo de entrega pode influenciar a escolha da oferta.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0760",
+      "chapter": 3,
+      "bank": "quiz",
+      "module": 1,
+      "caderno": 2,
+      "pages": "5–6",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de interpretação de um resultado — A equipe usa a preferência por retirada à noite para propor um teste de horário.\n\nPORQUE\n\nII. Intenção declarada — Registra compras já concluídas e pode ser somada ao faturamento.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0097",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Nome e história podem tornar uma persona mais concreta.\n\nPORQUE\n\nII. Frequência de compra é uma variável de natureza comportamental.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0112",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 4,
+      "pages": "7–8",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Frequência de compra — Indica necessariamente onde o comprador mora.\n\nPORQUE\n\nII. Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0123",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.\n\nPORQUE\n\nII. Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0191",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 1,
+      "pages": "7–8",
+      "truthVector": "VF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de recorte psicográfico — O diagnóstico identifica atitudes favoráveis ao reúso no cotidiano.\n\nPORQUE\n\nII. Frequência de compra — Indica necessariamente onde o comprador mora.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "expected": "VF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0290",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Benefício procurado — É o custo estimado da ação de distribuição.\n\nPORQUE\n\nII. Recorte psicográfico — Considera estilo de vida e atitudes do consumidor.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0375",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Ocasião de compra — Trata apenas do número de vezes que o produto é comprado.\n\nPORQUE\n\nII. Aplicação de recorte demográfico — Os questionários mostram uma concentração de profissionais de determinada faixa etária.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0393",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Número de filiais é um dado pertinente no recorte de pessoas jurídicas.\n\nPORQUE\n\nII. Atitudes e estilos de vida podem integrar um recorte psicográfico de pessoas físicas.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0438",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Estímulo de compra — É necessariamente uma variável demográfica, mesmo quando se refere à entrega.\n\nPORQUE\n\nII. Aplicação de público-alvo — A academia decide priorizar moradores que podem treinar depois do expediente.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0483",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Uma empresa pode escolher mais de um segmento como público-alvo.\n\nPORQUE\n\nII. Escolaridade e profissão podem descrever o perfil demográfico de pessoas físicas.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "expected": "VV_NAO_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. As duas são verdadeiras, mas tratam de aspectos distintos sem justificativa direta."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0542",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 2,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Ramo de atividade — Equivale ao número de empregados que trabalham na empresa.\n\nPORQUE\n\nII. Aplicação de persona — Uma personagem tem rotina e desafios que correspondem aos relatos coletados.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0603",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. A faixa de renda, isolada, é insuficiente para conhecer a reação do público a um aumento de preço.\n\nPORQUE\n\nII. Renda descreve perfil demográfico, enquanto sensibilidade expressa como o preço influencia a decisão de compra.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0672",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Recorte psicográfico — É obtido somente pela medição da quantidade anual de compras.\n\nPORQUE\n\nII. Local habitual de compra — Registra onde o consumidor costuma concretizar uma compra.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0722",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.\n\nPORQUE\n\nII. Segmentação de mercado — Escolhe um slogan para divulgar a marca a todo o mercado indistintamente.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0749",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VU",
+      "status": "PENDENTE_FONTE_OU_AMBIGUIDADE",
+      "issues": [
+        "O primeiro dado descreve a distribuição geográfica e o segundo caracteriza o comportamento de compra."
+      ]
+    },
+    {
+      "id": "mkt26-0758",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 1,
+      "pages": "7–8",
+      "truthVector": "FV",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Recorte demográfico — É formado pela ocasião de compra e pelo benefício procurado.\n\nPORQUE\n\nII. Aplicação de frequência de compra — A pesquisa distingue reposição semanal de aquisição pontual.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "expected": "FV",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é verdadeira. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    },
+    {
+      "id": "mkt26-0773",
+      "chapter": 4,
+      "bank": "quiz",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "VV",
+      "status": "GABARITO_CONFERIDO_PELA_MATRIZ",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Ao escrever que sua persona teme atrasos, a empresa deve vincular a preocupação às evidências coletadas.\n\nPORQUE\n\nII. A persona representa um cliente ideal de forma fictícia apoiando suas características relevantes em dados reais.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "expected": "VV_JUSTIFICA",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é verdadeira; II é verdadeira. A segunda proposição fornece fundamento explicativo para a primeira."
+        }
+      ],
+      "notes": "Classificação autoral das duas proposições e relação; revisar justificativas textuais completas antes de importar."
+    },
+    {
+      "id": "mkt26-0793",
+      "chapter": 4,
+      "bank": "simulado",
+      "module": 2,
+      "caderno": 3,
+      "pages": "7–8",
+      "truthVector": "FF",
+      "status": "GABARITO_CONFERIDO_MAS_REESCREVER",
+      "candidateStem": "Avalie a veracidade das asserções e a relação proposta.\n\nI. Recorte comportamental — Classifica apenas a renda e a escolaridade da pessoa.\n\nPORQUE\n\nII. Benefício procurado — É o custo estimado da ação de distribuição.",
+      "correct": "As asserções I e II são falsas.",
+      "expected": "FF",
+      "optionChecks": [
+        {
+          "option": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é verdadeira, e a II é falsa.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "A asserção I é falsa, e a II é verdadeira.",
+          "classificationCorrect": false,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        },
+        {
+          "option": "As asserções I e II são falsas.",
+          "classificationCorrect": true,
+          "classificationFeedback": "I é falsa; II é falsa. A relação justificativa não se aplica quando pelo menos uma proposição é falsa."
+        }
+      ],
+      "notes": "Relação artificial ou fragmentos de verbete: substituir por asserções conceitualmente conectadas ou questão objetiva."
+    }
+  ],
+  "queryCounts": [
+    {
+      "chapter": 1,
+      "rows": 8
+    },
+    {
+      "chapter": 2,
+      "rows": 15
+    },
+    {
+      "chapter": 3,
+      "rows": 10
+    },
+    {
+      "chapter": 4,
+      "rows": 17
+    }
+  ]
+}
