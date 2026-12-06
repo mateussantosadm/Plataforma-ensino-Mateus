@@ -1,0 +1,600 @@
+{
+  "status": "CONFERENCIA_INDIVIDUAL_GABARITO_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "scope": "Pendências dos módulos 0 e 1",
+  "count": 73,
+  "numeric": 20,
+  "conceptual": 53,
+  "items": [
+    {
+      "id": "orc-enade-r1-m1-003",
+      "stem": "Uma nova unidade não possui histórico próprio. Há informações de unidades semelhantes e expectativas de demanda local. Qual método de planejamento é mais defensável?",
+      "correct": "Usar dados comparáveis como referência, ajustar premissas locais e acompanhar a execução.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Usar unidades comparáveis como referência, ajustando as premissas locais."
+    },
+    {
+      "id": "orc-enade-r1-m1-004",
+      "stem": "Uma papelaria tem pico de vendas em fevereiro. A gerência propõe distribuir a previsão anual igualmente pelos meses para facilitar a compra. Qual decisão reduz o risco de desalinhamento?",
+      "correct": "Projetar por mês, explicitando a sazonalidade e repassando a previsão a compras.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Sazonalidade requer distribuição mensal, não rateio uniforme."
+    },
+    {
+      "id": "orc-enade-r1-m1-006",
+      "stem": "O faturamento mensal superou o previsto, mas não há outros dados.\n\nAvalie as afirmativas:\nI. É possível identificar um desvio positivo de receita.\nII. É possível concluir que a quantidade vendida necessariamente aumentou.\nIII. É necessário conhecer custos e despesas para avaliar o lucro.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; receita depende também de preço e mix, e lucro exige custos e despesas."
+    },
+    {
+      "id": "orc-enade-r1-m1-007",
+      "stem": "Uma empresa apresenta previsão de vendas crescente.\n\nI. A receita prevista não é suficiente para calcular o lucro líquido.\n\nPORQUE\n\nII. A previsão de vendas deve ser sempre igual ao valor de recebimentos do período.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é verdadeira, e II é falsa.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I verdadeira; II falsa, pois venda e caixa podem ocorrer em períodos diferentes."
+    },
+    {
+      "id": "orc-enade-r1-m1-008",
+      "stem": "A equipe comercial projeta vendas a prazo para ampliar a receita; a tesouraria alerta que fornecedores exigem pagamento no mês da aquisição. Qual encaminhamento integra as áreas?",
+      "correct": "Estimar a receita e os recebimentos por período, conciliando-os com os pagamentos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Conciliar receita, recebimentos e pagamentos por período."
+    },
+    {
+      "id": "orc-enade-r1-m1-010",
+      "stem": "Uma rede atingiu exatamente a receita prevista, mas vendeu menos unidades e praticou preços maiores. Qual avaliação é mais adequada?",
+      "correct": "A meta monetária foi alcançada, mas o desvio de quantidade deve ser investigado.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Receita atingida não implica atingir volume; investigar desvio."
+    },
+    {
+      "id": "orc-enade-r1-m1-011",
+      "stem": "Em uma reunião, o diretor afirma que o orçamento de vendas positivo basta para provar a viabilidade econômica da empresa. Qual ressalva é essencial?",
+      "correct": "A previsão de receita deve ser confrontada com custos, despesas e demais necessidades de recursos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Receita positiva não prova viabilidade sem custos, despesas e recursos."
+    },
+    {
+      "id": "orc-enade-r1-m1-014",
+      "stem": "Dois departamentos relatam variações opostas, mas um compara receita mensal e outro receita trimestral. O gestor quer somar os desvios. O que deve fazer primeiro?",
+      "correct": "Uniformizar período e abrangência dos dados antes de consolidar.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Desvios precisam de período e escopo comparáveis."
+    },
+    {
+      "id": "orc-enade-r1-m1-017",
+      "stem": "Uma distribuidora vende à vista e a prazo.\n\nAvalie as afirmativas:\nI. O recebimento pode ocorrer em período diferente da venda.\nII. Vendas a prazo não integram qualquer previsão de receita.\nIII. As condições de pagamento influenciam a previsão de caixa.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; II falsa, venda a prazo integra receita."
+    },
+    {
+      "id": "orc-enade-r1-m1-018",
+      "stem": "Uma empresa prepara o plano para um novo mercado.\n\nAvalie as afirmativas:\nI. O histórico pode servir de referência, com ajustes.\nII. Toda previsão deve ser tratada como venda efetivamente realizada.\nIII. Mudanças nas condições podem justificar revisão das premissas.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; previsão não equivale a realização."
+    },
+    {
+      "id": "orc-enade-r1-m1-019",
+      "stem": "Uma empresa planeja aumentar a participação de produtos de menor preço sem mudar o número total de unidades vendidas. Qual cuidado é necessário?",
+      "correct": "Recalcular a receita por produto conforme a nova composição.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Receita é soma de preço vezes quantidade por produto; mix importa."
+    },
+    {
+      "id": "orc-enade-r1-m1-022",
+      "stem": "A diretoria quer comparar uma política de preços menor com o plano original. Não há estimativa confiável da reação da demanda. Qual conclusão é justificável?",
+      "correct": "Calcular cenários com hipóteses de volume explicitadas, sem afirmar que o desconto garante maior receita.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Não presumir elasticidade; explicitar hipóteses de volume."
+    },
+    {
+      "id": "orc-enade-r1-m1-023",
+      "stem": "O setor comercial elevou a previsão de vendas de produtos que usam insumos escassos. Qual informação deve ser compartilhada com compras?",
+      "correct": "Quantidades por produto e período, para estimar consumo e verificar disponibilidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Compras precisam de quantidade por produto e período para converter em insumos."
+    },
+    {
+      "id": "orc-enade-r1-m1-024",
+      "stem": "Uma rede possui demanda sazonal e elabora planos mensais.\n\nI. A previsão por mês pode orientar a aquisição de insumos no período correspondente.\n\nPORQUE\n\nII. O orçamento anual de receita, sozinho, não informa a distribuição temporal da demanda.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I: agregado anual não informa sazonalidade."
+    },
+    {
+      "id": "orc-enade-r1-m1-027",
+      "stem": "Um fabricante recebe uma revisão para baixo da previsão comercial após já contratar parte das compras. Como agir?",
+      "correct": "Reavaliar consumo, estoques e compromissos antes de modificar os pedidos restantes.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Rever compromissos, consumo e estoque antes de cancelar compras."
+    },
+    {
+      "id": "orc-enade-r1-m1-030",
+      "stem": "Uma empresa revisa sua projeção para o semestre após mudanças no mercado.\n\nAvalie as afirmativas:\nI. O plano deve explicitar hipóteses de preço e volume.\nII. O valor projetado é suficiente para comprovar o lucro.\nIII. As áreas de compras e despesas variáveis devem receber as premissas relevantes.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; receita projetada não prova lucro."
+    },
+    {
+      "id": "orc-enade-r1-m1-032",
+      "stem": "Uma indústria considera pedidos confirmados e negociações ainda incertas. A área comercial deseja registrar ambos como vendas realizadas. Qual tratamento é adequado?",
+      "correct": "Distinguir informações confirmadas das hipóteses de previsão, sem registrar expectativas como execução.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Negociação incerta não é execução, nem pedido confirmado prova receita já realizada."
+    },
+    {
+      "id": "orc-enade-r1-m1-034",
+      "stem": "Um gerente recebe uma previsão revisada e decide apagar o orçamento original dos relatórios. Qual prática favorece o acompanhamento?",
+      "correct": "Manter a referência original e registrar a revisão com suas premissas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Preservar base original e revisão para análise de desvios."
+    },
+    {
+      "id": "orc-enade-r1-m1-037",
+      "stem": "Uma loja registrou receita realizada inferior à prevista e não apresentou dados de quantidade.\n\nI. A queda da receita comprova que o volume vendido foi menor.\n\nPORQUE\n\nII. A receita depende do preço e da quantidade comercializada.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I falsa e II verdadeira: queda da receita não identifica isoladamente volume."
+    },
+    {
+      "id": "orc-enade-r1-m1-038",
+      "stem": "Uma empresa comercializa produtos com prazo de recebimento de 60 dias.\n\nI. A previsão de receita do mês pode divergir da previsão de recebimentos.\n\nPORQUE\n\nII. As vendas a prazo podem ser recebidas em meses posteriores ao da venda.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I; recebimento a prazo pode ocorrer depois."
+    },
+    {
+      "id": "orc-enade-r1-m2-001",
+      "stem": "Em um orçamento simplificado, a necessidade calculada de compra é negativa. A equipe pretende registrar aquisição negativa como entrada. Qual interpretação é correta?",
+      "correct": "Há estoque excedente frente ao consumo e à meta; nesse cenário, não se prevê nova compra.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Compra negativa indica excedente em modelo sem outras movimentações; nova compra zero."
+    },
+    {
+      "id": "orc-enade-r1-m2-002",
+      "stem": "Uma empresa recebe desconto para comprar mais insumos que o necessário. O comprador defende a proposta apenas pelo preço unitário. Qual análise falta?",
+      "correct": "Verificar se a quantidade excedente é coerente com demanda, reserva e utilização dos recursos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Preço unitário menor não basta; considerar demanda, reserva e recursos."
+    },
+    {
+      "id": "orc-enade-r1-m2-004",
+      "stem": "O estoque físico inclui material inutilizável.\n\nAvalie as afirmativas:\nI. Apenas o material disponível deve atender ao consumo planejado.\nII. O material inutilizável pode ser considerado disponível sem ajuste.\nIII. A revisão do estoque pode modificar a quantidade a adquirir.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; II falsa porque material inutilizável não é disponível."
+    },
+    {
+      "id": "orc-enade-r1-m2-007",
+      "stem": "Um varejista encontra estoque acima da reserva desejada depois de vendas inferiores ao previsto. Há pedidos futuros ainda negociáveis. Qual encaminhamento é adequado?",
+      "correct": "Reestimar a demanda e o estoque disponível antes de renegociar pedidos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Reestimar demanda e estoque antes de alterar pedidos negociáveis."
+    },
+    {
+      "id": "orc-enade-r1-m2-013",
+      "stem": "Um fabricante aumentou a reserva final de matéria-prima para proteger a continuidade produtiva. O consumo e o estoque inicial não mudaram. Que efeito se espera?",
+      "correct": "A necessidade de aquisição aumenta na mesma quantidade acrescida à reserva.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Compra = consumo + reserva final − estoque inicial; aumento da reserva aumenta necessidade teórica igualmente."
+    },
+    {
+      "id": "orc-enade-r1-m2-015",
+      "stem": "Uma fábrica decidiu reduzir aquisições para atingir um teto financeiro, sem alterar a produção prevista. Os estoques já estão no limite mínimo. Qual recomendação é mais consistente?",
+      "correct": "Revisar conjuntamente a viabilidade da produção e as alternativas de abastecimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Teto financeiro não elimina necessidade física; rever produção e abastecimento."
+    },
+    {
+      "id": "orc-enade-r1-m2-017",
+      "stem": "Uma empresa possui dois produtos com necessidades de insumos diferentes. O gestor conhece apenas a quantidade total de produtos a fabricar. Qual dado é indispensável para planejar compras de cada insumo?",
+      "correct": "O consumo de cada insumo por produto e a disponibilidade correspondente.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Consumo unitário de cada insumo e disponibilidade necessários ao cálculo."
+    },
+    {
+      "id": "orc-enade-r1-m2-018",
+      "stem": "Uma empresa utiliza o modelo simplificado sem perdas nem outras movimentações.\n\nAvalie as afirmativas:\nI. Elevar o consumo previsto, mantendo as demais variáveis, aumenta a necessidade de compra.\nII. Elevar o estoque inicial disponível reduz a necessidade de compra, mantidas as demais variáveis.\nIII. A reserva final desejada pode ser ignorada se o preço unitário diminuir.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e II verdadeiras; III falsa, preço não elimina reserva planejada."
+    },
+    {
+      "id": "orc-enade-r1-m2-019",
+      "stem": "Uma indústria negocia aquisição de insumos.\n\nAvalie as afirmativas:\nI. O menor preço unitário é suficiente para escolher qualquer quantidade.\nII. O orçamento pode contribuir para evitar falta de matéria-prima.\nIII. A revisão das vendas pode exigir atualização das aquisições.\n\nÉ correto o que se afirma em:",
+      "correct": "II e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I falsa, II e III verdadeiras; quantidade também importa."
+    },
+    {
+      "id": "orc-enade-r1-m2-023",
+      "stem": "O relatório de compras registra valores maiores no trimestre, porém o responsável observa que a quantidade de todos os itens ficou constante. Qual informação deve investigar?",
+      "correct": "A mudança dos preços unitários de aquisição.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Com quantidades constantes, preços unitários explicam possível variação do valor."
+    },
+    {
+      "id": "orc-enade-r1-m2-025",
+      "stem": "Uma indústria revisa o plano após receber novas informações sobre vendas.\n\nI. A redução de vendas exige cancelar todos os pedidos na mesma proporção.\n\nPORQUE\n\nII. Os estoques e os compromissos já assumidos devem ser considerados.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I falsa, II verdadeira; compromisso e estoque impedem regra proporcional automática."
+    },
+    {
+      "id": "orc-enade-r1-m2-026",
+      "stem": "Uma empresa estabelece uma meta de estoque final sem relacioná-la às vendas previstas. Que revisão melhora a consistência?",
+      "correct": "Vincular o estoque e as aquisições ao consumo esperado e à continuidade das operações.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Reserva e compras devem considerar consumo esperado."
+    },
+    {
+      "id": "orc-enade-r1-m2-027",
+      "stem": "Um fornecedor prorroga o vencimento do pagamento sem alterar preço ou quantidade.\n\nI. O valor total da aquisição diminui com a prorrogação.\n\nPORQUE\n\nII. O momento da saída de caixa depende das condições de pagamento.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I falsa, II verdadeira; prazo sem alterar preço/quantidade muda calendário do caixa."
+    },
+    {
+      "id": "orc-enade-r1-m2-029",
+      "stem": "Dois fornecedores oferecem a mesma quantidade e preço, mas condições de pagamento diferentes. Qual orçamento muda diretamente pela diferença de prazo?",
+      "correct": "A previsão de desembolso, enquanto o valor da aquisição permanece igual.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Prazo diferente altera desembolso, não valor nominal da compra."
+    },
+    {
+      "id": "orc-enade-r1-m2-031",
+      "stem": "O preço da matéria-prima aumenta, mas a demanda e as quantidades disponíveis não mudam. Qual revisão é necessária?",
+      "correct": "Atualizar o valor previsto das compras e avaliar o impacto financeiro sem alterar automaticamente a quantidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Recalcular custo previsto; preço isolado não muda automaticamente necessidade física."
+    },
+    {
+      "id": "orc-enade-r1-m2-032",
+      "stem": "Uma fábrica dispõe de estoque físico registrado, mas parte está danificada e indisponível para a produção. Como elaborar a previsão?",
+      "correct": "Considerar o estoque efetivamente utilizável e revisar a necessidade de aquisição.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Estoque danificado indisponível deve ser excluído da disponibilidade para produção."
+    },
+    {
+      "id": "orc-enade-r1-m2-034",
+      "stem": "Uma compra é prevista para março, com pagamento integral em abril.\n\nAvalie as afirmativas:\nI. A aquisição integra o planejamento de compras de março.\nII. O desembolso dessa compra deve ser previsto em abril.\nIII. O prazo altera necessariamente a quantidade física comprada.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e II verdadeiras, III falsa; compra e pagamento têm períodos distintos."
+    },
+    {
+      "id": "orc-enade-r1-m2-036",
+      "stem": "Uma fábrica pretende elevar sua reserva final mantendo consumo e estoque inicial constantes.\n\nI. A elevação da reserva final exige maior aquisição no cenário descrito.\n\nPORQUE\n\nII. A compra precisa atender ao consumo e à quantidade que deve restar ao final.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II justifica I pela equação de estoques."
+    },
+    {
+      "id": "orc-enade-r1-m2-038",
+      "stem": "A produção cresceu por um pedido inesperado. O responsável por compras propõe usar todo o estoque de reserva e não atualizar o plano. Qual alternativa favorece a continuidade?",
+      "correct": "Reavaliar consumo, prazos de reposição e reserva para atualizar as aquisições.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Rever consumo, prazo de reposição e reserva."
+    },
+    {
+      "id": "orc-enade-r1-m2-040",
+      "stem": "Uma indústria elabora o orçamento de matéria-prima sem perdas.\n\nI. O estoque inicial disponível reduz a necessidade de comprar.\n\nPORQUE\n\nII. Parte do consumo projetado pode ser atendida pelo material que já está disponível.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I: estoque existente atende parte da necessidade."
+    },
+    {
+      "id": "orc-expand-m1-0083",
+      "stem": "O plano mensal de uma indústria de móveis previa receita de R$ 39.364,00. O relatório do mesmo mês registrou R$ 32.406,00. Pela convenção realizado menos orçado, qual é a variação em reais?",
+      "correct": "R$ -6.958,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "32406−39364=−6958."
+    },
+    {
+      "id": "orc-expand-m1-0084",
+      "stem": "Uma gráfica mantém a projeção de 1531 unidades, mas considera elevar o preço de R$ 28,00 para R$ 35,00. Sem outras mudanças, qual é o aumento da receita projetada?",
+      "correct": "R$ 10.717,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "1531×(35−28)=10717."
+    },
+    {
+      "id": "orc-expand-m1-0094",
+      "stem": "Uma empresa de consultoria mantém a projeção de 1701 unidades, mas considera elevar o preço de R$ 22,00 para R$ 29,00. Sem outras mudanças, qual é o aumento da receita projetada?",
+      "correct": "R$ 11.907,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "1701×(29−22)=11907."
+    },
+    {
+      "id": "orc-expand-m1-0113",
+      "stem": "O plano mensal de uma papelaria previa receita de R$ 68.816,00. O relatório do mesmo mês registrou R$ 53.792,00. Pela convenção realizado menos orçado, qual é a variação em reais?",
+      "correct": "R$ -15.024,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "53792−68816=−15024."
+    },
+    {
+      "id": "orc-expand-m1-0114",
+      "stem": "Uma distribuidora mantém a projeção de 2041 unidades, mas considera elevar o preço de R$ 36,00 para R$ 43,00. Sem outras mudanças, qual é o aumento da receita projetada?",
+      "correct": "R$ 14.287,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "2041×(43−36)=14287."
+    },
+    {
+      "id": "orc-r2-teoria-001",
+      "stem": "Uma fábrica amplia as vendas, mas a área de compras continua repetindo os pedidos anteriores. Qual é a principal inadequação dessa conduta em relação ao orçamento de compras?",
+      "correct": "As aquisições deixam de acompanhar as necessidades ligadas às vendas e ao estoque.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Compras devem acompanhar necessidades derivadas das vendas e estoque."
+    },
+    {
+      "id": "orc-r2-teoria-002",
+      "stem": "Dois gestores discutem o limite de aquisição de insumos. Um pretende comprar o mínimo possível; o outro quer adequar as compras à demanda e ao estoque. Qual interpretação expressa a finalidade estudada?",
+      "correct": "O limite deve racionalizar as aquisições sem comprometer as necessidades da produção.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Racionalizar aquisição sem comprometer produção."
+    },
+    {
+      "id": "orc-r2-teoria-003",
+      "stem": "Avalie as proposições: I. O acompanhamento das vendas ajuda a planejar a aquisição de matéria-prima. II. O orçamento de compras contribui para o controle dos estoques. III. Seu objetivo é tornar desnecessário o acompanhamento da produção. Quais estão corretas?",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e II verdadeiras; III falsa, orçamento não substitui acompanhar produção."
+    },
+    {
+      "id": "orc-r2-teoria-004",
+      "stem": "Mesmo com demanda suficiente, uma empresa interrompe a fabricação por falta de matéria-prima. Qual indicador de inadequação gerencial esse episódio revela no contexto da aula?",
+      "correct": "O planejamento das aquisições não assegurou a disponibilidade de insumos para produzir.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Falta de insumo revela falha no abastecimento; causa específica pode exigir investigação."
+    },
+    {
+      "id": "orc-r2-teoria-005",
+      "stem": "Uma organização compra matéria-prima antecipadamente sem considerar o que já está em estoque. Qual princípio do conteúdo foi desconsiderado?",
+      "correct": "O planejamento de compras deve considerar o estoque para otimizar recursos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Considerar estoque existente antes de comprar."
+    },
+    {
+      "id": "orc-r2-teoria-006",
+      "stem": "Qual alternativa distingue corretamente o objetivo de um orçamento de compras do simples registro de uma compra realizada?",
+      "correct": "O orçamento orienta e limita aquisições planejadas em função das necessidades da empresa.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Orçamento planeja e limita aquisições; registro relata execução."
+    },
+    {
+      "id": "orc26-m1-001",
+      "stem": "Uma loja estima vender 350 unidades de um produto a R$ 40, sem descontos ou devoluções. Qual receita bruta deve ser prevista?",
+      "correct": "R$ 14.000",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "350×40=14000."
+    },
+    {
+      "id": "orc26-m1-002",
+      "stem": "Uma empresa prepara o próximo trimestre. A equipe comercial dispõe do histórico de vendas e espera demanda sazonal maior. Qual uso desses dados é coerente com o orçamento de vendas?",
+      "correct": "Estimar volumes e preços para o trimestre, considerando as hipóteses de demanda.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Projetar quantidade e preço considerando histórico e sazonalidade."
+    },
+    {
+      "id": "orc26-m1-003",
+      "stem": "Uma papelaria planeja vender 120 agendas a R$ 30 e 200 cadernos a R$ 15. Sem descontos, qual é a receita total prevista?",
+      "correct": "R$ 6.600",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "120×30+200×15=6600."
+    },
+    {
+      "id": "orc26-m1-004",
+      "stem": "O orçamento mensal previa R$ 80.000 em vendas. O realizado foi R$ 74.000. Usando realizado menos orçado, qual é a variação e sua interpretação?",
+      "correct": "−R$ 6.000; vendas abaixo da previsão.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "74000−80000=−6000."
+    },
+    {
+      "id": "orc26-m1-005",
+      "stem": "Uma fábrica projeta crescimento de vendas e precisa evitar a interrupção da produção. Qual é o encaminhamento gerencial mais consistente?",
+      "correct": "Relacionar previsão de demanda, necessidades de matéria-prima e estoque disponível.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Integrar demanda, consumo de matéria-prima e estoque."
+    },
+    {
+      "id": "orc26-m1-006",
+      "stem": "Uma empresa mantém o volume previsto em 600 unidades, mas ajusta o preço de R$ 20 para R$ 22. Qual é o efeito isolado sobre a receita projetada, sem descontos?",
+      "correct": "Aumento de R$ 1.200.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "600×(22−20)=1200."
+    },
+    {
+      "id": "orc26-m1-007",
+      "stem": "Uma loja prevê R$ 50.000 de vendas, metade à vista e metade para recebimento no mês seguinte. Qual distinção é correta?",
+      "correct": "A receita prevista é R$ 50.000; dessas vendas, R$ 25.000 têm recebimento previsto no mês.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "Receita 50000; caixa dessas vendas 50000/2=25000."
+    },
+    {
+      "id": "orc26-m1-008",
+      "stem": "Uma unidade previa 1.000 vendas a R$ 20, mas vendeu 900 a R$ 22. Qual resultado descreve a receita, sem descontos?",
+      "correct": "R$ 19.800, ficando R$ 200 abaixo da previsão.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "900×22=19800; 1000×20−19800=200."
+    },
+    {
+      "id": "orc26-m2-001",
+      "stem": "Uma indústria tem registrado paralisações por falta de insumos apesar de acompanhar suas vendas. Que finalidade do orçamento de compras responde diretamente a esse problema?",
+      "correct": "Planejar a aquisição de matéria-prima em conexão com vendas e estoque.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Planejar aquisição conectada a vendas e estoques."
+    },
+    {
+      "id": "orc26-m2-002",
+      "stem": "A produção consumirá 800 kg de matéria-prima. O estoque inicial é 120 kg e o final desejado é 100 kg. Sem perdas, quantos kg devem ser comprados?",
+      "correct": "780 kg",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "800+100−120=780 kg."
+    },
+    {
+      "id": "orc26-m2-003",
+      "stem": "O orçamento prevê comprar 250 componentes a R$ 12 cada e 80 peças a R$ 25 cada. Qual é o valor previsto das aquisições?",
+      "correct": "R$ 5.000",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "250×12+80×25=5000."
+    },
+    {
+      "id": "orc26-m2-004",
+      "stem": "Uma empresa precisa consumir 400 unidades no mês. O estoque inicial é 80 e o final desejado passa de 20 para 60. Quanto a necessidade de compra aumenta?",
+      "correct": "40 unidades.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "60−20=40 unidades."
+    },
+    {
+      "id": "orc26-m2-005",
+      "stem": "O gestor propõe diminuir todas as compras sem observar o consumo planejado. A produção já enfrenta falta de matéria-prima. Qual avaliação é mais coerente?",
+      "correct": "A redução sem análise pode comprometer o abastecimento e contrariar o objetivo do orçamento.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Cortes indiscriminados podem agravar falta de insumos."
+    },
+    {
+      "id": "orc26-m2-006",
+      "stem": "Uma fábrica compra 500 kg a R$ 8, com pagamento de 40% agora e o restante no próximo mês. Qual é o valor da compra e o desembolso imediato?",
+      "correct": "R$ 4.000 e R$ 1.600.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "500×8=4000; 4000×0,4=1600."
+    },
+    {
+      "id": "orc26-m2-007",
+      "stem": "O estoque inicial é 300 unidades, o consumo esperado é 200 e a reserva final desejada é 100. Sem outras movimentações, qual compra adicional é necessária?",
+      "correct": "Nenhuma unidade.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "200+100−300=0."
+    },
+    {
+      "id": "orc26-m2-008",
+      "stem": "Uma empresa compra matéria-prima semanalmente, mas as vendas reais ficaram abaixo da previsão. O estoque aumentou. Qual ação é mais coerente com a revisão orçamentária?",
+      "correct": "Reavaliar as próximas aquisições à luz das vendas e do estoque existente.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Rever compras conforme demanda e estoque atual."
+    },
+    {
+      "id": "orc26-s001",
+      "stem": "Uma pequena indústria planeja vender 250 unidades a R$ 60 no primeiro mês e 300 unidades a R$ 55 no segundo. Qual é a receita prevista para os dois meses?",
+      "correct": "R$ 31.500",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "250×60+300×55=31500."
+    },
+    {
+      "id": "orc26-s002",
+      "stem": "O orçamento de vendas era de R$ 42.000 e a empresa vendeu R$ 45.000. Qual foi a variação absoluta, usando realizado menos previsto?",
+      "correct": "+R$ 3.000",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "45000−42000=3000."
+    },
+    {
+      "id": "orc26-s003",
+      "stem": "Uma fábrica precisa de 900 unidades para produção, dispõe de 150 no início e deseja encerrar com 180. Sem perdas, qual é a quantidade a adquirir?",
+      "correct": "930 unidades",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "900+180−150=930."
+    },
+    {
+      "id": "orc26-s004",
+      "stem": "Um supermercado quer reduzir falta de mercadorias sem ampliar desnecessariamente os estoques. Qual informação é mais útil ao revisar o orçamento de compras?",
+      "correct": "Vendas realizadas e quantidade disponível em estoque.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Usar vendas realizadas e estoque disponível."
+    },
+    {
+      "id": "orc26-s011",
+      "stem": "Uma loja prevê vendas maiores durante uma campanha, mas não conhece a demanda efetiva. Como tratar a previsão no planejamento?",
+      "correct": "Como uma estimativa a acompanhar e revisar conforme as vendas realizadas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Previsão é estimativa sujeita a revisão."
+    },
+    {
+      "id": "orc26-s012",
+      "stem": "Uma empresa precisa de 240 unidades para atender ao consumo, deseja manter 40 unidades finais e inicia com 70. O fornecedor cobra R$ 5 por unidade. Qual valor de compra está previsto?",
+      "correct": "R$ 1.050",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "(240+40−70)×5=1050."
+    }
+  ],
+  "limitations": [
+    "Confronto enunciado/gabarito por raciocínio independente; não inspeção semântica de todas as alternativas.",
+    "Fonte docente específica indisponível; conceitos gerais, não validação da aderência à prova."
+  ]
+}
