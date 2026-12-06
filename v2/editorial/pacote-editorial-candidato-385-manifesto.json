@@ -1,0 +1,44 @@
+{
+  "status": "PACOTE_CANDIDATO_NAO_PUBLICAR",
+  "baseCommit": "2c0481b14aca1d8d8d69242b5dc9af7e585c9357",
+  "marketing": {
+    "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+    "md5": "8bc892a549f0743186394f54d33abf79",
+    "files": [
+      "marketing-patch-integravel-preliminar-01.json",
+      "marketing-patch-integravel-preliminar-02.json",
+      "marketing-patch-integravel-preliminar-03.json"
+    ]
+  },
+  "orcamento": {
+    "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+    "md5": "3b512460e3bef35efb2dd7ff24caad55",
+    "file": "orcamento-patch-editorial-27-com-alternativas.json"
+  },
+  "counts": {
+    "marketingActive": 840,
+    "marketingTargets": 358,
+    "marketingUniqueTargets": 358,
+    "newUniqueIds": 358,
+    "marketingUnchanged": 482,
+    "marketingProjected": 840,
+    "orcamentoPatch": 27,
+    "metadataFullyLinked": 125,
+    "metadataPartiallyLinked": 209,
+    "metadataWithoutConcept": 24,
+    "structuralIssues": 0,
+    "placementMismatch": 0,
+    "newIdCollisions": 0,
+    "duplicateAgainstUnchanged": 0
+  },
+  "issues": [],
+  "mismatches": [],
+  "collision": [],
+  "duplicateMatches": [],
+  "limitations": [
+    "Simulação de inventário por ID, sem materializar ou importar catálogos completos.",
+    "Metadados incompletos e revisão acadêmica integral ainda não homologada.",
+    "IDs novos propostos para substituições de Marketing; não transferir tentativas automaticamente.",
+    "Não alterados banco, V1, OSM nem produção."
+  ]
+}
