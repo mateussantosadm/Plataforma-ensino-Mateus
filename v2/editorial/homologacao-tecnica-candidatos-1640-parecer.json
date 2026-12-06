@@ -1,0 +1,96 @@
+{
+  "status": "VALIDACAO_TECNICA_PARCIAL_APROVADA_PUBLICACAO_BLOQUEADA",
+  "candidateCommit": "f59f599a281c38057fffe0c34438639bffcba85d",
+  "tests": {
+    "originalFrontendImportValidator": {
+      "marketing": "PASS 840",
+      "orcamento": "PASS 800"
+    },
+    "homologationServerPayloadAndCards": {
+      "marketing": "PASS 365 substituições reconstruídas sobre base idêntica",
+      "orcamento": "PASS catálogo completo"
+    },
+    "preserveIds": {
+      "marketing": "FAIL 22023 esperado",
+      "orcamento": "FAIL 22023 esperado",
+      "message": "Conteúdo inválido. A atualização modifica identificadores ou posições com progresso associado."
+    }
+  },
+  "blockers": [
+    {
+      "id": "H01",
+      "severity": "blocking",
+      "issue": "365 + 27 novos IDs são incompatíveis com preservação de identificadores na RPC de homologação. Não desabilitar o controle nem reutilizar IDs indiscriminadamente.",
+      "recommendation": "Projetar migração versionada com histórico imutável das respostas antigas, vínculo explícito old/new e exclusão de resultados antigos do desempenho da questão nova; testar avaliações em andamento, reversão e concorrência."
+    },
+    {
+      "id": "H02",
+      "severity": "blocking",
+      "issue": "Orçamento em homologação difere da produção: 382 IDs exclusivos de cada base, 418 comuns idênticos; materiais study/review iguais.",
+      "recommendation": "Conciliar com base de produção em cópia isolada, sem sobrescrever os 382 itens existentes de homologação até decidir qual versão preservar."
+    },
+    {
+      "id": "H03",
+      "severity": "blocking",
+      "issue": "Produção não possui osm_manage_disciplines, osm_sync_study_progress_revision, nem public.osm_study_progress, presentes na homologação; possui RPC de inclusão e disponibilidade. Ambientes não equivalentes.",
+      "recommendation": "Reconciliar arquitetura e migrações técnicas em branch própria, com revisão do Codex e testes de Auth reais."
+    }
+  ],
+  "stateAfter": {
+    "homologacao": [
+      {
+        "discipline": "Administração de Marketing",
+        "revision": "ceacacc8-99b1-4e61-81b0-0a8e516fe389",
+        "hash": "8bc892a549f0743186394f54d33abf79"
+      },
+      {
+        "discipline": "Disciplina fictícia 1",
+        "revision": "47b8f74b-c07d-4b84-bd8f-7c3b354c06f7",
+        "hash": "9f7105b9c12969867301a7c8d81ff1c5"
+      },
+      {
+        "discipline": "Disciplina fictícia 2",
+        "revision": "1a6da81e-d94b-414a-80cb-3702c58a21e3",
+        "hash": "01d9538bdcc8cf602ae650e0fd90940b"
+      },
+      {
+        "discipline": "Organização, Sistemas e Métodos",
+        "revision": "e7c2e80a-4dbf-47ed-b10e-2aea79cf2ff5",
+        "hash": "6d02b2145506bfdedeae3359aa959325"
+      },
+      {
+        "discipline": "Planejamento Orçamentário",
+        "revision": "d3e32a87-a4f8-4d60-b740-8a88c3686f91",
+        "hash": "8da7168c69da602ff46284b6c5fbc2e6"
+      }
+    ],
+    "producao": [
+      {
+        "discipline": "Administração de Marketing",
+        "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+        "hash": "8bc892a549f0743186394f54d33abf79"
+      },
+      {
+        "discipline": "Organização, Sistemas e Métodos",
+        "revision": "be15e628-59b7-47b2-a1bb-2d0e16e47401",
+        "hash": "6d02b2145506bfdedeae3359aa959325"
+      },
+      {
+        "discipline": "Planejamento Orçamentário",
+        "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+        "hash": "3b512460e3bef35efb2dd7ff24caad55"
+      }
+    ]
+  },
+  "mutations": {
+    "database": 0,
+    "production": 0,
+    "osm": 0
+  },
+  "limitations": [
+    "Sem importação persistente ou teste de navegador/Auth real; verificações de servidor foram SELECTs em ambiente de homologação.",
+    "Primeira consulta SQL de reconstrução falhou por nome de coluna ambíguo; corrigida e reexecutada com sucesso.",
+    "Uma consulta de progresso em produção falhou por inexistência da tabela; confirmada a divergência de arquitetura.",
+    "A revisão pedagógica integral continua com ressalvas do parecer anterior."
+  ]
+}
