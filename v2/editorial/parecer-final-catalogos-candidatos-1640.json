@@ -1,0 +1,53 @@
+{
+  "status": "CATALOGOS_CANDIDATOS_COMPLETOS_VALIDACAO_ESTRUTURAL_CONCLUIDA_NAO_PUBLICAR",
+  "commit": "008d89840c520cf0a936d8b4325e19fd2e95de2a",
+  "files": [
+    {
+      "path": "v2/editorial/marketing-catalogo-candidato-840.json",
+      "questions": 840,
+      "changed": 365,
+      "preserved": 475,
+      "withIndividualRationales": 840,
+      "bytes": 2709089
+    },
+    {
+      "path": "v2/editorial/orcamento-catalogo-candidato-800.json",
+      "questions": 800,
+      "changed": 27,
+      "preserved": 773,
+      "withIndividualRationales": 27,
+      "bytes": 729603
+    }
+  ],
+  "validation": {
+    "method": "Checagem equivalente às regras observadas no v2/content-validation.js, incluindo estrutura dos módulos, simulados, estudo, revisão, questões, IDs, alternativas, gabaritos e limite de 5MB; não execução do código original nem teste no navegador.",
+    "structuralIssues": 0,
+    "exactNormalizedStemDuplicates": 0,
+    "productionHashesUnchanged": true,
+    "active": [
+      {
+        "discipline": "Administração de Marketing",
+        "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+        "hash": "8bc892a549f0743186394f54d33abf79"
+      },
+      {
+        "discipline": "Organização, Sistemas e Métodos",
+        "revision": "be15e628-59b7-47b2-a1bb-2d0e16e47401",
+        "hash": "6d02b2145506bfdedeae3359aa959325"
+      },
+      {
+        "discipline": "Planejamento Orçamentário",
+        "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+        "hash": "3b512460e3bef35efb2dd7ff24caad55"
+      }
+    ]
+  },
+  "limitations": [
+    "Não equivale à revisão acadêmica independente de todos os distratores e justificativas.",
+    "773 questões de Orçamento permanecem sem justificativas individuais; a redução global de cálculos não foi concluída.",
+    "Endomarketing específico permanece sem fonte docente; a questão dependente foi substituída por conteúdo autoral claramente identificado.",
+    "Taxonomia temática principal das 358 propostas foi vinculada; 108 ainda tinham rótulos complementares sem correspondência direta.",
+    "Novos IDs para as 392 alterações; preservar histórico antigo e testar comportamento de progresso e rollback antes de publicar.",
+    "Nenhuma importação, teste real de autenticação ou alteração de produção executada."
+  ]
+}
