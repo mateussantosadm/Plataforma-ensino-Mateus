@@ -44,10 +44,16 @@ html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
   padding:clamp(12px,2.8cqw,19px);
   background:var(--enamel);
 }
-html[data-screen=home] #central-mateus #app .group-card:not(:first-child)::after {
-  width:58%; height:74%; inset:0 0 auto auto; opacity:.52;
-  background:repeating-radial-gradient(ellipse at 105% -60%, transparent 0 15px, var(--glint) 16px 17px, transparent 18px 29px);
-  mask-image:linear-gradient(235deg,#000,transparent 83%);
+/* Trama acetinada na borda do cartão, com o centro livre para leitura. */
+html[data-screen=home] #central-mateus #app .group-grid > .group-card::after {
+  content:""; display:block; position:absolute; pointer-events:none; z-index:0;
+  inset:0; width:auto; height:auto; border:0; border-radius:inherit;
+  opacity:1; box-shadow:none; transform:none;
+  background:
+    linear-gradient(152deg, transparent 34%, var(--glint) 61%, transparent 82%),
+    repeating-linear-gradient(36deg, transparent 0 5px, #0003 5px 6px, transparent 6px 8px),
+    repeating-linear-gradient(-36deg, transparent 0 6px, color-mix(in srgb, var(--accent) 21%, transparent) 6px 7px, transparent 7px 8px);
+  mask-image:linear-gradient(105deg, transparent 28%, #0003 56%, #000 100%);
 }
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {
   width:36px; height:36px; display:grid; place-items:center; margin:0 0 4px;
