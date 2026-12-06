@@ -16,6 +16,7 @@ Consultar diretamente os arquivos originais do commit indicado, incluindo os 18 
 | Arquivo verificado | Identificador de blob Git da referência |
 | --- | --- |
 | `v2/index.html` | `344a645f75905e40db511749af46cefed2937854` |
+| `v2/banner-home.css` | `97ad5d346c75d43608bfe494483d122da005b792` |
 | `v2/banner-home.js` | `a6fec208455cb7336babe0ed718a8d3262d1a0d6` |
 | `v2/content-validation.js` | `d8be661ef4dbc4358314f3af7496398604e4791e` |
 | `v2/assets/banner-blue.webp` | `5092cdde3f8a0eb6dfa8ae6ec46b0a74a2762c76` |
@@ -23,7 +24,7 @@ Consultar diretamente os arquivos originais do commit indicado, incluindo os 18 
 | `v2/assets/section-study.webp` | `ec7ed0927c3f70d59728be2834048e86ccad394f` |
 | `v2/assets/section-practice.webp` | `af8bf181f6b18908c3966c07f284472b0ddc4dc8` |
 
-Os sete arquivos acima estavam idênticos aos da main quando verificados. A lista é uma referência de auditoria, não uma lista exaustiva de dependências nem uma proibição de alterações funcionais necessárias no HTML ou nos scripts.
+Os oito arquivos acima estavam idênticos aos da main quando verificados. A lista é uma referência de auditoria, não uma lista exaustiva de dependências nem uma proibição de alterações funcionais necessárias no HTML ou nos scripts.
 
 ## Diretriz obrigatória
 Preservar integralmente:
