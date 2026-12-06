@@ -1,0 +1,2591 @@
+{
+  "status": "TRIAGEM_CONCEITUAL_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "inventory": 800,
+  "previousNumericallyChecked": 384,
+  "examinedRemaining": 416,
+  "conceptuallyChecked": 90,
+  "conceptualMatching": 90,
+  "conceptualDivergences": 0,
+  "ambiguityFlags": 6,
+  "checked": [
+    {
+      "id": "orc-expand-m1-0009",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma cooperativa, a previsão de kits foi revista de 256 para 168 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0019",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma indústria de móveis, a previsão de cadeiras foi revista de 426 para 278 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0029",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma editora, a previsão de livros foi revista de 596 para 388 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0039",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma empresa de manutenção, a previsão de serviços foi revista de 766 para 498 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0049",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma papelaria, a previsão de agendas foi revista de 936 para 608 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0059",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma empresa de eventos, a previsão de pacotes foi revista de 1106 para 718 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0069",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma loja de calçados, a previsão de pares foi revista de 1276 para 828 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0079",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma fábrica de brinquedos, a previsão de jogos foi revista de 1446 para 938 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0080",
+      "module": "0",
+      "topic": "Análise de desvios",
+      "stem": "A receita de uma loja de materiais ficou abaixo do orçamento em R$ 29.260,00. O relatório não informa quantidades, preços nem composição das vendas. Qual conclusão o gestor pode sustentar?",
+      "correct": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "principle": "Desvio negativo não identifica isoladamente preço, volume ou mix.",
+      "expected": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0089",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma cooperativa, a previsão de kits foi revista de 1616 para 1048 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0090",
+      "module": "0",
+      "topic": "Análise de desvios",
+      "stem": "A receita de uma confecção ficou abaixo do orçamento em R$ 65.320,00. O relatório não informa quantidades, preços nem composição das vendas. Qual conclusão o gestor pode sustentar?",
+      "correct": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "principle": "Desvio negativo não identifica isoladamente preço, volume ou mix.",
+      "expected": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0099",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma indústria de móveis, a previsão de cadeiras foi revista de 1786 para 1158 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0109",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma editora, a previsão de livros foi revista de 1956 para 1268 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0119",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma empresa de manutenção, a previsão de serviços foi revista de 2126 para 1378 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0120",
+      "module": "0",
+      "topic": "Análise de desvios",
+      "stem": "A receita de uma loja de informática ficou abaixo do orçamento em R$ 47.146,00. O relatório não informa quantidades, preços nem composição das vendas. Qual conclusão o gestor pode sustentar?",
+      "correct": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "principle": "Desvio negativo não identifica isoladamente preço, volume ou mix.",
+      "expected": "Houve desvio negativo de receita; a causa ainda precisa ser investigada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m1-0129",
+      "module": "0",
+      "topic": "Integração entre orçamentos",
+      "stem": "No planejamento de uma papelaria, a previsão de agendas foi revista de 2296 para 1488 unidades. Os pedidos de insumos ainda refletem o cenário anterior. Qual encaminhamento é mais adequado?",
+      "correct": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "principle": "Mudança de vendas implica reavaliar demanda de insumos e estoques.",
+      "expected": "Reavaliar o consumo e os estoques antes de ajustar as compras.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0009",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma cooperativa prevê aumento da procura por kits. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0010",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma confecção observa estoque de insumos acima da reserva planejada, após queda das vendas de camisetas. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0019",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma indústria de móveis prevê aumento da procura por cadeiras. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0020",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma gráfica observa estoque de insumos acima da reserva planejada, após queda das vendas de cadernos. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0029",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma editora prevê aumento da procura por livros. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0030",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma empresa de consultoria observa estoque de insumos acima da reserva planejada, após queda das vendas de projetos. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0039",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma empresa de manutenção prevê aumento da procura por serviços. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0040",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma loja de informática observa estoque de insumos acima da reserva planejada, após queda das vendas de acessórios. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0049",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma papelaria prevê aumento da procura por agendas. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0050",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma distribuidora observa estoque de insumos acima da reserva planejada, após queda das vendas de caixas. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0059",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma empresa de eventos prevê aumento da procura por pacotes. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0060",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma loja de utilidades observa estoque de insumos acima da reserva planejada, após queda das vendas de conjuntos. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0069",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma loja de calçados prevê aumento da procura por pares. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0070",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma fábrica de alimentos observa estoque de insumos acima da reserva planejada, após queda das vendas de embalagens. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0079",
+      "module": "1",
+      "topic": "Importância",
+      "stem": "No próximo ciclo, uma fábrica de brinquedos prevê aumento da procura por jogos. O setor de compras propõe cortar aquisições, embora os insumos já sejam insuficientes para a produção planejada. Qual decisão se alinha à finalidade do orçamento de compras?",
+      "correct": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "principle": "Evitar desabastecimento compatibilizando compras com produção.",
+      "expected": "Reavaliar aquisições para atender à produção e evitar falta de matéria-prima.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m2-0080",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "A equipe de uma loja de materiais observa estoque de insumos acima da reserva planejada, após queda das vendas de peças. Para o próximo ciclo, qual ação é consistente com o planejamento?",
+      "correct": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "principle": "Compras dependem de consumo e estoques.",
+      "expected": "Recalcular necessidades a partir do estoque disponível e consumo previsto.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0009",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma cooperativa paga aluguel administrativo mensal de R$ 5.620,00, contratado sem vínculo com vendas, e comissão de 3% sobre o valor vendido de kits. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0019",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma indústria de móveis paga aluguel administrativo mensal de R$ 7.020,00, contratado sem vínculo com vendas, e comissão de 6% sobre o valor vendido de cadeiras. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0029",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma editora paga aluguel administrativo mensal de R$ 8.420,00, contratado sem vínculo com vendas, e comissão de 2% sobre o valor vendido de livros. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0039",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma empresa de manutenção paga aluguel administrativo mensal de R$ 9.820,00, contratado sem vínculo com vendas, e comissão de 5% sobre o valor vendido de serviços. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0049",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma papelaria paga aluguel administrativo mensal de R$ 11.220,00, contratado sem vínculo com vendas, e comissão de 8% sobre o valor vendido de agendas. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0059",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma empresa de eventos paga aluguel administrativo mensal de R$ 12.620,00, contratado sem vínculo com vendas, e comissão de 4% sobre o valor vendido de pacotes. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0069",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma loja de calçados paga aluguel administrativo mensal de R$ 14.020,00, contratado sem vínculo com vendas, e comissão de 7% sobre o valor vendido de pares. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0079",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma fábrica de brinquedos paga aluguel administrativo mensal de R$ 15.420,00, contratado sem vínculo com vendas, e comissão de 3% sobre o valor vendido de jogos. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0089",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma cooperativa paga aluguel administrativo mensal de R$ 16.820,00, contratado sem vínculo com vendas, e comissão de 6% sobre o valor vendido de kits. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0098",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma indústria de móveis paga aluguel administrativo mensal de R$ 18.220,00, contratado sem vínculo com vendas, e comissão de 2% sobre o valor vendido de cadeiras. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0107",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma editora paga aluguel administrativo mensal de R$ 19.620,00, contratado sem vínculo com vendas, e comissão de 5% sobre o valor vendido de livros. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0116",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma empresa de manutenção paga aluguel administrativo mensal de R$ 21.020,00, contratado sem vínculo com vendas, e comissão de 8% sobre o valor vendido de serviços. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m3-0125",
+      "module": "2",
+      "topic": "Comportamento fixo e variável",
+      "stem": "Uma papelaria paga aluguel administrativo mensal de R$ 22.420,00, contratado sem vínculo com vendas, e comissão de 4% sobre o valor vendido de agendas. Qual classificação está correta?",
+      "correct": "Aluguel fixo e comissão variável.",
+      "principle": "Aluguel independente de vendas é fixo no intervalo contratual; comissão proporcional à receita é variável.",
+      "expected": "Aluguel fixo e comissão variável.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0009",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de viagens e hospedagens em R$ 45 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0010",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 269 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de eventos e confraternizações não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0019",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de marketing e publicidade em R$ 80 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0020",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 279 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de viagens e hospedagens não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0029",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de treinamentos e capacitação em R$ 50 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0030",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 289 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de marketing e publicidade não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0039",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de materiais de escritório em R$ 35 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0040",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 264 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de treinamentos e capacitação não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0049",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de softwares e assinaturas em R$ 70 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0050",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 274 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de materiais de escritório não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0058",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental",
+      "stem": "Um gestor da Alfa propõe manter a rubrica de eventos e confraternizações em R$ 30 mil, sustentando apenas que esse era o valor anterior. Qual exigência do OBZ ainda não foi atendida?",
+      "correct": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "principle": "Base histórica não é justificativa suficiente no OBZ.",
+      "expected": "Justificar a necessidade atual e a contribuição da despesa aos objetivos.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0059",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 284 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de softwares e assinaturas não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0063",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 294 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de eventos e confraternizações não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0067",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 269 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de viagens e hospedagens não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0071",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 279 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de marketing e publicidade não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0075",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 289 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de treinamentos e capacitação não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0079",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 264 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de materiais de escritório não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0082",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 274 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de softwares e assinaturas não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0085",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 284 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de eventos e confraternizações não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0088",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 294 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de viagens e hospedagens não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0091",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 269 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de marketing e publicidade não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0094",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 279 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de treinamentos e capacitação não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0100",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 264 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de softwares e assinaturas não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0106",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 284 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de viagens e hospedagens não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0109",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 294 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de marketing e publicidade não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0112",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 269 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de treinamentos e capacitação não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m5-0118",
+      "module": "4",
+      "topic": "Qualidade da justificativa",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 289 mil, abaixo do teto de R$ 300 mil. Contudo, a rubrica de softwares e assinaturas não apresenta justificativa atual. O que a diretoria deveria fazer?",
+      "correct": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "principle": "OBZ exige justificar as necessidades atuais, mesmo dentro do teto.",
+      "expected": "Solicitar a justificativa da rubrica antes de considerar a proposta plenamente fundamentada.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0008",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma loja de informática registra 5 bens idênticos pelo valor TOTAL de R$ 1.440,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0009",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma cooperativa, a equipe prevê expansão de capacidade e substituição de geladeira. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0018",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma distribuidora registra 3 bens idênticos pelo valor TOTAL de R$ 2.640,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0019",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma indústria de móveis, a equipe prevê expansão de capacidade e substituição de dois freezers. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0028",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma loja de utilidades registra 5 bens idênticos pelo valor TOTAL de R$ 3.840,00 e taxa anual de 20%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0029",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma editora, a equipe prevê expansão de capacidade e substituição de balança. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0038",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma fábrica de alimentos registra 3 bens idênticos pelo valor TOTAL de R$ 5.040,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0039",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma empresa de manutenção, a equipe prevê expansão de capacidade e substituição de três caixas térmicas. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0048",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma loja de materiais registra 5 bens idênticos pelo valor TOTAL de R$ 6.240,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0049",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma papelaria, a equipe prevê expansão de capacidade e substituição de microcomputador. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0058",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma confecção registra 3 bens idênticos pelo valor TOTAL de R$ 7.440,00 e taxa anual de 20%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0059",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma empresa de eventos, a equipe prevê expansão de capacidade e substituição de impressora. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0068",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma gráfica registra 5 bens idênticos pelo valor TOTAL de R$ 8.640,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0069",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma loja de calçados, a equipe prevê expansão de capacidade e substituição de mesa. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0078",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma empresa de consultoria registra 3 bens idênticos pelo valor TOTAL de R$ 9.840,00 e taxa anual de 10%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0079",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma fábrica de brinquedos, a equipe prevê expansão de capacidade e substituição de cadeira. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0088",
+      "module": "5",
+      "topic": "Leitura da tabela",
+      "stem": "Em uma nova situação hipotética, uma linha do orçamento de uma loja de informática registra 5 bens idênticos pelo valor TOTAL de R$ 11.040,00 e taxa anual de 20%. Qual procedimento evita superestimar a depreciação?",
+      "correct": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "principle": "O valor total já contempla a quantidade de bens.",
+      "expected": "Aplicar a taxa anual ao valor total da linha uma única vez.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    },
+    {
+      "id": "orc-expand-m6-0089",
+      "module": "5",
+      "topic": "Finalidade do orçamento de investimento",
+      "stem": "No plano do próximo exercício de uma cooperativa, a equipe prevê expansão de capacidade e substituição de utensílios de cozinha. Qual descrição melhor corresponde ao propósito do orçamento de investimento?",
+      "correct": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "principle": "Orçamento de capital planeja aplicações em ativos e expansão.",
+      "expected": "Detalhar aplicações e recursos para sustentar a expansão e os novos níveis de atividade.",
+      "status": "GABARITO_CONCEITUAL_CONCORDANTE"
+    }
+  ],
+  "flags": [
+    {
+      "id": "orc-expand-m4-0051",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "why": "O item 1 é despesa (atividade comercial); o 2 é investimento (ampliação de recursos duráveis); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) custo de aquisição das mercadorias efetivamente vendidas no período. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é despesa (atividade comercial); o 2 é investimento (ampliação de recursos duráveis); o 3 é custo (custo das mercadorias vendidas). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    },
+    {
+      "id": "orc-expand-m4-0066",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de ferramentas duráveis para equipar nova oficina; (2) salários do departamento financeiro administrativo; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "why": "O item 1 é investimento (aquisição de recursos de trabalho); o 2 é despesa (estrutura administrativa); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de ferramentas duráveis para equipar nova oficina; (2) salários do departamento financeiro administrativo; (3) custo de aquisição das mercadorias efetivamente vendidas no período. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é investimento (aquisição de recursos de trabalho); o 2 é despesa (estrutura administrativa); o 3 é custo (custo das mercadorias vendidas). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    },
+    {
+      "id": "orc-expand-m4-0076",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de produtos acabados para revenda; (2) campanha de divulgação de nova linha de produtos; (3) compra de veículo para integrar a frota de entregas. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Despesa; Investimento.",
+      "why": "O item 1 é custo (aquisição comercial); o 2 é despesa (atividade comercial); o 3 é investimento (aquisição de bem para uso continuado). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) custo de aquisição das mercadorias efetivamente vendidas no período; (2) campanha de divulgação de nova linha de produtos; (3) compra de veículo para integrar a frota de entregas. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é custo (custo das mercadorias vendidas); o 2 é despesa (atividade comercial); o 3 é investimento (aquisição de bem para uso continuado). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    },
+    {
+      "id": "orc-expand-m4-0081",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salários do departamento financeiro administrativo; (2) compra de registradora para equipar novo ponto de venda; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "why": "O item 1 é despesa (estrutura administrativa); o 2 é investimento (aquisição de equipamento); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salários do departamento financeiro administrativo; (2) compra de registradora para equipar novo ponto de venda; (3) custo de aquisição das mercadorias efetivamente vendidas no período. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é despesa (estrutura administrativa); o 2 é investimento (aquisição de equipamento); o 3 é custo (custo das mercadorias vendidas). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    },
+    {
+      "id": "orc-expand-m4-0091",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de computadores para equipar novos postos de trabalho; (2) aquisição de produtos acabados para revenda; (3) salário mensal da equipe de administração. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "why": "O item 1 é investimento (aquisição de equipamentos); o 2 é custo (aquisição comercial); o 3 é despesa (estrutura administrativa). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de computadores para equipar novos postos de trabalho; (2) custo de aquisição das mercadorias efetivamente vendidas no período; (3) salário mensal da equipe de administração. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é investimento (aquisição de equipamentos); o 2 é custo (custo das mercadorias vendidas); o 3 é despesa (estrutura administrativa). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    },
+    {
+      "id": "orc-expand-m4-0096",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) aluguel do escritório de atendimento comercial; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "why": "O item 1 é investimento (substituição de ativo); o 2 é despesa (estrutura comercial); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação.",
+      "status": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "issue": "Aquisição para revenda pode ser estoque/ativo até a venda; custo das mercadorias vendidas é reconhecido quando vendidas. O enunciado explicita classificação gerencial estudada, mas fonte docente não localizada. Não afirmar que gabarito é necessariamente incorreto.",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) aluguel do escritório de atendimento comercial; (3) custo de aquisição das mercadorias efetivamente vendidas no período. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedWhy": "O item 1 é investimento (substituição de ativo); o 2 é despesa (estrutura comercial); o 3 é custo (custo das mercadorias vendidas). A finalidade do recurso determina a classificação.",
+      "note": "Proposta conservadora para eliminar ambiguidade; preservar gabarito se classificação das demais rubricas for confirmada. Não publicar sem conciliar fonte e histórico."
+    }
+  ],
+  "pending": [
+    {
+      "id": "orc-enade-r1-m1-003",
+      "module": "0",
+      "topic": "Premissas"
+    },
+    {
+      "id": "orc-enade-r1-m1-004",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc-enade-r1-m1-006",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-enade-r1-m1-007",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc-enade-r1-m1-008",
+      "module": "0",
+      "topic": "Receita e recebimentos"
+    },
+    {
+      "id": "orc-enade-r1-m1-010",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-enade-r1-m1-011",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc-enade-r1-m1-014",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-enade-r1-m1-017",
+      "module": "0",
+      "topic": "Receita e recebimentos"
+    },
+    {
+      "id": "orc-enade-r1-m1-018",
+      "module": "0",
+      "topic": "Premissas"
+    },
+    {
+      "id": "orc-enade-r1-m1-019",
+      "module": "0",
+      "topic": "Produtos e períodos"
+    },
+    {
+      "id": "orc-enade-r1-m1-022",
+      "module": "0",
+      "topic": "Cenários de volume e preço"
+    },
+    {
+      "id": "orc-enade-r1-m1-023",
+      "module": "0",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc-enade-r1-m1-024",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc-enade-r1-m1-027",
+      "module": "0",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc-enade-r1-m1-030",
+      "module": "0",
+      "topic": "Planejamento integrado"
+    },
+    {
+      "id": "orc-enade-r1-m1-032",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc-enade-r1-m1-034",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc-enade-r1-m1-037",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-enade-r1-m1-038",
+      "module": "0",
+      "topic": "Receita e caixa"
+    },
+    {
+      "id": "orc-enade-r1-m2-001",
+      "module": "1",
+      "topic": "Equação de estoque"
+    },
+    {
+      "id": "orc-enade-r1-m2-002",
+      "module": "1",
+      "topic": "Importância"
+    },
+    {
+      "id": "orc-enade-r1-m2-004",
+      "module": "1",
+      "topic": "Revisão de compras"
+    },
+    {
+      "id": "orc-enade-r1-m2-007",
+      "module": "1",
+      "topic": "Revisão de compras"
+    },
+    {
+      "id": "orc-enade-r1-m2-013",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc-enade-r1-m2-015",
+      "module": "1",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc-enade-r1-m2-017",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc-enade-r1-m2-018",
+      "module": "1",
+      "topic": "Equação de estoque"
+    },
+    {
+      "id": "orc-enade-r1-m2-019",
+      "module": "1",
+      "topic": "Importância"
+    },
+    {
+      "id": "orc-enade-r1-m2-023",
+      "module": "1",
+      "topic": "Compras e pagamento"
+    },
+    {
+      "id": "orc-enade-r1-m2-025",
+      "module": "1",
+      "topic": "Revisão de compras"
+    },
+    {
+      "id": "orc-enade-r1-m2-026",
+      "module": "1",
+      "topic": "Orçamento de compras"
+    },
+    {
+      "id": "orc-enade-r1-m2-027",
+      "module": "1",
+      "topic": "Compras e pagamento"
+    },
+    {
+      "id": "orc-enade-r1-m2-029",
+      "module": "1",
+      "topic": "Compras e pagamento"
+    },
+    {
+      "id": "orc-enade-r1-m2-031",
+      "module": "1",
+      "topic": "Quantidade e valor"
+    },
+    {
+      "id": "orc-enade-r1-m2-032",
+      "module": "1",
+      "topic": "Abastecimento"
+    },
+    {
+      "id": "orc-enade-r1-m2-034",
+      "module": "1",
+      "topic": "Compras e pagamento"
+    },
+    {
+      "id": "orc-enade-r1-m2-036",
+      "module": "1",
+      "topic": "Abastecimento"
+    },
+    {
+      "id": "orc-enade-r1-m2-038",
+      "module": "1",
+      "topic": "Revisão de compras"
+    },
+    {
+      "id": "orc-enade-r1-m2-040",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc-enade-r1-m3-005",
+      "module": "2",
+      "topic": "Orçamento de despesas"
+    },
+    {
+      "id": "orc-enade-r1-m3-006",
+      "module": "2",
+      "topic": "Acompanhamento"
+    },
+    {
+      "id": "orc-enade-r1-m3-007",
+      "module": "2",
+      "topic": "Comportamento variável"
+    },
+    {
+      "id": "orc-enade-r1-m3-008",
+      "module": "2",
+      "topic": "Rubricas"
+    },
+    {
+      "id": "orc-enade-r1-m3-009",
+      "module": "2",
+      "topic": "Comportamento"
+    },
+    {
+      "id": "orc-enade-r1-m3-011",
+      "module": "2",
+      "topic": "Acompanhamento e desvios"
+    },
+    {
+      "id": "orc-enade-r1-m3-015",
+      "module": "2",
+      "topic": "Comportamento fixo"
+    },
+    {
+      "id": "orc-enade-r1-m3-016",
+      "module": "2",
+      "topic": "Revisão responsável"
+    },
+    {
+      "id": "orc-enade-r1-m3-018",
+      "module": "2",
+      "topic": "Acompanhamento"
+    },
+    {
+      "id": "orc-enade-r1-m3-019",
+      "module": "2",
+      "topic": "Rubricas"
+    },
+    {
+      "id": "orc-enade-r1-m3-020",
+      "module": "2",
+      "topic": "Rubricas"
+    },
+    {
+      "id": "orc-enade-r1-m3-021",
+      "module": "2",
+      "topic": "Rubricas"
+    },
+    {
+      "id": "orc-enade-r1-m3-022",
+      "module": "2",
+      "topic": "Acompanhamento e desvios"
+    },
+    {
+      "id": "orc-enade-r1-m3-025",
+      "module": "2",
+      "topic": "Despesas fixas e variáveis"
+    },
+    {
+      "id": "orc-enade-r1-m3-028",
+      "module": "2",
+      "topic": "Comportamento variável"
+    },
+    {
+      "id": "orc-enade-r1-m3-032",
+      "module": "2",
+      "topic": "Períodos"
+    },
+    {
+      "id": "orc-enade-r1-m3-034",
+      "module": "2",
+      "topic": "Comportamento fixo"
+    },
+    {
+      "id": "orc-enade-r1-m3-035",
+      "module": "2",
+      "topic": "Despesas comerciais variáveis"
+    },
+    {
+      "id": "orc-enade-r1-m3-036",
+      "module": "2",
+      "topic": "Total de despesas"
+    },
+    {
+      "id": "orc-enade-r1-m3-039",
+      "module": "2",
+      "topic": "Acompanhamento"
+    },
+    {
+      "id": "orc-enade-r1-m4-002",
+      "module": "3",
+      "topic": "Custos nos serviços"
+    },
+    {
+      "id": "orc-enade-r1-m4-003",
+      "module": "3",
+      "topic": "Custos no comércio"
+    },
+    {
+      "id": "orc-enade-r1-m4-005",
+      "module": "3",
+      "topic": "Classificação"
+    },
+    {
+      "id": "orc-enade-r1-m4-008",
+      "module": "3",
+      "topic": "Investimentos"
+    },
+    {
+      "id": "orc-enade-r1-m4-009",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-enade-r1-m4-010",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-enade-r1-m4-012",
+      "module": "3",
+      "topic": "Custos nos serviços"
+    },
+    {
+      "id": "orc-enade-r1-m4-018",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-enade-r1-m4-020",
+      "module": "3",
+      "topic": "Classificação"
+    },
+    {
+      "id": "orc-enade-r1-m4-021",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-enade-r1-m4-023",
+      "module": "3",
+      "topic": "Custos nos serviços"
+    },
+    {
+      "id": "orc-enade-r1-m4-025",
+      "module": "3",
+      "topic": "Custos nos setores"
+    },
+    {
+      "id": "orc-enade-r1-m4-029",
+      "module": "3",
+      "topic": "Investimentos"
+    },
+    {
+      "id": "orc-enade-r1-m4-030",
+      "module": "3",
+      "topic": "Investimentos"
+    },
+    {
+      "id": "orc-enade-r1-m4-031",
+      "module": "3",
+      "topic": "Custos na indústria"
+    },
+    {
+      "id": "orc-enade-r1-m4-033",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-enade-r1-m4-036",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-enade-r1-m4-038",
+      "module": "3",
+      "topic": "Investimentos"
+    },
+    {
+      "id": "orc-enade-r1-m4-039",
+      "module": "3",
+      "topic": "Custos na indústria"
+    },
+    {
+      "id": "orc-enade-r1-m4-040",
+      "module": "3",
+      "topic": "Custos na indústria"
+    },
+    {
+      "id": "orc-enade-r1-m5-001",
+      "module": "4",
+      "topic": "Defesa da proposta"
+    },
+    {
+      "id": "orc-enade-r1-m5-002",
+      "module": "4",
+      "topic": "Qualidade da justificativa"
+    },
+    {
+      "id": "orc-enade-r1-m5-003",
+      "module": "4",
+      "topic": "Decisões"
+    },
+    {
+      "id": "orc-enade-r1-m5-004",
+      "module": "4",
+      "topic": "Elaboração"
+    },
+    {
+      "id": "orc-enade-r1-m5-007",
+      "module": "4",
+      "topic": "Comparação"
+    },
+    {
+      "id": "orc-enade-r1-m5-008",
+      "module": "4",
+      "topic": "Defesa"
+    },
+    {
+      "id": "orc-enade-r1-m5-009",
+      "module": "4",
+      "topic": "Teto"
+    },
+    {
+      "id": "orc-enade-r1-m5-010",
+      "module": "4",
+      "topic": "Teto"
+    },
+    {
+      "id": "orc-enade-r1-m5-011",
+      "module": "4",
+      "topic": "Justificação"
+    },
+    {
+      "id": "orc-enade-r1-m5-014",
+      "module": "4",
+      "topic": "OBZ versus incremental"
+    },
+    {
+      "id": "orc-enade-r1-m5-016",
+      "module": "4",
+      "topic": "Teto e prioridades"
+    },
+    {
+      "id": "orc-enade-r1-m5-018",
+      "module": "4",
+      "topic": "Conceito de OBZ"
+    },
+    {
+      "id": "orc-enade-r1-m5-019",
+      "module": "4",
+      "topic": "Teto e justificativa"
+    },
+    {
+      "id": "orc-enade-r1-m5-020",
+      "module": "4",
+      "topic": "Defesa"
+    },
+    {
+      "id": "orc-enade-r1-m5-022",
+      "module": "4",
+      "topic": "Conceito de OBZ"
+    },
+    {
+      "id": "orc-enade-r1-m5-023",
+      "module": "4",
+      "topic": "Dados do caso Alfa"
+    },
+    {
+      "id": "orc-enade-r1-m5-025",
+      "module": "4",
+      "topic": "OBZ versus incremental"
+    },
+    {
+      "id": "orc-enade-r1-m5-033",
+      "module": "4",
+      "topic": "OBZ versus incremental"
+    },
+    {
+      "id": "orc-enade-r1-m5-034",
+      "module": "4",
+      "topic": "Priorização"
+    },
+    {
+      "id": "orc-enade-r1-m5-040",
+      "module": "4",
+      "topic": "Manter, reduzir ou substituir"
+    },
+    {
+      "id": "orc-enade-r1-m6-003",
+      "module": "5",
+      "topic": "Consolidação dos bens"
+    },
+    {
+      "id": "orc-enade-r1-m6-004",
+      "module": "5",
+      "topic": "Planejamento integrado"
+    },
+    {
+      "id": "orc-enade-r1-m6-005",
+      "module": "5",
+      "topic": "Consolidação dos bens"
+    },
+    {
+      "id": "orc-enade-r1-m6-006",
+      "module": "5",
+      "topic": "Comparação de aquisições"
+    },
+    {
+      "id": "orc-enade-r1-m6-007",
+      "module": "5",
+      "topic": "Valor mensal"
+    },
+    {
+      "id": "orc-enade-r1-m6-009",
+      "module": "5",
+      "topic": "Leitura de tabela"
+    },
+    {
+      "id": "orc-enade-r1-m6-010",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-enade-r1-m6-011",
+      "module": "5",
+      "topic": "Comparação de aquisições"
+    },
+    {
+      "id": "orc-enade-r1-m6-012",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc-enade-r1-m6-013",
+      "module": "5",
+      "topic": "Leitura de tabela"
+    },
+    {
+      "id": "orc-enade-r1-m6-014",
+      "module": "5",
+      "topic": "Leitura da tabela"
+    },
+    {
+      "id": "orc-enade-r1-m6-015",
+      "module": "5",
+      "topic": "Investimento"
+    },
+    {
+      "id": "orc-enade-r1-m6-017",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc-enade-r1-m6-018",
+      "module": "5",
+      "topic": "Finalidade do investimento"
+    },
+    {
+      "id": "orc-enade-r1-m6-019",
+      "module": "5",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc-enade-r1-m6-020",
+      "module": "5",
+      "topic": "Taxa anual"
+    },
+    {
+      "id": "orc-enade-r1-m6-026",
+      "module": "5",
+      "topic": "Expansão e substituição"
+    },
+    {
+      "id": "orc-enade-r1-m6-027",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc-enade-r1-m6-028",
+      "module": "5",
+      "topic": "Leitura de tabela"
+    },
+    {
+      "id": "orc-enade-r1-m6-029",
+      "module": "5",
+      "topic": "Setor privado"
+    },
+    {
+      "id": "orc-enade-r1-m6-030",
+      "module": "5",
+      "topic": "Expansão e substituição"
+    },
+    {
+      "id": "orc-enade-r1-m6-031",
+      "module": "5",
+      "topic": "Planejamento"
+    },
+    {
+      "id": "orc-enade-r1-m6-032",
+      "module": "5",
+      "topic": "Valor mensal"
+    },
+    {
+      "id": "orc-enade-r1-m6-033",
+      "module": "5",
+      "topic": "Consolidação dos bens"
+    },
+    {
+      "id": "orc-enade-r1-m6-034",
+      "module": "5",
+      "topic": "Setor privado"
+    },
+    {
+      "id": "orc-enade-r1-m6-037",
+      "module": "5",
+      "topic": "Leitura de tabela"
+    },
+    {
+      "id": "orc-enade-r1-m6-038",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc-enade-r1-m6-040",
+      "module": "5",
+      "topic": "Comparação de aquisições"
+    },
+    {
+      "id": "orc-expand-m1-0083",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-expand-m1-0084",
+      "module": "0",
+      "topic": "Cenários de volume e preço"
+    },
+    {
+      "id": "orc-expand-m1-0094",
+      "module": "0",
+      "topic": "Cenários de volume e preço"
+    },
+    {
+      "id": "orc-expand-m1-0113",
+      "module": "0",
+      "topic": "Análise de desvios"
+    },
+    {
+      "id": "orc-expand-m1-0114",
+      "module": "0",
+      "topic": "Cenários de volume e preço"
+    },
+    {
+      "id": "orc-expand-m4-0004",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0005",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0009",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0010",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0014",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0015",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0019",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0020",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0024",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0025",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0029",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0030",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0034",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0035",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0039",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0040",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0044",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0045",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0049",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0050",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0052",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0053",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0054",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0055",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0056",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0057",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0058",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0059",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0060",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0061",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0062",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0063",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0064",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0065",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0067",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0068",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0069",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0070",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0071",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0072",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0073",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0074",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0075",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0077",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0078",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0079",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0080",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0082",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0083",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0084",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0085",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0086",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0087",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0088",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0089",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0090",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0092",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0093",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0094",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0095",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0097",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0098",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0099",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0100",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0102",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0104",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0105",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0108",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0109",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0110",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0112",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0114",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0115",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0117",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0119",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m4-0120",
+      "module": "3",
+      "topic": "Separação das categorias"
+    },
+    {
+      "id": "orc-expand-m4-0122",
+      "module": "3",
+      "topic": "Classificação dos gastos"
+    },
+    {
+      "id": "orc-expand-m4-0124",
+      "module": "3",
+      "topic": "Critério de finalidade"
+    },
+    {
+      "id": "orc-expand-m6-0037",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-expand-m6-0047",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-expand-m6-0057",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-expand-m6-0067",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-expand-m6-0077",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-expand-m6-0087",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc-obz-caso-r3-001",
+      "module": "4",
+      "topic": "Justificação de despesas"
+    },
+    {
+      "id": "orc-obz-caso-r3-002",
+      "module": "4",
+      "topic": "Manutenção de despesas estratégicas"
+    },
+    {
+      "id": "orc-obz-caso-r3-003",
+      "module": "4",
+      "topic": "Escolha de proposta sob restrições"
+    },
+    {
+      "id": "orc-obz-caso-r3-005",
+      "module": "4",
+      "topic": "Redução versus eliminação"
+    },
+    {
+      "id": "orc-obz-caso-r3-006",
+      "module": "4",
+      "topic": "Prioridade e evidências"
+    },
+    {
+      "id": "orc-obz-caso-r3-007",
+      "module": "4",
+      "topic": "OBZ e orçamento incremental"
+    },
+    {
+      "id": "orc-obz-caso-r3-008",
+      "module": "4",
+      "topic": "Qualidade do serviço e economia"
+    },
+    {
+      "id": "orc-obz-caso-r3-010",
+      "module": "4",
+      "topic": "Defesa de uma redução"
+    },
+    {
+      "id": "orc-obz-caso-r3-011",
+      "module": "4",
+      "topic": "Limite máximo e necessidade"
+    },
+    {
+      "id": "orc-obz-caso-r3-012",
+      "module": "4",
+      "topic": "Avaliação de afirmativas"
+    },
+    {
+      "id": "orc-obz-caso-r3-014",
+      "module": "4",
+      "topic": "Validação de estimativas"
+    },
+    {
+      "id": "orc-obz-caso-r3-015",
+      "module": "4",
+      "topic": "Análise gerencial e crescimento"
+    },
+    {
+      "id": "orc-obz-caso-r3-016",
+      "module": "4",
+      "topic": "Comparação de alternativas de software"
+    },
+    {
+      "id": "orc-obz-caso-r3-018",
+      "module": "4",
+      "topic": "Análise de proposta de redução"
+    },
+    {
+      "id": "orc-obz-caso-r3-019",
+      "module": "4",
+      "topic": "Análise simultânea de necessidade e teto"
+    },
+    {
+      "id": "orc-obz-caso-r3-020",
+      "module": "4",
+      "topic": "Processo de defesa perante a diretoria"
+    },
+    {
+      "id": "orc-r2-teoria-001",
+      "module": "1",
+      "topic": "Finalidade do orçamento de compras"
+    },
+    {
+      "id": "orc-r2-teoria-002",
+      "module": "1",
+      "topic": "Otimização de recursos"
+    },
+    {
+      "id": "orc-r2-teoria-003",
+      "module": "1",
+      "topic": "Relação entre vendas e estoque"
+    },
+    {
+      "id": "orc-r2-teoria-004",
+      "module": "1",
+      "topic": "Continuidade produtiva"
+    },
+    {
+      "id": "orc-r2-teoria-005",
+      "module": "1",
+      "topic": "Controle de compras"
+    },
+    {
+      "id": "orc-r2-teoria-006",
+      "module": "1",
+      "topic": "Função gerencial"
+    },
+    {
+      "id": "orc-r2-teoria-007",
+      "module": "2",
+      "topic": "Despesas fixas e variáveis"
+    },
+    {
+      "id": "orc-r2-teoria-008",
+      "module": "2",
+      "topic": "Estrutura administrativa e comercial"
+    },
+    {
+      "id": "orc-r2-teoria-009",
+      "module": "2",
+      "topic": "Comportamento da despesa"
+    },
+    {
+      "id": "orc-r2-teoria-010",
+      "module": "2",
+      "topic": "Análise de afirmativas"
+    },
+    {
+      "id": "orc-r2-teoria-011",
+      "module": "2",
+      "topic": "Critério de classificação"
+    },
+    {
+      "id": "orc-r2-teoria-012",
+      "module": "2",
+      "topic": "Despesas administrativas"
+    },
+    {
+      "id": "orc-r2-teoria-013",
+      "module": "3",
+      "topic": "Classificação por finalidade"
+    },
+    {
+      "id": "orc-r2-teoria-014",
+      "module": "3",
+      "topic": "Investimento na perspectiva gerencial"
+    },
+    {
+      "id": "orc-r2-teoria-015",
+      "module": "4",
+      "topic": "Fundamento do OBZ"
+    },
+    {
+      "id": "orc-r2-teoria-016",
+      "module": "4",
+      "topic": "Decisão por rubrica"
+    },
+    {
+      "id": "orc-r2-teoria-017",
+      "module": "4",
+      "topic": "Critérios de priorização"
+    },
+    {
+      "id": "orc-r2-teoria-018",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc-r2-teoria-019",
+      "module": "4",
+      "topic": "OBZ e orçamento incremental"
+    },
+    {
+      "id": "orc-r2-teoria-020",
+      "module": "4",
+      "topic": "Análise de alternativas"
+    },
+    {
+      "id": "orc-r2-teoria-021",
+      "module": "4",
+      "topic": "Defesa da proposta"
+    },
+    {
+      "id": "orc-r2-teoria-022",
+      "module": "4",
+      "topic": "Análise de afirmativas"
+    },
+    {
+      "id": "orc-r2-teoria-023",
+      "module": "5",
+      "topic": "Abrangência do orçamento de investimento"
+    },
+    {
+      "id": "orc-r2-teoria-024",
+      "module": "5",
+      "topic": "Objetivo do investimento"
+    },
+    {
+      "id": "orc-r2-teoria-025",
+      "module": "5",
+      "topic": "Elementos da previsão"
+    },
+    {
+      "id": "orc-r2-teoria-026",
+      "module": "5",
+      "topic": "Distinção entre indicadores"
+    },
+    {
+      "id": "orc-r2-teoria-027",
+      "module": "5",
+      "topic": "Valor Presente Líquido"
+    },
+    {
+      "id": "orc-r2-teoria-028",
+      "module": "5",
+      "topic": "Taxa Interna de Retorno"
+    },
+    {
+      "id": "orc-r2-teoria-029",
+      "module": "5",
+      "topic": "Payback"
+    },
+    {
+      "id": "orc-r2-teoria-030",
+      "module": "5",
+      "topic": "Interpretação dos indicadores"
+    },
+    {
+      "id": "orc-r2-teoria-031",
+      "module": "5",
+      "topic": "Aplicação nos setores"
+    },
+    {
+      "id": "orc-r2-teoria-032",
+      "module": "5",
+      "topic": "Leitura de tabela de depreciação"
+    },
+    {
+      "id": "orc26-m1-001",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc26-m1-002",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc26-m1-003",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc26-m1-004",
+      "module": "0",
+      "topic": "Variação"
+    },
+    {
+      "id": "orc26-m1-005",
+      "module": "0",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc26-m1-006",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc26-m1-007",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc26-m1-008",
+      "module": "0",
+      "topic": "Variação"
+    },
+    {
+      "id": "orc26-m2-001",
+      "module": "1",
+      "topic": "Orçamento de compras"
+    },
+    {
+      "id": "orc26-m2-002",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc26-m2-003",
+      "module": "1",
+      "topic": "Custo previsto"
+    },
+    {
+      "id": "orc26-m2-004",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc26-m2-005",
+      "module": "1",
+      "topic": "Orçamento de compras"
+    },
+    {
+      "id": "orc26-m2-006",
+      "module": "1",
+      "topic": "Custo previsto"
+    },
+    {
+      "id": "orc26-m2-007",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc26-m2-008",
+      "module": "1",
+      "topic": "Integração"
+    },
+    {
+      "id": "orc26-m3-001",
+      "module": "3",
+      "topic": "Classificação"
+    },
+    {
+      "id": "orc26-m3-002",
+      "module": "2",
+      "topic": "Despesas fixas e variáveis"
+    },
+    {
+      "id": "orc26-m3-003",
+      "module": "2",
+      "topic": "Despesas comerciais variáveis"
+    },
+    {
+      "id": "orc26-m3-004",
+      "module": "3",
+      "topic": "Custos"
+    },
+    {
+      "id": "orc26-m3-005",
+      "module": "2",
+      "topic": "Orçamento de despesas"
+    },
+    {
+      "id": "orc26-m3-006",
+      "module": "3",
+      "topic": "Classificação"
+    },
+    {
+      "id": "orc26-m3-007",
+      "module": "2",
+      "topic": "Despesas comerciais variáveis"
+    },
+    {
+      "id": "orc26-m3-008",
+      "module": "2",
+      "topic": "Despesas fixas e variáveis"
+    },
+    {
+      "id": "orc26-m4-001",
+      "module": "4",
+      "topic": "Conceito de OBZ"
+    },
+    {
+      "id": "orc26-m4-003",
+      "module": "4",
+      "topic": "Priorização"
+    },
+    {
+      "id": "orc26-m4-004",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-m4-005",
+      "module": "4",
+      "topic": "OBZ versus orçamento incremental"
+    },
+    {
+      "id": "orc26-m4-006",
+      "module": "4",
+      "topic": "Decisões e justificativas"
+    },
+    {
+      "id": "orc26-m4-007",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-m4-008",
+      "module": "4",
+      "topic": "Caso Alfa"
+    },
+    {
+      "id": "orc26-m4-009",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-m4-010",
+      "module": "4",
+      "topic": "Decisões e justificativas"
+    },
+    {
+      "id": "orc26-m4-011",
+      "module": "4",
+      "topic": "Priorização"
+    },
+    {
+      "id": "orc26-m4-012",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-m5-001",
+      "module": "5",
+      "topic": "Orçamento de investimento"
+    },
+    {
+      "id": "orc26-m5-002",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc26-m5-003",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc26-m5-004",
+      "module": "5",
+      "topic": "Indicadores"
+    },
+    {
+      "id": "orc26-m5-005",
+      "module": "5",
+      "topic": "Setores"
+    },
+    {
+      "id": "orc26-m5-006",
+      "module": "5",
+      "topic": "Depreciação"
+    },
+    {
+      "id": "orc26-s001",
+      "module": "0",
+      "topic": "Receita prevista"
+    },
+    {
+      "id": "orc26-s002",
+      "module": "0",
+      "topic": "Variação"
+    },
+    {
+      "id": "orc26-s003",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc26-s004",
+      "module": "1",
+      "topic": "Orçamento de compras"
+    },
+    {
+      "id": "orc26-s005",
+      "module": "3",
+      "topic": "Classificação"
+    },
+    {
+      "id": "orc26-s006",
+      "module": "2",
+      "topic": "Despesas comerciais variáveis"
+    },
+    {
+      "id": "orc26-s007",
+      "module": "4",
+      "topic": "Conceito de OBZ"
+    },
+    {
+      "id": "orc26-s008",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-s009",
+      "module": "4",
+      "topic": "Decisões e justificativas"
+    },
+    {
+      "id": "orc26-s011",
+      "module": "0",
+      "topic": "Previsão de vendas"
+    },
+    {
+      "id": "orc26-s012",
+      "module": "1",
+      "topic": "Quantidade de compra"
+    },
+    {
+      "id": "orc26-s013",
+      "module": "2",
+      "topic": "Despesas fixas e variáveis"
+    },
+    {
+      "id": "orc26-s014",
+      "module": "4",
+      "topic": "Limite orçamentário"
+    },
+    {
+      "id": "orc26-s015",
+      "module": "5",
+      "topic": "Indicadores"
+    }
+  ],
+  "limitations": [
+    "Conferência por padrões explícitos, baseada em princípios gerais, não homologação com material docente.",
+    "A leitura automatizada não valida semanticamente todos os distratores e justificativas.",
+    "Propostas para ambiguidades contábeis são candidatas; não alterar catálogo ativo.",
+    "A fonte original do professor permanece indisponível na busca efetuada."
+  ]
+}
