@@ -1,0 +1,57 @@
+{
+  "status": "REVISAO_DE_DIVERSIDADE_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 19,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "files": [
+    "marketing-rodada-19-diversificacao-lote-01.json",
+    "marketing-rodada-19-diversificacao-lote-02.json",
+    "marketing-rodada-19-diversificacao-lote-03.json"
+  ],
+  "count": 27,
+  "uniqueIds": 27,
+  "optionRationales": 135,
+  "structuralIssues": 0,
+  "byChapter": {
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 4,
+    "8": 4,
+    "9": 5,
+    "10": 5,
+    "11": 2,
+    "12": 1
+  },
+  "mandatoryErrata": [
+    {
+      "id": "mkt26-0778",
+      "file": "marketing-rodada-19-diversificacao-lote-03.json",
+      "field": "stem",
+      "operation": "replace_exact",
+      "old": "obter 100 vendas",
+      "new": "obter pelo menos 100 vendas",
+      "reason": "Explicitar mínimo para que comparação com 110 seja inequívoca."
+    },
+    {
+      "id": "mkt26-0361",
+      "file": "marketing-rodada-19-diversificacao-lote-02.json",
+      "field": "editorialReference.pages",
+      "operation": "replace_exact",
+      "old": "11,13",
+      "new": "5, 11, 13",
+      "reason": "Incluir página de análise do mercado consumidor citada na justificativa."
+    }
+  ],
+  "limitations": [
+    "As 27 questões são revisões de candidatos anteriores, não vagas adicionais.",
+    "O controle registra duas erratas obrigatórias a aplicar antes da integração; não confundir ausência de falhas estruturais com aprovação editorial.",
+    "Não existe denominador definitivo de todas as redundâncias; os 70 grupos sinalizados não equivalem a 70 duplicações.",
+    "As 51 pendências documentais e o capítulo de Endomarketing permanecem bloqueados. Provas originais e taxonomia canônica pendentes.",
+    "Dificuldade proposta não calibrada; nenhuma importação nem alteração na produção."
+  ],
+  "nextAction": "Continuar revisão de grupos dos capítulos 1–3, 4–6 e dos demais grupos de 7–12; conferir distratores e referências."
+}
