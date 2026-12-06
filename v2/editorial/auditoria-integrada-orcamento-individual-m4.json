@@ -1,0 +1,955 @@
+{
+  "status": "CONFERENCIA_INDIVIDUAL_GABARITO_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "scope": "104 pendências de custos, despesas e investimentos",
+  "count": 104,
+  "matching": 95,
+  "conditional": 1,
+  "flagged": 8,
+  "divergences": 0,
+  "items": [
+    {
+      "id": "orc-enade-r1-m4-002",
+      "stem": "Uma consultoria usa especialistas para entregar projetos e possui gestores de apoio administrativo. A direção quer classificar a folha por senioridade. Qual critério é mais pertinente?",
+      "correct": "A relação do trabalho com a execução dos serviços ou com a administração.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Finalidade da folha, e não senioridade, diferencia custo de serviço de despesa administrativa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-003",
+      "stem": "Uma loja compra mercadorias para revenda e contrata uma campanha de divulgação. Na classificação gerencial da aula, como distinguir os gastos?",
+      "correct": "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-005",
+      "stem": "Uma indústria planeja comprar uma máquina, consumir insumos e pagar publicidade.\n\nAvalie as afirmativas:\nI. A máquina de uso continuado integra o investimento.\nII. O consumo produtivo dos insumos integra o custo.\nIII. A publicidade de divulgação integra a despesa comercial.\n\nÉ correto o que se afirma em:",
+      "correct": "I, II e III.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "I, II e III: ativo durável, insumo consumido na produção e publicidade comercial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-008",
+      "stem": "Uma indústria compra máquina de uso continuado para expansão.\n\nI. A aquisição da máquina integra o planejamento de investimento.\n\nPORQUE\n\nII. A empresa também possui despesas comerciais de publicidade.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, mas II não justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Ambas verdadeiras e independentes; existência de publicidade não explica aquisição de máquina.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-009",
+      "stem": "Um departamento administrativo usa telefone para atendimento institucional; uma equipe técnica usa um recurso de comunicação diretamente na execução contratada do serviço. Qual princípio orienta a classificação?",
+      "correct": "Examinar a finalidade do consumo em cada atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Finalidade do consumo distingue recurso administrativo e diretamente aplicado ao serviço.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-010",
+      "stem": "Uma empresa paga salários a trabalhadores de produção e da administração.\n\nI. A classificação de todos os salários como despesas é adequada apenas por serem pagamentos mensais.\n\nPORQUE\n\nII. A finalidade produtiva ou administrativa é relevante para a classificação.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "I falsa e II verdadeira; frequência não é critério de finalidade.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-012",
+      "stem": "Uma oficina aplica peças e mão de obra técnica nos reparos de clientes.\n\nI. Os recursos consumidos diretamente na execução dos serviços integram os custos.\n\nPORQUE\n\nII. A classificação considera a finalidade do recurso na operação.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Ambas verdadeiras; II justifica I pela finalidade produtiva.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-018",
+      "stem": "Uma empresa usa veículos tanto para executar serviços em clientes quanto para visitas comerciais. O gestor pretende classificar todo combustível como despesa comercial. Qual tratamento é coerente?",
+      "correct": "Distinguir o combustível conforme seu emprego na execução do serviço ou na atividade comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Alocar combustível conforme uso operacional ou comercial; não pela natureza isolada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-020",
+      "stem": "Uma empresa compra mobiliário para uma unidade nova e paga salários administrativos. Qual informação diferencia os gastos?",
+      "correct": "O mobiliário é adquirido para uso continuado; os salários mantêm a estrutura administrativa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Mobiliário durável e folha administrativa representam funções distintas.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-021",
+      "stem": "Uma empresa possui trabalhadores de produção e administração.\n\nAvalie as afirmativas:\nI. O salário de produção pode compor o custo.\nII. O salário administrativo é despesa pela finalidade.\nIII. Todo salário deve ser classificado pela periodicidade mensal.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "I e II verdadeiras; III falsa, periodicidade não classifica finalidade.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-023",
+      "stem": "Uma oficina compra peças para reparos de clientes e papel para o escritório. O comprador recebe uma única nota fiscal. Como organizar a informação?",
+      "correct": "Separar peças aplicadas no serviço e material administrativo conforme a finalidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Separar peças aplicadas no serviço e papel administrativo, mesmo em uma nota.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-025",
+      "stem": "Uma empresa possui operações de varejo e prestação de serviços.\n\nAvalie as afirmativas:\nI. A aquisição de mercadorias para revenda pertence ao grupo de custos na classificação gerencial estudada.\nII. Peças utilizadas diretamente nos serviços integram custos.\nIII. Publicidade institucional é custo de prestação de serviço em qualquer situação.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-029",
+      "stem": "Um gestor examina a distinção gerencial e contábil de investimentos.\n\nAvalie as afirmativas:\nI. A aquisição de equipamento durável pode integrar investimento.\nII. A aula menciona capacitação em sentido gerencial.\nIII. A menção à capacitação determina que todo treinamento seja contabilizado como imobilizado.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_CONDICIONADO_A_FONTE",
+      "reason": "I e II são compatíveis com a abordagem gerencial descrita; III falsa, treinamento não vira automaticamente imobilizado. II exige confirmação docente.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-030",
+      "stem": "A aula menciona capacitação como investimento em sentido gerencial. Uma empresa pretende registrar automaticamente qualquer treinamento como ativo imobilizado. Qual ressalva é adequada?",
+      "correct": "A noção gerencial de investir em pessoas não autoriza automaticamente o reconhecimento contábil como imobilizado.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Investimento gerencial em pessoas não determina reconhecimento contábil como imobilizado.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-031",
+      "stem": "Um gerente quer reduzir o custo de produção e propõe retirar publicidade da fábrica do relatório. A publicidade estava corretamente registrada na área comercial. Qual avaliação é adequada?",
+      "correct": "A retirada não reduz o custo de produção, pois a rubrica já pertence às despesas comerciais.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Se publicidade já é despesa comercial, sua retirada não reduz custo de produção.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-033",
+      "stem": "Uma empresa compra nova ferramenta durável e materiais consumidos no serviço. O orçamento deve apoiar decisões sobre capacidade e operação. Qual organização auxilia essa análise?",
+      "correct": "Separar a aquisição durável da ferramenta e o consumo dos materiais empregados no serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Distinguir aquisição durável e consumo no serviço.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-036",
+      "stem": "A diretoria quer avaliar o desempenho industrial, mas o relatório mistura publicidade com matérias-primas. Qual efeito da separação é mais relevante?",
+      "correct": "Permite distinguir consumo de fabricação de gastos comerciais para analisar resultados.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Separar custo de fabricação e despesa comercial para avaliar resultados.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-038",
+      "stem": "Uma indústria adquire uma máquina para ampliar a produção e compra insumos para fabricar o primeiro lote. Qual distinção é correta?",
+      "correct": "A máquina de uso continuado é investimento; o consumo produtivo dos insumos é custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Máquina é aquisição durável; consumo produtivo de insumos é custo, conforme resposta.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-039",
+      "stem": "Uma fábrica contrata um terceiro para fabricar componentes.\n\nI. A contratação externa impede que a mão de obra seja classificada como custo de fabricação.\n\nPORQUE\n\nII. O emprego do recurso na fabricação é relevante para classificar o gasto.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "I falsa e II verdadeira; terceirização não exclui custo de fabricação.",
+      "caveat": null
+    },
+    {
+      "id": "orc-enade-r1-m4-040",
+      "stem": "Uma fábrica terceiriza a fabricação de parte de um lote. A equipe financeira propõe classificar a mão de obra externa como despesa administrativa porque não integra a folha. Qual decisão é adequada?",
+      "correct": "Classificar pela aplicação na fabricação, independentemente de vínculo trabalhista.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificar segundo aplicação na fabricação, não vínculo trabalhista.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0004",
+      "stem": "Na análise de gastos, o responsável compara aquisição de balança durável para equipar o estabelecimento com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aquisição de balança durável para equipar o estabelecimento. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0005",
+      "stem": "Uma empresa pretende separar aquisição de móveis para instalar uma nova unidade, aquisição de mercadorias destinadas à revenda e comissões da equipe de vendas no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Aquisição de móveis para instalar uma nova unidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0009",
+      "stem": "Na análise de gastos, o responsável compara aquisição de produtos acabados para revenda com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0010",
+      "stem": "Uma empresa pretende separar peças consumidas na execução de um serviço de manutenção, aquisição de móveis para instalar uma nova unidade e campanha de divulgação de nova linha de produtos no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Peças consumidas na execução de um serviço de manutenção.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0014",
+      "stem": "Na análise de gastos, o responsável compara comissões da equipe de vendas com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: comissões da equipe de vendas. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0015",
+      "stem": "Uma empresa pretende separar telefone utilizado pelo departamento administrativo, compra de forno para ampliar a capacidade da cozinha e componentes consumidos no reparo contratado pelo cliente no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Telefone utilizado pelo departamento administrativo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0019",
+      "stem": "Na análise de gastos, o responsável compara compra de forno para ampliar a capacidade da cozinha com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: compra de forno para ampliar a capacidade da cozinha. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0020",
+      "stem": "Uma empresa pretende separar substituição de equipamento antigo por um novo de uso continuado, aquisição de mercadorias destinadas à revenda e salário mensal da equipe de administração no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Substituição de equipamento antigo por um novo de uso continuado.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0024",
+      "stem": "Na análise de gastos, o responsável compara materiais consumidos na prestação de serviços aos clientes com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: materiais consumidos na prestação de serviços aos clientes. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0025",
+      "stem": "Uma empresa pretende separar contratação de trabalhador externo para fabricar um lote, aquisição de móveis para instalar uma nova unidade e publicidade para divulgar a empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Contratação de trabalhador externo para fabricar um lote.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0029",
+      "stem": "Na análise de gastos, o responsável compara pró-labore ligado à administração da empresa com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: pró-labore ligado à administração da empresa. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0030",
+      "stem": "Uma empresa pretende separar publicidade para divulgar a empresa, compra de forno para ampliar a capacidade da cozinha e peças consumidas na execução de um serviço de manutenção no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Publicidade para divulgar a empresa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0034",
+      "stem": "Na análise de gastos, o responsável compara aquisição de uma impressora para uso continuado com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aquisição de uma impressora para uso continuado. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0035",
+      "stem": "Uma empresa pretende separar aquisição de computadores para equipar novos postos de trabalho, aquisição de mercadorias destinadas à revenda e benefícios da equipe administrativa no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Aquisição de computadores para equipar novos postos de trabalho.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0039",
+      "stem": "Na análise de gastos, o responsável compara consumo de componentes na montagem de produtos com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: consumo de componentes na montagem de produtos. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0040",
+      "stem": "Uma empresa pretende separar consumo de matéria-prima na fabricação de produtos, aquisição de móveis para instalar uma nova unidade e pró-labore ligado à administração da empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Consumo de matéria-prima na fabricação de produtos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0044",
+      "stem": "Na análise de gastos, o responsável compara encargos sobre a folha do departamento comercial com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: encargos sobre a folha do departamento comercial. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0045",
+      "stem": "Uma empresa pretende separar salário mensal da equipe de administração, compra de forno para ampliar a capacidade da cozinha e insumos empregados na fabricação de alimentos no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Salário mensal da equipe de administração.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0049",
+      "stem": "Na análise de gastos, o responsável compara compra de ferramentas duráveis para equipar nova oficina com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: compra de ferramentas duráveis para equipar nova oficina. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0050",
+      "stem": "Uma empresa pretende separar compra de veículo para integrar a frota de entregas, aquisição de mercadorias destinadas à revenda e campanha de divulgação de nova linha de produtos no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Compra de veículo para integrar a frota de entregas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0052",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) pró-labore ligado à administração da empresa; (2) aquisição de uma impressora para uso continuado; (3) insumos empregados na fabricação de alimentos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Investimento; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0053",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aluguel do escritório administrativo; (2) aquisição de computadores para equipar novos postos de trabalho; (3) materiais consumidos na prestação de serviços aos clientes. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Investimento; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0054",
+      "stem": "Na análise de gastos, o responsável compara mão de obra de técnicos aplicada diretamente ao serviço prestado com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: mão de obra de técnicos aplicada diretamente ao serviço prestado. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0055",
+      "stem": "Uma empresa pretende separar aquisição de mercadorias destinadas à revenda, aquisição de móveis para instalar uma nova unidade e aluguel do escritório administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Aquisição de mercadorias destinadas à revenda.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0056",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) remuneração da equipe comercial pela venda dos produtos; (2) componentes consumidos no reparo contratado pelo cliente; (3) compra de equipamento de refrigeração para ampliar a capacidade. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0057",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aluguel do escritório de atendimento comercial; (2) materiais consumidos na prestação de serviços aos clientes; (3) aquisição de móveis para instalar uma nova unidade. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0058",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) remuneração da mão de obra que fabrica os produtos; (3) substituição de equipamento antigo por um novo de uso continuado. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0059",
+      "stem": "Na análise de gastos, o responsável compara benefícios da equipe administrativa com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: benefícios da equipe administrativa. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0060",
+      "stem": "Uma empresa pretende separar aluguel do escritório administrativo, compra de forno para ampliar a capacidade da cozinha e consumo de matéria-prima na fabricação de produtos no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Aluguel do escritório administrativo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0061",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de equipamento de refrigeração para ampliar a capacidade; (2) componentes consumidos no reparo contratado pelo cliente; (3) salário mensal da equipe de administração. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Custo; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0062",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de registradora para equipar novo ponto de venda; (2) consumo de componentes na montagem de produtos; (3) aluguel do escritório administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Custo; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0063",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) consumo de matéria-prima na fabricação de produtos; (3) salários do departamento financeiro administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Custo; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0064",
+      "stem": "Na análise de gastos, o responsável compara aquisição de móveis para instalar uma nova unidade com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aquisição de móveis para instalar uma nova unidade. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0065",
+      "stem": "Uma empresa pretende separar aquisição de uma máquina para ampliar a capacidade produtiva, aquisição de mercadorias destinadas à revenda e telefone utilizado pelo departamento administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Aquisição de uma máquina para ampliar a capacidade produtiva.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0067",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma máquina para ampliar a capacidade produtiva; (2) encargos sobre a folha do departamento comercial; (3) insumos empregados na fabricação de alimentos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Despesa; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0068",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de equipamento de refrigeração para ampliar a capacidade; (2) salário mensal da equipe de administração; (3) materiais consumidos na prestação de serviços aos clientes. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Despesa; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0069",
+      "stem": "Na análise de gastos, o responsável compara peças consumidas na execução de um serviço de manutenção com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: peças consumidas na execução de um serviço de manutenção. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0070",
+      "stem": "Uma empresa pretende separar componentes consumidos no reparo contratado pelo cliente, aquisição de móveis para instalar uma nova unidade e remuneração da equipe comercial pela venda dos produtos no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Componentes consumidos no reparo contratado pelo cliente.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0071",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) insumos empregados na fabricação de alimentos; (2) compra de freezer para expansão do estabelecimento; (3) benefícios da equipe administrativa. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Investimento; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Investimento; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0072",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) consumo de matéria-prima na fabricação de produtos; (2) compra de ferramentas duráveis para equipar nova oficina; (3) remuneração da equipe comercial pela venda dos produtos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Investimento; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Investimento; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0073",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) consumo de componentes na montagem de produtos; (2) compra de veículo para integrar a frota de entregas; (3) telefone utilizado pelo departamento administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Investimento; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Investimento; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0074",
+      "stem": "Na análise de gastos, o responsável compara remuneração da equipe comercial pela venda dos produtos com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: remuneração da equipe comercial pela venda dos produtos. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0075",
+      "stem": "Uma empresa pretende separar salários do departamento financeiro administrativo, compra de forno para ampliar a capacidade da cozinha e consumo de componentes na montagem de produtos no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Salários do departamento financeiro administrativo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0077",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) remuneração da mão de obra que fabrica os produtos; (2) benefícios da equipe administrativa; (3) aquisição de uma máquina para ampliar a capacidade produtiva. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Despesa; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Despesa; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0078",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) insumos empregados na fabricação de alimentos; (2) salário mensal da equipe de administração; (3) compra de freezer para expansão do estabelecimento. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Despesa; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Despesa; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0079",
+      "stem": "Na análise de gastos, o responsável compara substituição de equipamento antigo por um novo de uso continuado com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: substituição de equipamento antigo por um novo de uso continuado. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0080",
+      "stem": "Uma empresa pretende separar compra de registradora para equipar novo ponto de venda, aquisição de mercadorias destinadas à revenda e pró-labore ligado à administração da empresa no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Compra de registradora para equipar novo ponto de venda.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0082",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) remuneração da equipe comercial pela venda dos produtos; (2) compra de equipamento de refrigeração para ampliar a capacidade; (3) insumos empregados na fabricação de alimentos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Investimento; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0083",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aluguel do escritório de atendimento comercial; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) materiais consumidos na prestação de serviços aos clientes. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Investimento; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0084",
+      "stem": "Na análise de gastos, o responsável compara contratação de trabalhador externo para fabricar um lote com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: contratação de trabalhador externo para fabricar um lote. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0085",
+      "stem": "Uma empresa pretende separar mão de obra externa empregada diretamente na execução de um serviço, aquisição de móveis para instalar uma nova unidade e aluguel do escritório de atendimento comercial no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Mão de obra externa empregada diretamente na execução de um serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0086",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aluguel do escritório administrativo; (2) mão de obra externa empregada diretamente na execução de um serviço; (3) compra de equipamento de refrigeração para ampliar a capacidade. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0087",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) benefícios da equipe administrativa; (2) mão de obra de técnicos aplicada diretamente ao serviço prestado; (3) aquisição de móveis para instalar uma nova unidade. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0088",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) campanha de divulgação de nova linha de produtos; (2) aquisição de mercadorias destinadas à revenda; (3) substituição de equipamento antigo por um novo de uso continuado. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0089",
+      "stem": "Na análise de gastos, o responsável compara telefone utilizado pelo departamento administrativo com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: telefone utilizado pelo departamento administrativo. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0090",
+      "stem": "Uma empresa pretende separar campanha de divulgação de nova linha de produtos, compra de forno para ampliar a capacidade da cozinha e mão de obra externa empregada diretamente na execução de um serviço no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Campanha de divulgação de nova linha de produtos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0092",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma impressora para uso continuado; (2) mão de obra de técnicos aplicada diretamente ao serviço prestado; (3) aluguel do escritório administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Custo; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0093",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma máquina para ampliar a capacidade produtiva; (2) aquisição de mercadorias destinadas à revenda; (3) salários do departamento financeiro administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0094",
+      "stem": "Na análise de gastos, o responsável compara aquisição de computadores para equipar novos postos de trabalho com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aquisição de computadores para equipar novos postos de trabalho. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0095",
+      "stem": "Uma empresa pretende separar aquisição de balança durável para equipar o estabelecimento, aquisição de mercadorias destinadas à revenda e aluguel do escritório administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Aquisição de balança durável para equipar o estabelecimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0097",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de forno para ampliar a capacidade da cozinha; (2) remuneração da equipe comercial pela venda dos produtos; (3) insumos empregados na fabricação de alimentos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Despesa; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0098",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de veículo para integrar a frota de entregas; (2) salários do departamento financeiro administrativo; (3) materiais consumidos na prestação de serviços aos clientes. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Despesa; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Despesa; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0099",
+      "stem": "Na análise de gastos, o responsável compara remuneração da mão de obra que fabrica os produtos com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: remuneração da mão de obra que fabrica os produtos. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0100",
+      "stem": "Uma empresa pretende separar aquisição de produtos acabados para revenda, aquisição de móveis para instalar uma nova unidade e publicidade para divulgar a empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Aquisição de produtos acabados para revenda.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0102",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) mão de obra externa empregada diretamente na execução de um serviço; (2) aquisição de móveis para instalar uma nova unidade; (3) remuneração da equipe comercial pela venda dos produtos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Investimento; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Investimento; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0104",
+      "stem": "Na análise de gastos, o responsável compara salário mensal da equipe de administração com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: salário mensal da equipe de administração. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0105",
+      "stem": "Uma empresa pretende separar aluguel do escritório de atendimento comercial, compra de forno para ampliar a capacidade da cozinha e contratação de trabalhador externo para fabricar um lote no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Aluguel do escritório de atendimento comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0108",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) peças consumidas na execução de um serviço de manutenção; (2) salários do departamento financeiro administrativo; (3) compra de freezer para expansão do estabelecimento. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Custo; Despesa; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Custo; Despesa; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0109",
+      "stem": "Na análise de gastos, o responsável compara compra de veículo para integrar a frota de entregas com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: compra de veículo para integrar a frota de entregas. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-expand-m4-0110",
+      "stem": "Uma empresa pretende separar compra de forno para ampliar a capacidade da cozinha, aquisição de mercadorias destinadas à revenda e benefícios da equipe administrativa no planejamento. Qual desses itens deve compor especificamente o grupo de investimentos, conforme o critério da aula?",
+      "correct": "Compra de forno para ampliar a capacidade da cozinha.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade investimento no agrupamento gerencial.",
+      "caveat": "O recorte é investimento de longo prazo; aquisição de estoque não deve ser tratada como gasto reconhecido imediatamente."
+    },
+    {
+      "id": "orc-expand-m4-0112",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salário mensal da equipe de administração; (2) substituição de equipamento antigo por um novo de uso continuado; (3) insumos empregados na fabricação de alimentos. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Investimento; Custo.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Investimento; Custo.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0114",
+      "stem": "Na análise de gastos, o responsável compara consumo de matéria-prima na fabricação de produtos com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: consumo de matéria-prima na fabricação de produtos. Categoria gerencial: Custo.",
+      "caveat": "A resposta genérica menciona aquisição de mercadoria; restringir explicação ao consumo produtivo/serviço deste caso para evitar confusão contábil."
+    },
+    {
+      "id": "orc-expand-m4-0115",
+      "stem": "Uma empresa pretende separar insumos empregados na fabricação de alimentos, aquisição de móveis para instalar uma nova unidade e encargos sobre a folha do departamento comercial no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "correct": "Insumos empregados na fabricação de alimentos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade custo no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0117",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) contratação de trabalhador externo para fabricar um lote; (3) aquisição de móveis para instalar uma nova unidade. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Despesa; Custo; Investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Despesa; Custo; Investimento.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0119",
+      "stem": "Na análise de gastos, o responsável compara aluguel do escritório administrativo com compra de equipamento de refrigeração para ampliar a capacidade. Qual justificativa fundamenta a classificação do primeiro gasto como despesa?",
+      "correct": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aluguel do escritório administrativo. Categoria gerencial: Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0120",
+      "stem": "Uma empresa pretende separar pró-labore ligado à administração da empresa, compra de forno para ampliar a capacidade da cozinha e insumos empregados na fabricação de alimentos no planejamento. Qual desses itens deve compor especificamente o grupo de despesas, conforme o critério da aula?",
+      "correct": "Pró-labore ligado à administração da empresa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "O item indicado corresponde à finalidade despesa no agrupamento gerencial.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0122",
+      "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de móveis para instalar uma nova unidade; (2) contratação de trabalhador externo para fabricar um lote; (3) aluguel do escritório administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "correct": "Investimento; Custo; Despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Classificação pela finalidade, na ordem dos itens: Investimento; Custo; Despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-expand-m4-0124",
+      "stem": "Na análise de gastos, o responsável compara aquisição de uma máquina para ampliar a capacidade produtiva com aquisição de produtos acabados para revenda. Qual justificativa fundamenta a classificação do primeiro gasto como investimento?",
+      "correct": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Primeiro gasto: aquisição de uma máquina para ampliar a capacidade produtiva. Categoria gerencial: Investimento.",
+      "caveat": "Explicitar orçamento de investimento de longo prazo, pois estoques também são ativos na contabilidade."
+    },
+    {
+      "id": "orc-r2-teoria-013",
+      "stem": "Um consultor identifica gastos com peças aplicadas na execução de contratos e gastos com propaganda institucional. Qual distinção deve fazer?",
+      "correct": "As peças aplicadas no serviço constituem custo; a propaganda constitui despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Peças empregadas na execução são custo; propaganda é despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc-r2-teoria-014",
+      "stem": "Na abordagem gerencial do material, uma empresa planeja capacitar a equipe para desenvolver novas competências. Qual interpretação evita confundir essa abordagem com uma regra contábil de reconhecimento de ativos?",
+      "correct": "A capacitação pode ser considerada investimento em sentido gerencial, sem que isso determine sua capitalização contábil.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Distinguir investimento em sentido gerencial de capitalização contábil.",
+      "caveat": null
+    },
+    {
+      "id": "orc26-m3-001",
+      "stem": "Uma indústria paga o salário do operador da máquina de produção e o salário da secretária da administração. Como os dois gastos se classificam pela finalidade?",
+      "correct": "Custo de produção e despesa administrativa, respectivamente.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Operador da produção: custo; secretária administrativa: despesa.",
+      "caveat": null
+    },
+    {
+      "id": "orc26-m3-004",
+      "stem": "Uma oficina presta serviços de manutenção. Peças aplicadas nos reparos e mão de obra dos técnicos são consumidas na execução dos serviços. Qual classificação corresponde ao conteúdo da aula?",
+      "correct": "Custos dos serviços prestados.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Peças aplicadas e técnicos consumidos na prestação integram custo do serviço.",
+      "caveat": null
+    },
+    {
+      "id": "orc26-m3-006",
+      "stem": "Uma fábrica compra um equipamento para ampliar capacidade, adquire insumos de fabricação e paga uma campanha de divulgação. Qual sequência distingue os três gastos pela finalidade?",
+      "correct": "Investimento, custo e despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "Distinguir aquisição para estoque de consumo ou custo reconhecido na venda. A classificação gerencial citada no enunciado pode usar outro agrupamento, mas a fonte docente específica não foi localizada.",
+      "caveat": null
+    },
+    {
+      "id": "orc26-s005",
+      "stem": "Uma indústria possui gastos com matéria-prima, anúncios comerciais e aquisição de uma máquina para ampliar a produção. Qual classificação segue a finalidade de cada gasto?",
+      "correct": "Custo, despesa e investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "CONCORDANTE_COM_CLASSIFICACAO_GERENCIAL",
+      "reason": "Na perspectiva gerencial descrita: matéria-prima para produção, anúncio comercial e máquina durável correspondem a custo, despesa e investimento; reconhecer consumo, não simplesmente aquisição.",
+      "caveat": null
+    }
+  ],
+  "limitations": [
+    "Conferência de enunciado e gabarito, não auditoria semântica de todas as alternativas.",
+    "As regras de classificação são gerenciais. Estoque adquirido e custo reconhecido na venda não são sinônimos contábeis; capacitação não é automaticamente imobilizado.",
+    "Materiais docentes indisponíveis. Não publicar candidatos sem conciliar fonte."
+  ]
+}
