@@ -1,0 +1,1865 @@
+{
+  "status": "AUDITORIA_MATEMATICA_PARCIAL_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "recalculated": 79,
+  "matching": 79,
+  "divergences": 0,
+  "totalRecalculated": 384,
+  "checks": [
+    {
+      "id": "orc-enade-r1-m1-002",
+      "module": "0",
+      "topic": "Cenários de preço",
+      "stem": "Em uma loja de móveis, o plano inicial prevê 320 vendas a R$ 75,00. A gerência pretende reduzir o preço para R$ 60,00. Para preservar a receita inicial, qual meta de volume é necessária, sem considerar custos ou devoluções?",
+      "correct": "400 unidades, sem conclusão automática sobre lucro.",
+      "why": "A receita inicial é R$ 24.000,00. Dividindo por R$ 60,00, são necessárias 400 unidades. O lucro depende de outras informações.",
+      "rule": "volume inicial × preço inicial / preço novo",
+      "input": [
+        320,
+        75,
+        60
+      ],
+      "expected": [
+        400
+      ],
+      "actual": [
+        400
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-005",
+      "module": "0",
+      "topic": "Cenários de preço",
+      "stem": "Em uma confecção, o plano inicial prevê 240 vendas a R$ 65,00. A gerência pretende reduzir o preço para R$ 52,00. Para preservar a receita inicial, qual meta de volume é necessária, sem considerar custos ou devoluções?",
+      "correct": "300 unidades, sem conclusão automática sobre lucro.",
+      "why": "A receita inicial é R$ 15.600,00. Dividindo por R$ 52,00, são necessárias 300 unidades. O lucro depende de outras informações.",
+      "rule": "volume inicial × preço inicial / preço novo",
+      "input": [
+        240,
+        65,
+        52
+      ],
+      "expected": [
+        300
+      ],
+      "actual": [
+        300
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-009",
+      "module": "0",
+      "topic": "Produtos e períodos",
+      "stem": "O plano de uma distribuidora prevê produto A: 140 unidades a R$ 36,00 e produto B: 220 unidades a R$ 58,00. O total de unidades permanece constante, mas 35 vendas de B são substituídas por A. Sem alteração nos preços, qual efeito deve ser incorporado ao plano?",
+      "correct": "Redução de R$ 770,00 na receita.",
+      "why": "A transferência troca 35 vendas de R$ 58,00 por R$ 36,00; a variação é R$ -770,00. O mix altera a receita.",
+      "rule": "redução = unidades substituídas × diferença de preço",
+      "input": [
+        140,
+        36,
+        220,
+        58,
+        35
+      ],
+      "expected": [
+        770
+      ],
+      "actual": [
+        770
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-013",
+      "module": "0",
+      "topic": "Cenários de preço",
+      "stem": "Em uma papelaria, o plano inicial prevê 200 vendas a R$ 60,00. A gerência pretende reduzir o preço para R$ 48,00. Para preservar a receita inicial, qual meta de volume é necessária, sem considerar custos ou devoluções?",
+      "correct": "250 unidades, sem conclusão automática sobre lucro.",
+      "why": "A receita inicial é R$ 12.000,00. Dividindo por R$ 48,00, são necessárias 250 unidades. O lucro depende de outras informações.",
+      "rule": "volume inicial × preço inicial / preço novo",
+      "input": [
+        200,
+        60,
+        48
+      ],
+      "expected": [
+        250
+      ],
+      "actual": [
+        250
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-026",
+      "module": "0",
+      "topic": "Produtos e períodos",
+      "stem": "O plano de uma loja de móveis prevê produto A: 160 unidades a R$ 39,00 e produto B: 230 unidades a R$ 62,00. O total de unidades permanece constante, mas 40 vendas de B são substituídas por A. Sem alteração nos preços, qual efeito deve ser incorporado ao plano?",
+      "correct": "Redução de R$ 920,00 na receita.",
+      "why": "A transferência troca 40 vendas de R$ 62,00 por R$ 39,00; a variação é R$ -920,00. O mix altera a receita.",
+      "rule": "redução = unidades substituídas × diferença de preço",
+      "input": [
+        160,
+        39,
+        230,
+        62,
+        40
+      ],
+      "expected": [
+        920
+      ],
+      "actual": [
+        920
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-031",
+      "module": "0",
+      "topic": "Cenários de preço",
+      "stem": "Em uma distribuidora, o plano inicial prevê 280 vendas a R$ 70,00. A gerência pretende reduzir o preço para R$ 56,00. Para preservar a receita inicial, qual meta de volume é necessária, sem considerar custos ou devoluções?",
+      "correct": "350 unidades, sem conclusão automática sobre lucro.",
+      "why": "A receita inicial é R$ 19.600,00. Dividindo por R$ 56,00, são necessárias 350 unidades. O lucro depende de outras informações.",
+      "rule": "volume inicial × preço inicial / preço novo",
+      "input": [
+        280,
+        70,
+        56
+      ],
+      "expected": [
+        350
+      ],
+      "actual": [
+        350
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-033",
+      "module": "0",
+      "topic": "Produtos e períodos",
+      "stem": "O plano de uma confecção prevê produto A: 120 unidades a R$ 33,00 e produto B: 210 unidades a R$ 54,00. O total de unidades permanece constante, mas 30 vendas de B são substituídas por A. Sem alteração nos preços, qual efeito deve ser incorporado ao plano?",
+      "correct": "Redução de R$ 630,00 na receita.",
+      "why": "A transferência troca 30 vendas de R$ 54,00 por R$ 33,00; a variação é R$ -630,00. O mix altera a receita.",
+      "rule": "redução = unidades substituídas × diferença de preço",
+      "input": [
+        120,
+        33,
+        210,
+        54,
+        30
+      ],
+      "expected": [
+        630
+      ],
+      "actual": [
+        630
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-036",
+      "module": "0",
+      "topic": "Produtos e períodos",
+      "stem": "O plano de uma empresa de embalagens prevê produto A: 180 unidades a R$ 42,00 e produto B: 240 unidades a R$ 66,00. O total de unidades permanece constante, mas 45 vendas de B são substituídas por A. Sem alteração nos preços, qual efeito deve ser incorporado ao plano?",
+      "correct": "Redução de R$ 1.080,00 na receita.",
+      "why": "A transferência troca 45 vendas de R$ 66,00 por R$ 42,00; a variação é R$ -1.080,00. O mix altera a receita.",
+      "rule": "redução = unidades substituídas × diferença de preço",
+      "input": [
+        180,
+        42,
+        240,
+        66,
+        45
+      ],
+      "expected": [
+        1080
+      ],
+      "actual": [
+        1080
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-039",
+      "module": "0",
+      "topic": "Produtos e períodos",
+      "stem": "O plano de uma papelaria prevê produto A: 100 unidades a R$ 30,00 e produto B: 200 unidades a R$ 50,00. O total de unidades permanece constante, mas 25 vendas de B são substituídas por A. Sem alteração nos preços, qual efeito deve ser incorporado ao plano?",
+      "correct": "Redução de R$ 500,00 na receita.",
+      "why": "A transferência troca 25 vendas de R$ 50,00 por R$ 30,00; a variação é R$ -500,00. O mix altera a receita.",
+      "rule": "redução = unidades substituídas × diferença de preço",
+      "input": [
+        100,
+        30,
+        200,
+        50,
+        25
+      ],
+      "expected": [
+        500
+      ],
+      "actual": [
+        500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m1-040",
+      "module": "0",
+      "topic": "Cenários de preço",
+      "stem": "Em uma empresa de embalagens, o plano inicial prevê 360 vendas a R$ 80,00. A gerência pretende reduzir o preço para R$ 64,00. Para preservar a receita inicial, qual meta de volume é necessária, sem considerar custos ou devoluções?",
+      "correct": "450 unidades, sem conclusão automática sobre lucro.",
+      "why": "A receita inicial é R$ 28.800,00. Dividindo por R$ 64,00, são necessárias 450 unidades. O lucro depende de outras informações.",
+      "rule": "volume inicial × preço inicial / preço novo",
+      "input": [
+        360,
+        80,
+        64
+      ],
+      "expected": [
+        450
+      ],
+      "actual": [
+        450
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-005",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "O plano de compras de uma papelaria tinha 400 unidades a R$ 10,00. Com a revisão do consumo, a quantidade passa para 360 e o fornecedor reajusta o preço para R$ 12,00. Qual comparação está correta?",
+      "correct": "O valor passa de R$ 4.000,00 para R$ 4.320,00.",
+      "why": "Compare as bases completas: 400 × 10 e 360 × 12. A quantidade cai, mas o reajuste pode elevar o total.",
+      "rule": "valores inicial e revisto",
+      "input": [
+        400,
+        10,
+        360,
+        12
+      ],
+      "expected": [
+        4000,
+        4320
+      ],
+      "actual": [
+        4000,
+        4320
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-009",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "O plano de compras de uma distribuidora tinha 560 unidades a R$ 12,00. Com a revisão do consumo, a quantidade passa para 520 e o fornecedor reajusta o preço para R$ 14,00. Qual comparação está correta?",
+      "correct": "O valor passa de R$ 6.720,00 para R$ 7.280,00.",
+      "why": "Compare as bases completas: 560 × 12 e 520 × 14. A quantidade cai, mas o reajuste pode elevar o total.",
+      "rule": "valores inicial e revisto",
+      "input": [
+        560,
+        12,
+        520,
+        14
+      ],
+      "expected": [
+        6720,
+        7280
+      ],
+      "actual": [
+        6720,
+        7280
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-011",
+      "module": "1",
+      "topic": "Estoque disponível",
+      "stem": "Em uma papelaria, o consumo previsto é de 600 unidades de insumo e a reserva desejada é 80. O estoque físico inicial é 100, mas 20 unidades estão inutilizáveis. Se cada unidade custa R$ 8,00, qual aquisição atende à necessidade, sem outras movimentações?",
+      "correct": "600 unidades, R$ 4.800,00.",
+      "why": "O disponível é 80; compra = 600 + 80 − 80 = 600. Multiplique pelo preço para obter R$ 4.800,00.",
+      "rule": "consumo + reserva − estoque utilizável; valor",
+      "input": [
+        600,
+        80,
+        100,
+        20,
+        8
+      ],
+      "expected": [
+        600,
+        4800
+      ],
+      "actual": [
+        600,
+        4800
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-014",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "O plano de compras de uma empresa de embalagens tinha 720 unidades a R$ 14,00. Com a revisão do consumo, a quantidade passa para 680 e o fornecedor reajusta o preço para R$ 16,00. Qual comparação está correta?",
+      "correct": "O valor passa de R$ 10.080,00 para R$ 10.880,00.",
+      "why": "Compare as bases completas: 720 × 14 e 680 × 16. A quantidade cai, mas o reajuste pode elevar o total.",
+      "rule": "valores inicial e revisto",
+      "input": [
+        720,
+        14,
+        680,
+        16
+      ],
+      "expected": [
+        10080,
+        10880
+      ],
+      "actual": [
+        10080,
+        10880
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-022",
+      "module": "1",
+      "topic": "Estoque disponível",
+      "stem": "Em uma empresa de embalagens, o consumo previsto é de 920 unidades de insumo e a reserva desejada é 100. O estoque físico inicial é 140, mas 40 unidades estão inutilizáveis. Se cada unidade custa R$ 12,00, qual aquisição atende à necessidade, sem outras movimentações?",
+      "correct": "920 unidades, R$ 11.040,00.",
+      "why": "O disponível é 100; compra = 920 + 100 − 100 = 920. Multiplique pelo preço para obter R$ 11.040,00.",
+      "rule": "consumo + reserva − estoque utilizável; valor",
+      "input": [
+        920,
+        100,
+        140,
+        40,
+        12
+      ],
+      "expected": [
+        920,
+        11040
+      ],
+      "actual": [
+        920,
+        11040
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-024",
+      "module": "1",
+      "topic": "Estoque disponível",
+      "stem": "Em uma distribuidora, o consumo previsto é de 760 unidades de insumo e a reserva desejada é 90. O estoque físico inicial é 120, mas 30 unidades estão inutilizáveis. Se cada unidade custa R$ 10,00, qual aquisição atende à necessidade, sem outras movimentações?",
+      "correct": "760 unidades, R$ 7.600,00.",
+      "why": "O disponível é 90; compra = 760 + 90 − 90 = 760. Multiplique pelo preço para obter R$ 7.600,00.",
+      "rule": "consumo + reserva − estoque utilizável; valor",
+      "input": [
+        760,
+        90,
+        120,
+        30,
+        10
+      ],
+      "expected": [
+        760,
+        7600
+      ],
+      "actual": [
+        760,
+        7600
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-028",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "O plano de compras de uma loja de móveis tinha 640 unidades a R$ 13,00. Com a revisão do consumo, a quantidade passa para 600 e o fornecedor reajusta o preço para R$ 15,00. Qual comparação está correta?",
+      "correct": "O valor passa de R$ 8.320,00 para R$ 9.000,00.",
+      "why": "Compare as bases completas: 640 × 13 e 600 × 15. A quantidade cai, mas o reajuste pode elevar o total.",
+      "rule": "valores inicial e revisto",
+      "input": [
+        640,
+        13,
+        600,
+        15
+      ],
+      "expected": [
+        8320,
+        9000
+      ],
+      "actual": [
+        8320,
+        9000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-030",
+      "module": "1",
+      "topic": "Revisão de compras",
+      "stem": "O plano de compras de uma confecção tinha 480 unidades a R$ 11,00. Com a revisão do consumo, a quantidade passa para 440 e o fornecedor reajusta o preço para R$ 13,00. Qual comparação está correta?",
+      "correct": "O valor passa de R$ 5.280,00 para R$ 5.720,00.",
+      "why": "Compare as bases completas: 480 × 11 e 440 × 13. A quantidade cai, mas o reajuste pode elevar o total.",
+      "rule": "valores inicial e revisto",
+      "input": [
+        480,
+        11,
+        440,
+        13
+      ],
+      "expected": [
+        5280,
+        5720
+      ],
+      "actual": [
+        5280,
+        5720
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-037",
+      "module": "1",
+      "topic": "Estoque disponível",
+      "stem": "Em uma confecção, o consumo previsto é de 680 unidades de insumo e a reserva desejada é 85. O estoque físico inicial é 110, mas 25 unidades estão inutilizáveis. Se cada unidade custa R$ 9,00, qual aquisição atende à necessidade, sem outras movimentações?",
+      "correct": "680 unidades, R$ 6.120,00.",
+      "why": "O disponível é 85; compra = 680 + 85 − 85 = 680. Multiplique pelo preço para obter R$ 6.120,00.",
+      "rule": "consumo + reserva − estoque utilizável; valor",
+      "input": [
+        680,
+        85,
+        110,
+        25,
+        9
+      ],
+      "expected": [
+        680,
+        6120
+      ],
+      "actual": [
+        680,
+        6120
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m2-039",
+      "module": "1",
+      "topic": "Estoque disponível",
+      "stem": "Em uma loja de móveis, o consumo previsto é de 840 unidades de insumo e a reserva desejada é 95. O estoque físico inicial é 130, mas 35 unidades estão inutilizáveis. Se cada unidade custa R$ 11,00, qual aquisição atende à necessidade, sem outras movimentações?",
+      "correct": "840 unidades, R$ 9.240,00.",
+      "why": "O disponível é 95; compra = 840 + 95 − 95 = 840. Multiplique pelo preço para obter R$ 9.240,00.",
+      "rule": "consumo + reserva − estoque utilizável; valor",
+      "input": [
+        840,
+        95,
+        130,
+        35,
+        11
+      ],
+      "expected": [
+        840,
+        9240
+      ],
+      "actual": [
+        840,
+        9240
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-001",
+      "module": "2",
+      "topic": "Limite de despesas",
+      "stem": "A gerência de uma empresa de embalagens define limite de R$ 15.200,00 para despesas fixas e comissão. A parcela fixa é R$ 8.000,00 e a comissão é 9% da receita. Mantidas essas condições, qual é a maior receita compatível com esse limite de despesas?",
+      "correct": "R$ 80.000,00",
+      "why": "A parcela disponível para comissão é R$ 7.200,00; dividida por 0.09, corresponde a R$ 80.000,00. Trata-se de limite de despesas, não de meta de lucro.",
+      "rule": "(limite − fixas) / taxa",
+      "input": [
+        15200,
+        8000,
+        9
+      ],
+      "expected": [
+        80000
+      ],
+      "actual": [
+        80000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-002",
+      "module": "2",
+      "topic": "Limite de despesas",
+      "stem": "A gerência de uma confecção define limite de R$ 8.000,00 para despesas fixas e comissão. A parcela fixa é R$ 5.000,00 e a comissão é 6% da receita. Mantidas essas condições, qual é a maior receita compatível com esse limite de despesas?",
+      "correct": "R$ 50.000,00",
+      "why": "A parcela disponível para comissão é R$ 3.000,00; dividida por 0.06, corresponde a R$ 50.000,00. Trata-se de limite de despesas, não de meta de lucro.",
+      "rule": "(limite − fixas) / taxa",
+      "input": [
+        8000,
+        5000,
+        6
+      ],
+      "expected": [
+        50000
+      ],
+      "actual": [
+        50000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-003",
+      "module": "2",
+      "topic": "Limite de despesas",
+      "stem": "A gerência de uma distribuidora define limite de R$ 10.200,00 para despesas fixas e comissão. A parcela fixa é R$ 6.000,00 e a comissão é 7% da receita. Mantidas essas condições, qual é a maior receita compatível com esse limite de despesas?",
+      "correct": "R$ 60.000,00",
+      "why": "A parcela disponível para comissão é R$ 4.200,00; dividida por 0.07, corresponde a R$ 60.000,00. Trata-se de limite de despesas, não de meta de lucro.",
+      "rule": "(limite − fixas) / taxa",
+      "input": [
+        10200,
+        6000,
+        7
+      ],
+      "expected": [
+        60000
+      ],
+      "actual": [
+        60000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-004",
+      "module": "2",
+      "topic": "Comparação de alternativas",
+      "stem": "Em uma loja de móveis, o plano comercial A prevê comissão de 6% sobre receita de R$ 70.000,00. O plano B prevê 4% sobre a mesma receita mais taxa fixa de R$ 800,00. Considere apenas essas despesas. Qual conclusão numérica está correta?",
+      "correct": "B custa R$ 600,00 a menos que A.",
+      "why": "A custa R$ 4.200,00; B custa R$ 3.600,00. A economia de B é R$ 600,00; a decisão final ainda depende das condições comerciais.",
+      "rule": "custo A − custo B",
+      "input": [
+        6,
+        70000,
+        4,
+        800
+      ],
+      "expected": [
+        600
+      ],
+      "actual": [
+        600
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-010",
+      "module": "2",
+      "topic": "Orçamento por período",
+      "stem": "Uma unidade de uma confecção planeja três meses de vendas: R$ 25.000,00, R$ 35.000,00 e R$ 45.000,00. O aluguel administrativo mensal é R$ 3.000,00, a comissão é 5% e haverá uma única campanha de R$ 1.200,00 no segundo mês. Qual o total de despesas do trimestre?",
+      "correct": "R$ 15.450,00",
+      "why": "Some três aluguéis (R$ 9.000,00), uma campanha (R$ 1.200,00) e 5% das receitas (R$ 5.250,00). Total R$ 15.450,00.",
+      "rule": "comissão trimestral + 3 aluguéis + campanha",
+      "input": [
+        25000,
+        35000,
+        45000,
+        3000,
+        5,
+        1200
+      ],
+      "expected": [
+        15450
+      ],
+      "actual": [
+        15450
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-012",
+      "module": "2",
+      "topic": "Comparação de alternativas",
+      "stem": "Em uma empresa de embalagens, o plano comercial A prevê comissão de 6% sobre receita de R$ 80.000,00. O plano B prevê 4% sobre a mesma receita mais taxa fixa de R$ 900,00. Considere apenas essas despesas. Qual conclusão numérica está correta?",
+      "correct": "B custa R$ 700,00 a menos que A.",
+      "why": "A custa R$ 4.800,00; B custa R$ 4.100,00. A economia de B é R$ 700,00; a decisão final ainda depende das condições comerciais.",
+      "rule": "custo A − custo B",
+      "input": [
+        6,
+        80000,
+        4,
+        900
+      ],
+      "expected": [
+        700
+      ],
+      "actual": [
+        700
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-014",
+      "module": "2",
+      "topic": "Limite de despesas",
+      "stem": "A gerência de uma loja de móveis define limite de R$ 12.600,00 para despesas fixas e comissão. A parcela fixa é R$ 7.000,00 e a comissão é 8% da receita. Mantidas essas condições, qual é a maior receita compatível com esse limite de despesas?",
+      "correct": "R$ 70.000,00",
+      "why": "A parcela disponível para comissão é R$ 5.600,00; dividida por 0.08, corresponde a R$ 70.000,00. Trata-se de limite de despesas, não de meta de lucro.",
+      "rule": "(limite − fixas) / taxa",
+      "input": [
+        12600,
+        7000,
+        8
+      ],
+      "expected": [
+        70000
+      ],
+      "actual": [
+        70000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-017",
+      "module": "2",
+      "topic": "Limite de despesas",
+      "stem": "A gerência de uma papelaria define limite de R$ 6.000,00 para despesas fixas e comissão. A parcela fixa é R$ 4.000,00 e a comissão é 5% da receita. Mantidas essas condições, qual é a maior receita compatível com esse limite de despesas?",
+      "correct": "R$ 40.000,00",
+      "why": "A parcela disponível para comissão é R$ 2.000,00; dividida por 0.05, corresponde a R$ 40.000,00. Trata-se de limite de despesas, não de meta de lucro.",
+      "rule": "(limite − fixas) / taxa",
+      "input": [
+        6000,
+        4000,
+        5
+      ],
+      "expected": [
+        40000
+      ],
+      "actual": [
+        40000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-023",
+      "module": "2",
+      "topic": "Orçamento por período",
+      "stem": "Uma unidade de uma empresa de embalagens planeja três meses de vendas: R$ 40.000,00, R$ 50.000,00 e R$ 60.000,00. O aluguel administrativo mensal é R$ 4.500,00, a comissão é 5% e haverá uma única campanha de R$ 1.800,00 no segundo mês. Qual o total de despesas do trimestre?",
+      "correct": "R$ 22.800,00",
+      "why": "Some três aluguéis (R$ 13.500,00), uma campanha (R$ 1.800,00) e 5% das receitas (R$ 7.500,00). Total R$ 22.800,00.",
+      "rule": "comissão trimestral + 3 aluguéis + campanha",
+      "input": [
+        40000,
+        50000,
+        60000,
+        4500,
+        5,
+        1800
+      ],
+      "expected": [
+        22800
+      ],
+      "actual": [
+        22800
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-024",
+      "module": "2",
+      "topic": "Comparação de alternativas",
+      "stem": "Em uma distribuidora, o plano comercial A prevê comissão de 6% sobre receita de R$ 60.000,00. O plano B prevê 4% sobre a mesma receita mais taxa fixa de R$ 700,00. Considere apenas essas despesas. Qual conclusão numérica está correta?",
+      "correct": "B custa R$ 500,00 a menos que A.",
+      "why": "A custa R$ 3.600,00; B custa R$ 3.100,00. A economia de B é R$ 500,00; a decisão final ainda depende das condições comerciais.",
+      "rule": "custo A − custo B",
+      "input": [
+        6,
+        60000,
+        4,
+        700
+      ],
+      "expected": [
+        500
+      ],
+      "actual": [
+        500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-027",
+      "module": "2",
+      "topic": "Orçamento por período",
+      "stem": "Uma unidade de uma loja de móveis planeja três meses de vendas: R$ 35.000,00, R$ 45.000,00 e R$ 55.000,00. O aluguel administrativo mensal é R$ 4.000,00, a comissão é 5% e haverá uma única campanha de R$ 1.600,00 no segundo mês. Qual o total de despesas do trimestre?",
+      "correct": "R$ 20.350,00",
+      "why": "Some três aluguéis (R$ 12.000,00), uma campanha (R$ 1.600,00) e 5% das receitas (R$ 6.750,00). Total R$ 20.350,00.",
+      "rule": "comissão trimestral + 3 aluguéis + campanha",
+      "input": [
+        35000,
+        45000,
+        55000,
+        4000,
+        5,
+        1600
+      ],
+      "expected": [
+        20350
+      ],
+      "actual": [
+        20350
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-029",
+      "module": "2",
+      "topic": "Orçamento por período",
+      "stem": "Uma unidade de uma papelaria planeja três meses de vendas: R$ 20.000,00, R$ 30.000,00 e R$ 40.000,00. O aluguel administrativo mensal é R$ 2.500,00, a comissão é 5% e haverá uma única campanha de R$ 1.000,00 no segundo mês. Qual o total de despesas do trimestre?",
+      "correct": "R$ 13.000,00",
+      "why": "Some três aluguéis (R$ 7.500,00), uma campanha (R$ 1.000,00) e 5% das receitas (R$ 4.500,00). Total R$ 13.000,00.",
+      "rule": "comissão trimestral + 3 aluguéis + campanha",
+      "input": [
+        20000,
+        30000,
+        40000,
+        2500,
+        5,
+        1000
+      ],
+      "expected": [
+        13000
+      ],
+      "actual": [
+        13000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-030",
+      "module": "2",
+      "topic": "Orçamento por período",
+      "stem": "Uma unidade de uma distribuidora planeja três meses de vendas: R$ 30.000,00, R$ 40.000,00 e R$ 50.000,00. O aluguel administrativo mensal é R$ 3.500,00, a comissão é 5% e haverá uma única campanha de R$ 1.400,00 no segundo mês. Qual o total de despesas do trimestre?",
+      "correct": "R$ 17.900,00",
+      "why": "Some três aluguéis (R$ 10.500,00), uma campanha (R$ 1.400,00) e 5% das receitas (R$ 6.000,00). Total R$ 17.900,00.",
+      "rule": "comissão trimestral + 3 aluguéis + campanha",
+      "input": [
+        30000,
+        40000,
+        50000,
+        3500,
+        5,
+        1400
+      ],
+      "expected": [
+        17900
+      ],
+      "actual": [
+        17900
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-033",
+      "module": "2",
+      "topic": "Comparação de alternativas",
+      "stem": "Em uma confecção, o plano comercial A prevê comissão de 6% sobre receita de R$ 50.000,00. O plano B prevê 4% sobre a mesma receita mais taxa fixa de R$ 600,00. Considere apenas essas despesas. Qual conclusão numérica está correta?",
+      "correct": "B custa R$ 400,00 a menos que A.",
+      "why": "A custa R$ 3.000,00; B custa R$ 2.600,00. A economia de B é R$ 400,00; a decisão final ainda depende das condições comerciais.",
+      "rule": "custo A − custo B",
+      "input": [
+        6,
+        50000,
+        4,
+        600
+      ],
+      "expected": [
+        400
+      ],
+      "actual": [
+        400
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m3-038",
+      "module": "2",
+      "topic": "Comparação de alternativas",
+      "stem": "Em uma papelaria, o plano comercial A prevê comissão de 6% sobre receita de R$ 40.000,00. O plano B prevê 4% sobre a mesma receita mais taxa fixa de R$ 500,00. Considere apenas essas despesas. Qual conclusão numérica está correta?",
+      "correct": "B custa R$ 300,00 a menos que A.",
+      "why": "A custa R$ 2.400,00; B custa R$ 2.100,00. A economia de B é R$ 300,00; a decisão final ainda depende das condições comerciais.",
+      "rule": "custo A − custo B",
+      "input": [
+        6,
+        40000,
+        4,
+        500
+      ],
+      "expected": [
+        300
+      ],
+      "actual": [
+        300
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-006",
+      "module": "3",
+      "topic": "Separação das categorias",
+      "stem": "Uma fábrica registra no orçamento consumo de matéria-prima R$ 2.500,00, mão de obra de fabricação R$ 3.700,00, publicidade R$ 1.000,00, salário administrativo R$ 1.400,00 e aquisição de máquina de uso continuado R$ 6.000,00. Quais totais correspondem, respectivamente, a custo produtivo, despesa e investimento?",
+      "correct": "R$ 6.200,00; R$ 2.400,00; R$ 6.000,00.",
+      "why": "Custos: matéria-prima e mão de obra produtiva; despesas: publicidade e administração; investimento: aquisição durável da máquina. Totais R$ 6.200,00, R$ 2.400,00, R$ 6.000,00.",
+      "rule": "custos produtivos; despesas; aquisição",
+      "input": [
+        2500,
+        3700,
+        1000,
+        1400,
+        6000
+      ],
+      "expected": [
+        6200,
+        2400,
+        6000
+      ],
+      "actual": [
+        6200,
+        2400,
+        6000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-007",
+      "module": "3",
+      "topic": "Custos nos serviços",
+      "stem": "Uma empresa de manutenção registra R$ 5.800,00 de técnicos aplicados aos contratos, R$ 1.400,00 de peças consumidas, R$ 750,00 de anúncios e R$ 2.300,00 de salários administrativos. O relatório colocou todas as rubricas em despesas. Qual retificação separa os totais segundo a finalidade?",
+      "correct": "R$ 7.200,00; R$ 3.050,00",
+      "why": "Na ordem custo do serviço e despesa, são R$ 7.200,00 (técnicos e peças) e R$ 3.050,00 (anúncios e administração).",
+      "rule": "custos dos serviços; despesas",
+      "input": [
+        5800,
+        1400,
+        750,
+        2300
+      ],
+      "expected": [
+        7200,
+        3050
+      ],
+      "actual": [
+        7200,
+        3050
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-011",
+      "module": "3",
+      "topic": "Custos no comércio",
+      "stem": "Um varejo prevê aquisição de mercadorias para revenda de R$ 5.800,00, comissão comercial de R$ 1.100,00, telefone administrativo de R$ 1.500,00 e mobiliário durável de R$ 4.200,00. Na classificação gerencial estudada, qual total pertence ao grupo de despesas administrativas e comerciais?",
+      "correct": "R$ 2.600,00",
+      "why": "Comissão e telefone administrativo somam R$ 2.600,00. Mercadorias relacionam-se a custos; mobiliário durável, a investimento.",
+      "rule": "comissão + telefone",
+      "input": [
+        5800,
+        1100,
+        1500,
+        4200
+      ],
+      "expected": [
+        2600
+      ],
+      "actual": [
+        2600
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-013",
+      "module": "3",
+      "topic": "Critério de finalidade",
+      "stem": "Uma empresa de serviços tem folha de técnicos diretamente envolvidos nos contratos de R$ 7.500,00, folha de apoio administrativo de R$ 3.100,00, peças utilizadas nos serviços de R$ 1.800,00 e publicidade de R$ 1.100,00. O relatório inicial agrupou toda a folha como despesa. Qual valor deve ser transferido dessa rubrica para o custo direto dos serviços?",
+      "correct": "R$ 7.500,00",
+      "why": "O erro está na folha dos técnicos, de R$ 7.500,00. As peças também são custo, mas não fazem parte da folha que precisa ser reclassificada.",
+      "rule": "folha diretamente aplicada",
+      "input": [
+        7500,
+        3100,
+        1800,
+        1100
+      ],
+      "expected": [
+        7500
+      ],
+      "actual": [
+        7500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-014",
+      "module": "3",
+      "topic": "Critério de finalidade",
+      "stem": "Uma empresa de serviços tem folha de técnicos diretamente envolvidos nos contratos de R$ 8.000,00, folha de apoio administrativo de R$ 3.300,00, peças utilizadas nos serviços de R$ 1.900,00 e publicidade de R$ 1.200,00. O relatório inicial agrupou toda a folha como despesa. Qual valor deve ser transferido dessa rubrica para o custo direto dos serviços?",
+      "correct": "R$ 8.000,00",
+      "why": "O erro está na folha dos técnicos, de R$ 8.000,00. As peças também são custo, mas não fazem parte da folha que precisa ser reclassificada.",
+      "rule": "folha diretamente aplicada",
+      "input": [
+        8000,
+        3300,
+        1900,
+        1200
+      ],
+      "expected": [
+        8000
+      ],
+      "actual": [
+        8000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-015",
+      "module": "3",
+      "topic": "Custos no comércio",
+      "stem": "Um varejo prevê aquisição de mercadorias para revenda de R$ 5.200,00, comissão comercial de R$ 1.000,00, telefone administrativo de R$ 1.300,00 e mobiliário durável de R$ 3.800,00. Na classificação gerencial estudada, qual total pertence ao grupo de despesas administrativas e comerciais?",
+      "correct": "R$ 2.300,00",
+      "why": "Comissão e telefone administrativo somam R$ 2.300,00. Mercadorias relacionam-se a custos; mobiliário durável, a investimento.",
+      "rule": "comissão + telefone",
+      "input": [
+        5200,
+        1000,
+        1300,
+        3800
+      ],
+      "expected": [
+        2300
+      ],
+      "actual": [
+        2300
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-016",
+      "module": "3",
+      "topic": "Custos no comércio",
+      "stem": "Um varejo prevê aquisição de mercadorias para revenda de R$ 6.400,00, comissão comercial de R$ 1.200,00, telefone administrativo de R$ 1.700,00 e mobiliário durável de R$ 4.600,00. Na classificação gerencial estudada, qual total pertence ao grupo de despesas administrativas e comerciais?",
+      "correct": "R$ 2.900,00",
+      "why": "Comissão e telefone administrativo somam R$ 2.900,00. Mercadorias relacionam-se a custos; mobiliário durável, a investimento.",
+      "rule": "comissão + telefone",
+      "input": [
+        6400,
+        1200,
+        1700,
+        4600
+      ],
+      "expected": [
+        2900
+      ],
+      "actual": [
+        2900
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-017",
+      "module": "3",
+      "topic": "Separação das categorias",
+      "stem": "Uma fábrica registra no orçamento consumo de matéria-prima R$ 3.000,00, mão de obra de fabricação R$ 4.400,00, publicidade R$ 1.100,00, salário administrativo R$ 1.600,00 e aquisição de máquina de uso continuado R$ 7.000,00. Quais totais correspondem, respectivamente, a custo produtivo, despesa e investimento?",
+      "correct": "R$ 7.400,00; R$ 2.700,00; R$ 7.000,00.",
+      "why": "Custos: matéria-prima e mão de obra produtiva; despesas: publicidade e administração; investimento: aquisição durável da máquina. Totais R$ 7.400,00, R$ 2.700,00, R$ 7.000,00.",
+      "rule": "custos produtivos; despesas; aquisição",
+      "input": [
+        3000,
+        4400,
+        1100,
+        1600,
+        7000
+      ],
+      "expected": [
+        7400,
+        2700,
+        7000
+      ],
+      "actual": [
+        7400,
+        2700,
+        7000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-019",
+      "module": "3",
+      "topic": "Separação das categorias",
+      "stem": "Uma fábrica registra no orçamento consumo de matéria-prima R$ 3.500,00, mão de obra de fabricação R$ 5.100,00, publicidade R$ 1.200,00, salário administrativo R$ 1.800,00 e aquisição de máquina de uso continuado R$ 8.000,00. Quais totais correspondem, respectivamente, a custo produtivo, despesa e investimento?",
+      "correct": "R$ 8.600,00; R$ 3.000,00; R$ 8.000,00.",
+      "why": "Custos: matéria-prima e mão de obra produtiva; despesas: publicidade e administração; investimento: aquisição durável da máquina. Totais R$ 8.600,00, R$ 3.000,00, R$ 8.000,00.",
+      "rule": "custos produtivos; despesas; aquisição",
+      "input": [
+        3500,
+        5100,
+        1200,
+        1800,
+        8000
+      ],
+      "expected": [
+        8600,
+        3000,
+        8000
+      ],
+      "actual": [
+        8600,
+        3000,
+        8000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-022",
+      "module": "3",
+      "topic": "Custos nos serviços",
+      "stem": "Uma empresa de manutenção registra R$ 5.000,00 de técnicos aplicados aos contratos, R$ 1.200,00 de peças consumidas, R$ 600,00 de anúncios e R$ 2.000,00 de salários administrativos. O relatório colocou todas as rubricas em despesas. Qual retificação separa os totais segundo a finalidade?",
+      "correct": "R$ 6.200,00; R$ 2.600,00",
+      "why": "Na ordem custo do serviço e despesa, são R$ 6.200,00 (técnicos e peças) e R$ 2.600,00 (anúncios e administração).",
+      "rule": "custos dos serviços; despesas",
+      "input": [
+        5000,
+        1200,
+        600,
+        2000
+      ],
+      "expected": [
+        6200,
+        2600
+      ],
+      "actual": [
+        6200,
+        2600
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-024",
+      "module": "3",
+      "topic": "Separação das categorias",
+      "stem": "Uma fábrica registra no orçamento consumo de matéria-prima R$ 4.000,00, mão de obra de fabricação R$ 5.800,00, publicidade R$ 1.300,00, salário administrativo R$ 2.000,00 e aquisição de máquina de uso continuado R$ 9.000,00. Quais totais correspondem, respectivamente, a custo produtivo, despesa e investimento?",
+      "correct": "R$ 9.800,00; R$ 3.300,00; R$ 9.000,00.",
+      "why": "Custos: matéria-prima e mão de obra produtiva; despesas: publicidade e administração; investimento: aquisição durável da máquina. Totais R$ 9.800,00, R$ 3.300,00, R$ 9.000,00.",
+      "rule": "custos produtivos; despesas; aquisição",
+      "input": [
+        4000,
+        5800,
+        1300,
+        2000,
+        9000
+      ],
+      "expected": [
+        9800,
+        3300,
+        9000
+      ],
+      "actual": [
+        9800,
+        3300,
+        9000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-026",
+      "module": "3",
+      "topic": "Custos no comércio",
+      "stem": "Um varejo prevê aquisição de mercadorias para revenda de R$ 4.000,00, comissão comercial de R$ 800,00, telefone administrativo de R$ 900,00 e mobiliário durável de R$ 3.000,00. Na classificação gerencial estudada, qual total pertence ao grupo de despesas administrativas e comerciais?",
+      "correct": "R$ 1.700,00",
+      "why": "Comissão e telefone administrativo somam R$ 1.700,00. Mercadorias relacionam-se a custos; mobiliário durável, a investimento.",
+      "rule": "comissão + telefone",
+      "input": [
+        4000,
+        800,
+        900,
+        3000
+      ],
+      "expected": [
+        1700
+      ],
+      "actual": [
+        1700
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-027",
+      "module": "3",
+      "topic": "Critério de finalidade",
+      "stem": "Uma empresa de serviços tem folha de técnicos diretamente envolvidos nos contratos de R$ 7.000,00, folha de apoio administrativo de R$ 2.900,00, peças utilizadas nos serviços de R$ 1.700,00 e publicidade de R$ 1.000,00. O relatório inicial agrupou toda a folha como despesa. Qual valor deve ser transferido dessa rubrica para o custo direto dos serviços?",
+      "correct": "R$ 7.000,00",
+      "why": "O erro está na folha dos técnicos, de R$ 7.000,00. As peças também são custo, mas não fazem parte da folha que precisa ser reclassificada.",
+      "rule": "folha diretamente aplicada",
+      "input": [
+        7000,
+        2900,
+        1700,
+        1000
+      ],
+      "expected": [
+        7000
+      ],
+      "actual": [
+        7000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-028",
+      "module": "3",
+      "topic": "Separação das categorias",
+      "stem": "Uma fábrica registra no orçamento consumo de matéria-prima R$ 2.000,00, mão de obra de fabricação R$ 3.000,00, publicidade R$ 900,00, salário administrativo R$ 1.200,00 e aquisição de máquina de uso continuado R$ 5.000,00. Quais totais correspondem, respectivamente, a custo produtivo, despesa e investimento?",
+      "correct": "R$ 5.000,00; R$ 2.100,00; R$ 5.000,00.",
+      "why": "Custos: matéria-prima e mão de obra produtiva; despesas: publicidade e administração; investimento: aquisição durável da máquina. Totais R$ 5.000,00, R$ 2.100,00, R$ 5.000,00.",
+      "rule": "custos produtivos; despesas; aquisição",
+      "input": [
+        2000,
+        3000,
+        900,
+        1200,
+        5000
+      ],
+      "expected": [
+        5000,
+        2100,
+        5000
+      ],
+      "actual": [
+        5000,
+        2100,
+        5000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-032",
+      "module": "3",
+      "topic": "Custos nos serviços",
+      "stem": "Uma empresa de manutenção registra R$ 7.400,00 de técnicos aplicados aos contratos, R$ 1.800,00 de peças consumidas, R$ 1.050,00 de anúncios e R$ 2.900,00 de salários administrativos. O relatório colocou todas as rubricas em despesas. Qual retificação separa os totais segundo a finalidade?",
+      "correct": "R$ 9.200,00; R$ 3.950,00",
+      "why": "Na ordem custo do serviço e despesa, são R$ 9.200,00 (técnicos e peças) e R$ 3.950,00 (anúncios e administração).",
+      "rule": "custos dos serviços; despesas",
+      "input": [
+        7400,
+        1800,
+        1050,
+        2900
+      ],
+      "expected": [
+        9200,
+        3950
+      ],
+      "actual": [
+        9200,
+        3950
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-034",
+      "module": "3",
+      "topic": "Custos no comércio",
+      "stem": "Um varejo prevê aquisição de mercadorias para revenda de R$ 4.600,00, comissão comercial de R$ 900,00, telefone administrativo de R$ 1.100,00 e mobiliário durável de R$ 3.400,00. Na classificação gerencial estudada, qual total pertence ao grupo de despesas administrativas e comerciais?",
+      "correct": "R$ 2.000,00",
+      "why": "Comissão e telefone administrativo somam R$ 2.000,00. Mercadorias relacionam-se a custos; mobiliário durável, a investimento.",
+      "rule": "comissão + telefone",
+      "input": [
+        4600,
+        900,
+        1100,
+        3400
+      ],
+      "expected": [
+        2000
+      ],
+      "actual": [
+        2000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-035",
+      "module": "3",
+      "topic": "Custos nos serviços",
+      "stem": "Uma empresa de manutenção registra R$ 8.200,00 de técnicos aplicados aos contratos, R$ 2.000,00 de peças consumidas, R$ 1.200,00 de anúncios e R$ 3.200,00 de salários administrativos. O relatório colocou todas as rubricas em despesas. Qual retificação separa os totais segundo a finalidade?",
+      "correct": "R$ 10.200,00; R$ 4.400,00",
+      "why": "Na ordem custo do serviço e despesa, são R$ 10.200,00 (técnicos e peças) e R$ 4.400,00 (anúncios e administração).",
+      "rule": "custos dos serviços; despesas",
+      "input": [
+        8200,
+        2000,
+        1200,
+        3200
+      ],
+      "expected": [
+        10200,
+        4400
+      ],
+      "actual": [
+        10200,
+        4400
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m4-037",
+      "module": "3",
+      "topic": "Custos nos serviços",
+      "stem": "Uma empresa de manutenção registra R$ 6.600,00 de técnicos aplicados aos contratos, R$ 1.600,00 de peças consumidas, R$ 900,00 de anúncios e R$ 2.600,00 de salários administrativos. O relatório colocou todas as rubricas em despesas. Qual retificação separa os totais segundo a finalidade?",
+      "correct": "R$ 8.200,00; R$ 3.500,00",
+      "why": "Na ordem custo do serviço e despesa, são R$ 8.200,00 (técnicos e peças) e R$ 3.500,00 (anúncios e administração).",
+      "rule": "custos dos serviços; despesas",
+      "input": [
+        6600,
+        1600,
+        900,
+        2600
+      ],
+      "expected": [
+        8200,
+        3500
+      ],
+      "actual": [
+        8200,
+        3500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-005",
+      "module": "4",
+      "topic": "Elaboração do OBZ",
+      "stem": "Na Alfa, marketing (R$ 80 mil) e viagens (R$ 45 mil) são revistos para R$ 74.000,00 e R$ 33.000,00; as outras quatro rubricas somam R$ 185 mil. Qual avaliação deve constar da proposta ao conselho?",
+      "correct": "Total de R$ 292.000,00; a aprovação ainda exige justificativas das rubricas.",
+      "why": "Some R$ 74.000,00 + R$ 33.000,00 + R$ 185 mil = R$ 292.000,00. O respeito ao limite não substitui análise das necessidades.",
+      "rule": "soma das rubricas revistas e demais",
+      "input": [
+        80,
+        45,
+        74000,
+        33000,
+        185
+      ],
+      "expected": [
+        292000
+      ],
+      "actual": [
+        292000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-006",
+      "module": "4",
+      "topic": "Comparação de alternativas",
+      "stem": "Uma rubrica de assinatura de software em uma proposta de OBZ custa R$ 43.000,00. Uma solução alternativa comprovadamente atende às mesmas necessidades por R$ 29.000,00 anuais, mais R$ 4.000,00 de implantação no primeiro ano. Qual decisão é financeiramente fundamentada para esse primeiro ano?",
+      "correct": "Avaliar a substituição com economia de R$ 10.000,00.",
+      "why": "A alternativa custa R$ 33.000,00 no primeiro ano. A economia comparável é R$ 10.000,00 e a equivalência funcional está dada no enunciado.",
+      "rule": "economia no primeiro ano",
+      "input": [
+        43000,
+        29000,
+        4000
+      ],
+      "expected": [
+        10000
+      ],
+      "actual": [
+        10000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-012",
+      "module": "4",
+      "topic": "Elaboração do OBZ",
+      "stem": "Na Alfa, marketing (R$ 80 mil) e viagens (R$ 45 mil) são revistos para R$ 71.000,00 e R$ 31.000,00; as outras quatro rubricas somam R$ 185 mil. Qual avaliação deve constar da proposta ao conselho?",
+      "correct": "Total de R$ 287.000,00; a aprovação ainda exige justificativas das rubricas.",
+      "why": "Some R$ 71.000,00 + R$ 31.000,00 + R$ 185 mil = R$ 287.000,00. O respeito ao limite não substitui análise das necessidades.",
+      "rule": "soma das rubricas revistas e demais",
+      "input": [
+        80,
+        45,
+        71000,
+        31000,
+        185
+      ],
+      "expected": [
+        287000
+      ],
+      "actual": [
+        287000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-013",
+      "module": "4",
+      "topic": "Priorização sob limite",
+      "stem": "A Alfa apresenta proposta de R$ 314.000,00 antes da decisão sobre três ajustes independentes. A análise demonstrou que somente a alternativa A preserva o atendimento: A reduz R$ 16.000,00 em viagens substituíveis; B reduz R$ 12.000,00 em contratos necessários; C reduz R$ 22.000,00 em treinamento essencial. Se for necessário escolher um único ajuste, qual decisão atende ao teto de R$ 300 mil e à necessidade demonstrada?",
+      "correct": "Adotar A, com total de R$ 298.000,00.",
+      "why": "A atende simultaneamente às condições: total R$ 298.000,00, abaixo do teto, e preservação do atendimento. Cortar mais não torna C superior quando sacrifica necessidade essencial.",
+      "rule": "proposta − redução A; conferir teto",
+      "input": [
+        314000,
+        16000,
+        12000,
+        22000,
+        300
+      ],
+      "expected": [
+        298000
+      ],
+      "actual": [
+        298000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-015",
+      "module": "4",
+      "topic": "Teto e economia",
+      "stem": "No caso Alfa, o total anterior é R$ 310 mil e o teto é R$ 300 mil. Uma proposta hipotética reduz viagens em R$ 10.000,00 e eventos em R$ 10.000,00, mantendo as demais rubricas após análise. Quais são, respectivamente, economia frente ao histórico e folga diante do teto?",
+      "correct": "R$ 20.000,00; R$ 10.000,00",
+      "why": "O novo total é R$ 290.000,00. Economia = R$ 20.000,00; folga = R$ 10.000,00. São referências diferentes.",
+      "rule": "economia; folga",
+      "input": [
+        310,
+        300,
+        10000,
+        10000
+      ],
+      "expected": [
+        20000,
+        10000
+      ],
+      "actual": [
+        20000,
+        10000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-017",
+      "module": "4",
+      "topic": "Elaboração do OBZ",
+      "stem": "Na Alfa, marketing (R$ 80 mil) e viagens (R$ 45 mil) são revistos para R$ 65.000,00 e R$ 27.000,00; as outras quatro rubricas somam R$ 185 mil. Qual avaliação deve constar da proposta ao conselho?",
+      "correct": "Total de R$ 277.000,00; a aprovação ainda exige justificativas das rubricas.",
+      "why": "Some R$ 65.000,00 + R$ 27.000,00 + R$ 185 mil = R$ 277.000,00. O respeito ao limite não substitui análise das necessidades.",
+      "rule": "soma das rubricas revistas e demais",
+      "input": [
+        80,
+        45,
+        65000,
+        27000,
+        185
+      ],
+      "expected": [
+        277000
+      ],
+      "actual": [
+        277000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-021",
+      "module": "4",
+      "topic": "Teto e economia",
+      "stem": "No caso Alfa, o total anterior é R$ 310 mil e o teto é R$ 300 mil. Uma proposta hipotética reduz viagens em R$ 16.000,00 e eventos em R$ 13.000,00, mantendo as demais rubricas após análise. Quais são, respectivamente, economia frente ao histórico e folga diante do teto?",
+      "correct": "R$ 29.000,00; R$ 19.000,00",
+      "why": "O novo total é R$ 281.000,00. Economia = R$ 29.000,00; folga = R$ 19.000,00. São referências diferentes.",
+      "rule": "economia; folga",
+      "input": [
+        310,
+        300,
+        16000,
+        13000
+      ],
+      "expected": [
+        29000,
+        19000
+      ],
+      "actual": [
+        29000,
+        19000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-024",
+      "module": "4",
+      "topic": "Comparação de alternativas",
+      "stem": "Uma rubrica de assinatura de software em uma proposta de OBZ custa R$ 41.000,00. Uma solução alternativa comprovadamente atende às mesmas necessidades por R$ 28.000,00 anuais, mais R$ 3.500,00 de implantação no primeiro ano. Qual decisão é financeiramente fundamentada para esse primeiro ano?",
+      "correct": "Avaliar a substituição com economia de R$ 9.500,00.",
+      "why": "A alternativa custa R$ 31.500,00 no primeiro ano. A economia comparável é R$ 9.500,00 e a equivalência funcional está dada no enunciado.",
+      "rule": "economia no primeiro ano",
+      "input": [
+        41000,
+        28000,
+        3500
+      ],
+      "expected": [
+        9500
+      ],
+      "actual": [
+        9500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-026",
+      "module": "4",
+      "topic": "Priorização sob limite",
+      "stem": "A Alfa apresenta proposta de R$ 308.000,00 antes da decisão sobre três ajustes independentes. A análise demonstrou que somente a alternativa A preserva o atendimento: A reduz R$ 10.000,00 em viagens substituíveis; B reduz R$ 6.000,00 em contratos necessários; C reduz R$ 16.000,00 em treinamento essencial. Se for necessário escolher um único ajuste, qual decisão atende ao teto de R$ 300 mil e à necessidade demonstrada?",
+      "correct": "Adotar A, com total de R$ 298.000,00.",
+      "why": "A atende simultaneamente às condições: total R$ 298.000,00, abaixo do teto, e preservação do atendimento. Cortar mais não torna C superior quando sacrifica necessidade essencial.",
+      "rule": "proposta − redução A; conferir teto",
+      "input": [
+        308000,
+        10000,
+        6000,
+        16000,
+        300
+      ],
+      "expected": [
+        298000
+      ],
+      "actual": [
+        298000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-027",
+      "module": "4",
+      "topic": "Comparação de alternativas",
+      "stem": "Uma rubrica de assinatura de software em uma proposta de OBZ custa R$ 35.000,00. Uma solução alternativa comprovadamente atende às mesmas necessidades por R$ 25.000,00 anuais, mais R$ 2.000,00 de implantação no primeiro ano. Qual decisão é financeiramente fundamentada para esse primeiro ano?",
+      "correct": "Avaliar a substituição com economia de R$ 8.000,00.",
+      "why": "A alternativa custa R$ 27.000,00 no primeiro ano. A economia comparável é R$ 8.000,00 e a equivalência funcional está dada no enunciado.",
+      "rule": "economia no primeiro ano",
+      "input": [
+        35000,
+        25000,
+        2000
+      ],
+      "expected": [
+        8000
+      ],
+      "actual": [
+        8000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-028",
+      "module": "4",
+      "topic": "Teto e economia",
+      "stem": "No caso Alfa, o total anterior é R$ 310 mil e o teto é R$ 300 mil. Uma proposta hipotética reduz viagens em R$ 12.000,00 e eventos em R$ 11.000,00, mantendo as demais rubricas após análise. Quais são, respectivamente, economia frente ao histórico e folga diante do teto?",
+      "correct": "R$ 23.000,00; R$ 13.000,00",
+      "why": "O novo total é R$ 287.000,00. Economia = R$ 23.000,00; folga = R$ 13.000,00. São referências diferentes.",
+      "rule": "economia; folga",
+      "input": [
+        310,
+        300,
+        12000,
+        11000
+      ],
+      "expected": [
+        23000,
+        13000
+      ],
+      "actual": [
+        23000,
+        13000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-029",
+      "module": "4",
+      "topic": "Teto e economia",
+      "stem": "No caso Alfa, o total anterior é R$ 310 mil e o teto é R$ 300 mil. Uma proposta hipotética reduz viagens em R$ 14.000,00 e eventos em R$ 12.000,00, mantendo as demais rubricas após análise. Quais são, respectivamente, economia frente ao histórico e folga diante do teto?",
+      "correct": "R$ 26.000,00; R$ 16.000,00",
+      "why": "O novo total é R$ 284.000,00. Economia = R$ 26.000,00; folga = R$ 16.000,00. São referências diferentes.",
+      "rule": "economia; folga",
+      "input": [
+        310,
+        300,
+        14000,
+        12000
+      ],
+      "expected": [
+        26000,
+        16000
+      ],
+      "actual": [
+        26000,
+        16000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-030",
+      "module": "4",
+      "topic": "Priorização sob limite",
+      "stem": "A Alfa apresenta proposta de R$ 311.000,00 antes da decisão sobre três ajustes independentes. A análise demonstrou que somente a alternativa A preserva o atendimento: A reduz R$ 13.000,00 em viagens substituíveis; B reduz R$ 9.000,00 em contratos necessários; C reduz R$ 19.000,00 em treinamento essencial. Se for necessário escolher um único ajuste, qual decisão atende ao teto de R$ 300 mil e à necessidade demonstrada?",
+      "correct": "Adotar A, com total de R$ 298.000,00.",
+      "why": "A atende simultaneamente às condições: total R$ 298.000,00, abaixo do teto, e preservação do atendimento. Cortar mais não torna C superior quando sacrifica necessidade essencial.",
+      "rule": "proposta − redução A; conferir teto",
+      "input": [
+        311000,
+        13000,
+        9000,
+        19000,
+        300
+      ],
+      "expected": [
+        298000
+      ],
+      "actual": [
+        298000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-031",
+      "module": "4",
+      "topic": "Elaboração do OBZ",
+      "stem": "Na Alfa, marketing (R$ 80 mil) e viagens (R$ 45 mil) são revistos para R$ 68.000,00 e R$ 29.000,00; as outras quatro rubricas somam R$ 185 mil. Qual avaliação deve constar da proposta ao conselho?",
+      "correct": "Total de R$ 282.000,00; a aprovação ainda exige justificativas das rubricas.",
+      "why": "Some R$ 68.000,00 + R$ 29.000,00 + R$ 185 mil = R$ 282.000,00. O respeito ao limite não substitui análise das necessidades.",
+      "rule": "soma das rubricas revistas e demais",
+      "input": [
+        80,
+        45,
+        68000,
+        29000,
+        185
+      ],
+      "expected": [
+        282000
+      ],
+      "actual": [
+        282000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-032",
+      "module": "4",
+      "topic": "Elaboração do OBZ",
+      "stem": "Na Alfa, marketing (R$ 80 mil) e viagens (R$ 45 mil) são revistos para R$ 77.000,00 e R$ 35.000,00; as outras quatro rubricas somam R$ 185 mil. Qual avaliação deve constar da proposta ao conselho?",
+      "correct": "Total de R$ 297.000,00; a aprovação ainda exige justificativas das rubricas.",
+      "why": "Some R$ 77.000,00 + R$ 35.000,00 + R$ 185 mil = R$ 297.000,00. O respeito ao limite não substitui análise das necessidades.",
+      "rule": "soma das rubricas revistas e demais",
+      "input": [
+        80,
+        45,
+        77000,
+        35000,
+        185
+      ],
+      "expected": [
+        297000
+      ],
+      "actual": [
+        297000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-035",
+      "module": "4",
+      "topic": "Teto e economia",
+      "stem": "No caso Alfa, o total anterior é R$ 310 mil e o teto é R$ 300 mil. Uma proposta hipotética reduz viagens em R$ 8.000,00 e eventos em R$ 9.000,00, mantendo as demais rubricas após análise. Quais são, respectivamente, economia frente ao histórico e folga diante do teto?",
+      "correct": "R$ 17.000,00; R$ 7.000,00",
+      "why": "O novo total é R$ 293.000,00. Economia = R$ 17.000,00; folga = R$ 7.000,00. São referências diferentes.",
+      "rule": "economia; folga",
+      "input": [
+        310,
+        300,
+        8000,
+        9000
+      ],
+      "expected": [
+        17000,
+        7000
+      ],
+      "actual": [
+        17000,
+        7000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-036",
+      "module": "4",
+      "topic": "Priorização sob limite",
+      "stem": "A Alfa apresenta proposta de R$ 317.000,00 antes da decisão sobre três ajustes independentes. A análise demonstrou que somente a alternativa A preserva o atendimento: A reduz R$ 19.000,00 em viagens substituíveis; B reduz R$ 15.000,00 em contratos necessários; C reduz R$ 25.000,00 em treinamento essencial. Se for necessário escolher um único ajuste, qual decisão atende ao teto de R$ 300 mil e à necessidade demonstrada?",
+      "correct": "Adotar A, com total de R$ 298.000,00.",
+      "why": "A atende simultaneamente às condições: total R$ 298.000,00, abaixo do teto, e preservação do atendimento. Cortar mais não torna C superior quando sacrifica necessidade essencial.",
+      "rule": "proposta − redução A; conferir teto",
+      "input": [
+        317000,
+        19000,
+        15000,
+        25000,
+        300
+      ],
+      "expected": [
+        298000
+      ],
+      "actual": [
+        298000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-037",
+      "module": "4",
+      "topic": "Comparação de alternativas",
+      "stem": "Uma rubrica de assinatura de software em uma proposta de OBZ custa R$ 37.000,00. Uma solução alternativa comprovadamente atende às mesmas necessidades por R$ 26.000,00 anuais, mais R$ 2.500,00 de implantação no primeiro ano. Qual decisão é financeiramente fundamentada para esse primeiro ano?",
+      "correct": "Avaliar a substituição com economia de R$ 8.500,00.",
+      "why": "A alternativa custa R$ 28.500,00 no primeiro ano. A economia comparável é R$ 8.500,00 e a equivalência funcional está dada no enunciado.",
+      "rule": "economia no primeiro ano",
+      "input": [
+        37000,
+        26000,
+        2500
+      ],
+      "expected": [
+        8500
+      ],
+      "actual": [
+        8500
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-038",
+      "module": "4",
+      "topic": "Comparação de alternativas",
+      "stem": "Uma rubrica de assinatura de software em uma proposta de OBZ custa R$ 39.000,00. Uma solução alternativa comprovadamente atende às mesmas necessidades por R$ 27.000,00 anuais, mais R$ 3.000,00 de implantação no primeiro ano. Qual decisão é financeiramente fundamentada para esse primeiro ano?",
+      "correct": "Avaliar a substituição com economia de R$ 9.000,00.",
+      "why": "A alternativa custa R$ 30.000,00 no primeiro ano. A economia comparável é R$ 9.000,00 e a equivalência funcional está dada no enunciado.",
+      "rule": "economia no primeiro ano",
+      "input": [
+        39000,
+        27000,
+        3000
+      ],
+      "expected": [
+        9000
+      ],
+      "actual": [
+        9000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m5-039",
+      "module": "4",
+      "topic": "Priorização sob limite",
+      "stem": "A Alfa apresenta proposta de R$ 305.000,00 antes da decisão sobre três ajustes independentes. A análise demonstrou que somente a alternativa A preserva o atendimento: A reduz R$ 7.000,00 em viagens substituíveis; B reduz R$ 3.000,00 em contratos necessários; C reduz R$ 13.000,00 em treinamento essencial. Se for necessário escolher um único ajuste, qual decisão atende ao teto de R$ 300 mil e à necessidade demonstrada?",
+      "correct": "Adotar A, com total de R$ 298.000,00.",
+      "why": "A atende simultaneamente às condições: total R$ 298.000,00, abaixo do teto, e preservação do atendimento. Cortar mais não torna C superior quando sacrifica necessidade essencial.",
+      "rule": "proposta − redução A; conferir teto",
+      "input": [
+        305000,
+        7000,
+        3000,
+        13000,
+        300
+      ],
+      "expected": [
+        298000
+      ],
+      "actual": [
+        298000
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m6-008",
+      "module": "5",
+      "topic": "Depreciação por período",
+      "stem": "Uma empresa prevê equipamento de R$ 9.600,00, com taxa anual de 10% no modelo simplificado da aula. Para fins do exercício, considere 6 meses completos de depreciação no primeiro período. Quais são o valor de aquisição e a depreciação desses meses?",
+      "correct": "R$ 9.600,00; R$ 480,00",
+      "why": "A aquisição permanece R$ 9.600,00. Depreciação anual R$ 960,00, mensal R$ 80,00, em 6 meses R$ 480,00.",
+      "rule": "aquisição; depreciação proporcional",
+      "input": [
+        9600,
+        10,
+        6
+      ],
+      "expected": [
+        9600,
+        480
+      ],
+      "actual": [
+        9600,
+        480
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-enade-r1-m6-016",
+      "module": "5",
+      "topic": "Depreciação por período",
+      "stem": "Uma empresa prevê equipamento de R$ 7.200,00, com taxa anual de 10% no modelo simplificado da aula. Para fins do exercício, considere 4 meses completos de depreciação no primeiro período. Quais são o valor de aquisição e a depreciação desses meses?",
+      "correct": "R$ 7.200,00; R$ 240,00",
+      "why": "A aquisição permanece R$ 7.200,00. Depreciação anual R$ 720,00, mensal R$ 60,00, em 4 meses R$ 240,00.",
+      "rule": "aquisição; depreciação proporcional",
+      "input": [
+        7200,
+        10,
+        4
+      ],
+      "expected": [
+        7200,
+        240
+      ],
+      "actual": [
+        7200,
+        240
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-obz-caso-r3-004",
+      "module": "4",
+      "topic": "Consolidação do orçamento",
+      "stem": "Uma empresa de serviços adotou OBZ e pretende validar o orçamento revisado. O teto é de R$ 170 mil. Os valores anuais estão em R$ mil.\n\nQUADRO DE ANÁLISE\nDespesa | Atual | Proposto\nCapacitação | 40 | 40\nPublicidade | 55 | 45\nViagens | 30 | 20\nSoftwares | 38 | 30\nMateriais | 22 | 15\n\nQual é o total proposto e a margem disponível em relação ao teto?",
+      "correct": "R$ 150 mil e R$ 20 mil.",
+      "why": "A soma dos valores propostos é 40+45+20+30+15=150 mil. A margem em relação ao teto é 170−150=20 mil; não deve ser confundida com a economia frente ao orçamento anterior (35 mil).",
+      "rule": "40+45+20+30+15=150; 170−150=20 (mil)",
+      "input": [
+        170,
+        40,
+        40,
+        55,
+        45,
+        30,
+        20,
+        38,
+        30,
+        22,
+        15
+      ],
+      "expected": [
+        150,
+        20
+      ],
+      "actual": [
+        150,
+        20
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-obz-caso-r3-009",
+      "module": "4",
+      "topic": "Economia percentual",
+      "stem": "A empresa Íris revisou suas despesas conforme o quadro. Valores em R$ mil.\n\nQUADRO DE ANÁLISE\nRubrica | Atual | Proposto\nMarketing | 60 | 54\nViagens | 40 | 20\nEventos | 20 | 10\nAssinaturas | 50 | 46\nMateriais | 30 | 30\nTotal | 200 | 160\n\nQual é a redução percentual do orçamento em relação ao valor anterior?",
+      "correct": "20%.",
+      "why": "A economia é de 40 mil (200−160). A redução percentual é 40÷200×100=20%. Dividir por 160 produziria 25%, mas utilizaria a base incorreta.",
+      "rule": "(200−160)/200×100=20%",
+      "input": [
+        60,
+        54,
+        40,
+        20,
+        20,
+        10,
+        50,
+        46,
+        30,
+        30,
+        200,
+        160
+      ],
+      "expected": [
+        20
+      ],
+      "actual": [
+        20
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-obz-caso-r3-013",
+      "module": "4",
+      "topic": "Revisão de proposta acima do teto",
+      "stem": "A Eixo precisa ajustar seu orçamento de OBZ sem comprometer rubricas essenciais. Valores anuais em R$ mil.\n\nQUADRO DE ANÁLISE\nRubrica | Proposto | Mínimo indispensável\nCapacitação | 45 | 45\nPublicidade | 55 | 40\nViagens | 35 | 25\nSoftwares | 60 | 60\nEventos | 20 | 10\n\nO teto é de R$ 200 mil. Qual ajuste isolado permite respeitá-lo exatamente sem violar o mínimo indicado?",
+      "correct": "Reduzir publicidade em R$ 15 mil.",
+      "why": "O total inicial é 215 mil, de modo que a redução necessária é de 15 mil. A publicidade pode cair de 55 para 40; as demais rubricas violariam os mínimos com esse ajuste.",
+      "rule": "45+55+35+60+20=215; reduzir 15 em publicidade até mínimo de 40",
+      "input": [
+        45,
+        45,
+        55,
+        40,
+        35,
+        25,
+        60,
+        60,
+        20,
+        10,
+        200
+      ],
+      "expected": [
+        15
+      ],
+      "actual": [
+        15
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    },
+    {
+      "id": "orc-obz-caso-r3-017",
+      "module": "4",
+      "topic": "Economia por rubrica",
+      "stem": "Uma empresa revisou seu orçamento de quatro despesas, todas em R$ mil.\n\nQUADRO DE ANÁLISE\nRubrica | Atual | Proposto\nEventos | 25 | 10\nViagens | 50 | 30\nLicenças | 80 | 60\nMateriais | 35 | 28\n\nQual rubrica apresenta a maior redução percentual em relação ao seu próprio valor anterior?",
+      "correct": "Eventos, com 60%.",
+      "why": "Eventos: (25−10)/25=60%; viagens: 40%; licenças: 25%; materiais: 20%. O maior corte percentual não é necessariamente a maior economia absoluta.",
+      "rule": "Eventos 15/25=60%, viagens 20/50=40%, licenças 20/80=25%, materiais 7/35=20%",
+      "input": [
+        25,
+        10,
+        50,
+        30,
+        80,
+        60,
+        35,
+        28
+      ],
+      "expected": [
+        60
+      ],
+      "actual": [
+        60
+      ],
+      "result": "RECALCULO_CONCORDANTE"
+    }
+  ],
+  "limitations": [
+    "Validação de resultado numérico por reconhecimento estrito de padrões e quatro verificações de tabelas. Não equivale à auditoria acadêmica integral.",
+    "A direção textual da resposta e a convenção usada também exigem revisão; coincidência numérica isolada não prova correção total.",
+    "Sem alterações de produção."
+  ]
+}
