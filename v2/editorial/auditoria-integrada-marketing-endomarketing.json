@@ -1,0 +1,588 @@
+{
+  "status": "CONFERENCIA_GERAL_ENDOMARKETING_NAO_HOMOLOGAR",
+  "discipline": "Administração de Marketing",
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 80,
+  "concordant": 79,
+  "complementDependent": 1,
+  "supplementaryReferences": [
+    {
+      "reference": "Rafiq, M.; Ahmed, P. K. (2000). Advances in the internal marketing concept: definition, synthesis and extension.",
+      "url": "https://research.monash.edu/en/publications/advances-in-the-internal-marketing-concept-definition-synthesis-a/"
+    },
+    {
+      "reference": "How can internal marketing practices help achieve organizational success? Revista de Administração Pública.",
+      "url": "https://www.scielo.br/j/rap/a/F7CDCshqXBVP5nxZJvwH45w/?format=html"
+    }
+  ],
+  "items": [
+    {
+      "id": "mkt-endo-r2-001",
+      "stem": "Uma rede prepara sua equipe de caixa para explicar as condições de uma nova assinatura. A divulgação ao público ocorrerá na semana seguinte. Qual é a natureza da preparação da equipe?",
+      "correct": "Endomarketing, pois prepara o público interno para executar a estratégia.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Preparar equipe para executar estratégia externa pode integrar marketing interno; preferir o original ao candidato de 5W2H."
+    },
+    {
+      "id": "mkt-endo-r2-002",
+      "stem": "Uma empresa revisa seu plano interno. I. Um canal de dúvidas pode integrar o endomarketing. II. Toda comunicação interna constitui, necessariamente, uma estratégia de endomarketing. III. O RH e a operação podem participar da preparação da entrega. Quais afirmativas estão corretas?",
+      "correct": "I e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I e III verdadeiras, II falsa: comunicação interna isolada não é necessariamente estratégia integrada."
+    },
+    {
+      "id": "mkt-endo-r2-003",
+      "stem": "No relatório de uma empresa, a expressão marketing interno foi definida como um conjunto de ações de articulação da equipe. Um consultor exige que se substitua essa expressão por endomarketing, alegando existir separação universal entre os conceitos. Qual avaliação é adequada?",
+      "correct": "A exigência não se sustenta como regra universal; os termos podem ser empregados em abordagens próximas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "A literatura registra diferentes abordagens, sem regra universal de separação terminológica."
+    },
+    {
+      "id": "mkt-endo-r2-004",
+      "stem": "Uma fábrica envia semanalmente avisos sobre horários. Ao introduzir uma promessa de assistência técnica, decide integrar treinamento, suporte e orientação de vendas. O que distingue a segunda iniciativa dos avisos rotineiros?",
+      "correct": "Articular ações internas à execução da promessa estratégica.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "A segunda iniciativa articula ações internas e entrega da promessa estratégica."
+    },
+    {
+      "id": "mkt-endo-r2-005",
+      "stem": "Marketing esclarece a proposta de valor, RH organiza prática de atendimento, a operação garante capacidade e a liderança acompanha a aplicação. O diretor quer escolher uma única área como responsável por todos os resultados. Qual desenho gerencial é mais consistente?",
+      "correct": "Definir responsáveis por entregas e um mecanismo de coordenação entre áreas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Coordenação interfuncional evita atribuir todos os resultados a uma única área."
+    },
+    {
+      "id": "mkt-endo-r2-006",
+      "stem": "Uma empresa observa práticas de cooperação consolidadas há anos e registra percepções de pressão excessiva durante o último mês. Quais conceitos correspondem, respectivamente, às duas observações?",
+      "correct": "Cultura e clima.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Práticas e valores duradouros se associam à cultura; percepção do ambiente atual ao clima. Conceito organizacional complementar."
+    },
+    {
+      "id": "mkt-endo-r2-007",
+      "stem": "Após uma convenção interna, a organização registra alta presença. A direção conclui que os valores compartilhados mudaram definitivamente. Qual é a interpretação mais adequada?",
+      "correct": "Presença é evidência de participação no evento, não de mudança cultural duradoura.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Comparecimento não comprova mudança cultural."
+    },
+    {
+      "id": "mkt-endo-r2-008",
+      "stem": "Uma pesquisa interna registra satisfação com o horário, mas baixa participação em propostas de melhoria. I. Satisfação e engajamento são conceitos distintos. II. Uma avaliação positiva de uma condição de trabalho prova envolvimento em todas as atividades. III. É pertinente investigar razões da baixa participação. Quais estão corretas?",
+      "correct": "I e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I e III verdadeiras; II falsa, satisfação pontual não demonstra engajamento global."
+    },
+    {
+      "id": "mkt-endo-r2-009",
+      "stem": "Uma equipe deixa de relatar dúvidas porque receia ser criticada publicamente. O gestor pretende aumentar a quantidade de comunicados motivacionais. Qual ação responde mais diretamente à barreira descrita?",
+      "correct": "Criar condições seguras de escuta e devolver encaminhamentos sem exposição desnecessária.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Escuta segura enfrenta barreira identificada; mais comunicados não a resolve necessariamente."
+    },
+    {
+      "id": "mkt-endo-r2-010",
+      "stem": "Uma loja premia exclusivamente o volume vendido. A campanha interna pede orientação responsável sobre limites do produto, mas os atendentes temem perder o prêmio ao explicar esses limites. Qual intervenção é mais coerente?",
+      "correct": "Alinhar incentivos à orientação responsável e acompanhar sua aplicação.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Alinhar incentivos ao comportamento desejado evita conflito com orientação responsável."
+    },
+    {
+      "id": "mkt-endo-r2-011",
+      "stem": "Antes de iniciar um programa interno, uma equipe quer saber por que informações sobre garantia chegam de forma desigual aos turnos. Qual é o primeiro procedimento adequado?",
+      "correct": "Ouvir os turnos e mapear o fluxo das orientações.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Diagnosticar fluxo e ouvir turnos antes de propor intervenção."
+    },
+    {
+      "id": "mkt-endo-r2-012",
+      "stem": "A equipe do turno noturno raramente comparece às reuniões realizadas às 9h, embora os atendentes desejem conhecer a política de devolução. Qual ajuste favorece o alcance da orientação?",
+      "correct": "Oferecer meios de acesso compatíveis com os turnos e verificar a compreensão.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Acesso compatível com horário e avaliação de compreensão."
+    },
+    {
+      "id": "mkt-endo-r2-013",
+      "stem": "Um plano define como objetivo interno \"realizar quatro reuniões\" para resolver orientações divergentes. Qual alteração torna o objetivo mais diretamente ligado ao problema?",
+      "correct": "Reduzir a frequência de orientações divergentes, mantendo as reuniões como possíveis ações.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Distinguir objetivo de resultado e atividade de realização de reuniões."
+    },
+    {
+      "id": "mkt-endo-r2-014",
+      "stem": "A gestão recebe relatos de falhas em três unidades: na primeira faltam instruções, na segunda faltam permissões de acesso ao sistema e na terceira há divergência entre regras locais. Qual programa atende melhor ao diagnóstico?",
+      "correct": "Diferenciar as intervenções por causa e definir um resultado comum de orientação consistente.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Intervenções distintas conforme causas, com resultado comum."
+    },
+    {
+      "id": "mkt-endo-r2-015",
+      "stem": "Uma pesquisa recebe 90 respostas de um setor e apenas duas de outro, que enfrentou mudança de escala. A coordenação pretende usar as respostas agregadas como diagnóstico completo. Qual precaução é necessária?",
+      "correct": "Investigar a cobertura e ouvir o setor sub-representado antes de generalizar.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Cobertura desigual exige investigar representatividade antes de generalizar."
+    },
+    {
+      "id": "mkt-endo-r2-016",
+      "stem": "Antes de lançar uma oferta, a equipe recebe orientações sobre parcelamento, descontos e condições de cobrança. A qual decisão do composto essa preparação se vincula mais diretamente?",
+      "correct": "Preço.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Condições de cobrança, desconto e pagamento pertencem ao preço no composto externo; preparação é aplicação interna."
+    },
+    {
+      "id": "mkt-endo-r2-017",
+      "stem": "A promoção anuncia retirada em duas unidades. A equipe precisa saber estoque, fluxo de pedidos e encaminhamento para cada local. Qual preparação interna corresponde mais diretamente à praça?",
+      "correct": "Preparar pontos de retirada, estoques e fluxo de entrega.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Estoque, retirada e fluxo de entrega integram distribuição/praça."
+    },
+    {
+      "id": "mkt-endo-r2-018",
+      "stem": "Considere a matriz didática de preparação interna. I. Explicar limites do serviço apoia produto. II. Preparar regras de pagamento apoia preço. III. Organizar a operação dos canais apoia praça. IV. A preparação interna dispensa a comunicação com o mercado. Quais estão corretas?",
+      "correct": "I, II e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–III coerentes como aplicações internas dos Ps externos; IV falsa."
+    },
+    {
+      "id": "mkt-endo-r2-019",
+      "stem": "Um manual afirma que todo programa de endomarketing deve obrigatoriamente adotar uma versão única dos quatro Ps internos. Qual revisão está de acordo com o complemento?",
+      "correct": "Tratar a matriz como aplicação didática para alinhar decisões externas e preparação interna, sem impor modelo universal.",
+      "result": "DEPENDENCIA_DE_COMPLEMENTO_ESPECIFICO",
+      "reason": "A ausência de modelo universal é defensável; não foi recuperado o complemento específico citado no enunciado."
+    },
+    {
+      "id": "mkt-endo-r2-020",
+      "stem": "Um serviço de montagem tem atributos bem explicados e preço uniforme, mas o cliente recebe prazos diferentes conforme o canal. A empresa quer reforçar somente os argumentos de produto. Qual prioridade atende melhor ao desalinhamento?",
+      "correct": "Alinhar o fluxo dos canais à capacidade e à promessa de entrega.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Prazos divergentes exigem alinhar canais e capacidade de entrega."
+    },
+    {
+      "id": "mkt-endo-r2-021",
+      "stem": "Um plano interno registra \"coordenação de atendimento\" como responsável e \"até a próxima campanha\" como prazo. Quais elementos do 5W2H foram definidos, respectivamente?",
+      "correct": "Who e When.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Responsável=Who, prazo=When; ferramenta de implementação, não conceito exclusivo de endomarketing."
+    },
+    {
+      "id": "mkt-endo-r2-022",
+      "stem": "Uma ficha de 5W2H para treinamento já descreve a ação, sua justificativa, o método, o responsável, o prazo e o local, mas ignora horas de trabalho e recursos necessários. Qual campo deve ser completado?",
+      "correct": "How much: estimativa de recursos e custo a conferir antes de executar.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "How much estima custo e recursos; aplicação complementar de 5W2H."
+    },
+    {
+      "id": "mkt-endo-r2-023",
+      "stem": "Uma unidade quer implantar roteiro de orientação. I. What descreve a ação. II. Why explica a razão da ação. III. How descreve o procedimento. IV. How much pode ser omitido sempre que a equipe já for contratada. Quais estão corretas?",
+      "correct": "I, II e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–III verdadeiras; IV falsa, equipe contratada não elimina necessidade de estimar recursos."
+    },
+    {
+      "id": "mkt-endo-r2-024",
+      "stem": "Um plano define \"diminuir dúvidas sobre a oferta\" como razão para uma ação, mas descreve o método apenas como \"melhorar a comunicação\". Qual detalhamento completa melhor o How?",
+      "correct": "Preparar roteiro, simular atendimento, registrar dúvidas e revisar instruções.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "How descreve procedimentos concretos em vez de repetir intenção."
+    },
+    {
+      "id": "mkt-endo-r2-025",
+      "stem": "Uma empresa pretende iniciar atendimento digital. O plano prevê capacitação na sexta-feira, mas as permissões de acesso só serão analisadas após o lançamento. Qual revisão reduz o risco operacional?",
+      "correct": "Resolver acessos, testar o fluxo e capacitar antes de ampliar a oferta.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Resolver acesso e testar capacidade antes do lançamento."
+    },
+    {
+      "id": "mkt-endo-r2-026",
+      "stem": "Após testar um roteiro em uma unidade, a gestão compara erros observados com o objetivo definido. Qual fase do PDCA está sendo realizada?",
+      "correct": "Check.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Comparar resultado e objetivo caracteriza Check; aplicação de PDCA."
+    },
+    {
+      "id": "mkt-endo-r2-027",
+      "stem": "O piloto de uma nova orientação mostrou que o roteiro resolve dúvidas simples, mas falha em exceções. Após analisar os dados, a equipe incorpora uma regra para exceções e revisa o procedimento. Qual fase predomina nessa última ação?",
+      "correct": "Act.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ajustar procedimento após checagem caracteriza Act."
+    },
+    {
+      "id": "mkt-endo-r2-028",
+      "stem": "Um programa segue o PDCA. I. Plan estabelece critérios para respostas. II. Do testa a orientação. III. Check observa resultados. IV. Act consiste em ignorar resultados e repetir o teste sem ajuste. Quais estão corretas?",
+      "correct": "I, II e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–III verdadeiras, IV falsa porque Act incorpora correções."
+    },
+    {
+      "id": "mkt-endo-r2-029",
+      "stem": "A gestão aplicou um treinamento, verificou o desempenho e identificou que o formulário interno induz orientações divergentes. Qual encaminhamento caracteriza um ciclo de melhoria efetivo?",
+      "correct": "Ajustar o formulário, atualizar a orientação e acompanhar a nova aplicação.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Corrigir instrumento que gera problema e acompanhar novamente."
+    },
+    {
+      "id": "mkt-endo-r2-030",
+      "stem": "Em um piloto, a equipe corrige o acesso ao sistema durante a execução. Ao final, o resultado melhora. O gestor quer padronizar o treinamento sem registrar essa mudança de acesso. Qual encaminhamento é mais consistente?",
+      "correct": "Registrar ambas as mudanças, verificar o resultado e incorporar as condições eficazes ao procedimento.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Registrar intervenções simultâneas para não atribuir efeito exclusivamente ao treinamento."
+    },
+    {
+      "id": "mkt-endo-r2-031",
+      "stem": "Um relatório precisa informar se a orientação alcançou os colaboradores, sem afirmar que eles aprenderam. Qual indicador é mais diretamente pertinente?",
+      "correct": "Proporção de colaboradores alcançados pelos canais de orientação.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Alcance não é aprendizagem; medir cobertura dos colaboradores."
+    },
+    {
+      "id": "mkt-endo-r2-033",
+      "stem": "Uma empresa compara dois períodos de mesmo volume: 100 atendimentos antes e 100 depois. As orientações divergentes passaram de 18 para 7; os comunicados internos passaram de 2 para 9. O objetivo era reduzir divergências. Qual leitura prioriza o objetivo?",
+      "correct": "A frequência de divergências caiu; essa é a evidência mais diretamente ligada ao objetivo.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Com volume igual, divergências 18%→7%; melhor evidência do objetivo que quantidade de comunicados."
+    },
+    {
+      "id": "mkt-endo-r2-034",
+      "stem": "Unidade A: 8 erros em 40 atendimentos. Unidade B: 10 erros em 100 atendimentos, usando o mesmo critério e período. Qual interpretação permite comparação mais adequada?",
+      "correct": "A unidade A tem maior proporção de erros, embora B tenha maior contagem absoluta.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "8/40=20%; 10/100=10%; A maior proporção."
+    },
+    {
+      "id": "mkt-endo-r2-035",
+      "stem": "A rotatividade cai após um programa interno, mas no mesmo trimestre ocorre reajuste salarial e mudança de horário. Qual conclusão sobre o programa é metodologicamente adequada?",
+      "correct": "A queda é compatível com melhora, mas a causalidade não está isolada.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Mudanças simultâneas impedem inferência causal isolada."
+    },
+    {
+      "id": "mkt-endo-r2-036",
+      "stem": "Qual registro de um relatório confunde execução de uma ação com resultado?",
+      "correct": "\"Foram entregues 300 materiais; portanto, todos os colaboradores aprenderam a orientação.\"",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Entrega de material não comprova aprendizagem."
+    },
+    {
+      "id": "mkt-endo-r2-037",
+      "stem": "Uma rede oferece reconhecimento a equipes que identificam falhas e propõem melhorias. Uma gerente sugere premiar apenas quem nunca registra problemas. Qual risco deve ser considerado?",
+      "correct": "O novo critério pode desestimular a comunicação de falhas e prejudicar o diagnóstico.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Incentivo a ausência de registros pode desestimular relato."
+    },
+    {
+      "id": "mkt-endo-r2-038",
+      "stem": "Uma empresa prepara o atendimento para uma campanha de garantia estendida. O treinamento aborda situações de exceção; a comunicação externa ainda usa informações anteriores. Qual medida mantém coerência entre as ações?",
+      "correct": "Revisar a comunicação externa e interna em conjunto, garantindo condições compatíveis.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ajustar promessas externas e instruções internas de forma coerente."
+    },
+    {
+      "id": "mkt-endo-r2-039",
+      "stem": "Um relatório informa: participação nos encontros aumentou, avaliação prática permaneceu estável e reclamações sobre orientações aumentaram. A liderança afirma que o programa já atingiu o objetivo de reduzir reclamações. Qual análise deve orientar a próxima decisão?",
+      "correct": "Alcance aumentou, mas o objetivo não foi atingido; revisar aplicação e aprendizagem.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Mais participação não comprova aprendizagem nem redução de reclamações."
+    },
+    {
+      "id": "mkt-endo-r2-040",
+      "stem": "Uma organização oferece um novo serviço em três canais. As equipes entendem os benefícios, mas não conseguem cumprir a promessa por falta de acesso e por regras conflitantes. Qual programa integra diagnóstico, ação e avaliação de maneira mais coerente?",
+      "correct": "Mapear barreiras, corrigir recursos e regras, capacitar, testar e ajustar pelos resultados.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Diagnóstico das barreiras, recursos, treinamento, teste e ajustes."
+    },
+    {
+      "id": "mkt-endo-r3-041",
+      "stem": "Um programa interno compara dois meses de atendimento. No primeiro, o indicador contabilizava apenas divergências que geravam reclamação formal. No segundo, passou a incluir também divergências identificadas por auditoria, sem reclamação. O número registrado aumentou. Qual análise é metodologicamente mais adequada?",
+      "correct": "Harmonizar os critérios de registro antes de interpretar a tendência.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Mudança de definição do indicador inviabiliza comparação direta sem harmonização."
+    },
+    {
+      "id": "mkt26-0016",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Retorno da equipe à gestão — Corresponde ao volume de reclamações dos consumidores, independentemente da fonte.\nII. Exemplo de coerência entre públicos interno e externo — Um benefício divulgado é explicado com os mesmos critérios no atendimento e no canal digital.\nIII. Execução da orientação interna — É evidenciada pela realização da ação e pelo material aplicado pela equipe.\nIV. Exemplo de reunião de orientação com representantes — Representantes trazem dúvidas de atendimento e recebem orientações para procedimentos comuns.\nV. Correção após orientação — Ajusta o material ou o procedimento a partir das dificuldades identificadas.",
+      "correct": "F – V – V – V – V.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "FVVVV: retorno interno não equivale a reclamações externas; demais descrições são coerentes."
+    },
+    {
+      "id": "mkt26-0047",
+      "stem": "Verificação da orientação interna para trocas\nParticipação dos atendentes no encontro — Primeira verificação: 18 de 20 · Segunda verificação: 20 de 20\nAtendentes que aplicaram a regra em caso simulado — Primeira verificação: 12 de 20 · Segunda verificação: 18 de 20\nQueixas externas sobre informações de troca — Primeira verificação: 9 · Segunda verificação: 4\n\nQual avaliação distingue corretamente execução e aprendizagem entre as verificações?",
+      "correct": "Participação e acertos subiram; o teste mede mais diretamente a aprendizagem.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Participação 18→20; acertos 12→18, mais diretamente ligados à aprendizagem."
+    },
+    {
+      "id": "mkt26-0055",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Endomarketing — Tem como destinatário imediato apenas os potenciais compradores externos.\n\nPORQUE\n\nII. Aplicação de coerência entre públicos interno e externo — Um benefício divulgado é explicado com os mesmos critérios no atendimento e no canal digital.",
+      "correct": "A asserção I é falsa, e a II é verdadeira.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I falsa: destinatário interno; II verdadeira: coerência de regras."
+    },
+    {
+      "id": "mkt26-0056",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Uma reunião com representantes pode terminar com uma instrução interna revisada quando eles relatam dúvidas repetidas.\n\nPORQUE\n\nII. O retorno da equipe revela dificuldades da execução que a gestão pode incorporar às orientações.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras, II explica revisão de instrução a partir de retorno da equipe."
+    },
+    {
+      "id": "mkt26-0069",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.\n\nPORQUE\n\nII. Destinatário interno — Reúne apenas compradores que seguem o perfil da persona.",
+      "correct": "As asserções I e II são falsas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas falsas: correção exige tratar causa interna; destinatário não são compradores da persona."
+    },
+    {
+      "id": "mkt26-0070",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Compreensão da orientação interna — Pode ser verificada pela explicação ou aplicação consistente do que foi comunicado.\nII. Execução da orientação interna — É evidenciada pela realização da ação e pelo material aplicado pela equipe.\nIII. Alinhamento da equipe à oferta — É assegurado pela publicação do anúncio mesmo que a equipe desconheça os termos.",
+      "correct": "V – V – F.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "VVF: compreensão e execução podem ser verificadas, anúncio sozinho não garante alinhamento."
+    },
+    {
+      "id": "mkt26-0092",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Comunicação dirigida ao mercado\nII. Destinatário interno\nIII. Endomarketing\nIV. Retorno da equipe à gestão\n\nColuna II — descrições\n1. O material é entregue a vendedores, atendimento e expedição antes da campanha.\n2. Orienta o consumidor sobre a oferta e sua experiência de compra.\n3. Vendedores relatam perguntas recorrentes sobre pagamento e a gestão atualiza as instruções.\n4. Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.",
+      "correct": "I–2  II–1  III–4  IV–3",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–2, II–1, III–4, IV–3: comunicação externa, público interno, alinhamento estratégico e retorno."
+    },
+    {
+      "id": "mkt26-0103",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Compreensão da orientação interna\nII. Alinhamento da equipe à oferta\nIII. Destinatário interno\n\nColuna II — descrições\n1. É o grupo da empresa que precisa compreender a orientação para executar a estratégia.\n2. Conecta orientações internas às condições realmente prometidas ao público.\n3. Pode ser verificada pela explicação ou aplicação consistente do que foi comunicado.",
+      "correct": "I–3  II–2  III–1",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–3, II–2, III–1: compreensão, alinhamento, destinatário."
+    },
+    {
+      "id": "mkt26-0107",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. Um rascunho registra a seguinte interpretação.\n\nAlinhamento da equipe à oferta — É assegurado pela publicação do anúncio mesmo que a equipe desconheça os termos.\n\nQual reescrita define especificamente “alinhamento da equipe à oferta” e corrige o rascunho?",
+      "correct": "Conecta orientações internas às condições realmente prometidas ao público.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Alinhamento conecta instruções à promessa efetiva."
+    },
+    {
+      "id": "mkt26-0118",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Endomarketing\nII. Retorno da equipe à gestão\nIII. Compreensão da orientação interna\n\nColuna II — descrições\n1. Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.\n2. Traz dificuldades observadas na execução para ajustar as orientações.\n3. Pode ser verificada pela explicação ou aplicação consistente do que foi comunicado.",
+      "correct": "I–1  II–2  III–3",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–1, II–2, III–3: endomarketing, retorno, compreensão."
+    },
+    {
+      "id": "mkt26-0126",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Relacione os conceitos às descrições.\n\nColuna I — conceitos\nI. Alinhamento da equipe à oferta\nII. Comunicação dirigida ao mercado\nIII. Retorno da equipe à gestão\n\nColuna II — descrições\n1. Traz dificuldades observadas na execução para ajustar as orientações.\n2. Orienta o consumidor sobre a oferta e sua experiência de compra.\n3. Conecta orientações internas às condições realmente prometidas ao público.",
+      "correct": "I–3  II–2  III–1",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–3, II–2, III–1: alinhamento, comunicação externa, retorno."
+    },
+    {
+      "id": "mkt26-0145",
+      "stem": "Uma nova coleção tem benefício específico que os clientes perguntam nas visitas. Os representantes conseguem mostrar a tabela de preços, mas não conseguem explicar onde o material é vantajoso. Qual ação interna responde à necessidade?",
+      "correct": "Simular demonstrações, ouvir dificuldades e revisar instrumentos de venda.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Simular demonstrações, identificar dúvidas e aperfeiçoar ferramentas."
+    },
+    {
+      "id": "mkt26-0156",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Retorno da equipe à gestão — Traz dificuldades observadas na execução para ajustar as orientações.\nII. Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.\nIII. Alinhamento da equipe à oferta — Conecta orientações internas às condições realmente prometidas ao público.\nIV. Execução da orientação interna — Comprova, pela presença das pessoas, que todos dominaram o procedimento.\nV. Comunicação dirigida ao mercado — É endomarketing sempre que foi escrita por um colaborador.",
+      "correct": "I e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I e III verdadeiras; II, IV, V falsas: tratar causas, distinguir presença/aprendizado e público."
+    },
+    {
+      "id": "mkt26-0170",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de execução da orientação interna — O responsável registra a sessão de treinamento e as pessoas atendidas.\n\nPORQUE\n\nII. Endomarketing — Tem como destinatário imediato apenas os potenciais compradores externos.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I verdadeira (registro de execução), II falsa (destinatário externo)."
+    },
+    {
+      "id": "mkt26-0200",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. O plano precisa orientar atendimento e expedição quando ambos participam de uma promessa de retirada.\n\nPORQUE\n\nII. O destinatário interno inclui as áreas que precisam compreender e aplicar a orientação para entregar a estratégia.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras, II explica incluir atendimento e expedição."
+    },
+    {
+      "id": "mkt26-0249",
+      "stem": "Verificação da orientação interna para trocas\nParticipação dos atendentes no encontro — Primeira verificação: 18 de 20 · Segunda verificação: 20 de 20\nAtendentes que aplicaram a regra em caso simulado — Primeira verificação: 12 de 20 · Segunda verificação: 18 de 20\nQueixas externas sobre informações de troca — Primeira verificação: 9 · Segunda verificação: 4\n\nComo combinar dados internos e externos para orientar a próxima reunião?",
+      "correct": "Analisar os erros ainda observados no teste e os motivos das queixas para revisar instruções e verificar novamente.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Testes e queixas fornecem sinais complementares para revisar orientação."
+    },
+    {
+      "id": "mkt26-0251",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Alinhamento da equipe à oferta — É assegurado pela publicação do anúncio mesmo que a equipe desconheça os termos.\nII. Reunião de orientação com representantes — Examina dificuldades, combina encaminhamentos e alinha a execução das vendas.\nIII. Coerência entre públicos interno e externo — Exige usar a mesma linguagem e o mesmo conteúdo detalhado para todos os destinatários.",
+      "correct": "I e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I e III falsas: anúncio não garante alinhamento e coerência não exige textos idênticos."
+    },
+    {
+      "id": "mkt26-0259",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Coerência entre públicos interno e externo\nII. Destinatário interno\nIII. Execução da orientação interna\nIV. Reunião de orientação com representantes\n\nColuna II — descrições\n1. Representantes trazem dúvidas de atendimento e recebem orientações para procedimentos comuns.\n2. É evidenciada pela realização da ação e pelo material aplicado pela equipe.\n3. Exige compatibilidade entre a instrução dada à equipe e a condição anunciada ao cliente.\n4. O material é entregue a vendedores, atendimento e expedição antes da campanha.",
+      "correct": "I–3  II–4  III–2  IV–1",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–3, II–4, III–2, IV–1."
+    },
+    {
+      "id": "mkt26-0303",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Endomarketing — Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.\nII. Exemplo de alinhamento da equipe à oferta — Vendas e expedição usam a mesma regra de prazo informada aos compradores.\nIII. Comunicação dirigida ao mercado — Orienta o consumidor sobre a oferta e sua experiência de compra.\nIV. Coerência entre públicos interno e externo — Exige usar a mesma linguagem e o mesmo conteúdo detalhado para todos os destinatários.",
+      "correct": "V – V – V – F.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "VVVF: os três primeiros descrevem adequadamente ações; coerência não exige linguagem idêntica."
+    },
+    {
+      "id": "mkt26-0312",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. A gestão deve verificar se a equipe aplica as regras em casos típicos depois de registrar presença na orientação.\n\nPORQUE\n\nII. O registro de presença comprova participação na ação, enquanto aplicar a regra revela capacidade de usá-la.",
+      "correct": "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras e II justifica I: presença não demonstra aplicação."
+    },
+    {
+      "id": "mkt26-0319",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. A empresa prepara a equipe para explicar e sustentar a oferta divulgada ao mercado. Qual dos registros de revisão contém um erro conceitual?",
+      "correct": "Retorno da equipe à gestão — Corresponde ao volume de reclamações dos consumidores, independentemente da fonte.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Retorno da equipe não se define por reclamações de consumidores."
+    },
+    {
+      "id": "mkt26-0368",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Associe cada conceito à aplicação gerencial correspondente.\n\nColuna I — conceitos\nI. Compreensão da orientação interna\nII. Capacitação da equipe de vendas\nIII. Correção após orientação\nIV. Coerência entre públicos interno e externo\nV. Retorno da equipe à gestão\n\nColuna II — descrições\n1. A empresa organiza prática de argumentação a partir das situações relatadas pelos atendentes.\n2. A supervisão apresenta casos de troca e observa se a equipe aplica corretamente as regras.\n3. Um benefício divulgado é explicado com os mesmos critérios no atendimento e no canal digital.\n4. Ao observar respostas divergentes no teste, a gestão revisa exemplos e verifica novamente.\n5. Vendedores relatam perguntas recorrentes sobre pagamento e a gestão atualiza as instruções.",
+      "correct": "I–2  II–1  III–4  IV–3  V–5",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–2, II–1, III–4, IV–3, V–5."
+    },
+    {
+      "id": "mkt26-0371",
+      "stem": "Uma empresa treinou os atendentes sobre política de trocas. Todos compareceram, e as vendas cresceram na semana seguinte. A gestão quer saber se a orientação interna foi compreendida. Qual controle oferece evidência mais direta?",
+      "correct": "Testar respostas a casos de troca e conferir adesão à regra.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Teste de casos de troca fornece evidência mais direta de compreensão."
+    },
+    {
+      "id": "mkt26-0395",
+      "stem": "Verificação da orientação interna para trocas\nParticipação dos atendentes no encontro — Primeira verificação: 18 de 20 · Segunda verificação: 20 de 20\nAtendentes que aplicaram a regra em caso simulado — Primeira verificação: 12 de 20 · Segunda verificação: 18 de 20\nQueixas externas sobre informações de troca — Primeira verificação: 9 · Segunda verificação: 4\n\nPara verificar a meta de que 18 atendentes apliquem a regra, que leitura é correta?",
+      "correct": "O segundo teste atingiu a meta, com 18 aplicações corretas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "O segundo teste registrou exatamente os 18 acertos da meta."
+    },
+    {
+      "id": "mkt26-0421",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Aplicação de destinatário interno — O material é entregue a vendedores, atendimento e expedição antes da campanha.\n\nPORQUE\n\nII. Endomarketing — Tem como destinatário imediato apenas os potenciais compradores externos.",
+      "correct": "A asserção I é verdadeira, e a II é falsa.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I verdadeira: áreas internas; II falsa: destinatário apenas externo."
+    },
+    {
+      "id": "mkt26-0436",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Capacitação da equipe de vendas — Prepara quem vende para explicar benefícios e lidar com dificuldades no atendimento.\nII. Endomarketing — Tem como destinatário imediato apenas os potenciais compradores externos.\nIII. Reunião de orientação com representantes — Examina dificuldades, combina encaminhamentos e alinha a execução das vendas.\nIV. Alinhamento da equipe à oferta — É assegurado pela publicação do anúncio mesmo que a equipe desconheça os termos.",
+      "correct": "I e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I e III verdadeiras; II e IV falsas."
+    },
+    {
+      "id": "mkt26-0471",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Alinhamento da equipe à oferta\nII. Capacitação da equipe de vendas\nIII. Execução da orientação interna\nIV. Compreensão da orientação interna\n\nColuna II — descrições\n1. Conecta orientações internas às condições realmente prometidas ao público.\n2. A empresa organiza prática de argumentação a partir das situações relatadas pelos atendentes.\n3. É evidenciada pela realização da ação e pelo material aplicado pela equipe.\n4. A supervisão apresenta casos de troca e observa se a equipe aplica corretamente as regras.",
+      "correct": "I–1  II–2  III–3  IV–4",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–1, II–2, III–3, IV–4."
+    },
+    {
+      "id": "mkt26-0477",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Um benefício divulgado é explicado com os mesmos critérios no atendimento e no canal digital. Qual dos registros de revisão contém um erro conceitual?",
+      "correct": "Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Repetir divulgação externa não corrige necessariamente causa interna."
+    },
+    {
+      "id": "mkt26-0492",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Execução da orientação interna — Comprova, pela presença das pessoas, que todos dominaram o procedimento.\nII. Exemplo de capacitação da equipe de vendas — A empresa organiza prática de argumentação a partir das situações relatadas pelos atendentes.\nIII. Retorno da equipe à gestão — Traz dificuldades observadas na execução para ajustar as orientações.\nIV. Coerência entre públicos interno e externo — Exige usar a mesma linguagem e o mesmo conteúdo detalhado para todos os destinatários.\nV. Destinatário interno — Reúne apenas compradores que seguem o perfil da persona.",
+      "correct": "I, IV e V, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I, IV e V falsas: presença não comprova domínio; compatibilidade não exige textos iguais; destinatário não é comprador."
+    },
+    {
+      "id": "mkt26-0532",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. Associe as decisões aos respectivos conceitos, pela função que exercem.\n\nColuna I — conceitos\nI. Comunicação dirigida ao mercado\nII. Execução da orientação interna\nIII. Endomarketing\nIV. Correção após orientação\n\nColuna II — descrições\n1. O responsável registra a sessão de treinamento e as pessoas atendidas.\n2. Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.\n3. Ao observar respostas divergentes no teste, a gestão revisa exemplos e verifica novamente.\n4. Orienta o consumidor sobre a oferta e sua experiência de compra.",
+      "correct": "I–4  II–1  III–2  IV–3",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "I–4, II–1, III–2, IV–3."
+    },
+    {
+      "id": "mkt26-0564",
+      "stem": "Representantes da Moinho do Vale relatam que orientações internas sobre parcelamento divergem do que aparece no site. A gerência quer usar a reunião quinzenal como retorno para o plano. Qual pauta é adequada?",
+      "correct": "Registrar casos, alinhar condições de pagamento entre equipe e site e verificar aplicação.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Registrar problemas, alinhar regras e verificar aplicação."
+    },
+    {
+      "id": "mkt26-0577",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Uma empresa deve manter a política anunciada coerente com as orientações da equipe.\n\nPORQUE\n\nII. A gestão pode revisar um exemplo de treinamento após encontrar respostas divergentes.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras; revisão de exemplo não explica por si só o princípio geral de coerência."
+    },
+    {
+      "id": "mkt26-0615",
+      "stem": "Uma empresa prepara vendas e operação para que a campanha seja compreendida e aplicada pela equipe. Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Reunião de orientação com representantes — É uma comunicação ao consumidor só porque discute desempenho comercial.\nII. Destinatário interno — Reúne apenas compradores que seguem o perfil da persona.\nIII. Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.\nIV. Exemplo de comunicação dirigida ao mercado — Uma publicação informa a clientes os benefícios e os horários previstos.",
+      "correct": "F – F – F – V.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "FFFV: reunião não é comunicação externa; público interno não é persona; corrigir causa; publicação a clientes é externa."
+    },
+    {
+      "id": "mkt26-0665",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Identifique o conjunto formado pelas afirmativas incorretas.\n\nI. Endomarketing — Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.\nII. Compreensão da orientação interna — É medida exclusivamente pelo faturamento antes e depois da reunião.\nIII. Reunião de orientação com representantes — É uma comunicação ao consumidor só porque discute desempenho comercial.\nIV. Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.",
+      "correct": "II, III e IV, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "II, III, IV falsas: faturamento não mede compreensão exclusivamente; reunião interna e correção de causa."
+    },
+    {
+      "id": "mkt26-0675",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Uma reunião com representantes pode registrar obstáculos à execução.\n\nPORQUE\n\nII. Uma lista de presença ajuda a confirmar a realização de uma orientação.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras, mas lista de presença não justifica registro de obstáculos."
+    },
+    {
+      "id": "mkt26-0724",
+      "stem": "A campanha da Raiz Papel informa retirada rápida. Os vendedores orientam o prazo de um dia, enquanto a expedição considera dois dias. Qual ação voltada à equipe sustenta melhor a promessa ao cliente?",
+      "correct": "Alinhar prazo viável, treinar exceções e adequar a comunicação externa.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ajustar prazo viável e instruções internas e externas."
+    },
+    {
+      "id": "mkt26-0777",
+      "stem": "A coordenação precisa distinguir a orientação interna da informação divulgada a clientes. Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Comunicação dirigida ao mercado — É endomarketing sempre que foi escrita por um colaborador.\nII. Coerência entre públicos interno e externo — Exige compatibilidade entre a instrução dada à equipe e a condição anunciada ao cliente.\nIII. Compreensão da orientação interna — Pode ser verificada pela explicação ou aplicação consistente do que foi comunicado.",
+      "correct": "II e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "II e III verdadeiras; I falsa, autoria por colaborador não define destinatário."
+    },
+    {
+      "id": "mkt26-0785",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Identifique o conjunto formado pelas afirmativas corretas.\n\nI. Compreensão da orientação interna — É medida exclusivamente pelo faturamento antes e depois da reunião.\nII. Exemplo de reunião de orientação com representantes — Representantes trazem dúvidas de atendimento e recebem orientações para procedimentos comuns.\nIII. Comunicação dirigida ao mercado — Orienta o consumidor sobre a oferta e sua experiência de compra.\nIV. Destinatário interno — Reúne apenas compradores que seguem o perfil da persona.\nV. Capacitação da equipe de vendas — Serve principalmente para comparar os preços de fornecedores.",
+      "correct": "II e III, apenas.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "II e III verdadeiras; I, IV, V falsas."
+    },
+    {
+      "id": "mkt26-0790",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento.\n\nAvalie a veracidade das asserções e a relação proposta.\n\nI. Uma publicação dirigida ao consumidor pode explicar a vantagem oferecida na compra.\n\nPORQUE\n\nII. O treinamento de vendedores pode melhorar a capacidade de argumentação interna.",
+      "correct": "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "Ambas verdadeiras, mas treinamento interno não justifica necessariamente publicação externa."
+    },
+    {
+      "id": "mkt26-0792",
+      "stem": "Representantes discutem dúvidas sobre a oferta, registram encaminhamentos e verificam sua aplicação no atendimento. Julgue cada afirmativa como verdadeira (V) ou falsa (F) e selecione a sequência.\n\nI. Correção após orientação — Consiste em repetir a divulgação externa, mesmo quando a origem do problema é interna.\nII. Capacitação da equipe de vendas — Serve principalmente para comparar os preços de fornecedores.\nIII. Destinatário interno — Reúne apenas compradores que seguem o perfil da persona.\nIV. Exemplo de alinhamento da equipe à oferta — Vendas e expedição usam a mesma regra de prazo informada aos compradores.\nV. Endomarketing — Tem foco no público interno para alinhar as pessoas à estratégia que deverão colocar em prática.",
+      "correct": "F – F – F – V – V.",
+      "result": "COERENCIA_GERAL_CONCORDANTE_FIDELIDADE_DOCENTE_PENDENTE",
+      "reason": "FFFVV: primeiras três distorcem conceitos; últimas duas expressam alinhamento interno."
+    }
+  ],
+  "limitations": [
+    "A literatura complementar sustenta orientação interna, motivação, coordenação e execução estratégica; não substitui material docente.",
+    "Aplicações de 5W2H, PDCA, clima, cultura e indicadores são complementares e devem ser distinguidas de conceitos exclusivos de endomarketing.",
+    "79 gabaritos coerentes com princípios gerais; 1 depende do complemento citado. Não validar integralmente alternativas e justificativas nem fidelidade ao professor.",
+    "Manter mkt-endo-r2-001 original como candidato de estudo conceitualmente pertinente; não aplicar substituição anterior por identificação do campo Why.",
+    "Sem alteração de produção."
+  ]
+}
