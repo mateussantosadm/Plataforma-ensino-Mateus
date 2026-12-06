@@ -1,0 +1,1579 @@
+{
+  "status": "PATCH_EDITORIAL_PARCIAL_NAO_IMPORTAR",
+  "baseRevision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "baseMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "count": 27,
+  "items": [
+    {
+      "targetId": "orc-expand-m4-0051",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Despesa; Investimento; Custo.",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Investimento; Custo.",
+          "Investimento; Despesa; Custo."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Investimento; Custo.",
+          "Investimento; Despesa; Custo."
+        ],
+        "correct": "Despesa; Investimento; Custo.",
+        "why": "O item 1 é despesa (atividade comercial); o 2 é investimento (ampliação de recursos duráveis); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não custo; 2º gasto: investimento, não despesa; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: investimento, não custo; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não investimento; 2º gasto: investimento, não custo; 3º gasto: custo, não despesa."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "D",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: despesa, investimento, custo. O item 1 é despesa (atividade comercial); o 2 é investimento (ampliação de recursos duráveis); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não investimento; 2º gasto: investimento, não despesa."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0066",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Investimento; Despesa; Custo.",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Custo; Investimento; Despesa.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Investimento; Custo."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de ferramentas duráveis para equipar nova oficina; (2) salários do departamento financeiro administrativo; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Custo; Investimento; Despesa.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Investimento; Custo."
+        ],
+        "correct": "Investimento; Despesa; Custo.",
+        "why": "O item 1 é investimento (aquisição de recursos de trabalho); o 2 é despesa (estrutura administrativa); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: despesa, não custo; 3º gasto: custo, não despesa."
+          },
+          {
+            "option": "Custo; Investimento; Despesa.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: despesa, não investimento; 3º gasto: custo, não despesa."
+          },
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "D",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: investimento, despesa, custo. O item 1 é investimento (aquisição de recursos de trabalho); o 2 é despesa (estrutura administrativa); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: despesa, não investimento."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0076",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Custo; Despesa; Investimento.",
+        "options": [
+          "Investimento; Despesa; Custo.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Custo; Investimento.",
+          "Custo; Despesa; Investimento.",
+          "Custo; Investimento; Despesa."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de produtos acabados para revenda; (2) campanha de divulgação de nova linha de produtos; (3) compra de veículo para integrar a frota de entregas. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Investimento; Despesa; Custo.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Custo; Investimento.",
+          "Custo; Despesa; Investimento.",
+          "Custo; Investimento; Despesa."
+        ],
+        "correct": "Custo; Despesa; Investimento.",
+        "why": "O item 1 é custo (aquisição comercial); o 2 é despesa (atividade comercial); o 3 é investimento (aquisição de bem para uso continuado). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: custo, não investimento; 3º gasto: investimento, não custo."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: custo, não investimento; 2º gasto: despesa, não custo; 3º gasto: investimento, não despesa."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: custo, não despesa; 2º gasto: despesa, não custo."
+          },
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "D",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: custo, despesa, investimento. O item 1 é custo (aquisição comercial); o 2 é despesa (atividade comercial); o 3 é investimento (aquisição de bem para uso continuado). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Custo; Investimento; Despesa.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: despesa, não investimento; 3º gasto: investimento, não despesa."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0081",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Despesa; Investimento; Custo.",
+        "options": [
+          "Custo; Investimento; Despesa.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Investimento; Custo.",
+          "Custo; Despesa; Investimento.",
+          "Despesa; Custo; Investimento."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salários do departamento financeiro administrativo; (2) compra de registradora para equipar novo ponto de venda; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Investimento; Despesa.",
+          "Investimento; Custo; Despesa.",
+          "Despesa; Investimento; Custo.",
+          "Custo; Despesa; Investimento.",
+          "Despesa; Custo; Investimento."
+        ],
+        "correct": "Despesa; Investimento; Custo.",
+        "why": "O item 1 é despesa (estrutura administrativa); o 2 é investimento (aquisição de equipamento); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Custo; Investimento; Despesa.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não custo; 3º gasto: custo, não despesa."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não investimento; 2º gasto: investimento, não custo; 3º gasto: custo, não despesa."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "C",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: despesa, investimento, custo. O item 1 é despesa (estrutura administrativa); o 2 é investimento (aquisição de equipamento); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não custo; 2º gasto: investimento, não despesa; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: investimento, não custo; 3º gasto: custo, não investimento."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0091",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Investimento; Custo; Despesa.",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Despesa; Investimento; Custo."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de computadores para equipar novos postos de trabalho; (2) aquisição de produtos acabados para revenda; (3) salário mensal da equipe de administração. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Investimento; Custo; Despesa.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Despesa; Investimento; Custo."
+        ],
+        "correct": "Investimento; Custo; Despesa.",
+        "why": "O item 1 é investimento (aquisição de equipamentos); o 2 é custo (aquisição comercial); o 3 é despesa (estrutura administrativa). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: custo, não despesa; 3º gasto: despesa, não investimento."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "B",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: investimento, custo, despesa. O item 1 é investimento (aquisição de equipamentos); o 2 é custo (aquisição comercial); o 3 é despesa (estrutura administrativa). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: custo, não despesa; 3º gasto: despesa, não custo."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 3º gasto: despesa, não investimento."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: custo, não investimento; 3º gasto: despesa, não custo."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0096",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Investimento; Despesa; Custo.",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Investimento; Custo.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Custo; Despesa."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) aluguel do escritório de atendimento comercial; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Investimento; Custo.",
+          "Investimento; Despesa; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Custo; Despesa."
+        ],
+        "correct": "Investimento; Despesa; Custo.",
+        "why": "O item 1 é investimento (substituição de ativo); o 2 é despesa (estrutura comercial); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: despesa, não investimento."
+          },
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "C",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: investimento, despesa, custo. O item 1 é investimento (substituição de ativo); o 2 é despesa (estrutura comercial); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: despesa, não custo; 3º gasto: custo, não investimento."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: despesa, não custo; 3º gasto: custo, não despesa."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m4-003",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas.",
+        "options": [
+          "Mercadorias como investimento em imobilizado e campanha como custo.",
+          "Ambos no grupo de despesas, pois ocorrem antes da venda.",
+          "Ambos como investimentos porque se espera retorno.",
+          "Mercadorias como despesas comerciais e campanha como custo de aquisição.",
+          "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma loja compra mercadorias para revenda e contrata uma campanha de divulgação. Considerando o agrupamento gerencial dos gastos no orçamento, e não o momento do reconhecimento contábil, como distinguir os dois gastos?",
+        "options": [
+          "Mercadorias como investimento em imobilizado e campanha como custo.",
+          "Ambos no grupo de despesas, pois ocorrem antes da venda.",
+          "Ambos como investimentos porque se espera retorno.",
+          "Mercadorias como despesas comerciais e campanha como custo de aquisição.",
+          "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas."
+        ],
+        "correct": "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Mercadorias como investimento em imobilizado e campanha como custo.",
+            "originalLetter": "A",
+            "rationale": "Mercadoria para revenda não é imobilizado; divulgação é despesa comercial."
+          },
+          {
+            "option": "Ambos no grupo de despesas, pois ocorrem antes da venda.",
+            "originalLetter": "B",
+            "rationale": "A ocorrência anterior à venda não torna os dois gastos despesas."
+          },
+          {
+            "option": "Ambos como investimentos porque se espera retorno.",
+            "originalLetter": "C",
+            "rationale": "Expectativa de retorno não torna toda saída investimento gerencial."
+          },
+          {
+            "option": "Mercadorias como despesas comerciais e campanha como custo de aquisição.",
+            "originalLetter": "D",
+            "rationale": "Inverte as finalidades: mercadorias são aquisição comercial e publicidade é despesa."
+          },
+          {
+            "option": "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas.",
+            "originalLetter": "E",
+            "rationale": "A classificação gerencial da aula agrupa a aquisição comercial em custos e a divulgação em despesas."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m4-025",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "I e II, apenas.",
+        "options": [
+          "I e III, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas.",
+          "II, apenas.",
+          "III, apenas."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma empresa possui operações de varejo e prestação de serviços.\n\nAvalie as afirmativas:\nI. A aquisição de mercadorias para revenda pertence ao grupo de custos no agrupamento gerencial para fins de orçamento, independentemente do momento de reconhecimento contábil.\nII. Peças utilizadas diretamente nos serviços integram custos.\nIII. Publicidade institucional é custo de prestação de serviço em qualquer situação.\n\nÉ correto o que se afirma em:",
+        "options": [
+          "I e III, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas.",
+          "II, apenas.",
+          "III, apenas."
+        ],
+        "correct": "I e II, apenas.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "I e III, apenas.",
+            "originalLetter": "A",
+            "rationale": "III é falsa e II é verdadeira."
+          },
+          {
+            "option": "I e II, apenas.",
+            "originalLetter": "B",
+            "rationale": "I e II são verdadeiras: o agrupamento é gerencial e peças aplicadas ao serviço são custos. III generaliza incorretamente a publicidade."
+          },
+          {
+            "option": "II e III, apenas.",
+            "originalLetter": "C",
+            "rationale": "III é falsa e I é verdadeira."
+          },
+          {
+            "option": "II, apenas.",
+            "originalLetter": "D",
+            "rationale": "I também é verdadeira."
+          },
+          {
+            "option": "III, apenas.",
+            "originalLetter": "E",
+            "rationale": "III é falsa; I e II são verdadeiras."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m4-029",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "I e II, apenas.",
+        "options": [
+          "II, apenas.",
+          "I e III, apenas.",
+          "I e II, apenas.",
+          "III, apenas.",
+          "II e III, apenas."
+        ]
+      },
+      "proposed": {
+        "stem": "Um gestor examina a distinção gerencial e contábil de investimentos.\n\nAvalie as afirmativas:\nI. A aquisição de equipamento durável pode integrar investimento.\nII. A aula menciona capacitação em sentido gerencial.\nIII. A menção à capacitação determina que todo treinamento seja contabilizado como imobilizado.\n\nÉ correto o que se afirma em:",
+        "options": [
+          "II, apenas.",
+          "I e III, apenas.",
+          "I e II, apenas.",
+          "III, apenas.",
+          "II e III, apenas."
+        ],
+        "correct": "I e II, apenas.",
+        "why": "O slide O que são investimentos? menciona treinamentos e capacitações em sentido gerencial. A compra de equipamento durável pode integrar investimento, mas isso não significa que treinamento deva ser reconhecido como ativo imobilizado. I e II verdadeiras; III falsa.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "II, apenas.",
+            "originalLetter": "A",
+            "rationale": "I também é verdadeira."
+          },
+          {
+            "option": "I e III, apenas.",
+            "originalLetter": "B",
+            "rationale": "III é falsa e II é verdadeira."
+          },
+          {
+            "option": "I e II, apenas.",
+            "originalLetter": "C",
+            "rationale": "Equipamento durável é investimento e capacitação aparece no sentido gerencial; isso não torna todo treinamento ativo imobilizado."
+          },
+          {
+            "option": "III, apenas.",
+            "originalLetter": "D",
+            "rationale": "III é falsa."
+          },
+          {
+            "option": "II e III, apenas.",
+            "originalLetter": "E",
+            "rationale": "III é falsa e I é verdadeira."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0009",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+        "options": [
+          "A classificação decorre apenas do valor monetário ser elevado.",
+          "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+          "A finalidade está vinculada à estrutura administrativa ou comercial.",
+          "A classificação depende apenas de pagamento à vista ou a prazo.",
+          "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço."
+        ]
+      },
+      "proposed": {
+        "stem": "Na elaboração do orçamento, o responsável compara gastos com aquisição de produtos acabados para revenda e compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta o agrupamento gerencial do primeiro gasto entre os custos, sem confundi-lo com o reconhecimento contábil do custo da venda?",
+        "options": [
+          "A classificação decorre apenas do valor monetário ser elevado.",
+          "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+          "A finalidade está vinculada à estrutura administrativa ou comercial.",
+          "A classificação depende apenas de pagamento à vista ou a prazo.",
+          "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço."
+        ],
+        "correct": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "A classificação decorre apenas do valor monetário ser elevado.",
+            "originalLetter": "A",
+            "rationale": "Valor monetário isolado não determina a finalidade do gasto."
+          },
+          {
+            "option": "A finalidade é adquirir ou substituir um recurso para uso na atividade.",
+            "originalLetter": "B",
+            "rationale": "A aquisição de recurso de uso continuado descreve o investimento do segundo item, não a mercadoria de revenda."
+          },
+          {
+            "option": "A finalidade está vinculada à estrutura administrativa ou comercial.",
+            "originalLetter": "C",
+            "rationale": "Descreve despesas administrativas ou comerciais, não aquisição de mercadoria."
+          },
+          {
+            "option": "A classificação depende apenas de pagamento à vista ou a prazo.",
+            "originalLetter": "D",
+            "rationale": "Prazo de pagamento não define a categoria gerencial."
+          },
+          {
+            "option": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+            "originalLetter": "E",
+            "rationale": "A aquisição de mercadoria para revenda é agrupada em custos comerciais na aula, sem implicar reconhecimento contábil imediato."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0055",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Aquisição de mercadorias destinadas à revenda.",
+        "options": [
+          "Aquisição de móveis para instalar uma nova unidade.",
+          "Aluguel do escritório administrativo.",
+          "Os três itens, pois todos representam pagamentos.",
+          "Aquisição de mercadorias destinadas à revenda.",
+          "Nenhum item, pois a classificação depende exclusivamente do valor."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma empresa pretende separar aquisição de mercadorias destinadas à revenda, aquisição de móveis para instalar uma nova unidade e aluguel do escritório administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o agrupamento gerencial dos gastos para fins de orçamento?",
+        "options": [
+          "Aquisição de móveis para instalar uma nova unidade.",
+          "Aluguel do escritório administrativo.",
+          "Os três itens, pois todos representam pagamentos.",
+          "Aquisição de mercadorias destinadas à revenda.",
+          "Nenhum item, pois a classificação depende exclusivamente do valor."
+        ],
+        "correct": "Aquisição de mercadorias destinadas à revenda.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "Aquisição de móveis para instalar uma nova unidade.",
+            "originalLetter": "A",
+            "rationale": "Móveis para nova unidade são investimento de uso continuado."
+          },
+          {
+            "option": "Aluguel do escritório administrativo.",
+            "originalLetter": "B",
+            "rationale": "Aluguel do escritório administrativo é despesa."
+          },
+          {
+            "option": "Os três itens, pois todos representam pagamentos.",
+            "originalLetter": "C",
+            "rationale": "Pagamento não torna os gastos da mesma categoria."
+          },
+          {
+            "option": "Aquisição de mercadorias destinadas à revenda.",
+            "originalLetter": "D",
+            "rationale": "É a aquisição comercial agrupada nos custos segundo a abordagem gerencial da aula."
+          },
+          {
+            "option": "Nenhum item, pois a classificação depende exclusivamente do valor.",
+            "originalLetter": "E",
+            "rationale": "A finalidade, e não exclusivamente o valor, orienta o agrupamento."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0088",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Despesa; Custo; Investimento.",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Investimento; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Despesa; Custo.",
+          "Custo; Investimento; Despesa."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) campanha de divulgação de nova linha de produtos; (2) aquisição de mercadorias destinadas à revenda; (3) substituição de equipamento antigo por um novo de uso continuado. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Custo; Despesa; Investimento.",
+          "Despesa; Investimento; Custo.",
+          "Despesa; Custo; Investimento.",
+          "Investimento; Despesa; Custo.",
+          "Custo; Investimento; Despesa."
+        ],
+        "correct": "Despesa; Custo; Investimento.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não custo; 2º gasto: custo, não despesa."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: custo, não investimento; 3º gasto: investimento, não custo."
+          },
+          {
+            "option": "Despesa; Custo; Investimento.",
+            "originalLetter": "C",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: despesa, custo, investimento. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não investimento; 2º gasto: custo, não despesa; 3º gasto: investimento, não custo."
+          },
+          {
+            "option": "Custo; Investimento; Despesa.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: despesa, não custo; 2º gasto: custo, não investimento; 3º gasto: investimento, não despesa."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0093",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Investimento; Custo; Despesa.",
+        "options": [
+          "Investimento; Despesa; Custo.",
+          "Despesa; Investimento; Custo.",
+          "Custo; Despesa; Investimento.",
+          "Custo; Investimento; Despesa.",
+          "Investimento; Custo; Despesa."
+        ]
+      },
+      "proposed": {
+        "stem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma máquina para ampliar a capacidade produtiva; (2) aquisição de mercadorias destinadas à revenda; (3) salários do departamento financeiro administrativo. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, como esses gastos devem ser classificados, respectivamente?",
+        "options": [
+          "Investimento; Despesa; Custo.",
+          "Despesa; Investimento; Custo.",
+          "Custo; Despesa; Investimento.",
+          "Custo; Investimento; Despesa.",
+          "Investimento; Custo; Despesa."
+        ],
+        "correct": "Investimento; Custo; Despesa.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Investimento; Despesa; Custo.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: custo, não despesa; 3º gasto: despesa, não custo."
+          },
+          {
+            "option": "Despesa; Investimento; Custo.",
+            "originalLetter": "B",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: custo, não investimento; 3º gasto: despesa, não custo."
+          },
+          {
+            "option": "Custo; Despesa; Investimento.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: custo, não despesa; 3º gasto: despesa, não investimento."
+          },
+          {
+            "option": "Custo; Investimento; Despesa.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: custo, não investimento."
+          },
+          {
+            "option": "Investimento; Custo; Despesa.",
+            "originalLetter": "E",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: investimento, custo, despesa. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-expand-m4-0100",
+      "bank": "simulations",
+      "expectedOriginal": {
+        "correct": "Aquisição de produtos acabados para revenda.",
+        "options": [
+          "Aquisição de produtos acabados para revenda.",
+          "Nenhum item, pois a classificação depende exclusivamente do valor.",
+          "Os três itens, pois todos representam pagamentos.",
+          "Publicidade para divulgar a empresa.",
+          "Aquisição de móveis para instalar uma nova unidade."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma empresa pretende separar aquisição de produtos acabados para revenda, aquisição de móveis para instalar uma nova unidade e publicidade para divulgar a empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o agrupamento gerencial dos gastos para fins de orçamento?",
+        "options": [
+          "Aquisição de produtos acabados para revenda.",
+          "Nenhum item, pois a classificação depende exclusivamente do valor.",
+          "Os três itens, pois todos representam pagamentos.",
+          "Publicidade para divulgar a empresa.",
+          "Aquisição de móveis para instalar uma nova unidade."
+        ],
+        "correct": "Aquisição de produtos acabados para revenda.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Aquisição de produtos acabados para revenda.",
+            "originalLetter": "A",
+            "rationale": "Mercadorias para revenda integram o agrupamento gerencial de custos comerciais."
+          },
+          {
+            "option": "Nenhum item, pois a classificação depende exclusivamente do valor.",
+            "originalLetter": "B",
+            "rationale": "A classificação depende da finalidade do gasto, não apenas do valor."
+          },
+          {
+            "option": "Os três itens, pois todos representam pagamentos.",
+            "originalLetter": "C",
+            "rationale": "Cada gasto tem finalidade diferente; nem todos são custos."
+          },
+          {
+            "option": "Publicidade para divulgar a empresa.",
+            "originalLetter": "D",
+            "rationale": "Publicidade é despesa comercial."
+          },
+          {
+            "option": "Aquisição de móveis para instalar uma nova unidade.",
+            "originalLetter": "E",
+            "rationale": "Móveis para nova unidade são investimento de uso continuado."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-m3-006",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Investimento, custo e despesa.",
+        "options": [
+          "Custo, despesa e investimento.",
+          "Investimento, custo e despesa.",
+          "Despesa, custo e investimento.",
+          "Custo, investimento e despesa.",
+          "Investimento, despesa e custo."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma fábrica compra um equipamento para ampliar capacidade, adquire insumos de fabricação e paga uma campanha de divulgação. No agrupamento gerencial do orçamento, sem tratar do momento do reconhecimento contábil, qual sequência distingue os três gastos pela finalidade?",
+        "options": [
+          "Custo, despesa e investimento.",
+          "Investimento, custo e despesa.",
+          "Despesa, custo e investimento.",
+          "Custo, investimento e despesa.",
+          "Investimento, despesa e custo."
+        ],
+        "correct": "Investimento, custo e despesa.",
+        "why": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Custo, despesa e investimento.",
+            "originalLetter": "A",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: custo e despesa, não despesa e investimento."
+          },
+          {
+            "option": "Investimento, custo e despesa.",
+            "originalLetter": "B",
+            "rationale": "A sequência corresponde às finalidades dos três gastos: investimento, custo e despesa. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide."
+          },
+          {
+            "option": "Despesa, custo e investimento.",
+            "originalLetter": "C",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não despesa; 2º gasto: custo e despesa, não custo e investimento."
+          },
+          {
+            "option": "Custo, investimento e despesa.",
+            "originalLetter": "D",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 1º gasto: investimento, não custo; 2º gasto: custo e despesa, não investimento e despesa."
+          },
+          {
+            "option": "Investimento, despesa e custo.",
+            "originalLetter": "E",
+            "rationale": "A sequência não respeita a finalidade dos gastos. 2º gasto: custo e despesa, não despesa e custo."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Custos, Despesas e O que são investimentos?"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m5-020",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "As asserções I e II são verdadeiras, mas II não justifica I.",
+        "options": [
+          "A asserção I é falsa, e II é verdadeira.",
+          "A asserção I é verdadeira, e II é falsa.",
+          "As asserções I e II são verdadeiras, mas II não justifica I.",
+          "As asserções I e II são falsas.",
+          "As asserções I e II são verdadeiras, e II justifica I."
+        ]
+      },
+      "proposed": {
+        "stem": "No caso Alfa Serviços Empresariais, a diretoria estabeleceu um teto de R$ 300 mil para o próximo exercício. A empresa propõe trocar viagens por reuniões remotas quando isso preservar o atendimento.\n\nI. A substituição pode ser uma decisão coerente com o OBZ.\n\nPORQUE\n\nII. O teto definido para as despesas é R$ 300 mil.\n\nA respeito dessas asserções, assinale a opção correta.",
+        "options": [
+          "A asserção I é falsa, e II é verdadeira.",
+          "A asserção I é verdadeira, e II é falsa.",
+          "As asserções I e II são verdadeiras, mas II não justifica I.",
+          "As asserções I e II são falsas.",
+          "As asserções I e II são verdadeiras, e II justifica I."
+        ],
+        "correct": "As asserções I e II são verdadeiras, mas II não justifica I.",
+        "why": "O teto é confirmado pelo caso, mas não justifica sozinho a substituição; a necessidade, o custo-benefício e a preservação do serviço fundamentam a decisão.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "A asserção I é falsa, e II é verdadeira.",
+            "originalLetter": "A",
+            "rationale": "I também é verdadeira."
+          },
+          {
+            "option": "A asserção I é verdadeira, e II é falsa.",
+            "originalLetter": "B",
+            "rationale": "II é verdadeira: o teto consta na atividade."
+          },
+          {
+            "option": "As asserções I e II são verdadeiras, mas II não justifica I.",
+            "originalLetter": "C",
+            "rationale": "As duas são verdadeiras; o teto não explica sozinho a adequação da substituição, que depende da preservação do atendimento e do custo-benefício."
+          },
+          {
+            "option": "As asserções I e II são falsas.",
+            "originalLetter": "D",
+            "rationale": "Ambas são verdadeiras."
+          },
+          {
+            "option": "As asserções I e II são verdadeiras, e II justifica I.",
+            "originalLetter": "E",
+            "rationale": "II não explica por si só por que a substituição preserva o atendimento."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m5-025",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+        "options": [
+          "As asserções I e II são falsas.",
+          "A asserção I é verdadeira, e II é falsa.",
+          "As asserções I e II são verdadeiras, e II justifica I.",
+          "A asserção I é falsa, e II é verdadeira.",
+          "As asserções I e II são verdadeiras, mas II não justifica I."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma equipe analisa valores históricos e necessidades atuais.\n\nI. O histórico pode ser usado como informação na elaboração do OBZ.\n\nPORQUE\n\nII. Os dados de exercícios anteriores ajudam a identificar gastos recorrentes e possíveis ineficiências, sem dispensar a justificativa de cada despesa.\n\nA respeito dessas asserções, assinale a opção correta.",
+        "options": [
+          "As asserções I e II são falsas.",
+          "A asserção I é verdadeira, e II é falsa.",
+          "As asserções I e II são verdadeiras, e II justifica I.",
+          "A asserção I é falsa, e II é verdadeira.",
+          "As asserções I e II são verdadeiras, mas II não justifica I."
+        ],
+        "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+        "why": "A II explica a utilidade informativa do histórico, sem transformá-lo em autorização automática.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "As asserções I e II são falsas.",
+            "originalLetter": "A",
+            "rationale": "Ambas são verdadeiras."
+          },
+          {
+            "option": "A asserção I é verdadeira, e II é falsa.",
+            "originalLetter": "B",
+            "rationale": "II é verdadeira: o histórico informa sem autorizar automaticamente gastos."
+          },
+          {
+            "option": "As asserções I e II são verdadeiras, e II justifica I.",
+            "originalLetter": "C",
+            "rationale": "II explica a utilidade do histórico para identificar recorrências e ineficiências sem dispensar a justificativa."
+          },
+          {
+            "option": "A asserção I é falsa, e II é verdadeira.",
+            "originalLetter": "D",
+            "rationale": "I também é verdadeira."
+          },
+          {
+            "option": "As asserções I e II são verdadeiras, mas II não justifica I.",
+            "originalLetter": "E",
+            "rationale": "A II explica precisamente por que os dados anteriores podem informar o planejamento."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1; slides de OBZ"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m6-029",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "A asserção I é falsa, e II é verdadeira.",
+        "options": [
+          "As asserções I e II são verdadeiras, mas II não justifica I.",
+          "As asserções I e II são verdadeiras, e II justifica I.",
+          "A asserção I é falsa, e II é verdadeira.",
+          "As asserções I e II são falsas.",
+          "A asserção I é verdadeira, e II é falsa."
+        ]
+      },
+      "proposed": {
+        "stem": "Uma empresa privada estrutura seu planejamento de investimentos.\n\nI. Somente um departamento de projetos tem autorização para elaborar esse orçamento.\n\nPORQUE\n\nII. O slide indica que esse departamento normalmente o elabora.\n\nA respeito dessas asserções, assinale a opção correta.",
+        "options": [
+          "As asserções I e II são verdadeiras, mas II não justifica I.",
+          "As asserções I e II são verdadeiras, e II justifica I.",
+          "A asserção I é falsa, e II é verdadeira.",
+          "As asserções I e II são falsas.",
+          "A asserção I é verdadeira, e II é falsa."
+        ],
+        "correct": "A asserção I é falsa, e II é verdadeira.",
+        "why": "O slide Setor Privado diz que o orçamento normalmente é elaborado pelo departamento de projetos; normalmente não significa exclusivamente. I falsa e II verdadeira.",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "As asserções I e II são verdadeiras, mas II não justifica I.",
+            "originalLetter": "A",
+            "rationale": "I é falsa: não há exclusividade na redação do slide."
+          },
+          {
+            "option": "As asserções I e II são verdadeiras, e II justifica I.",
+            "originalLetter": "B",
+            "rationale": "I é falsa, embora II reproduza a prática usual indicada."
+          },
+          {
+            "option": "A asserção I é falsa, e II é verdadeira.",
+            "originalLetter": "C",
+            "rationale": "I é falsa pela exclusividade; II é verdadeira pela palavra normalmente."
+          },
+          {
+            "option": "As asserções I e II são falsas.",
+            "originalLetter": "D",
+            "rationale": "II é verdadeira."
+          },
+          {
+            "option": "A asserção I é verdadeira, e II é falsa.",
+            "originalLetter": "E",
+            "rationale": "Inverte os valores lógicos: I falsa, II verdadeira."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slide Setor Privado"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-enade-r1-m6-034",
+      "bank": "simulations",
+      "expectedOriginal": {
+        "correct": "É uma prática usual descrita na aula, não exclusividade obrigatória da área.",
+        "options": [
+          "Organizações sem esse departamento não podem elaborar o orçamento.",
+          "Somente o departamento de projetos pode participar em qualquer empresa.",
+          "O orçamento de investimento é atribuição exclusiva da área comercial.",
+          "O departamento de projetos dispensa a participação da direção.",
+          "É uma prática usual descrita na aula, não exclusividade obrigatória da área."
+        ]
+      },
+      "proposed": {
+        "stem": "O slide informa que o departamento de projetos normalmente elabora o orçamento de investimento no setor privado. Qual conclusão respeita essa indicação?",
+        "options": [
+          "Organizações sem esse departamento não podem elaborar o orçamento.",
+          "Somente o departamento de projetos pode participar em qualquer empresa.",
+          "O orçamento de investimento é atribuição exclusiva da área comercial.",
+          "O departamento de projetos dispensa a participação da direção.",
+          "É uma prática usual descrita na aula, não exclusividade obrigatória da área."
+        ],
+        "correct": "É uma prática usual descrita na aula, não exclusividade obrigatória da área.",
+        "why": "O slide apresenta uma prática usual, não uma obrigação de exclusividade.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Organizações sem esse departamento não podem elaborar o orçamento.",
+            "originalLetter": "A",
+            "rationale": "Normalmente não implica que a inexistência do departamento impeça elaboração."
+          },
+          {
+            "option": "Somente o departamento de projetos pode participar em qualquer empresa.",
+            "originalLetter": "B",
+            "rationale": "A indicação é usual, não autorização exclusiva."
+          },
+          {
+            "option": "O orçamento de investimento é atribuição exclusiva da área comercial.",
+            "originalLetter": "C",
+            "rationale": "O slide não atribui exclusividade à área comercial."
+          },
+          {
+            "option": "O departamento de projetos dispensa a participação da direção.",
+            "originalLetter": "D",
+            "rationale": "O slide não dispensa participação da direção."
+          },
+          {
+            "option": "É uma prática usual descrita na aula, não exclusividade obrigatória da área.",
+            "originalLetter": "E",
+            "rationale": "A palavra normalmente descreve uma prática usual, não uma obrigação universal."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slide Setor Privado"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-r2-teoria-026",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "VPL: valor dos fluxos trazidos ao presente; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+        "options": [
+          "VPL: valor dos fluxos trazidos ao presente; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+          "VPL: taxa de retorno; TIR: tempo de recuperação; Payback: valor presente.",
+          "VPL: valor de aquisição; TIR: valor das despesas; Payback: volume de vendas.",
+          "VPL: tempo de recuperação; TIR: valor presente; Payback: taxa que zera o VPL.",
+          "VPL: prazo de recuperação; TIR: taxa fixa de depreciação; Payback: custo de aquisição."
+        ]
+      },
+      "proposed": {
+        "stem": "Qual associação entre os indicadores de avaliação de investimentos está correta?",
+        "options": [
+          "VPL: soma algébrica dos fluxos líquidos descontados à data zero, incluindo o investimento inicial; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+          "VPL: taxa de retorno; TIR: tempo de recuperação; Payback: valor presente.",
+          "VPL: valor de aquisição; TIR: valor das despesas; Payback: volume de vendas.",
+          "VPL: tempo de recuperação; TIR: valor presente; Payback: taxa que zera o VPL.",
+          "VPL: prazo de recuperação; TIR: taxa fixa de depreciação; Payback: custo de aquisição."
+        ],
+        "correct": "VPL: soma algébrica dos fluxos líquidos descontados à data zero, incluindo o investimento inicial; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+        "why": "O VPL usa a TMA para descontar fluxos futuros e inclui o desembolso inicial com sinal negativo. A TIR zera o VPL; o payback mede o prazo de recuperação.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "VPL: soma algébrica dos fluxos líquidos descontados à data zero, incluindo o investimento inicial; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+            "originalLetter": "A",
+            "rationale": "VPL inclui a soma algébrica dos fluxos descontados e o investimento inicial; TIR zera o VPL; Payback mede o prazo de recuperação."
+          },
+          {
+            "option": "VPL: taxa de retorno; TIR: tempo de recuperação; Payback: valor presente.",
+            "originalLetter": "B",
+            "rationale": "Confunde taxa, prazo e valor monetário: são respectivamente TIR, Payback e VPL."
+          },
+          {
+            "option": "VPL: valor de aquisição; TIR: valor das despesas; Payback: volume de vendas.",
+            "originalLetter": "C",
+            "rationale": "Nenhuma das três definições corresponde aos indicadores apresentados."
+          },
+          {
+            "option": "VPL: tempo de recuperação; TIR: valor presente; Payback: taxa que zera o VPL.",
+            "originalLetter": "D",
+            "rationale": "Troca as funções dos três indicadores."
+          },
+          {
+            "option": "VPL: prazo de recuperação; TIR: taxa fixa de depreciação; Payback: custo de aquisição.",
+            "originalLetter": "E",
+            "rationale": "Payback não é custo de aquisição; TIR não é depreciação e VPL não é prazo."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides VPL, TIR e Payback"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc-r2-teoria-031",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes.",
+        "options": [
+          "A aula define que apenas organizações públicas podem planejar substituição de ativos.",
+          "No setor privado, o planejamento é restrito a indústrias; no público, restringe-se a órgãos sem receitas próprias.",
+          "No setor privado, só há orçamento de investimento em empresas estatais; no público, as ferramentas são exclusivamente comerciais.",
+          "No setor privado, o orçamento dispensa avaliação de retorno; no público, toda entidade deve possuir receitas próprias.",
+          "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes."
+        ]
+      },
+      "proposed": {
+        "stem": "Em relação aos exemplos de aplicação do orçamento de investimento nos setores apresentados, qual afirmação está de acordo com a aula?",
+        "options": [
+          "A aula define que apenas organizações públicas podem planejar substituição de ativos.",
+          "No setor privado, o planejamento é restrito a indústrias; no público, restringe-se a órgãos sem receitas próprias.",
+          "No setor privado, só há orçamento de investimento em empresas estatais; no público, as ferramentas são exclusivamente comerciais.",
+          "No setor privado, o orçamento dispensa avaliação de retorno; no público, toda entidade deve possuir receitas próprias.",
+          "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes."
+        ],
+        "correct": "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes.",
+        "why": "Os slides Setor Privado e Setor Público confirmam os três indicadores e a menção às estatais independentes. Trata-se do recorte da aula, não da totalidade das aplicações públicas.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "A aula define que apenas organizações públicas podem planejar substituição de ativos.",
+            "originalLetter": "A",
+            "rationale": "A aula inclui organizações privadas no planejamento de investimentos."
+          },
+          {
+            "option": "No setor privado, o planejamento é restrito a indústrias; no público, restringe-se a órgãos sem receitas próprias.",
+            "originalLetter": "B",
+            "rationale": "O slide privado não restringe a aplicação à indústria; o público menciona estatais independentes."
+          },
+          {
+            "option": "No setor privado, só há orçamento de investimento em empresas estatais; no público, as ferramentas são exclusivamente comerciais.",
+            "originalLetter": "C",
+            "rationale": "Inverte o recorte dos setores."
+          },
+          {
+            "option": "No setor privado, o orçamento dispensa avaliação de retorno; no público, toda entidade deve possuir receitas próprias.",
+            "originalLetter": "D",
+            "rationale": "A apresentação privada destaca indicadores de retorno; não há afirmação de que toda entidade pública tenha receitas próprias."
+          },
+          {
+            "option": "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes.",
+            "originalLetter": "E",
+            "rationale": "Reproduz o recorte dos slides sobre os dois setores, sem pretensão de exaurir todas as aplicações."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slides Setor Privado e Setor Público"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-m4-004",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "R$ 295.000, R$ 5.000 abaixo do teto.",
+        "options": [
+          "R$ 280.000, R$ 20.000 abaixo.",
+          "R$ 300.000, exatamente no teto.",
+          "R$ 325.000, R$ 25.000 acima.",
+          "R$ 295.000, R$ 5.000 abaixo do teto.",
+          "R$ 295.000, R$ 5.000 acima."
+        ]
+      },
+      "proposed": {
+        "stem": "A Alfa possui despesas anuais originais de R$ 310.000 e teto de R$ 300.000. Uma proposta hipotética reduz eventos de R$ 30.000 para R$ 15.000 e mantém os demais valores. Qual é o novo total e sua posição em relação ao teto?",
+        "options": [
+          "R$ 280.000, R$ 20.000 abaixo.",
+          "R$ 300.000, exatamente no teto.",
+          "R$ 325.000, R$ 25.000 acima.",
+          "R$ 295.000, R$ 5.000 abaixo do teto.",
+          "R$ 295.000, R$ 5.000 acima."
+        ],
+        "correct": "R$ 295.000, R$ 5.000 abaixo do teto.",
+        "why": "310.000 − 15.000 = 295.000; folga de 5.000.",
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "R$ 280.000, R$ 20.000 abaixo.",
+            "originalLetter": "A",
+            "rationale": "A redução é de R$ 15.000, não de R$ 30.000; o total é R$ 295.000."
+          },
+          {
+            "option": "R$ 300.000, exatamente no teto.",
+            "originalLetter": "B",
+            "rationale": "O total fica R$ 5.000 abaixo do teto, não exatamente nele."
+          },
+          {
+            "option": "R$ 325.000, R$ 25.000 acima.",
+            "originalLetter": "C",
+            "rationale": "A redução não aumenta o orçamento; o novo total é R$ 295.000."
+          },
+          {
+            "option": "R$ 295.000, R$ 5.000 abaixo do teto.",
+            "originalLetter": "D",
+            "rationale": "310.000 − (30.000 − 15.000) = 295.000; 300.000 − 295.000 = 5.000."
+          },
+          {
+            "option": "R$ 295.000, R$ 5.000 acima.",
+            "originalLetter": "E",
+            "rationale": "O total está abaixo de R$ 300.000, não acima."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-m4-008",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "A permanência de gastos sustentados apenas por aprovações anteriores.",
+        "options": [
+          "A permanência de gastos sustentados apenas por aprovações anteriores.",
+          "A inexistência de receitas nos exercícios anteriores.",
+          "O fato de o orçamento anterior já estar abaixo de R$ 300.000.",
+          "A necessidade de eliminar todos os softwares.",
+          "A obrigação de ampliar todas as despesas em 12%."
+        ]
+      },
+      "proposed": {
+        "stem": "Na Alfa, as despesas crescem mais rapidamente que a receita. A diretoria constatou que gastos eram mantidos apenas porque constavam no orçamento anterior. Qual aspecto do caso explica a adoção do OBZ?",
+        "options": [
+          "A permanência de gastos sustentados apenas por aprovações anteriores.",
+          "A inexistência de receitas nos exercícios anteriores.",
+          "O fato de o orçamento anterior já estar abaixo de R$ 300.000.",
+          "A necessidade de eliminar todos os softwares.",
+          "A obrigação de ampliar todas as despesas em 12%."
+        ],
+        "correct": "A permanência de gastos sustentados apenas por aprovações anteriores.",
+        "why": "A atividade explicita a manutenção automática de despesas, que o OBZ substitui pela análise e justificativa de cada gasto.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "A permanência de gastos sustentados apenas por aprovações anteriores.",
+            "originalLetter": "A",
+            "rationale": "A atividade relata a manutenção automática de gastos históricos, que o OBZ exige justificar novamente."
+          },
+          {
+            "option": "A inexistência de receitas nos exercícios anteriores.",
+            "originalLetter": "B",
+            "rationale": "A atividade relata crescimento da receita, não inexistência de receita."
+          },
+          {
+            "option": "O fato de o orçamento anterior já estar abaixo de R$ 300.000.",
+            "originalLetter": "C",
+            "rationale": "O orçamento anterior de R$ 310.000 supera o teto de R$ 300.000."
+          },
+          {
+            "option": "A necessidade de eliminar todos os softwares.",
+            "originalLetter": "D",
+            "rationale": "Não há determinação de eliminar todos os softwares; cada gasto deve ser justificado."
+          },
+          {
+            "option": "A obrigação de ampliar todas as despesas em 12%.",
+            "originalLetter": "E",
+            "rationale": "O crescimento histórico da receita não impõe ampliar despesas no mesmo percentual."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-m4-012",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "R$ 50.000 de economia e R$ 40.000 de folga.",
+        "options": [
+          "R$ 50.000 de economia e R$ 40.000 de folga.",
+          "R$ 10.000 de economia e R$ 50.000 de folga.",
+          "R$ 50.000 de economia e R$ 10.000 de folga.",
+          "R$ 40.000 de economia e R$ 10.000 de folga.",
+          "R$ 40.000 de economia e R$ 50.000 de folga."
+        ]
+      },
+      "proposed": {
+        "stem": "A Alfa tem orçamento original de R$ 310.000 e limite de R$ 300.000. Uma proposta hipotética totaliza R$ 260.000. Qual é a economia em relação ao original e a folga em relação ao limite?",
+        "options": [
+          "R$ 50.000 de economia e R$ 40.000 de folga.",
+          "R$ 10.000 de economia e R$ 50.000 de folga.",
+          "R$ 50.000 de economia e R$ 10.000 de folga.",
+          "R$ 40.000 de economia e R$ 10.000 de folga.",
+          "R$ 40.000 de economia e R$ 50.000 de folga."
+        ],
+        "correct": "R$ 50.000 de economia e R$ 40.000 de folga.",
+        "why": "310.000 − 260.000 = 50.000; 300.000 − 260.000 = 40.000.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "R$ 50.000 de economia e R$ 40.000 de folga.",
+            "originalLetter": "A",
+            "rationale": "310.000 − 260.000 = 50.000; 300.000 − 260.000 = 40.000."
+          },
+          {
+            "option": "R$ 10.000 de economia e R$ 50.000 de folga.",
+            "originalLetter": "B",
+            "rationale": "Economia compara com R$ 310.000 e folga com R$ 300.000; os valores indicados não correspondem a essas diferenças."
+          },
+          {
+            "option": "R$ 50.000 de economia e R$ 10.000 de folga.",
+            "originalLetter": "C",
+            "rationale": "A economia está correta, mas a folga é R$ 40.000."
+          },
+          {
+            "option": "R$ 40.000 de economia e R$ 10.000 de folga.",
+            "originalLetter": "D",
+            "rationale": "As duas diferenças estão incorretas: economia 50 mil e folga 40 mil."
+          },
+          {
+            "option": "R$ 40.000 de economia e R$ 50.000 de folga.",
+            "originalLetter": "E",
+            "rationale": "Inverte economia e folga."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-m5-005",
+      "bank": "modules",
+      "expectedOriginal": {
+        "correct": "Empresas estatais independentes, com receitas próprias para suas despesas.",
+        "options": [
+          "Exclusivamente departamentos internos de vendas.",
+          "Somente órgãos sem receitas próprias.",
+          "Qualquer órgão que não realiza despesas de capital.",
+          "Apenas empresas privadas comerciais.",
+          "Empresas estatais independentes, com receitas próprias para suas despesas."
+        ]
+      },
+      "proposed": {
+        "stem": "Na apresentação do professor, qual contexto é associado ao setor público no orçamento de investimento?",
+        "options": [
+          "Exclusivamente departamentos internos de vendas.",
+          "Somente órgãos sem receitas próprias.",
+          "Qualquer órgão que não realiza despesas de capital.",
+          "Apenas empresas privadas comerciais.",
+          "Empresas estatais independentes, com receitas próprias para suas despesas."
+        ],
+        "correct": "Empresas estatais independentes, com receitas próprias para suas despesas.",
+        "why": "O slide Setor Público menciona empresas estatais independentes e receitas próprias. Limitar a resposta ao recorte apresentado pelo professor; não generalizar para todo o setor público.",
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Exclusivamente departamentos internos de vendas.",
+            "originalLetter": "A",
+            "rationale": "Departamento de vendas não corresponde ao recorte de setor público apresentado."
+          },
+          {
+            "option": "Somente órgãos sem receitas próprias.",
+            "originalLetter": "B",
+            "rationale": "O slide caracteriza as estatais independentes pelas receitas próprias."
+          },
+          {
+            "option": "Qualquer órgão que não realiza despesas de capital.",
+            "originalLetter": "C",
+            "rationale": "O recorte não exclui despesas de capital."
+          },
+          {
+            "option": "Apenas empresas privadas comerciais.",
+            "originalLetter": "D",
+            "rationale": "Empresas privadas não são a categoria mencionada no slide de setor público."
+          },
+          {
+            "option": "Empresas estatais independentes, com receitas próprias para suas despesas.",
+            "originalLetter": "E",
+            "rationale": "O slide menciona estatais independentes e sua capacidade de financiar despesas com receitas próprias."
+          }
+        ],
+        "editorialReference": {
+          "source": "Aula 7, slide Setor Público"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-s008",
+      "bank": "simulations",
+      "expectedOriginal": {
+        "correct": "O total é R$ 290 mil, com folga de R$ 10 mil.",
+        "options": [
+          "O total é R$ 280 mil, com folga de R$ 20 mil.",
+          "O total é R$ 290 mil, com folga de R$ 10 mil.",
+          "O total é R$ 300 mil, sem folga.",
+          "O total é R$ 310 mil, excedendo o teto em R$ 10 mil.",
+          "O total é R$ 290 mil, excedendo o teto em R$ 10 mil."
+        ]
+      },
+      "proposed": {
+        "stem": "Com teto de R$ 300 mil, a Alfa propõe treinamento de R$ 50 mil, marketing de R$ 75 mil, viagens de R$ 40 mil, eventos de R$ 25 mil, softwares de R$ 65 mil e materiais de R$ 35 mil. Qual conclusão numérica é correta?",
+        "options": [
+          "O total é R$ 280 mil, com folga de R$ 20 mil.",
+          "O total é R$ 290 mil, com folga de R$ 10 mil.",
+          "O total é R$ 300 mil, sem folga.",
+          "O total é R$ 310 mil, excedendo o teto em R$ 10 mil.",
+          "O total é R$ 290 mil, excedendo o teto em R$ 10 mil."
+        ],
+        "correct": "O total é R$ 290 mil, com folga de R$ 10 mil.",
+        "why": "50 + 75 + 40 + 25 + 65 + 35 = 290 mil; folga de 10 mil.",
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "O total é R$ 280 mil, com folga de R$ 20 mil.",
+            "originalLetter": "A",
+            "rationale": "A soma é R$ 290 mil, não R$ 280 mil."
+          },
+          {
+            "option": "O total é R$ 290 mil, com folga de R$ 10 mil.",
+            "originalLetter": "B",
+            "rationale": "50+75+40+25+65+35=290 mil; 300−290=10 mil de folga."
+          },
+          {
+            "option": "O total é R$ 300 mil, sem folga.",
+            "originalLetter": "C",
+            "rationale": "A soma fica abaixo do limite em R$ 10 mil."
+          },
+          {
+            "option": "O total é R$ 310 mil, excedendo o teto em R$ 10 mil.",
+            "originalLetter": "D",
+            "rationale": "A soma não é R$ 310 mil."
+          },
+          {
+            "option": "O total é R$ 290 mil, excedendo o teto em R$ 10 mil.",
+            "originalLetter": "E",
+            "rationale": "O total de R$ 290 mil é correto, mas fica abaixo do teto."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    },
+    {
+      "targetId": "orc26-s014",
+      "bank": "simulations",
+      "expectedOriginal": {
+        "correct": "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+        "options": [
+          "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+          "Total de R$ 295 mil, abaixo do teto.",
+          "Total de R$ 300 mil, no teto.",
+          "Total de R$ 310 mil, sem redução.",
+          "Total de R$ 305 mil, abaixo do teto."
+        ]
+      },
+      "proposed": {
+        "stem": "A Alfa tem despesas originais de R$ 310 mil e teto de R$ 300 mil. Um orçamento proposto reduz apenas softwares de R$ 70 mil para R$ 65 mil. Qual é a situação financeira da proposta?",
+        "options": [
+          "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+          "Total de R$ 295 mil, abaixo do teto.",
+          "Total de R$ 300 mil, no teto.",
+          "Total de R$ 310 mil, sem redução.",
+          "Total de R$ 305 mil, abaixo do teto."
+        ],
+        "correct": "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+        "why": "310 − 5 = 305 mil; excede o teto em 5 mil.",
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+            "originalLetter": "A",
+            "rationale": "310−(70−65)=305 mil; 305−300=5 mil de excesso."
+          },
+          {
+            "option": "Total de R$ 295 mil, abaixo do teto.",
+            "originalLetter": "B",
+            "rationale": "A redução é de R$ 5 mil, não de R$ 15 mil."
+          },
+          {
+            "option": "Total de R$ 300 mil, no teto.",
+            "originalLetter": "C",
+            "rationale": "O total não alcança o teto; excede em R$ 5 mil."
+          },
+          {
+            "option": "Total de R$ 310 mil, sem redução.",
+            "originalLetter": "D",
+            "rationale": "Existe redução de R$ 5 mil."
+          },
+          {
+            "option": "Total de R$ 305 mil, abaixo do teto.",
+            "originalLetter": "E",
+            "rationale": "R$ 305 mil está acima, não abaixo, de R$ 300 mil."
+          }
+        ],
+        "editorialReference": {
+          "source": "OBZ, atividade, p. 1"
+        }
+      },
+      "identityDecision": "REVISAR_COMPATIBILIDADE_COM_HISTORICO_ANTES_DE_PUBLICAR"
+    }
+  ],
+  "limitations": [
+    "Apenas 27 itens; não catálogo completo. Explicações elaboradas com base nos materiais recebidos e precisões conceituais identificadas como complementares.",
+    "Verificação estrutural de opções e gabaritos; não houve teste de importação ou alteração no banco.",
+    "Não reutilizar IDs com alteração substantiva sem política de identidade e histórico."
+  ]
+}
