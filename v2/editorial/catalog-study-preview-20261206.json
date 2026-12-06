@@ -1,0 +1,44 @@
+{
+  "status": "TEMPORARY_STUDY_CATALOGS_AVAILABLE_IN_HOMOLOGATION_ONLY",
+  "date": "2026-12-06",
+  "sourceCommit": "fa4f1c5bc107dd7fbc0b4bf7b82d900aded1beed",
+  "publication": {
+    "officialCatalogsChanged": false,
+    "productionChanged": false,
+    "osmChanged": false,
+    "oldAccountsReactivated": false
+  },
+  "temporaryCatalogs": [
+    {
+      "key": "estudo-revisado-20261206-marketing",
+      "revision": "6563f2e4-1295-4540-a191-e16b74039c90",
+      "questions": 840,
+      "replaced": 365,
+      "unchanged": 475,
+      "payloadMd5": "b444da8989d3b9158bf8dbef175d18b4"
+    },
+    {
+      "key": "estudo-revisado-20261206-orcamento",
+      "revision": "dff048b1-eabe-4771-871a-4d729a60824f",
+      "questions": 800,
+      "replaced": 27,
+      "unchanged": 773,
+      "payloadMd5": "6fae8525b1d5351cb3b7a6d5eb3dd8ae"
+    }
+  ],
+  "verification": {
+    "rollbackTestPassed": true,
+    "committedAndRequeried": true,
+    "serverPayloadValidationPassed": true,
+    "serverStudyCardsValidationPassed": true,
+    "archivedNewCatalogs": true,
+    "initialProgressRows": 0,
+    "originalCatalogHashesUnchanged": true,
+    "originalMarketingActiveDraftCount": 1
+  },
+  "limitations": [
+    "Separate discipline keys and progress. Available to approved homologation accounts under existing RLS. Not official replacement, not final inventory, not yet tested in authenticated browser.",
+    "Do not delete or merge preview progress automatically; review preservation before archiving temporary catalogs.",
+    "Do not bypass versioned publication or active-attempt guards for original catalogs."
+  ]
+}
