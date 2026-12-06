@@ -1,0 +1,280 @@
+{
+  "status": "CONFERENCIA_INDIVIDUAL_GABARITO_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "scope": "Pendências do módulo 2 — orçamento de despesas",
+  "count": 33,
+  "numeric": 4,
+  "conceptual": 29,
+  "items": [
+    {
+      "id": "orc-enade-r1-m3-005",
+      "stem": "Uma empresa registra publicidade, aluguel de escritório e aquisição de nova máquina em uma única rubrica administrativa. Que reorganização é mais adequada?",
+      "correct": "Separar a aquisição da máquina no orçamento de investimento e manter as rubricas administrativas e comerciais pertinentes.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Separar aquisição durável dos gastos administrativos/comerciais, preservando finalidade."
+    },
+    {
+      "id": "orc-enade-r1-m3-006",
+      "stem": "Uma empresa registra despesa de comissão acima do orçamento inicial em mês de vendas elevadas.\n\nI. O desvio positivo de comissão não comprova desperdício por si só.\n\nPORQUE\n\nII. A despesa variável pode crescer em consequência do maior faturamento.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I: comissão aumenta com receita."
+    },
+    {
+      "id": "orc-enade-r1-m3-007",
+      "stem": "Uma loja possui comissão de 5% sobre receita e aluguel mensal fixado em contrato.\n\nI. A comissão prevista aumenta se a receita prevista aumentar e a taxa permanecer igual.\n\nPORQUE\n\nII. O valor da comissão resulta da aplicação da taxa à receita.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras e II justifica I pela taxa proporcional."
+    },
+    {
+      "id": "orc-enade-r1-m3-008",
+      "stem": "Uma consultoria possui salários de consultores dedicados aos clientes e salários da equipe administrativa. O gestor soma ambos no orçamento de despesas administrativas. Qual ajuste é adequado?",
+      "correct": "Separar a mão de obra diretamente aplicada ao serviço da estrutura administrativa.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Consultores diretamente aplicados aos clientes integram custo de serviço; administração é despesa."
+    },
+    {
+      "id": "orc-enade-r1-m3-009",
+      "stem": "Uma empresa altera a previsão de faturamento.\n\nAvalie as afirmativas:\nI. A comissão percentual deve ser recalculada para a nova base.\nII. O aluguel fixo deve subir no mesmo percentual do faturamento mesmo sem reajuste.\nIII. A classificação fixa não impede reajustes contratuais futuros.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; II falsa, aluguel não acompanha receita automaticamente."
+    },
+    {
+      "id": "orc-enade-r1-m3-011",
+      "stem": "Dois setores registram gasto acima do previsto: um por reajuste contratual e outro por compras administrativas não planejadas. Qual decisão é adequada?",
+      "correct": "Investigar separadamente as causas e avaliar ações coerentes com cada situação.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Desvios com causas diferentes exigem investigação separada."
+    },
+    {
+      "id": "orc-enade-r1-m3-015",
+      "stem": "Um contrato de aluguel administrativo sofrerá reajuste no próximo semestre. O gestor afirma que a despesa se tornou variável. Qual avaliação é correta?",
+      "correct": "O reajuste altera seu valor no período, mas não o torna dependente das vendas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Reajuste contratual não converte aluguel em gasto dependente de vendas."
+    },
+    {
+      "id": "orc-enade-r1-m3-016",
+      "stem": "Uma empresa precisa reduzir despesas, mas parte do gasto comercial sustenta contratos importantes. Qual critério orienta uma revisão consistente?",
+      "correct": "Avaliar a contribuição de cada rubrica e identificar alternativas que preservem os objetivos.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Revisão deve preservar objetivos e analisar contribuição das rubricas."
+    },
+    {
+      "id": "orc-enade-r1-m3-018",
+      "stem": "Uma unidade executou despesas abaixo do orçamento porque adiou ações comerciais previstas. O gestor afirma que a economia prova maior eficiência. Qual ressalva é adequada?",
+      "correct": "Investigar se os objetivos foram alcançados e se os gastos foram apenas adiados.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Adiamento pode gerar aparente economia sem melhoria de eficiência."
+    },
+    {
+      "id": "orc-enade-r1-m3-019",
+      "stem": "Uma indústria possui gastos de administração e produção.\n\nI. Os salários da administração são despesas pela finalidade que desempenham.\n\nPORQUE\n\nII. A comissão comercial pode variar com o faturamento.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, mas II não justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambas verdadeiras, mas comportamento da comissão não explica finalidade da folha administrativa."
+    },
+    {
+      "id": "orc-enade-r1-m3-020",
+      "stem": "Uma indústria elabora o orçamento administrativo e comercial.\n\nAvalie as afirmativas:\nI. Aluguel de escritório integra despesas administrativas.\nII. Matéria-prima consumida na produção deve ser somada às despesas administrativas.\nIII. Publicidade de divulgação integra despesas comerciais.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; matéria-prima consumida integra produção, não administração."
+    },
+    {
+      "id": "orc-enade-r1-m3-021",
+      "stem": "Uma empresa prevê aumento de publicidade por uma campanha de lançamento, sem relação contratual direta com as vendas. Qual interpretação é mais adequada?",
+      "correct": "A publicidade pode ser comercial e seu comportamento deve ser analisado conforme a regra de gasto.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Finalidade comercial e comportamento do gasto são critérios distintos."
+    },
+    {
+      "id": "orc-enade-r1-m3-022",
+      "stem": "As despesas comerciais superaram o orçamento inicial, mas o faturamento também cresceu e a comissão contratada não mudou. Qual análise é necessária antes de atribuir desperdício?",
+      "correct": "Comparar a comissão realizada com a prevista para o faturamento efetivo.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Comparar comissão efetiva com orçamento flexível calculado para receita efetiva."
+    },
+    {
+      "id": "orc-enade-r1-m3-025",
+      "stem": "Uma loja paga aluguel administrativo fixo e comissão de vendas.\n\nAvalie as afirmativas:\nI. O aluguel permanece constante em relação às vendas dentro das condições contratuais.\nII. Uma taxa percentual fixa de comissão implica valor monetário fixo.\nIII. O total previsto pode mudar quando o faturamento varia.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; taxa fixa não significa valor monetário fixo."
+    },
+    {
+      "id": "orc-enade-r1-m3-028",
+      "stem": "A direção propõe projetar as comissões usando uma taxa sobre o lucro, mas o contrato define a comissão sobre vendas. Qual procedimento é correto?",
+      "correct": "Aplicar a taxa contratada à receita de vendas estimada.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Aplicar base contratada: receita de vendas, não lucro."
+    },
+    {
+      "id": "orc-enade-r1-m3-032",
+      "stem": "Um orçamento anual detalha despesas por mês. A diretoria compara janeiro realizado com a média mensal anual, embora haja despesas concentradas em janeiro. Qual correção é necessária?",
+      "correct": "Comparar janeiro com o orçamento específico daquele mês.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Comparar janeiro com previsão de janeiro, especialmente se gastos sazonais."
+    },
+    {
+      "id": "orc-enade-r1-m3-034",
+      "stem": "Um escritório negocia reajuste de aluguel para o próximo ano.\n\nI. O aluguel deixa de ser fixo sempre que seu valor sofre reajuste.\n\nPORQUE\n\nII. A classificação fixa considera se o valor depende diretamente das vendas no período analisado.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I falsa e II verdadeira; reajuste não implica dependência do volume."
+    },
+    {
+      "id": "orc-enade-r1-m3-035",
+      "stem": "Uma equipe recebe comissão de 3% sobre faturamento e um salário administrativo fixo. A previsão de receita é revisada. Qual tratamento deve ser adotado?",
+      "correct": "Recalcular a comissão e manter a parcela fixa se o contrato não mudou.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Recalcular comissão; manter fixas se não houve alteração contratual."
+    },
+    {
+      "id": "orc-enade-r1-m3-036",
+      "stem": "Uma empresa calcula o total administrativo e comercial adicionando a receita projetada ao aluguel e às comissões. Qual erro ocorreu?",
+      "correct": "A receita foi incluída indevidamente como parcela de despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Receita não é componente da soma de despesas."
+    },
+    {
+      "id": "orc-enade-r1-m3-039",
+      "stem": "Um relatório mostra despesas abaixo da previsão.\n\nAvalie as afirmativas:\nI. A diferença pode decorrer do adiamento de atividades.\nII. A economia comprova por si só que os objetivos foram atingidos.\nIII. O acompanhamento deve investigar as causas e efeitos da diferença.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e III verdadeiras; economia isolada não comprova objetivo."
+    },
+    {
+      "id": "orc-r2-teoria-007",
+      "stem": "Uma empresa mantém o aluguel da sede administrativa constante, enquanto uma comissão comercial acompanha o valor das vendas. Qual critério justifica a distinção entre essas despesas?",
+      "correct": "A dependência ou independência do valor pago em relação às vendas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Distinguir comportamento em relação às vendas."
+    },
+    {
+      "id": "orc-r2-teoria-008",
+      "stem": "Qual grupo de gastos representa despesas da estrutura administrativa e comercial, na perspectiva apresentada na aula?",
+      "correct": "Salários administrativos, publicidade e telefone da administração.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Salários administrativos e telefone administrativo são despesas; publicidade comercial também."
+    },
+    {
+      "id": "orc-r2-teoria-009",
+      "stem": "Uma despesa comercial é calculada em função do faturamento, mas é liquidada em um único pagamento ao fim de cada mês. Como deve ser classificada quanto ao comportamento?",
+      "correct": "Variável, porque o valor depende das vendas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Frequência do pagamento não altera comportamento variável."
+    },
+    {
+      "id": "orc-r2-teoria-010",
+      "stem": "Considere as afirmações sobre despesas: I. As despesas podem decorrer da estrutura administrativa ou comercial. II. Uma despesa fixa não depende do volume ou valor das vendas, nas condições analisadas. III. Uma despesa variável nunca pode integrar a área comercial. Quais estão corretas?",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "I e II verdadeiras, III falsa; despesa comercial pode variar com vendas."
+    },
+    {
+      "id": "orc-r2-teoria-011",
+      "stem": "Um gestor afirma que qualquer despesa paga todos os meses é necessariamente fixa. Qual contraponto é adequado?",
+      "correct": "Uma despesa mensal pode variar se seu valor estiver relacionado ao volume de vendas.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Pagamento mensal não implica valor fixo."
+    },
+    {
+      "id": "orc-r2-teoria-012",
+      "stem": "O setor administrativo assume um aluguel cujo valor não se altera com o volume vendido. A diretoria também paga publicidade cuja remuneração depende de cada venda efetuada. Qual descrição é coerente?",
+      "correct": "Ambos são despesas, mas o aluguel é fixo e a publicidade descrita é variável.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Ambos são despesas; comportamento depende da base de remuneração."
+    },
+    {
+      "id": "orc26-m3-002",
+      "stem": "Uma loja paga R$ 3.000 mensais de aluguel administrativo, independentemente das vendas, e comissão de 4% do faturamento. Qual classificação é adequada?",
+      "correct": "Aluguel é despesa fixa; comissão é despesa variável.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Aluguel independente de venda é fixo; comissão proporcional é variável."
+    },
+    {
+      "id": "orc26-m3-003",
+      "stem": "A empresa estima vendas de R$ 70.000 e paga comissão de 3%. Suas despesas fixas administrativas e comerciais somam R$ 9.000. Qual é o total estimado de despesas?",
+      "correct": "R$ 11.100",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "70000×0,03+9000=11100."
+    },
+    {
+      "id": "orc26-m3-005",
+      "stem": "Uma empresa organiza os gastos previstos do setor comercial para o semestre: publicidade de R$ 18.000 e aluguel do escritório de R$ 24.000. Qual valor deve constar como total dessas duas rubricas?",
+      "correct": "R$ 42.000",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "18000+24000=42000."
+    },
+    {
+      "id": "orc26-m3-007",
+      "stem": "Uma comissão de 5% incide sobre vendas. Se a receita prevista cai de R$ 60.000 para R$ 50.000 e as despesas fixas não mudam, como o total das despesas se altera?",
+      "correct": "Diminui R$ 500.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "(50000−60000)×0,05=−500."
+    },
+    {
+      "id": "orc26-m3-008",
+      "stem": "A folha do setor comercial inclui um salário mensal contratualmente fixo e uma gratificação diretamente proporcional às vendas. Qual análise se ajusta ao critério da aula?",
+      "correct": "O salário é uma despesa fixa e a gratificação proporcional é variável.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Salário fixo e gratificação proporcional variável."
+    },
+    {
+      "id": "orc26-s006",
+      "stem": "Uma empresa prevê R$ 120.000 em vendas, comissão de 2% e R$ 15.000 em despesas fixas. Qual é a soma dessas despesas?",
+      "correct": "R$ 17.400",
+      "check": "RECALCULO_INDIVIDUAL",
+      "result": "CONCORDANTE",
+      "reason": "120000×0,02+15000=17400."
+    },
+    {
+      "id": "orc26-s013",
+      "stem": "Uma empresa paga mensalmente um aluguel administrativo constante e uma comissão calculada sobre o total vendido. Mesmo que os dois pagamentos ocorram todo mês, como devem ser classificados?",
+      "correct": "Despesa fixa e despesa variável, respectivamente.",
+      "check": "GABARITO_CONCEITUAL",
+      "result": "CONCORDANTE",
+      "reason": "Periodicidade não altera natureza fixa ou variável."
+    }
+  ],
+  "limitations": [
+    "Confronto enunciado/gabarito; não inspeção semântica de todas as alternativas.",
+    "Fonte docente específica indisponível."
+  ]
+}
