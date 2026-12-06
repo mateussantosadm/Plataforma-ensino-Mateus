@@ -1,0 +1,40 @@
+{
+  "status": "BLOQUEADO_NAO_EXECUTAR_MIGRACAO",
+  "results": [
+    {
+      "discipline": "Administração de Marketing",
+      "base_hash_ok": true,
+      "revision_ok": true,
+      "inventory_ok": true,
+      "mapping_ok": true,
+      "no_collision": true,
+      "no_admin_draft": true,
+      "no_active_attempt": false,
+      "archive_consistent": true,
+      "available": true,
+      "candidate_hash": "b444da8989d3b9158bf8dbef175d18b4",
+      "ready_for_review": false
+    },
+    {
+      "discipline": "Planejamento Orçamentário",
+      "base_hash_ok": false,
+      "revision_ok": true,
+      "inventory_ok": true,
+      "mapping_ok": false,
+      "no_collision": true,
+      "no_admin_draft": true,
+      "no_active_attempt": true,
+      "archive_consistent": true,
+      "available": true,
+      "candidate_hash": "d65d9f2dfde37c863ac0334aeaa927ef",
+      "ready_for_review": false
+    }
+  ],
+  "maintenanceGenerator": "catalog-versioned-maintenance-draft.cjs",
+  "limitations": [
+    "Only SELECT executed on staging. Write transaction generated, not executed or approved.",
+    "Maintenance path does not alter existing public RPC; requires privileged operator, explicit approval, reviewed source and real Auth tests.",
+    "Production schema is incompatible; do not run there. Staging budget baseline differs and marketing has an active attempt.",
+    "No database mutation, no OSM changes."
+  ]
+}
