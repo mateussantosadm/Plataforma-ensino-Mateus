@@ -1,0 +1,785 @@
+{
+  "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 19,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 13,
+  "rationaleCount": 65,
+  "scope": "13 ajustes em produto, preço, praça, promoção e 5W2H",
+  "items": [
+    {
+      "id": "mkt26-0474",
+      "chapter": 7,
+      "duplicateWith": "mkt26-0135",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma empresa oferece equipamentos e pretende acrescentar treinamento de uso ao pacote comercial. A pesquisa indica que clientes valorizam esse suporte, mas que parte deles é sensível ao preço. Qual decisão respeita a combinação dos elementos do composto?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Produto",
+        "Serviços agregados",
+        "Preço",
+        "Alinhamento"
+      ],
+      "originalAnswer": "E",
+      "correct": "Definir o treinamento como serviço agregado ao produto e avaliar uma política de preço coerente com o benefício e o público.",
+      "why": "O roteiro inclui treinamento entre serviços agregados ao produto e orienta alinhar os quatro Ps às expectativas dos clientes. A proposta exige combinar decisões de produto e preço.",
+      "options": [
+        "Classificar treinamento como promoção e deixar a política de preço inalterada por definição.",
+        "Classificar treinamento como praça e ajustar somente a região atendida.",
+        "Tratar o treinamento como decisão exclusiva de preço, pois faz parte de um pacote comercial.",
+        "Definir o serviço independentemente da pesquisa e ajustar apenas a comunicação posterior.",
+        "Definir o treinamento como serviço agregado ao produto e avaliar uma política de preço coerente com o benefício e o público."
+      ],
+      "optionRationales": [
+        {
+          "option": "Classificar treinamento como promoção e deixar a política de preço inalterada por definição.",
+          "originalLetter": "A",
+          "rationale": "O treinamento oferecido como benefício integra produto; não decorre daí uma obrigação de manter o preço."
+        },
+        {
+          "option": "Classificar treinamento como praça e ajustar somente a região atendida.",
+          "originalLetter": "B",
+          "rationale": "O serviço agregado não é, nesse contexto, uma decisão de distribuição."
+        },
+        {
+          "option": "Tratar o treinamento como decisão exclusiva de preço, pois faz parte de um pacote comercial.",
+          "originalLetter": "C",
+          "rationale": "Sua inclusão na oferta é produto; o valor cobrado é uma decisão distinta de preço."
+        },
+        {
+          "option": "Definir o serviço independentemente da pesquisa e ajustar apenas a comunicação posterior.",
+          "originalLetter": "D",
+          "rationale": "O alinhamento ao público deve orientar a oferta, e não apenas sua comunicação."
+        },
+        {
+          "option": "Definir o treinamento como serviço agregado ao produto e avaliar uma política de preço coerente com o benefício e o público.",
+          "originalLetter": "E",
+          "rationale": "O roteiro inclui treinamento entre serviços agregados ao produto e orienta alinhar os quatro Ps às expectativas dos clientes. A proposta exige combinar decisões de produto e preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0217",
+      "chapter": 7,
+      "duplicateWith": "mkt26-0135",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma empresa pretende modificar a embalagem para tornar o produto mais adequado ao transporte e ampliar as entregas para novas localidades. Analise: I. O design da embalagem é uma decisão de produto. II. A ampliação das regiões atendidas e a organização do frete são decisões de praça. III. Como a embalagem influencia o transporte, sua definição deve ser excluída do P de produto. Quais afirmativas estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Produto",
+        "Embalagem",
+        "Praça",
+        "Alinhamento"
+      ],
+      "originalAnswer": "C",
+      "correct": "I e II, apenas.",
+      "why": "O roteiro inclui design da embalagem em produto e regiões de venda, frete e logística em praça. A interação entre decisões não elimina sua classificação de origem.",
+      "options": [
+        "I, apenas.",
+        "II e III, apenas.",
+        "I e II, apenas.",
+        "III, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também está correta."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "B",
+          "rationale": "I é verdadeira e III é falsa."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "C",
+          "rationale": "O roteiro inclui design da embalagem em produto e regiões de venda, frete e logística em praça. A interação entre decisões não elimina sua classificação de origem."
+        },
+        {
+          "option": "III, apenas.",
+          "originalLetter": "D",
+          "rationale": "A classificação de embalagem em produto permanece válida."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III contraria a classificação expressa no roteiro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0379",
+      "chapter": 7,
+      "duplicateWith": "mkt26-0501",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma empresa que pretende ser reconhecida por preço acessível considera quatro propostas. Qual delas demonstra a aplicação do princípio de alinhamento, sem tratar a redução de preço como substituta das demais decisões?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Composto de marketing",
+        "Preço",
+        "Produto",
+        "Alinhamento"
+      ],
+      "originalAnswer": "A",
+      "correct": "Reavaliar a composição da oferta e a política comercial, manter distribuição adequada ao público e comunicar condições compatíveis com o que será entregue.",
+      "why": "O roteiro prevê combinação simultânea dos quatro Ps e alinhamento às expectativas e ao ambiente. A resposta contempla oferta, política comercial, distribuição e comunicação.",
+      "options": [
+        "Reavaliar a composição da oferta e a política comercial, manter distribuição adequada ao público e comunicar condições compatíveis com o que será entregue.",
+        "Manter uma oferta incompatível com o público e compensar a diferença com descontos.",
+        "Ampliar a comunicação do preço acessível antes de avaliar se os canais permitem atender o público.",
+        "Definir qualidade e preço de forma independente e usar a promoção para resolver incompatibilidades.",
+        "Uniformizar os valores gastos nos quatro Ps, mesmo que as necessidades de atendimento sejam diferentes."
+      ],
+      "optionRationales": [
+        {
+          "option": "Reavaliar a composição da oferta e a política comercial, manter distribuição adequada ao público e comunicar condições compatíveis com o que será entregue.",
+          "originalLetter": "A",
+          "rationale": "O roteiro prevê combinação simultânea dos quatro Ps e alinhamento às expectativas e ao ambiente. A resposta contempla oferta, política comercial, distribuição e comunicação."
+        },
+        {
+          "option": "Manter uma oferta incompatível com o público e compensar a diferença com descontos.",
+          "originalLetter": "B",
+          "rationale": "Descontos não eliminam inadequação das características da oferta."
+        },
+        {
+          "option": "Ampliar a comunicação do preço acessível antes de avaliar se os canais permitem atender o público.",
+          "originalLetter": "C",
+          "rationale": "A distribuição deve ser considerada juntamente com a comunicação."
+        },
+        {
+          "option": "Definir qualidade e preço de forma independente e usar a promoção para resolver incompatibilidades.",
+          "originalLetter": "D",
+          "rationale": "A comunicação não substitui a coerência entre produto e preço."
+        },
+        {
+          "option": "Uniformizar os valores gastos nos quatro Ps, mesmo que as necessidades de atendimento sejam diferentes.",
+          "originalLetter": "E",
+          "rationale": "O princípio do roteiro exige alinhamento das estratégias, não demonstra que a igualdade aritmética de gastos assegure adequação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0428",
+      "chapter": 7,
+      "duplicateWith": "mkt26-0297",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Considerando as estratégias da Uniformes Trabalhe Bem, analise: I. A produção sob medida e a criação de protótipos virtuais são estratégias de produto no exemplo. II. A análise de custos para possíveis reduções aparece entre as estratégias de preço. III. A criação de uma lista de conferência da qualidade é classificada no exemplo como política de preço. Quais afirmativas estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Produto",
+        "Preço",
+        "Estratégias de marketing"
+      ],
+      "originalAnswer": "E",
+      "correct": "I e II, apenas.",
+      "why": "A página 11 classifica produção sob medida, protótipos e lista de conferência entre estratégias de produto, e análise de custos entre estratégias de preço.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I, II e III.",
+        "I e II, apenas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II consta da lista de preço."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I consta da lista de produto."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "D",
+          "rationale": "III classifica incorretamente a lista de conferência."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "E",
+          "rationale": "A página 11 classifica produção sob medida, protótipos e lista de conferência entre estratégias de produto, e análise de custos entre estratégias de preço."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–12",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0133",
+      "chapter": 8,
+      "duplicateWith": "mkt26-0501",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma empresa anuncia atendimento em determinada região e divulga prazo reduzido de entrega. Entretanto, os canais e a logística disponíveis não permitem cumprir esse prazo em parte da região. Qual encaminhamento distingue e alinha corretamente praça e promoção?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Praça",
+        "Promoção",
+        "Alinhamento do composto"
+      ],
+      "originalAnswer": "C",
+      "correct": "Reavaliar cobertura, canais e logística e adequar a comunicação ao atendimento efetivamente viável.",
+      "why": "Praça organiza distribuição e região de atuação; promoção organiza as ações de comunicação e vendas. A coerência entre promessa e capacidade de entrega aplica o alinhamento apresentado na página 13.",
+      "options": [
+        "Manter a divulgação do prazo e aumentar a frequência dos anúncios, sem rever distribuição.",
+        "Alterar apenas a embalagem, tratando o alcance regional como decisão exclusivamente de produto.",
+        "Reavaliar cobertura, canais e logística e adequar a comunicação ao atendimento efetivamente viável.",
+        "Definir o prazo comunicado sem considerar a região, pois promoção e praça são decisões independentes.",
+        "Reduzir o preço para compensar qualquer atraso, sem analisar a viabilidade da entrega."
+      ],
+      "optionRationales": [
+        {
+          "option": "Manter a divulgação do prazo e aumentar a frequência dos anúncios, sem rever distribuição.",
+          "originalLetter": "A",
+          "rationale": "O aumento da exposição não resolve a capacidade de entrega."
+        },
+        {
+          "option": "Alterar apenas a embalagem, tratando o alcance regional como decisão exclusivamente de produto.",
+          "originalLetter": "B",
+          "rationale": "Cobertura e logística pertencem a praça."
+        },
+        {
+          "option": "Reavaliar cobertura, canais e logística e adequar a comunicação ao atendimento efetivamente viável.",
+          "originalLetter": "C",
+          "rationale": "Praça organiza distribuição e região de atuação; promoção organiza as ações de comunicação e vendas. A coerência entre promessa e capacidade de entrega aplica o alinhamento apresentado na página 13."
+        },
+        {
+          "option": "Definir o prazo comunicado sem considerar a região, pois promoção e praça são decisões independentes.",
+          "originalLetter": "D",
+          "rationale": "O roteiro requer alinhamento das estratégias."
+        },
+        {
+          "option": "Reduzir o preço para compensar qualquer atraso, sem analisar a viabilidade da entrega.",
+          "originalLetter": "E",
+          "rationale": "Uma mudança de preço não substitui a análise de cobertura e logística."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "12–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0734",
+      "chapter": 8,
+      "duplicateWith": "mkt26-0196",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "O exemplo docente prevê feiras e rodadas de negócios destinadas a empresários da cidade e da região. Analise: I. Essas atividades integram a promoção no exemplo. II. A escolha de ações promocionais deve considerar o público que se deseja atender. III. A simples participação nos eventos comprova o cumprimento da meta de faturamento. Quais afirmativas estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Promoção",
+        "Público-alvo",
+        "Alinhamento",
+        "Estratégias de marketing"
+      ],
+      "originalAnswer": "E",
+      "correct": "I e II, apenas.",
+      "why": "O exemplo coloca eventos em promoção; o roteiro exige alinhamento às necessidades e expectativas do cliente. Participar de eventos é executar uma estratégia, não comprovar a meta de faturamento.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I, II e III.",
+        "I e II, apenas."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também corresponde ao princípio de alinhamento."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I está explicitada na página 11."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "D",
+          "rationale": "III confunde a realização de uma ação com seu resultado econômico."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "E",
+          "rationale": "O exemplo coloca eventos em promoção; o roteiro exige alinhamento às necessidades e expectativas do cliente. Participar de eventos é executar uma estratégia, não comprovar a meta de faturamento."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0552",
+      "chapter": 8,
+      "duplicateWith": "mkt26-0196",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma empresa de uniformes deseja comunicar o bem-estar dos colaboradores, mas a equipe responsável pela oferta ainda não verificou se as características dos produtos sustentam essa proposta. Qual encaminhamento é coerente com a combinação dos Ps?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Marketing de conteúdo",
+        "Promoção",
+        "Produto",
+        "Alinhamento"
+      ],
+      "originalAnswer": "A",
+      "correct": "Avaliar as características e os benefícios dos uniformes e alinhar o conteúdo promocional à oferta e ao público.",
+      "why": "O roteiro inclui características e benefícios em produto, marketing de conteúdo no exemplo de promoção e exige alinhamento entre estratégias.",
+      "options": [
+        "Avaliar as características e os benefícios dos uniformes e alinhar o conteúdo promocional à oferta e ao público.",
+        "Elaborar a comunicação e considerar que ela, por si só, define as características dos produtos.",
+        "Manter o conteúdo e alterar somente os locais de estoque, sem examinar a oferta.",
+        "Tratar o bem-estar comunicado como evidência de que a meta de faturamento já foi alcançada.",
+        "Usar a mesma mensagem para qualquer público, pois a oferta não precisa ser considerada na comunicação."
+      ],
+      "optionRationales": [
+        {
+          "option": "Avaliar as características e os benefícios dos uniformes e alinhar o conteúdo promocional à oferta e ao público.",
+          "originalLetter": "A",
+          "rationale": "O roteiro inclui características e benefícios em produto, marketing de conteúdo no exemplo de promoção e exige alinhamento entre estratégias."
+        },
+        {
+          "option": "Elaborar a comunicação e considerar que ela, por si só, define as características dos produtos.",
+          "originalLetter": "B",
+          "rationale": "Promoção não substitui decisões de produto."
+        },
+        {
+          "option": "Manter o conteúdo e alterar somente os locais de estoque, sem examinar a oferta.",
+          "originalLetter": "C",
+          "rationale": "Estoques pertencem a praça e não demonstram os benefícios comunicados."
+        },
+        {
+          "option": "Tratar o bem-estar comunicado como evidência de que a meta de faturamento já foi alcançada.",
+          "originalLetter": "D",
+          "rationale": "A comunicação não comprova resultado de vendas."
+        },
+        {
+          "option": "Usar a mesma mensagem para qualquer público, pois a oferta não precisa ser considerada na comunicação.",
+          "originalLetter": "E",
+          "rationale": "O alinhamento ao público e à oferta é necessário."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11–13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0361",
+      "chapter": 8,
+      "duplicateWith": "mkt26-0196",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "O plano prevê divulgação em informativos de associações comerciais locais. Qual informação do diagnóstico é mais diretamente pertinente para avaliar se essa escolha de comunicação é coerente com o público pretendido?",
+      "format": "Questão objetiva",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Promoção",
+        "Mercado consumidor",
+        "Área de atuação"
+      ],
+      "originalAnswer": "E",
+      "correct": "O perfil dos clientes que a empresa deseja atender e sua distribuição na região de atuação.",
+      "why": "A página 11 apresenta informativos locais e regionais como ação promocional; as páginas 5 e 13 relacionam público, distribuição geográfica e alinhamento ao ambiente.",
+      "options": [
+        "Somente a quantidade de produtos atualmente armazenados.",
+        "Somente o modelo de cobrança empregado pela empresa.",
+        "A quantidade de fornecedores comparados no diagnóstico.",
+        "A data de conclusão do sumário executivo.",
+        "O perfil dos clientes que a empresa deseja atender e sua distribuição na região de atuação."
+      ],
+      "optionRationales": [
+        {
+          "option": "Somente a quantidade de produtos atualmente armazenados.",
+          "originalLetter": "A",
+          "rationale": "Estoque não identifica os leitores que a comunicação pretende atingir."
+        },
+        {
+          "option": "Somente o modelo de cobrança empregado pela empresa.",
+          "originalLetter": "B",
+          "rationale": "A cobrança é decisão de preço e não determina a adequação do veículo ao público."
+        },
+        {
+          "option": "A quantidade de fornecedores comparados no diagnóstico.",
+          "originalLetter": "C",
+          "rationale": "O número de fornecedores não demonstra a pertinência do meio de comunicação."
+        },
+        {
+          "option": "A data de conclusão do sumário executivo.",
+          "originalLetter": "D",
+          "rationale": "A ordem de elaboração não define o alcance da ação promocional."
+        },
+        {
+          "option": "O perfil dos clientes que a empresa deseja atender e sua distribuição na região de atuação.",
+          "originalLetter": "E",
+          "rationale": "A página 11 apresenta informativos locais e regionais como ação promocional; as páginas 5 e 13 relacionam público, distribuição geográfica e alinhamento ao ambiente."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "11,13",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0174",
+      "chapter": 9,
+      "duplicateWith": "mkt26-0178",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "No quadro 5W2H, a contratação de um vendedor para o Nordeste é motivada pela baixa participação de mercado na região. O setor é RH, a responsável é Sandra e o procedimento prevê contratar uma empresa de hunting. Uma equipe registra Sandra como local da ação e RH como pessoa responsável. Qual correção preserva as informações do quadro?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "5W2H",
+        "What",
+        "Why",
+        "How",
+        "Who",
+        "When"
+      ],
+      "originalAnswer": "A",
+      "correct": "Registrar RH em Where, Sandra em Who e manter a contratação da empresa de hunting em How.",
+      "why": "O quadro da página 14 identifica separadamente o setor, a responsável e o procedimento da ação.",
+      "options": [
+        "Registrar RH em Where, Sandra em Who e manter a contratação da empresa de hunting em How.",
+        "Registrar RH em Who e Sandra em Where, pois setor e responsável têm a mesma função.",
+        "Registrar a contratação da empresa de hunting em Why e a baixa participação de mercado em How.",
+        "Registrar Sandra em What e o setor RH em When.",
+        "Registrar a baixa participação em How much e a contratação em Who."
+      ],
+      "optionRationales": [
+        {
+          "option": "Registrar RH em Where, Sandra em Who e manter a contratação da empresa de hunting em How.",
+          "originalLetter": "A",
+          "rationale": "O quadro da página 14 identifica separadamente o setor, a responsável e o procedimento da ação."
+        },
+        {
+          "option": "Registrar RH em Who e Sandra em Where, pois setor e responsável têm a mesma função.",
+          "originalLetter": "B",
+          "rationale": "Os campos indicam informações diferentes."
+        },
+        {
+          "option": "Registrar a contratação da empresa de hunting em Why e a baixa participação de mercado em How.",
+          "originalLetter": "C",
+          "rationale": "A baixa participação é motivo; contratar a empresa é procedimento."
+        },
+        {
+          "option": "Registrar Sandra em What e o setor RH em When.",
+          "originalLetter": "D",
+          "rationale": "What identifica a ação; When indica o prazo."
+        },
+        {
+          "option": "Registrar a baixa participação em How much e a contratação em Who.",
+          "originalLetter": "E",
+          "rationale": "How much é custo; Who identifica a responsável."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0236",
+      "chapter": 9,
+      "duplicateWith": "mkt26-0199",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma equipe propõe treinamento de vendas para aumentar a capacidade de argumentação. No registro, já constam ação e justificativa, mas o campo Como informa apenas o resultado pretendido. Qual revisão torna o procedimento mais consistente com o exemplo do roteiro?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "5W2H",
+        "Plano de ação",
+        "What",
+        "Why",
+        "How"
+      ],
+      "originalAnswer": "A",
+      "correct": "Registrar em How a busca de empresas de treinamento, a solicitação de referências e a contratação, mantendo a finalidade em Why.",
+      "why": "O quadro da página 14 detalha esses três procedimentos para o treinamento; o resultado pretendido constitui motivo, não procedimento.",
+      "options": [
+        "Registrar em How a busca de empresas de treinamento, a solicitação de referências e a contratação, mantendo a finalidade em Why.",
+        "Transferir a finalidade para How much e deixar How sem detalhamento.",
+        "Registrar o nome do responsável em How e os procedimentos em Who.",
+        "Repetir o resultado pretendido em What e How, pois a descrição da execução é dispensável.",
+        "Registrar a data em Why e a capacidade de argumentação em When."
+      ],
+      "optionRationales": [
+        {
+          "option": "Registrar em How a busca de empresas de treinamento, a solicitação de referências e a contratação, mantendo a finalidade em Why.",
+          "originalLetter": "A",
+          "rationale": "O quadro da página 14 detalha esses três procedimentos para o treinamento; o resultado pretendido constitui motivo, não procedimento."
+        },
+        {
+          "option": "Transferir a finalidade para How much e deixar How sem detalhamento.",
+          "originalLetter": "B",
+          "rationale": "How much registra custo, não finalidade."
+        },
+        {
+          "option": "Registrar o nome do responsável em How e os procedimentos em Who.",
+          "originalLetter": "C",
+          "rationale": "Inverte procedimento e responsável."
+        },
+        {
+          "option": "Repetir o resultado pretendido em What e How, pois a descrição da execução é dispensável.",
+          "originalLetter": "D",
+          "rationale": "O quadro diferencia a atividade geral e o método de realizá-la."
+        },
+        {
+          "option": "Registrar a data em Why e a capacidade de argumentação em When.",
+          "originalLetter": "E",
+          "rationale": "Inverte funções de motivo e prazo."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0100",
+      "chapter": 9,
+      "duplicateWith": "mkt26-0199",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "No quadro de 5W2H, o treinamento tem custo previsto de 55.000, enquanto contratar um vendedor e agendar reuniões apresentam custo previsto de 12.000 cada. Considerando apenas essas três linhas, qual interpretação é correta?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "5W2H",
+        "Custo previsto",
+        "Plano de ação"
+      ],
+      "originalAnswer": "A",
+      "correct": "O treinamento tem o maior custo previsto; as três ações totalizam 79.000 em custos previstos, sem que isso comprove desembolso efetivo.",
+      "why": "O quadro informa os custos planejados. A soma é 55.000 + 12.000 + 12.000 = 79.000. Não há, nessas linhas, evidência de pagamentos realizados.",
+      "options": [
+        "O treinamento tem o maior custo previsto; as três ações totalizam 79.000 em custos previstos, sem que isso comprove desembolso efetivo.",
+        "O treinamento representa todo o custo previsto, pois as outras ações têm valores iguais.",
+        "As três ações totalizam 67.000, pois apenas um dos valores iguais deve entrar na soma.",
+        "O total de 79.000 representa faturamento já obtido pelas ações.",
+        "A previsão de 55.000 demonstra que o treinamento foi integralmente pago."
+      ],
+      "optionRationales": [
+        {
+          "option": "O treinamento tem o maior custo previsto; as três ações totalizam 79.000 em custos previstos, sem que isso comprove desembolso efetivo.",
+          "originalLetter": "A",
+          "rationale": "O quadro informa os custos planejados. A soma é 55.000 + 12.000 + 12.000 = 79.000. Não há, nessas linhas, evidência de pagamentos realizados."
+        },
+        {
+          "option": "O treinamento representa todo o custo previsto, pois as outras ações têm valores iguais.",
+          "originalLetter": "B",
+          "rationale": "A igualdade entre os dois valores não elimina os custos das ações."
+        },
+        {
+          "option": "As três ações totalizam 67.000, pois apenas um dos valores iguais deve entrar na soma.",
+          "originalLetter": "C",
+          "rationale": "Cada ação possui custo próprio; ambos os 12.000 devem ser somados."
+        },
+        {
+          "option": "O total de 79.000 representa faturamento já obtido pelas ações.",
+          "originalLetter": "D",
+          "rationale": "Os valores estão na coluna de custo, não de faturamento."
+        },
+        {
+          "option": "A previsão de 55.000 demonstra que o treinamento foi integralmente pago.",
+          "originalLetter": "E",
+          "rationale": "Previsão não comprova desembolso."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0497",
+      "chapter": 9,
+      "duplicateWith": "mkt26-0472",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "No segundo quadro de implementação da página 14, a contratação de agência ou profissional de marketing tem custo previsto de R$ 3.000 e dois desembolsos previstos de R$ 1.500, nos meses 8 e 9. Qual leitura distingue corretamente o custo da ação de seu cronograma financeiro?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Plano de ação",
+        "Custo previsto",
+        "Desembolso mensal",
+        "When"
+      ],
+      "originalAnswer": "E",
+      "correct": "O custo previsto é R$ 3.000, distribuído em duas parcelas mensais de R$ 1.500; a distribuição não comprova pagamento já efetuado.",
+      "why": "O quadro distingue custo previsto e desembolso nos meses. O total das duas parcelas corresponde ao custo indicado.",
+      "options": [
+        "O custo previsto é R$ 1.500, pois os valores mensais iguais representam o mesmo pagamento.",
+        "O custo previsto é R$ 6.000, somando o total às duas parcelas.",
+        "O cronograma de desembolso identifica quem é responsável pela ação.",
+        "O valor previsto em cada mês demonstra que a agência já executou os serviços correspondentes.",
+        "O custo previsto é R$ 3.000, distribuído em duas parcelas mensais de R$ 1.500; a distribuição não comprova pagamento já efetuado."
+      ],
+      "optionRationales": [
+        {
+          "option": "O custo previsto é R$ 1.500, pois os valores mensais iguais representam o mesmo pagamento.",
+          "originalLetter": "A",
+          "rationale": "Os dois meses registram parcelas distintas."
+        },
+        {
+          "option": "O custo previsto é R$ 6.000, somando o total às duas parcelas.",
+          "originalLetter": "B",
+          "rationale": "Isso conta duas vezes a mesma previsão."
+        },
+        {
+          "option": "O cronograma de desembolso identifica quem é responsável pela ação.",
+          "originalLetter": "C",
+          "rationale": "O responsável é indicado em coluna distinta."
+        },
+        {
+          "option": "O valor previsto em cada mês demonstra que a agência já executou os serviços correspondentes.",
+          "originalLetter": "D",
+          "rationale": "Previsão financeira não comprova execução ou pagamento."
+        },
+        {
+          "option": "O custo previsto é R$ 3.000, distribuído em duas parcelas mensais de R$ 1.500; a distribuição não comprova pagamento já efetuado.",
+          "originalLetter": "E",
+          "rationale": "O quadro distingue custo previsto e desembolso nos meses. O total das duas parcelas corresponde ao custo indicado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    },
+    {
+      "id": "mkt26-0085",
+      "chapter": 9,
+      "duplicateWith": "mkt26-0288",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Uma estratégia estabelece ampliar a comunicação digital da empresa. O plano de ação registra apenas essa intenção, sem especificar tarefas, responsável, prazo ou custo. Qual procedimento caracteriza a passagem do planejamento para uma implementação organizada?",
+      "format": "Estudo de caso",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Implementação",
+        "Plano de ação",
+        "Estratégia de marketing",
+        "5W2H"
+      ],
+      "originalAnswer": "C",
+      "correct": "Desdobrar a intenção em ações executáveis, definir procedimentos, responsáveis, prazos e custos previstos e acompanhar posteriormente sua execução.",
+      "why": "A fase de implementação coloca as estratégias em prática; os quadros da página 14 detalham ações, procedimentos, responsabilidades, prazos e custos.",
+      "options": [
+        "Repetir a estratégia como objetivo em todos os campos do quadro.",
+        "Registrar apenas o orçamento total, deixando tarefas e responsabilidades indefinidas.",
+        "Desdobrar a intenção em ações executáveis, definir procedimentos, responsáveis, prazos e custos previstos e acompanhar posteriormente sua execução.",
+        "Concluir que a estratégia foi implementada porque a intenção foi registrada.",
+        "Substituir a ação planejada por um relatório de resultados, antes de definir o que será feito."
+      ],
+      "optionRationales": [
+        {
+          "option": "Repetir a estratégia como objetivo em todos os campos do quadro.",
+          "originalLetter": "A",
+          "rationale": "Não especifica o trabalho necessário à execução."
+        },
+        {
+          "option": "Registrar apenas o orçamento total, deixando tarefas e responsabilidades indefinidas.",
+          "originalLetter": "B",
+          "rationale": "O custo é um componente, mas não substitui os demais campos."
+        },
+        {
+          "option": "Desdobrar a intenção em ações executáveis, definir procedimentos, responsáveis, prazos e custos previstos e acompanhar posteriormente sua execução.",
+          "originalLetter": "C",
+          "rationale": "A fase de implementação coloca as estratégias em prática; os quadros da página 14 detalham ações, procedimentos, responsabilidades, prazos e custos."
+        },
+        {
+          "option": "Concluir que a estratégia foi implementada porque a intenção foi registrada.",
+          "originalLetter": "D",
+          "rationale": "O registro de uma intenção não comprova execução."
+        },
+        {
+          "option": "Substituir a ação planejada por um relatório de resultados, antes de definir o que será feito.",
+          "originalLetter": "E",
+          "rationale": "O relatório é instrumento de avaliação, não substituto do detalhamento da implementação."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "13–14",
+        "sourceBoundary": "Aplicações autorais dos critérios do roteiro; números dos quadros reproduzidos apenas quando explicitamente identificados."
+      }
+    }
+  ],
+  "limitations": [
+    "Não são novas vagas no catálogo; substituem candidatos anteriores.",
+    "Dificuldade proposta, não calibrada. Ainda verificar redundância em todo o catálogo, inclusive entre novos ajustes.",
+    "Não atribuir definições não desenvolvidas no roteiro. Não importar nem alterar histórico."
+  ],
+  "productionChanges": 0
+}
