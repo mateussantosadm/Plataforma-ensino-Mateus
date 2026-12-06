@@ -44,27 +44,68 @@ html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
   padding:clamp(12px,2.8cqw,19px);
   background:var(--enamel);
 }
-/* Reflexo curvo em duas camadas, tingido pela própria paleta do painel. */
+/* Capas de papel tingido: grão fosco, filete interno e cunho de metal frio. */
+html[data-screen=home] #central-mateus #app .group-grid {
+  --foil:color-mix(in srgb,var(--visual-tint) 55%,#eee6da);
+  --pressed-ink:color-mix(in srgb,var(--visual-deep) 80%,#333);
+  --grain:url("papel-fosco.png");
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card {
+  background:var(--grain),radial-gradient(ellipse at 6% -40%,var(--visual-top),transparent 74%),
+    linear-gradient(122deg,var(--paper),var(--visual-deep));
+  border-color:color-mix(in srgb,var(--foil) 36%,var(--visual-deep));
+  box-shadow:inset 0 1px #ffffff27,inset 0 -2px #0004,0 3px 8px #0003;
+}
 html[data-screen=home] #central-mateus #app .group-grid > .group-card::after {
-  content:""; display:block; position:absolute; pointer-events:none; z-index:0;
-  inset:0; width:auto; height:auto; border:0; border-radius:inherit;
-  opacity:1; box-shadow:none; transform:none;
-  background:linear-gradient(100deg,var(--visual-top),var(--accent));
-  mask:url("onda-painel.svg") center / 100% 100% no-repeat;
+  content:""; display:block; position:absolute; pointer-events:none;
+  inset:4px; width:auto; height:auto; z-index:0; border-radius:12px;
+  border:1px solid color-mix(in srgb,var(--foil) 13%,transparent);
+  border-block-end-color:color-mix(in srgb,var(--foil) 6%,transparent);
+  background:none; mask:none; opacity:1; transform:none;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child {
+  background:var(--grain),linear-gradient(112deg,var(--foil),color-mix(in srgb,var(--visual-pale) 70%,white) 48%,var(--visual-tint));
 }
 html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child::before {
-  background:radial-gradient(ellipse at 90% 0%,var(--glint),transparent 65%);
+  inset:0 clamp(8px,3cqw,20px) auto auto; width:clamp(35px,9cqw,46px); height:80%;
+  opacity:1;mask:none;transform:none;
+  background:linear-gradient(90deg,#0003,transparent 9% 91%,#0003),
+    linear-gradient(155deg,var(--visual-top),var(--paper));
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child::after {
+  border-color:color-mix(in srgb,var(--pressed-ink) 19%,transparent);
+  box-shadow:inset 0 1px #fffc;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card h2 {
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600; letter-spacing:-.025em;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child :is(h2,p) {
+  color:var(--pressed-ink);text-shadow:none;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card .group-arrow {
+  background:transparent!important;border:0;box-shadow:none!important;color:var(--foil)!important;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child >div {
+  border-color:color-mix(in srgb,var(--pressed-ink) 24%,transparent);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child >div::before {
+  color:var(--v8-icon-ink);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card .glyph {
+  display:grid;place-items:center;
+  border:1px solid color-mix(in srgb,var(--foil) 58%,var(--paper));border-radius:9px;
+  background:linear-gradient(140deg,#faf8f2,var(--foil) 36%,color-mix(in srgb,var(--foil) 70%,var(--visual-top)));
+  color:var(--pressed-ink);box-shadow:inset 0 1px #fffc,inset 0 -1px #0003,0 2px 4px #0003;
 }
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {
-  width:36px; height:36px; display:grid; place-items:center; margin:0 0 4px;
-  border:1px solid var(--metal); border-radius:11px;
-  background:linear-gradient(145deg,var(--glint),transparent),var(--paper);
-  color:var(--accent); box-shadow:inset 0 1px #ffffff1a;
+  width:36px;height:36px;margin:0 0 4px;
 }
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph svg {width:21px;height:21px;}
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .group-arrow {
   align-self:start; justify-self:end; width:26px; height:26px;
-  background:transparent; border:1px solid var(--metal); box-shadow:none;
+  background:transparent; border:0; box-shadow:none;
 }
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) h2 {letter-spacing:-.025em;line-height:1.16;}
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) p {
