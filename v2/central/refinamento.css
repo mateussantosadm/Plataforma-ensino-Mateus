@@ -1,0 +1,164 @@
+/* Superfícies da Central. As tintas vêm do tema selecionado pela aplicação. */
+html[data-theme=dark] {
+  --metal: color-mix(in srgb, var(--accent) 38%, var(--line));
+  --glint: color-mix(in srgb, var(--accent) 15%, transparent);
+  --edge-shadow: inset 0 1px 0 #ffffff17, 0 3px 5px #0002, 0 10px 24px -14px #0009;
+  --enamel: radial-gradient(ellipse at 96% -28%, var(--glint), transparent 55%),
+    linear-gradient(145deg, var(--visual-top, var(--soft)) -40%, var(--paper) 46%, var(--visual-deep, var(--bg)));
+  --porcelain: linear-gradient(112deg, color-mix(in srgb, var(--visual-pale) 68%, white),
+    var(--visual-pale) 62%, var(--visual-tint));
+  --snap: cubic-bezier(.22,.72,.22,1);
+}
+#central-mateus #app :is(.card,.perf-stat,.flash-stage,.hub-module,.editorial-quick-card,.reader-pane-card,.resultrow,.adminline) {
+  border-color: var(--metal);
+  box-shadow: var(--edge-shadow);
+}
+#central-mateus #app :is(.authbox,.result-hero,.perf-stat,.flash-stage,.adminline,#progress-sync-panel,.perf-history) {
+  background: var(--enamel);
+}
+#central-mateus #app :is(.authbox,.result-hero,.perf-stat,.adminline) {
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 16px;
+}
+#central-mateus #app .authbox {
+  max-width: 30rem;
+  margin-inline: auto;
+  padding: clamp(20px,5vw,34px);
+}
+#central-mateus #authform input { min-height:44px; border-radius:10px; }
+#central-mateus #app .group-grid { gap:clamp(9px,2.1cqw,14px); }
+#central-mateus #app .group-card {
+  border-radius: 16px;
+  border: 1px solid var(--metal);
+  box-shadow: var(--edge-shadow);
+  transition: transform .18s var(--snap), box-shadow .18s, border-color .18s;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
+  position:relative;
+  isolation:isolate;
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas: "icon arrow" "title title" "desc desc";
+  align-content:start;
+  gap:5px 8px;
+  padding:clamp(12px,2.8cqw,19px);
+  background:var(--enamel);
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child)::after {
+  width:58%; height:74%; inset:0 0 auto auto; opacity:.52;
+  background:repeating-radial-gradient(ellipse at 105% -60%, transparent 0 15px, var(--glint) 16px 17px, transparent 18px 29px);
+  mask-image:linear-gradient(235deg,#000,transparent 83%);
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {
+  width:36px; height:36px; display:grid; place-items:center; margin:0 0 4px;
+  border:1px solid var(--metal); border-radius:11px;
+  background:linear-gradient(145deg,var(--glint),transparent),var(--paper);
+  color:var(--accent); box-shadow:inset 0 1px #ffffff1a;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph svg {width:21px;height:21px;}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .group-arrow {
+  align-self:start; justify-self:end; width:26px; height:26px;
+  background:transparent; border:1px solid var(--metal); box-shadow:none;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) h2 {letter-spacing:-.025em;line-height:1.16;}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) p {
+  color:color-mix(in srgb,var(--ink) 84%,var(--paper));line-height:1.42;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card {
+  grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-areas:"icon title arrow" "icon desc arrow";
+  row-gap:3px;column-gap:clamp(10px,2.8cqw,18px);
+  padding:clamp(12px,3cqw,20px);
+  background:var(--porcelain); color:var(--visual-text);
+  border-color:var(--visual-tint); box-shadow:inset 0 1px 0 #fffc,0 4px 14px #0003;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card > div {display:contents;}
+html:not([data-screen=home]) #central-mateus #app .group-card :is(h2,p) {
+  color:var(--visual-text); margin:0; text-shadow:none;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card h2 {grid-area:title;align-self:end;letter-spacing:-.023em;}
+html:not([data-screen=home]) #central-mateus #app .group-card p {grid-area:desc;align-self:start;line-height:1.4;}
+html:not([data-screen=home]) #central-mateus #app .group-card .glyph {
+  grid-area:icon; width:clamp(36px,8cqw,48px);height:clamp(36px,8cqw,48px);
+  display:grid;place-items:center;border-radius:12px;color:var(--v8-icon-ink);
+  background:linear-gradient(145deg,#fffa,transparent),var(--v8-icon-bg);
+  border:1px solid color-mix(in srgb,var(--v8-icon-ink) 18%,transparent);
+}
+html:not([data-screen=home]) #central-mateus #app .group-card .group-arrow {grid-area:arrow;align-self:center;}
+#central-mateus #app .group-card .group-arrow svg {display:block;}
+#central-mateus #app .visual-selector-wrap {border-radius:12px;box-shadow:var(--edge-shadow);}
+#central-mateus #app .reader-article {border-block-start:2px solid var(--metal);}
+#central-mateus #app :is(.reader-article,.editorial-quick-text,.option-text) {overflow-wrap:break-word;}
+#central-mateus #app :is(.perf-stat,.score,.timer,.question-progress-label) {font-variant-numeric:tabular-nums;}
+#central-mateus #app .option {text-align:start;transition:border-color .15s,box-shadow .15s;}
+#central-mateus #app .option:is(.selected,.right,.wrong) {box-shadow:inset 3px 0 currentColor;}
+#central-mateus :is(button,summary,input,select,textarea,a):focus-visible {outline:3px solid var(--accent);outline-offset:3px;}
+#central-mateus #visual-dialog {box-shadow:0 16px 64px #0008,inset 0 1px #ffffff24;}
+#central-mateus #visual-dialog::backdrop {background:#080d19bd;}
+@keyframes central-enter {from{opacity:.78;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes central-fill {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:no-preference) {
+  #central-mateus #app :is(.group-grid,.editorial-quick-list,.result-hero,.authbox,.perf-grid),
+  #central-mateus :is(dialog[open],#connection-status) {animation:central-enter .23s var(--snap);}
+  #central-mateus #app :is(.perf-bar,.progress)>i {transform-origin:left;animation:central-fill .32s var(--snap);}
+  #central-mateus #app :is(.right,.wrong) .letter {animation:central-enter .16s ease-out;}
+  #central-mateus :is(.btn,.group-arrow svg,.glyph svg,.visual-choice) {transition:transform .15s var(--snap);}
+  #central-mateus #app :is(.group-card,.btn,.option):active:not(:disabled) {transform:translateY(1px) scale(.987);}
+  @media (hover:hover) and (pointer:fine) {
+    #central-mateus #app .group-card:hover {transform:translateY(-2px);box-shadow:inset 0 1px #ffffff30,0 9px 21px -8px #0009;}
+    #central-mateus #app .group-card:hover .group-arrow svg {transform:translateX(2px);}
+    #central-mateus .visual-choice:hover {transform:translateY(-1px);}
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  #central-mateus #app .group-card,#central-mateus #app .option {transition:none;}
+}
+
+/* Na biblioteca, a numeração funciona como a lombada de cada módulo. */
+#central-mateus #app .hub-module {
+  background: var(--enamel);
+  border-radius: 14px;
+  border-inline-start: 3px solid var(--metal);
+}
+#central-mateus #app .editorial-module-number {
+  min-width:34px;min-height:40px;display:grid;place-items:center;
+  font-variant-numeric:tabular-nums;font-weight:750;
+  background:linear-gradient(165deg,var(--glint),transparent),var(--visual-deep);
+  border:1px solid var(--metal);border-radius:5px 9px 9px 5px;
+}
+#central-mateus #app :is(.reader-head,.editorial-quick-card) {
+  background:var(--enamel);border-inline-start:3px solid var(--metal);
+}
+#central-mateus #app :is(.reader-summary-item,.study-part) + :is(.reader-summary-item,.study-part) {
+  border-block-start:1px solid var(--line);
+}
+#central-mateus #app .perf-stat strong {letter-spacing:-.045em;line-height:1.12;}
+#central-mateus #app .perf-stat span {display:block;margin-top:4px;}
+#central-mateus #app :is(.question-card,.reader-pane-card,.reviewcard) {
+  border-radius:16px;border-top-color:var(--metal);
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {justify-self:start;}
+#central-mateus #app .option:is(.right,.wrong) {opacity:1;}
+#central-mateus #app .option:focus-visible {outline-offset:1px;}
+#central-mateus .site-menu-panel {border-color:var(--metal);box-shadow:var(--edge-shadow);}
+@keyframes central-column {from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:no-preference) {
+  #central-mateus #app .perf-bar>i {transform-origin:bottom;animation-name:central-column;}
+  #central-mateus .site-menu[open] .site-menu-panel {animation:central-enter .16s var(--snap);}
+}
+@media(max-width:359px){
+  html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
+    grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;
+    grid-template-areas:"icon title arrow" "icon desc arrow";gap:3px 10px;
+  }
+  html[data-screen=home] #central-mateus #app .group-card:not(:first-child) :is(.glyph,.group-arrow) {align-self:center;margin:0;}
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  #central-mateus :is(.logo,.brand,.reader-tab,.site-menu-panel,.visual-selector-wrap) {
+    transition:color .18s, border-color .18s, background-color .18s;
+  }
+  #central-mateus #app :is(.ring,.visual-ring,.perf-stat strong) {
+    animation:central-enter .26s var(--snap);
+  }
+}
