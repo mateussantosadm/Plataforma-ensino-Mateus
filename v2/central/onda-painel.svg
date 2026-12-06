@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="white" stop-opacity=".01"/>
+      <stop offset=".56" stop-color="white" stop-opacity=".10"/>
+      <stop offset="1" stop-color="white" stop-opacity=".29"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset=".15" stop-color="white" stop-opacity="0"/>
+      <stop offset=".65" stop-color="white" stop-opacity=".24"/>
+      <stop offset="1" stop-color="white" stop-opacity=".48"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#silk)" d="M0 157C65 138 103 132 155 139S247 151 293 119 359 64 400 71V160H0Z"/>
+  <path fill="url(#silk)" d="M67 160C140 130 190 162 254 131S350 71 400 93V160Z"/>
+  <path fill="none" stroke="url(#edge)" vector-effect="non-scaling-stroke" stroke-width=".8" d="M0 157C65 138 103 132 155 139S247 151 293 119 359 64 400 71"/>
+</svg>

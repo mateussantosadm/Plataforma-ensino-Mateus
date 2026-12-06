@@ -44,16 +44,16 @@ html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
   padding:clamp(12px,2.8cqw,19px);
   background:var(--enamel);
 }
-/* Trama acetinada na borda do cartão, com o centro livre para leitura. */
+/* Reflexo curvo em duas camadas, tingido pela própria paleta do painel. */
 html[data-screen=home] #central-mateus #app .group-grid > .group-card::after {
   content:""; display:block; position:absolute; pointer-events:none; z-index:0;
   inset:0; width:auto; height:auto; border:0; border-radius:inherit;
   opacity:1; box-shadow:none; transform:none;
-  background:
-    linear-gradient(152deg, transparent 34%, var(--glint) 61%, transparent 82%),
-    repeating-linear-gradient(36deg, transparent 0 5px, #0003 5px 6px, transparent 6px 8px),
-    repeating-linear-gradient(-36deg, transparent 0 6px, color-mix(in srgb, var(--accent) 21%, transparent) 6px 7px, transparent 7px 8px);
-  mask-image:linear-gradient(105deg, transparent 28%, #0003 56%, #000 100%);
+  background:linear-gradient(100deg,var(--visual-top),var(--accent));
+  mask:url("onda-painel.svg") center / 100% 100% no-repeat;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child::before {
+  background:radial-gradient(ellipse at 90% 0%,var(--glint),transparent 65%);
 }
 html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {
   width:36px; height:36px; display:grid; place-items:center; margin:0 0 4px;
