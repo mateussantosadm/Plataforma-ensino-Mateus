@@ -1,5 +1,5 @@
 {
-  "status": "BLOQUEADO_NAO_EXECUTAR_MIGRACAO",
+  "status": "BLOQUEADO_PUBLICACAO_AUTH_E_TENTATIVA_ATIVA",
   "results": [
     {
       "discipline": "Administração de Marketing",
@@ -17,24 +17,48 @@
     },
     {
       "discipline": "Planejamento Orçamentário",
-      "base_hash_ok": false,
+      "base_hash_ok": true,
       "revision_ok": true,
       "inventory_ok": true,
-      "mapping_ok": false,
+      "mapping_ok": true,
       "no_collision": true,
       "no_admin_draft": true,
       "no_active_attempt": true,
       "archive_consistent": true,
       "available": true,
-      "candidate_hash": "d65d9f2dfde37c863ac0334aeaa927ef",
-      "ready_for_review": false
+      "candidate_hash": "6fae8525b1d5351cb3b7a6d5eb3dd8ae",
+      "ready_for_review": true
     }
   ],
   "maintenanceGenerator": "catalog-versioned-maintenance-draft.cjs",
   "limitations": [
-    "Only SELECT executed on staging. Write transaction generated, not executed or approved.",
-    "Maintenance path does not alter existing public RPC; requires privileged operator, explicit approval, reviewed source and real Auth tests.",
-    "Production schema is incompatible; do not run there. Staging budget baseline differs and marketing has an active attempt.",
-    "No database mutation, no OSM changes."
-  ]
+    "Staging catalog histories preserved and budget baseline reconciled; candidate validation SELECTs succeeded.",
+    "Budget-only transaction executed with ROLLBACK; subsequent query confirmed previous live revision and absence of the test history row.",
+    "Marketing active attempt still exists; do not discard, finalize or impersonate user.",
+    "Production schema compatibility, real Auth/browser tests and deployment remain pending. Do not publish or merge based on this result alone.",
+    "No account recovery or changes to permissions."
+  ],
+  "validation": {
+    "marketing": {
+      "candidate_count": 840,
+      "unchanged": 475,
+      "replaced": 365,
+      "duplicate_ids": 0,
+      "server_schema_valid": true,
+      "study_cards_valid": true,
+      "active_attempt_recoverable_sql": true
+    },
+    "budget": {
+      "candidate_count": 800,
+      "unchanged": 773,
+      "replaced": 27,
+      "duplicate_ids": 0,
+      "server_schema_valid": true,
+      "study_cards_valid": true,
+      "rollback_test_passed": true,
+      "baseline_revision": "dc1b70ae-7097-4777-9c83-3473aa20080b"
+    },
+    "production_write": false,
+    "osm_changed": false
+  }
 }
