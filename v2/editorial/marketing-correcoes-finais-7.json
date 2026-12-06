@@ -1,0 +1,577 @@
+{
+  "status": "CANDIDATO_NAO_PUBLICAR",
+  "count": 7,
+  "items": [
+    {
+      "targetId": "mkt26-0481",
+      "placement": {
+        "bank": "quiz",
+        "caderno": "0",
+        "module": 0,
+        "chapter": 12
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0481",
+        "why": "I, II e III distinguem os campos da metodologia; IV é falsa.",
+        "stem": "Uma equipe precisa preencher a seção de metodologia do roteiro. Analise: I. Exploratória e descritiva são exemplos de tipos de pesquisa. II. Qualitativa e quantitativa correspondem ao campo referente à abordagem ou método utilizado. III. Questionário e entrevista são procedimentos de coleta que podem ser combinados com diferentes abordagens. IV. A indicação de uma técnica de coleta dispensa identificar o tipo de pesquisa. É correto o que se afirma em:",
+        "slide": "Seções 3.2.2, 7, 8 e referências",
+        "topic": "Pesquisa exploratória",
+        "format": "Análise de afirmativas",
+        "module": 0,
+        "chapter": 12,
+        "correct": "I, II e III, apenas.",
+        "options": [
+          "I e II, apenas.",
+          "II e IV, apenas.",
+          "I, II e III, apenas.",
+          "I, III e IV, apenas.",
+          "III e IV, apenas."
+        ],
+        "concepts": [
+          {
+            "id": "12a",
+            "nome": "Pesquisa exploratória",
+            "capitulo": 12
+          },
+          {
+            "id": "12b",
+            "nome": "Pesquisa descritiva",
+            "capitulo": 12
+          },
+          {
+            "id": "12c",
+            "nome": "Abordagem qualitativa",
+            "capitulo": 12
+          },
+          {
+            "id": "12d",
+            "nome": "Abordagem quantitativa",
+            "capitulo": 12
+          },
+          {
+            "id": "12e",
+            "nome": "Questionário",
+            "capitulo": 12
+          },
+          {
+            "id": "12f",
+            "nome": "Entrevista",
+            "capitulo": 12
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Metodologia, interpretação e fechamento do plano",
+        "editorialLot": 10,
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "I e II, apenas.",
+            "originalLetter": "A",
+            "rationale": "III também é verdadeira."
+          },
+          {
+            "option": "II e IV, apenas.",
+            "originalLetter": "B",
+            "rationale": "IV é falsa e I e III são verdadeiras."
+          },
+          {
+            "option": "I, II e III, apenas.",
+            "originalLetter": "C",
+            "rationale": "I, II e III distinguem os campos da metodologia; IV é falsa."
+          },
+          {
+            "option": "I, III e IV, apenas.",
+            "originalLetter": "D",
+            "rationale": "IV é falsa e II verdadeira."
+          },
+          {
+            "option": "III e IV, apenas.",
+            "originalLetter": "E",
+            "rationale": "IV é falsa e I e II são verdadeiras."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "16"
+        }
+      }
+    },
+    {
+      "targetId": "mkt26-0504",
+      "placement": {
+        "bank": "quiz",
+        "caderno": "3",
+        "module": 3,
+        "chapter": 8
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0504",
+        "why": "I e II correspondem ao roteiro; III é falsa, pois frete e logística integram praça.",
+        "stem": "Uma empresa planeja divulgar sua oferta e organizar a entrega aos clientes. Analise: I. Propaganda integra a lista de instrumentos de promoção. II. Cobertura de distribuição é decisão de praça. III. Frete e logística são decisões exclusivas de promoção. É correto o que se afirma em:",
+        "slide": "Seção 4 — praça, promoção e alinhamento do composto",
+        "topic": "Propaganda",
+        "format": "Análise de afirmativas",
+        "module": 3,
+        "chapter": 8,
+        "correct": "I e II, apenas.",
+        "options": [
+          "I, apenas.",
+          "II, apenas.",
+          "I e III, apenas.",
+          "I e II, apenas.",
+          "II e III, apenas."
+        ],
+        "concepts": [
+          {
+            "id": "08g",
+            "nome": "Propaganda",
+            "capitulo": 8
+          },
+          {
+            "id": "08b",
+            "nome": "Cobertura de distribuição",
+            "capitulo": 8
+          },
+          {
+            "id": "08e",
+            "nome": "Frete e logística",
+            "capitulo": 8
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "editorialLot": 11,
+        "originalAnswer": "D",
+        "optionRationales": [
+          {
+            "option": "I, apenas.",
+            "originalLetter": "A",
+            "rationale": "II também é verdadeira."
+          },
+          {
+            "option": "II, apenas.",
+            "originalLetter": "B",
+            "rationale": "I também é verdadeira."
+          },
+          {
+            "option": "I e III, apenas.",
+            "originalLetter": "C",
+            "rationale": "III é falsa e II verdadeira."
+          },
+          {
+            "option": "I e II, apenas.",
+            "originalLetter": "D",
+            "rationale": "I e II correspondem ao roteiro; III é falsa, pois frete e logística integram praça."
+          },
+          {
+            "option": "II e III, apenas.",
+            "originalLetter": "E",
+            "rationale": "III é falsa e I verdadeira."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "12–13"
+        }
+      }
+    },
+    {
+      "targetId": "mkt26-0650",
+      "placement": {
+        "bank": "quiz",
+        "caderno": "3",
+        "module": 3,
+        "chapter": 8
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0650",
+        "why": "Propaganda consta na lista de promoção da página 13.",
+        "stem": "Considerando o composto de marketing descrito no roteiro, qual decisão pertence à promoção e não à política comercial de preço?",
+        "slide": "Seção 4 — praça, promoção e alinhamento do composto",
+        "topic": "Propaganda",
+        "format": "Questão objetiva",
+        "module": 3,
+        "chapter": 8,
+        "correct": "Planejar propaganda para divulgar a oferta.",
+        "options": [
+          "Determinar o modelo de cobrança.",
+          "Estabelecer condições de pagamento.",
+          "Definir variações regionais de preço.",
+          "Escolher formas de pagamento.",
+          "Planejar propaganda para divulgar a oferta."
+        ],
+        "concepts": [
+          {
+            "id": "08g",
+            "nome": "Propaganda",
+            "capitulo": 8
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "editorialLot": 13,
+        "originalAnswer": "E",
+        "optionRationales": [
+          {
+            "option": "Determinar o modelo de cobrança.",
+            "originalLetter": "A",
+            "rationale": "Modelo de cobrança integra preço."
+          },
+          {
+            "option": "Estabelecer condições de pagamento.",
+            "originalLetter": "B",
+            "rationale": "Condições de pagamento integram preço."
+          },
+          {
+            "option": "Definir variações regionais de preço.",
+            "originalLetter": "C",
+            "rationale": "Variações regionais de preço pertencem à política comercial."
+          },
+          {
+            "option": "Escolher formas de pagamento.",
+            "originalLetter": "D",
+            "rationale": "Formas de pagamento pertencem a preço."
+          },
+          {
+            "option": "Planejar propaganda para divulgar a oferta.",
+            "originalLetter": "E",
+            "rationale": "Propaganda consta na lista de promoção da página 13."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "12–13"
+        }
+      }
+    },
+    {
+      "targetId": "mkt-endo-r2-019",
+      "placement": {
+        "bank": "quiz",
+        "caderno": "4",
+        "module": 4,
+        "chapter": 13
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt-endo-r2-019",
+        "why": "Orientar, capacitar e ouvir os colaboradores favorece seu alinhamento à estratégia.",
+        "stem": "Antes de lançar uma oferta, uma empresa informa as condições aos vendedores, promove treinamento e recolhe dúvidas da equipe para ajustar a execução. Qual característica torna essas ações compatíveis com o endomarketing?",
+        "slide": "Complemento_Endomarketing.md — aplicação didática autoral (não é transcrição da professora) — seção 5",
+        "topic": "Endomarketing",
+        "format": "Questão objetiva",
+        "module": 4,
+        "chapter": 13,
+        "correct": "O foco está no público interno, alinhando a equipe à estratégia e à entrega ao cliente.",
+        "options": [
+          "A finalidade é somente conquistar consumidores por publicidade externa.",
+          "As ações substituem todo o planejamento de marketing.",
+          "O foco está no público interno, alinhando a equipe à estratégia e à entrega ao cliente.",
+          "As ações eliminam a necessidade de comunicação com o mercado.",
+          "O foco é exclusivamente a escolha dos fornecedores."
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Endomarketing aplicado à execução do plano",
+        "originalAnswer": "C",
+        "optionRationales": [
+          {
+            "option": "A finalidade é somente conquistar consumidores por publicidade externa.",
+            "originalLetter": "A",
+            "rationale": "Publicidade externa dirige-se ao mercado, não caracteriza o foco interno descrito."
+          },
+          {
+            "option": "As ações substituem todo o planejamento de marketing.",
+            "originalLetter": "B",
+            "rationale": "O endomarketing não substitui o planejamento integral."
+          },
+          {
+            "option": "O foco está no público interno, alinhando a equipe à estratégia e à entrega ao cliente.",
+            "originalLetter": "C",
+            "rationale": "Orientar, capacitar e ouvir os colaboradores favorece seu alinhamento à estratégia."
+          },
+          {
+            "option": "As ações eliminam a necessidade de comunicação com o mercado.",
+            "originalLetter": "D",
+            "rationale": "A preparação interna complementa, não elimina, comunicação externa."
+          },
+          {
+            "option": "O foco é exclusivamente a escolha dos fornecedores.",
+            "originalLetter": "E",
+            "rationale": "Escolha de fornecedores não caracteriza o foco no público interno."
+          }
+        ],
+        "editorialRevision": "005.1.1-expansao-reconstruida-2026-12-04",
+        "editorialReference": {
+          "source": "Complemento conceitual autoral de Endomarketing",
+          "pages": "Complemento conceitual autoral; não consta no roteiro"
+        },
+        "concepts": [
+          {
+            "id": "13a",
+            "nome": "Endomarketing",
+            "capitulo": 13
+          },
+          {
+            "id": "13b",
+            "nome": "Destinatário interno",
+            "capitulo": 13
+          },
+          {
+            "id": "13d",
+            "nome": "Alinhamento da equipe à oferta",
+            "capitulo": 13
+          },
+          {
+            "id": "13e",
+            "nome": "Capacitação da equipe de vendas",
+            "capitulo": 13
+          },
+          {
+            "id": "13g",
+            "nome": "Retorno da equipe à gestão",
+            "capitulo": 13
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "mkt26-0089",
+      "placement": {
+        "bank": "simulado",
+        "caderno": "0",
+        "module": 3,
+        "chapter": 8
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0089",
+        "why": "Os três aparecem separadamente na lista de promoção da página 13.",
+        "stem": "O roteiro da disciplina enumera diferentes instrumentos de promoção. Qual alternativa contém somente instrumentos dessa lista?",
+        "slide": "Seção 4 — praça, promoção e alinhamento do composto",
+        "topic": "Relações públicas e publicidade",
+        "format": "Questão objetiva",
+        "module": 3,
+        "chapter": 8,
+        "correct": "Relações públicas, publicidade e assessoria de imprensa.",
+        "options": [
+          "Relações públicas, publicidade e assessoria de imprensa.",
+          "Formas de pagamento, publicidade e assessoria de imprensa.",
+          "Frete, relações públicas e propaganda.",
+          "Logomarca, estoque e publicidade.",
+          "Política de descontos, frete e assessoria de imprensa."
+        ],
+        "concepts": [
+          {
+            "id": "08p",
+            "nome": "Relações públicas e publicidade",
+            "capitulo": 8
+          },
+          {
+            "id": "08j",
+            "nome": "Assessoria de imprensa",
+            "capitulo": 8
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "editorialLot": 2,
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "Relações públicas, publicidade e assessoria de imprensa.",
+            "originalLetter": "A",
+            "rationale": "Os três aparecem separadamente na lista de promoção da página 13."
+          },
+          {
+            "option": "Formas de pagamento, publicidade e assessoria de imprensa.",
+            "originalLetter": "B",
+            "rationale": "Formas de pagamento são decisões de preço."
+          },
+          {
+            "option": "Frete, relações públicas e propaganda.",
+            "originalLetter": "C",
+            "rationale": "Frete é uma decisão de praça."
+          },
+          {
+            "option": "Logomarca, estoque e publicidade.",
+            "originalLetter": "D",
+            "rationale": "Estoque é praça; a logomarca é tratada na definição da marca."
+          },
+          {
+            "option": "Política de descontos, frete e assessoria de imprensa.",
+            "originalLetter": "E",
+            "rationale": "Descontos são preço e frete é praça."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "13"
+        }
+      }
+    },
+    {
+      "targetId": "mkt26-0712",
+      "placement": {
+        "bank": "simulado",
+        "caderno": "1",
+        "module": 3,
+        "chapter": 8
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0712",
+        "why": "O exemplo lista essas ações no grupo de promoção.",
+        "stem": "No exemplo da Uniformes Trabalhe Bem, a empresa pretende ampliar a divulgação pelo site, investir em marketing de conteúdo e participar de feiras empresariais. A que grupo de estratégias essas ações pertencem?",
+        "slide": "Seção 4 — praça, promoção e alinhamento do composto",
+        "topic": "Marketing de conteúdo no exemplo",
+        "format": "Questão objetiva",
+        "module": 3,
+        "chapter": 8,
+        "correct": "Promoção.",
+        "options": [
+          "Praça.",
+          "Promoção.",
+          "Preço.",
+          "Produto.",
+          "Metodologia de pesquisa."
+        ],
+        "concepts": [
+          {
+            "id": "08l",
+            "nome": "Marketing de conteúdo no exemplo",
+            "capitulo": 8
+          },
+          {
+            "id": "08m",
+            "nome": "Feiras e canais de associações",
+            "capitulo": 8
+          },
+          {
+            "id": "08o",
+            "nome": "Função do canal digital",
+            "capitulo": 8
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "editorialLot": 15,
+        "originalAnswer": "B",
+        "optionRationales": [
+          {
+            "option": "Praça.",
+            "originalLetter": "A",
+            "rationale": "Praça trata dos canais e da distribuição; a finalidade das ações citadas é divulgação."
+          },
+          {
+            "option": "Promoção.",
+            "originalLetter": "B",
+            "rationale": "O exemplo lista essas ações no grupo de promoção."
+          },
+          {
+            "option": "Preço.",
+            "originalLetter": "C",
+            "rationale": "Preço envolve precificação e política comercial."
+          },
+          {
+            "option": "Produto.",
+            "originalLetter": "D",
+            "rationale": "Produto envolve características, benefícios e serviços agregados."
+          },
+          {
+            "option": "Metodologia de pesquisa.",
+            "originalLetter": "E",
+            "rationale": "As ações são estratégias comerciais, não procedimentos metodológicos."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "11–13"
+        }
+      }
+    },
+    {
+      "targetId": "mkt26-0729",
+      "placement": {
+        "bank": "simulado",
+        "caderno": "3",
+        "module": 3,
+        "chapter": 8
+      },
+      "proposed": {
+        "id": "mkt-ed2-mkt26-0729",
+        "why": "I e III reproduzem as categorias do roteiro; II é falsa, pois cobrança integra preço.",
+        "stem": "Julgue as afirmativas conforme a lista de decisões do composto de marketing. I. Propaganda e venda pessoal são instrumentos de promoção. II. O modelo de cobrança é instrumento de promoção. III. Pontos de venda e cobertura de distribuição integram praça. Assinale a sequência correta.",
+        "slide": "Seção 4 — praça, promoção e alinhamento do composto",
+        "topic": "Propaganda",
+        "format": "Verdadeiro ou falso",
+        "module": 3,
+        "chapter": 8,
+        "correct": "V – F – V.",
+        "options": [
+          "V – F – V.",
+          "F – F – F.",
+          "F – V – V.",
+          "V – V – F.",
+          "V – F – F."
+        ],
+        "concepts": [
+          {
+            "id": "08g",
+            "nome": "Propaganda",
+            "capitulo": 8
+          },
+          {
+            "id": "08h",
+            "nome": "Venda pessoal",
+            "capitulo": 8
+          },
+          {
+            "id": "08b",
+            "nome": "Cobertura de distribuição",
+            "capitulo": 8
+          },
+          {
+            "id": "08c",
+            "nome": "Ponto de venda",
+            "capitulo": 8
+          }
+        ],
+        "difficulty": "Intermediária",
+        "chapterTitle": "Composto de marketing — praça, promoção e alinhamento",
+        "editorialLot": 15,
+        "originalAnswer": "A",
+        "optionRationales": [
+          {
+            "option": "V – F – V.",
+            "originalLetter": "A",
+            "rationale": "I e III reproduzem as categorias do roteiro; II é falsa, pois cobrança integra preço."
+          },
+          {
+            "option": "F – F – F.",
+            "originalLetter": "B",
+            "rationale": "I e III são verdadeiras."
+          },
+          {
+            "option": "F – V – V.",
+            "originalLetter": "C",
+            "rationale": "I é verdadeira e II falsa."
+          },
+          {
+            "option": "V – V – F.",
+            "originalLetter": "D",
+            "rationale": "II é falsa e III verdadeira."
+          },
+          {
+            "option": "V – F – F.",
+            "originalLetter": "E",
+            "rationale": "III também é verdadeira."
+          }
+        ],
+        "editorialReference": {
+          "source": "Roteiro Plano de Marketing-Atualizado.docx",
+          "pages": "12–13"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Endomarketing tratado como complemento conceitual autoral; fidelidade docente específica não confirmada."
+  ]
+}
