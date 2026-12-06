@@ -1,0 +1,72 @@
+{
+  "status": "AUDITORIA_INTEGRADA_PARCIAL_NAO_IMPORTAR",
+  "scope": {
+    "marketing": 840,
+    "planejamentoOrcamentario": 800,
+    "osm": "800 fora de escopo; nenhuma alteração"
+  },
+  "structural": {
+    "total": 1640,
+    "uniqueIds": 1640,
+    "invalidCorrect": 0,
+    "duplicateOptions": 0,
+    "duplicateNormalizedStems": 0,
+    "missingCore": 0,
+    "moduleMismatch": 0,
+    "marketingMissingIndividualRationales": 0,
+    "budgetMissingIndividualRationales": 800,
+    "budgetMissingExplicitDifficulty": 800
+  },
+  "marketing": {
+    "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+    "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+    "inventory": 840,
+    "previousConfirmedNoReplacement": 351,
+    "replacementCandidatesExcludingEndomarketing": 358,
+    "previousPendingReviewedGeneral": 51,
+    "precisionCaveats": 6,
+    "endomarketingOriginalReviewed": 80,
+    "endomarketingGeneralMatching": 79,
+    "endomarketingSpecificSourcePending": 1,
+    "files": [
+      "marketing-controle-rodadas-01-14.json",
+      "marketing-rodada-15-controle-reformulacoes.json",
+      "marketing-rodada-16-controle-parcial-03.json",
+      "marketing-rodada-18-controle-consolidado.json",
+      "marketing-rodada-19-controle-parcial-01.json",
+      "auditoria-integrada-marketing-endomarketing.json",
+      "auditoria-integrada-marketing-pendencias-51.json"
+    ],
+    "limitations": [
+      "Contagem disjunta derivada dos controles anteriores, não manifesto final revalidado por ID nesta execução.",
+      "Conciliação final de substituições e duas erratas da rodada 19 não concluída: limite de chamadas atingido.",
+      "Candidato mkt-endo-r2-001 não deve substituir original, por desvio temático.",
+      "Fidelidade docente e revisão de cada distrator não concluídas."
+    ]
+  },
+  "budget": {
+    "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+    "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+    "inventory": 800,
+    "numericMatching": 425,
+    "conceptualMatching": 348,
+    "ambiguities": 16,
+    "sourceOrContextDependencies": 11,
+    "files": [
+      "auditoria-integrada-orcamento-recalculo-01.json",
+      "auditoria-integrada-orcamento-recalculo-02.json",
+      "auditoria-integrada-orcamento-conceitual-01.json",
+      "auditoria-integrada-orcamento-individual-m1-m2.json",
+      "auditoria-integrada-orcamento-individual-m3.json",
+      "auditoria-integrada-orcamento-individual-m4.json",
+      "auditoria-integrada-orcamento-individual-m5-m6.json"
+    ],
+    "limitations": [
+      "Conferência enunciado/gabarito, sem homologação de 4.000 justificativas individuais.",
+      "Material docente original não localizado.",
+      "Ambiguidades e dependências registradas; correção integral ainda não concluída."
+    ]
+  },
+  "productionChanges": 0,
+  "verdict": "Conferência estrutural concluída e avaliação de gabaritos documentada com ressalvas; não homologado para publicação."
+}
