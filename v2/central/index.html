@@ -1646,7 +1646,7 @@ function visualInstall(){
       dialog.querySelector('#visual-later').addEventListener('click',()=>{if(typeof dialog.close==='function'&&dialog.open)dialog.close();else dialog.removeAttribute('open');});
     }
     dialog.querySelector('#visual-dialog-kicker').textContent='';
-    dialog.querySelector('#visual-dialog-title').textContent=first?'Parabéns, você foi aprovado. Escolha seu tema.':'Escolha seu tema';
+    dialog.querySelector('#visual-dialog-title').textContent=first?'Parabéns! Seu acesso foi aprovado! Escolha seu tema.':'Escolha seu tema';
     dialog.querySelector('#visual-dialog-description').textContent=first?'Escolha seu tema.':'';
     dialog.querySelector('#visual-dialog-description').hidden=true;
     dialog.querySelector('#visual-later').hidden=first;
