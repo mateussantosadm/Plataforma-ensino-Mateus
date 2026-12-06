@@ -2055,28 +2055,62 @@ async function showAdmin(){
 adminBtn.onclick=showAdmin;
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function countQs(p){return [...p.modules,...p.simulations].reduce((n,m)=>n+m.questions.length,0);}
+async function managerCall(action,args={}){
+ if(!adminAuthorized||!approved||reloading)throw Error('Acesso administrativo indisponível');
+ const level=await security.assurance();
+ if(!adminAuthorized||!approved||reloading||level.currentLevel!=='aal2')throw Error('Confirme o segundo fator');
+ const allowed=await bounded(client.rpc('osm_admin_access_allowed'));
+ if(allowed.error||allowed.data!==true||!adminAuthorized||!approved||reloading)throw Error('Acesso administrativo indisponível');
+ const result=await bounded(client.rpc('osm_manage_disciplines',{p_action:action,...args}));
+ if(result.error)throw result.error;
+ if(!adminAuthorized||!approved||reloading)throw Error('Sessão indisponível');
+ return result.data;
+}
 async function showContents(){
  if(!adminAuthorized||!approved||reloading)return;
- const result=await client.from('osm_disciplines').select('content_key,discipline,available,revision').order('discipline');
+ let result;
+ try{result=await managerCall('list');if(!Array.isArray(result?.disciplines)||!Array.isArray(result?.legacy))throw Error('Lista inválida');}
+ catch{alert('Gerenciador indisponível. Verifique sua autenticação em dois fatores.');return;}
  if(!adminAuthorized||!approved||reloading)return;
- if(result.error){alert('Gerenciador indisponível. Tente novamente.');return;}
  const panel=el('section',undefined,'card narrow');app.replaceChildren(panel);window.scrollTo(0,0);
- panel.append(el('h1','Gerenciar conteúdos'),el('p','Cadastre disciplinas independentes e controle quais estão disponíveis aos estudantes.','muted'));
+ panel.append(el('h1','Gerenciar conteúdos'),el('p','Consulte disciplinas e versões. A publicação de revisões editoriais segue um processo separado.','muted'));
  const back=el('button','Voltar','btn secondary');back.onclick=()=>launched?window.home():location.reload();panel.append(back);
  panel.append(el('h2','Disciplinas cadastradas'));
- if(!result.data.length)panel.append(el('p','Nenhuma disciplina cadastrada.','muted'));
- for(const item of result.data){
-  const row=el('div',undefined,'adminline');row.append(el('strong',item.discipline),el('p',(item.available?'Disponível':'Arquivada')+(item.content_key===window.OSM_CONTENT_KEY?' · Selecionada neste navegador':''),'small muted'));
-  const button=el('button',item.available?'Arquivar disciplina':'Disponibilizar disciplina','btn secondary');
-  // Keep a way back into the academic UI. The database RPC remains administrator-only.
-  if(item.available&&result.data.filter(x=>x.available).length===1){button.disabled=true;row.append(el('p','Mantenha pelo menos uma disciplina disponível.','small muted'));}
-  button.onclick=async()=>{if(!confirm((item.available?'Arquivar ':'Disponibilizar ')+item.discipline+'? O conteúdo e os dados locais serão preservados.'))return;button.disabled=true;try{const r=await client.rpc('osm_set_discipline_available',{p_content_key:item.content_key,p_available:!item.available});if(r.error)throw r.error;if(item.content_key===window.OSM_CONTENT_KEY&&item.available){invalidate();return;}await showContents();}catch(e){alert('Não foi possível alterar a disponibilidade.');button.disabled=false;}};
-  row.append(button);panel.append(row);
+ if(!result.disciplines.length)panel.append(el('p','Nenhuma disciplina cadastrada.','muted'));
+ for(const item of result.disciplines){
+  const row=el('div',undefined,'adminline');
+  row.append(el('strong',item.discipline),el('p',(item.revision?(item.available?'Disponível':'Arquivada'):'Rascunho não publicado')+(item.content_key===window.OSM_CONTENT_KEY?' · Selecionada neste navegador':''),'small muted'));
+  const info=el('p',item.draft_revision?'Existe um rascunho editorial.':'Sem rascunho editorial aberto.','small muted');row.append(info);
+  const detail=el('button','Consultar versões','btn secondary');row.append(detail);
+  detail.onclick=async()=>{
+   detail.disabled=true;
+   try{
+    const value=await managerCall('detail',{p_key:item.content_key});
+    if(!panel.isConnected)return;
+    const d=el('div',undefined,'card');
+    d.append(el('p',value.published?.revision?'Revisão publicada: '+value.published.revision:'Sem revisão publicada.','small muted'));
+    if(value.draft?.revision)d.append(el('p','Rascunho: '+value.draft.revision,'small muted'));
+    for(const version of value.versions||[])d.append(el('p',version.kind+' · '+version.revision,'small muted'));
+    const close=el('button','Fechar versões','btn secondary');close.onclick=()=>{d.remove();detail.disabled=false;};d.append(close);row.append(d);
+   }catch{alert('Não foi possível consultar as versões.');detail.disabled=false;}
+  };
+  if(item.revision&&item.content_key!=='preview-v2-osm'){
+   const button=el('button',item.available?'Arquivar disciplina':'Disponibilizar disciplina','btn secondary');
+   if(item.available&&result.disciplines.filter(x=>x.available).length===1)button.disabled=true;
+   button.onclick=async()=>{
+    if(!confirm((item.available?'Arquivar ':'Disponibilizar ')+item.discipline+'? O conteúdo e o progresso serão preservados.'))return;
+    button.disabled=true;
+    try{await managerCall(item.available?'archive':'restore',{p_key:item.content_key,p_expected:item.revision});if(item.content_key===window.OSM_CONTENT_KEY&&item.available){invalidate();return;}await showContents();}
+    catch{alert('Não foi possível confirmar a alteração. Atualize a lista antes de tentar novamente.');button.disabled=false;}
+   };
+   row.append(button);
+  }
+  panel.append(row);
  }
- panel.append(el('hr'),el('h2','Importar nova disciplina'),el('p','Selecione o arquivo JSON preparado para a plataforma. Nenhuma disciplina existente será substituída.','small muted'));
+ panel.append(el('hr'),el('h2','Importar nova disciplina'),el('p','O arquivo será salvo como rascunho independente, sem substituir uma disciplina existente. A publicação será validada separadamente.','small muted'));
  const name=el('input');name.type='text';name.maxLength=100;name.placeholder='Nome da nova disciplina';name.setAttribute('aria-label','Nome da nova disciplina');name.style.cssText='display:block;width:100%;padding:12px;margin:10px 0;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)';
  const file=el('input');file.type='file';file.accept='.json,application/json';file.setAttribute('aria-label','Arquivo JSON da disciplina');file.style.cssText='display:block;max-width:100%;margin:12px 0';
- const note=el('p','Nenhum arquivo selecionado.','small muted');note.setAttribute('role','status');const activate=el('button','Adicionar disciplina','btn full');activate.disabled=true;panel.append(name,file,note,activate);
+ const note=el('p','Nenhum arquivo selecionado.','small muted');note.setAttribute('role','status');const activate=el('button','Salvar novo rascunho','btn full');activate.disabled=true;panel.append(name,file,note,activate);
  let data=null,busy=false,selection=0;
  function enable(){name.disabled=busy;file.disabled=busy;activate.disabled=busy||!data||!name.value.trim();}
  name.oninput=enable;
@@ -2088,43 +2122,22 @@ async function showContents(){
   try{
    if(selected.size>OsmContent.maxBytes)throw new OsmContent.ValidationError('arquivo','o JSON deve ter até 5 MB.');
    const {payload,suggestedName}=OsmContent.parseImport(await selected.text());
-   if(token!==selection)return;
-   data=payload;
-   if(suggestedName)name.value=suggestedName;
-   note.textContent=`Validação local concluída. ${countQs(payload)} questões, ${payload.modules.length} módulos e ${payload.simulations.length} cadernos de simulado.`;
-  }catch(error){
-   if(token!==selection)return;
-   note.textContent=error instanceof OsmContent.ValidationError
-    ? 'Arquivo inválido. '+error.message
-    : 'Não foi possível ler o arquivo. Selecione o JSON novamente.';
-  }
+   if(token!==selection||!panel.isConnected)return;
+   data=payload;if(suggestedName)name.value=suggestedName;
+   note.textContent='Validação local concluída. '+countQs(payload)+' questões.';
+  }catch(error){if(token!==selection)return;note.textContent=error instanceof OsmContent.ValidationError?'Arquivo inválido. '+error.message:'Não foi possível ler o arquivo.';}
   enable();
  };
  activate.onclick=async()=>{
-  if(busy||!data)return;
-  let title;
-  try{title=OsmContent.disciplineName(name.value);}
-  catch(error){note.textContent=error.message;name.focus();return;}
-  if(!confirm('Adicionar '+title+' sem substituir as disciplinas existentes?'))return;
-  busy=true;enable();note.textContent='Enviando a disciplina…';
-  try{
-   const response=await client.rpc('osm_add_discipline',{p_discipline:title,p_payload:data});
-   if(response.error)throw response.error;
-   if(!response.data)throw Error('Importação sem confirmação');
-  }catch(error){
-   busy=false;enable();
-   const validation=error?.code==='22023'&&typeof error.message==='string'&&error.message.startsWith('Conteúdo inválido. ');
-   note.textContent=validation?error.message:error?.code==='42501'
-    ? 'Seu acesso atual não permite importar disciplinas. Atualize a página e verifique sua autorização.'
-    : 'Não foi possível confirmar a importação. Atualize a lista de disciplinas antes de tentar novamente.';
-   return;
-  }
-  alert('Disciplina adicionada.');
-  if(!launched){location.reload();return;}
+  if(busy||!data||!panel.isConnected)return;
+  let title;try{title=OsmContent.disciplineName(name.value);}catch(error){note.textContent=error.message;return;}
+  if(!confirm('Salvar rascunho independente de '+title+'? Nenhuma disciplina será publicada ou substituída.'))return;
+  busy=true;enable();note.textContent='Salvando rascunho…';
+  try{const response=await managerCall('save',{p_key:null,p_expected:null,p_name:title,p_payload:data});if(!response?.content_key||!response?.revision)throw Error('Sem confirmação');}
+  catch{busy=false;enable();note.textContent='Não foi possível confirmar a gravação. Atualize a lista antes de tentar novamente.';return;}
   await showContents();
  };
- const legacy=await client.from('osm_archive').select('archive_id,discipline,archived_at').order('archived_at',{ascending:false});
- if(!legacy.error&&legacy.data?.length&&panel.isConnected){panel.append(el('hr'),el('h2','Arquivos de versões anteriores'),el('p','Cópias históricas registradas no Supabase da V2. Os arquivos não alteram a disciplina ativa.','small muted'));for(const item of legacy.data)panel.append(el('p',item.discipline,'small muted'));}
+ if(result.legacy.length){panel.append(el('hr'),el('h2','Arquivos de versões anteriores'));for(const item of result.legacy)panel.append(el('p',item.discipline,'small muted'));}
 }
 contentBtn.onclick=showContents;
 function selectionKey(){return 'mateus-selected-discipline-v48:'+user.id;}
