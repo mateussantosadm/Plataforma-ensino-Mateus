@@ -1,0 +1,31 @@
+{
+  "status": "PREVIA_TECNICA_REVISADA_SEM_PUBLICACAO",
+  "tests": {
+    "mappingAndImmutability": 16,
+    "previewPerformanceRender": 6,
+    "existingProgressAdapter": 8,
+    "total": 30
+  },
+  "checks": {
+    "historyRetained": true,
+    "oldErrorNotRemapped": true,
+    "oldFavoriteNotRemapped": true,
+    "localOldErrorRetained": true,
+    "snapshotNoNewError": true,
+    "oldDraftNotResumed": true,
+    "newDraftResumed": true,
+    "oldHistoryAcceptable": true
+  },
+  "files": [
+    "v2/editorial/catalog-revision-preflight.cjs",
+    "v2/editorial/catalog-revision-map-392.json",
+    "v2/editorial/catalog-revision-environment-drift.json",
+    "v2/homologacao-integrada/index.html"
+  ],
+  "limitations": [
+    "Testes de código com catálogos reais e dados sintéticos de histórico; sem navegador ou Auth real.",
+    "O ajuste de interface está somente na branch de revisão. A proteção de IDs do servidor não foi removida ou alterada.",
+    "A migração versionada no servidor e a equivalência de ambientes continuam pendentes; não importar nem publicar até homologação.",
+    "Nenhuma escrita no banco nem alteração de OSM."
+  ]
+}
