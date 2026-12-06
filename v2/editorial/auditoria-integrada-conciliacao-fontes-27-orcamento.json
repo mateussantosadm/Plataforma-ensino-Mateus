@@ -1,0 +1,356 @@
+{
+  "status": "PROPOSTA_EDITORIAL_27_ITENS_NAO_IMPORTAR",
+  "sourceRevision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "auditBaseCommit": "a3551c337fb4e6d03554706956931a6d3896e7f3",
+  "count": 27,
+  "sourceDependenciesConfirmed": 11,
+  "ambiguitiesAddressedInProposal": 16,
+  "items": [
+    {
+      "id": "orc-expand-m4-0051",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) publicidade para divulgar a empresa; (2) aquisição de uma máquina para ampliar a capacidade produtiva; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Despesa; Investimento; Custo.",
+      "proposedExplanation": "O item 1 é despesa (atividade comercial); o 2 é investimento (ampliação de recursos duráveis); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0066",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de ferramentas duráveis para equipar nova oficina; (2) salários do departamento financeiro administrativo; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) compra de ferramentas duráveis para equipar nova oficina; (2) salários do departamento financeiro administrativo; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Investimento; Despesa; Custo.",
+      "proposedExplanation": "O item 1 é investimento (aquisição de recursos de trabalho); o 2 é despesa (estrutura administrativa); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0076",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de produtos acabados para revenda; (2) campanha de divulgação de nova linha de produtos; (3) compra de veículo para integrar a frota de entregas. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de produtos acabados para revenda; (2) campanha de divulgação de nova linha de produtos; (3) compra de veículo para integrar a frota de entregas. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Custo; Despesa; Investimento.",
+      "proposedExplanation": "O item 1 é custo (aquisição comercial); o 2 é despesa (atividade comercial); o 3 é investimento (aquisição de bem para uso continuado). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0081",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salários do departamento financeiro administrativo; (2) compra de registradora para equipar novo ponto de venda; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) salários do departamento financeiro administrativo; (2) compra de registradora para equipar novo ponto de venda; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Despesa; Investimento; Custo.",
+      "proposedExplanation": "O item 1 é despesa (estrutura administrativa); o 2 é investimento (aquisição de equipamento); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0091",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de computadores para equipar novos postos de trabalho; (2) aquisição de produtos acabados para revenda; (3) salário mensal da equipe de administração. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de computadores para equipar novos postos de trabalho; (2) aquisição de produtos acabados para revenda; (3) salário mensal da equipe de administração. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Investimento; Custo; Despesa.",
+      "proposedExplanation": "O item 1 é investimento (aquisição de equipamentos); o 2 é custo (aquisição comercial); o 3 é despesa (estrutura administrativa). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0096",
+      "previousStatus": "AMBIGUIDADE_DE_REGIME_CONTABIL",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) aluguel do escritório de atendimento comercial; (3) aquisição de produtos acabados para revenda. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) substituição de equipamento antigo por um novo de uso continuado; (2) aluguel do escritório de atendimento comercial; (3) aquisição de produtos acabados para revenda. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, e não o momento do reconhecimento contábil, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Investimento; Despesa; Custo.",
+      "proposedExplanation": "O item 1 é investimento (substituição de ativo); o 2 é despesa (estrutura comercial); o 3 é custo (aquisição comercial). A finalidade do recurso determina a classificação. O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-enade-r1-m4-003",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Uma loja compra mercadorias para revenda e contrata uma campanha de divulgação. Na classificação gerencial da aula, como distinguir os gastos?",
+      "proposedStem": "Uma loja compra mercadorias para revenda e contrata uma campanha de divulgação. Considerando o agrupamento gerencial dos gastos no orçamento, e não o momento do reconhecimento contábil, como distinguir os dois gastos?",
+      "proposedCorrect": "Aquisição de mercadorias no grupo de custos e campanha no grupo de despesas.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-enade-r1-m4-025",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Uma empresa possui operações de varejo e prestação de serviços.\n\nAvalie as afirmativas:\nI. A aquisição de mercadorias para revenda pertence ao grupo de custos na classificação gerencial estudada.\nII. Peças utilizadas diretamente nos serviços integram custos.\nIII. Publicidade institucional é custo de prestação de serviço em qualquer situação.\n\nÉ correto o que se afirma em:",
+      "proposedStem": "Uma empresa possui operações de varejo e prestação de serviços.\n\nAvalie as afirmativas:\nI. A aquisição de mercadorias para revenda pertence ao grupo de custos no agrupamento gerencial para fins de orçamento, independentemente do momento de reconhecimento contábil.\nII. Peças utilizadas diretamente nos serviços integram custos.\nIII. Publicidade institucional é custo de prestação de serviço em qualquer situação.\n\nÉ correto o que se afirma em:",
+      "proposedCorrect": "I e II, apenas.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-enade-r1-m4-029",
+      "previousStatus": "CONCORDANTE_CONDICIONADO_A_FONTE",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Um gestor examina a distinção gerencial e contábil de investimentos.\n\nAvalie as afirmativas:\nI. A aquisição de equipamento durável pode integrar investimento.\nII. A aula menciona capacitação em sentido gerencial.\nIII. A menção à capacitação determina que todo treinamento seja contabilizado como imobilizado.\n\nÉ correto o que se afirma em:",
+      "proposedStem": "Um gestor examina a distinção gerencial e contábil de investimentos.\n\nAvalie as afirmativas:\nI. A aquisição de equipamento durável pode integrar investimento.\nII. A aula menciona capacitação em sentido gerencial.\nIII. A menção à capacitação determina que todo treinamento seja contabilizado como imobilizado.\n\nÉ correto o que se afirma em:",
+      "proposedCorrect": "I e II, apenas.",
+      "proposedExplanation": "O slide O que são investimentos? menciona treinamentos e capacitações em sentido gerencial. A compra de equipamento durável pode integrar investimento, mas isso não significa que treinamento deva ser reconhecido como ativo imobilizado. I e II verdadeiras; III falsa.",
+      "action": "CONFIRMAR_GABARITO_E_EXPLICITAR_REGIME"
+    },
+    {
+      "id": "orc-expand-m4-0009",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Na análise de gastos, o responsável compara aquisição de produtos acabados para revenda com compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta a classificação do primeiro gasto como custo?",
+      "proposedStem": "Na elaboração do orçamento, o responsável compara gastos com aquisição de produtos acabados para revenda e compra de veículo para integrar a frota de entregas. Qual justificativa fundamenta o agrupamento gerencial do primeiro gasto entre os custos, sem confundi-lo com o reconhecimento contábil do custo da venda?",
+      "proposedCorrect": "A finalidade está vinculada à aquisição de mercadoria, fabricação ou execução do serviço.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0055",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Uma empresa pretende separar aquisição de mercadorias destinadas à revenda, aquisição de móveis para instalar uma nova unidade e aluguel do escritório administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "proposedStem": "Uma empresa pretende separar aquisição de mercadorias destinadas à revenda, aquisição de móveis para instalar uma nova unidade e aluguel do escritório administrativo no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o agrupamento gerencial dos gastos para fins de orçamento?",
+      "proposedCorrect": "Aquisição de mercadorias destinadas à revenda.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0088",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) campanha de divulgação de nova linha de produtos; (2) aquisição de mercadorias destinadas à revenda; (3) substituição de equipamento antigo por um novo de uso continuado. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) campanha de divulgação de nova linha de produtos; (2) aquisição de mercadorias destinadas à revenda; (3) substituição de equipamento antigo por um novo de uso continuado. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Despesa; Custo; Investimento.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0093",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma máquina para ampliar a capacidade produtiva; (2) aquisição de mercadorias destinadas à revenda; (3) salários do departamento financeiro administrativo. Segundo a classificação gerencial estudada, como esses gastos devem ser classificados, respectivamente?",
+      "proposedStem": "Em uma organização com áreas comercial, administrativa e operacional, o gestor analisa três gastos: (1) aquisição de uma máquina para ampliar a capacidade produtiva; (2) aquisição de mercadorias destinadas à revenda; (3) salários do departamento financeiro administrativo. Considerando exclusivamente o agrupamento gerencial dos gastos para fins de orçamento, como esses gastos devem ser classificados, respectivamente?",
+      "proposedCorrect": "Investimento; Custo; Despesa.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-expand-m4-0100",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Uma empresa pretende separar aquisição de produtos acabados para revenda, aquisição de móveis para instalar uma nova unidade e publicidade para divulgar a empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o critério da aula?",
+      "proposedStem": "Uma empresa pretende separar aquisição de produtos acabados para revenda, aquisição de móveis para instalar uma nova unidade e publicidade para divulgar a empresa no planejamento. Qual desses itens deve compor especificamente o grupo de custos, conforme o agrupamento gerencial dos gastos para fins de orçamento?",
+      "proposedCorrect": "Aquisição de produtos acabados para revenda.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc26-m3-006",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides Custos, Despesas e O que são investimentos?",
+      "originalStem": "Uma fábrica compra um equipamento para ampliar capacidade, adquire insumos de fabricação e paga uma campanha de divulgação. Qual sequência distingue os três gastos pela finalidade?",
+      "proposedStem": "Uma fábrica compra um equipamento para ampliar capacidade, adquire insumos de fabricação e paga uma campanha de divulgação. No agrupamento gerencial do orçamento, sem tratar do momento do reconhecimento contábil, qual sequência distingue os três gastos pela finalidade?",
+      "proposedCorrect": "Investimento, custo e despesa.",
+      "proposedExplanation": "O slide Custos classifica gerencialmente os gastos de aquisição de mercadorias no comércio, insumos e mão de obra na indústria e materiais e mão de obra nos serviços. Distinguir o agrupamento orçamentário do reconhecimento contábil: mercadorias ainda não vendidas permanecem em estoque; o custo das mercadorias vendidas é reconhecido na venda. Esta última distinção é uma precisão contábil complementar, não citação literal do slide.",
+      "action": "PRECISAR_ENUNCIADO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-enade-r1-m5-020",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "A Alfa propõe trocar viagens por reuniões remotas quando isso preservar o atendimento.\n\nI. A substituição pode ser uma decisão coerente com o OBZ.\n\nPORQUE\n\nII. O teto da atividade original é R$ 300 mil.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedStem": "No caso Alfa Serviços Empresariais, a diretoria estabeleceu um teto de R$ 300 mil para o próximo exercício. A empresa propõe trocar viagens por reuniões remotas quando isso preservar o atendimento.\n\nI. A substituição pode ser uma decisão coerente com o OBZ.\n\nPORQUE\n\nII. O teto definido para as despesas é R$ 300 mil.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedCorrect": "As asserções I e II são verdadeiras, mas II não justifica I.",
+      "proposedExplanation": "O teto é confirmado pelo caso, mas não justifica sozinho a substituição; a necessidade, o custo-benefício e a preservação do serviço fundamentam a decisão.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc-enade-r1-m5-025",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "OBZ, atividade, p. 1; slides de OBZ",
+      "originalStem": "Uma equipe analisa valores históricos e necessidades atuais.\n\nI. O histórico pode ser usado como informação na elaboração do OBZ.\n\nPORQUE\n\nII. A despesa anterior não constitui autorização automática para o período seguinte.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedStem": "Uma equipe analisa valores históricos e necessidades atuais.\n\nI. O histórico pode ser usado como informação na elaboração do OBZ.\n\nPORQUE\n\nII. Os dados de exercícios anteriores ajudam a identificar gastos recorrentes e possíveis ineficiências, sem dispensar a justificativa de cada despesa.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedCorrect": "As asserções I e II são verdadeiras, e II justifica I.",
+      "proposedExplanation": "A II explica a utilidade informativa do histórico, sem transformá-lo em autorização automática.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc-enade-r1-m6-029",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "Aula 7, slide Setor Privado",
+      "originalStem": "Uma empresa privada estrutura seu planejamento de investimentos.\n\nI. Somente um departamento de projetos tem autorização para elaborar esse orçamento.\n\nPORQUE\n\nII. O slide indica que esse departamento normalmente o elabora.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedStem": "Uma empresa privada estrutura seu planejamento de investimentos.\n\nI. Somente um departamento de projetos tem autorização para elaborar esse orçamento.\n\nPORQUE\n\nII. O slide indica que esse departamento normalmente o elabora.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "proposedCorrect": "A asserção I é falsa, e II é verdadeira.",
+      "proposedExplanation": "O slide Setor Privado diz que o orçamento normalmente é elaborado pelo departamento de projetos; normalmente não significa exclusivamente. I falsa e II verdadeira.",
+      "action": "CONFIRMAR_GABARITO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-enade-r1-m6-034",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "Aula 7, slide Setor Privado",
+      "originalStem": "O slide informa que o departamento de projetos normalmente elabora o orçamento de investimento no setor privado. Qual conclusão respeita essa indicação?",
+      "proposedStem": "O slide informa que o departamento de projetos normalmente elabora o orçamento de investimento no setor privado. Qual conclusão respeita essa indicação?",
+      "proposedCorrect": "É uma prática usual descrita na aula, não exclusividade obrigatória da área.",
+      "proposedExplanation": "O slide apresenta uma prática usual, não uma obrigação de exclusividade.",
+      "action": "CONFIRMAR_GABARITO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc-r2-teoria-026",
+      "previousStatus": "AMBIGUIDADE_A_REVISAR",
+      "source": "Aula 7, slides VPL, TIR e Payback",
+      "originalStem": "Qual associação entre os indicadores de avaliação de investimentos está correta?",
+      "proposedStem": "Qual associação entre os indicadores de avaliação de investimentos está correta?",
+      "proposedCorrect": "VPL: soma algébrica dos fluxos líquidos descontados à data zero, incluindo o investimento inicial; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+      "proposedExplanation": "O VPL usa a TMA para descontar fluxos futuros e inclui o desembolso inicial com sinal negativo. A TIR zera o VPL; o payback mede o prazo de recuperação.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc-r2-teoria-031",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "Aula 7, slides Setor Privado e Setor Público",
+      "originalStem": "Em relação aos exemplos de aplicação do orçamento de investimento nos setores apresentados, qual afirmação está de acordo com a aula?",
+      "proposedStem": "Em relação aos exemplos de aplicação do orçamento de investimento nos setores apresentados, qual afirmação está de acordo com a aula?",
+      "proposedCorrect": "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes.",
+      "proposedExplanation": "Os slides Setor Privado e Setor Público confirmam os três indicadores e a menção às estatais independentes. Trata-se do recorte da aula, não da totalidade das aplicações públicas.",
+      "action": "CONFIRMAR_GABARITO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc26-m4-004",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "Uma proposta hipotética reduz eventos de R$ 30.000 para R$ 15.000 e mantém provisoriamente os demais valores originais da Alfa. Qual é o novo total e sua posição em relação ao teto?",
+      "proposedStem": "A Alfa possui despesas anuais originais de R$ 310.000 e teto de R$ 300.000. Uma proposta hipotética reduz eventos de R$ 30.000 para R$ 15.000 e mantém os demais valores. Qual é o novo total e sua posição em relação ao teto?",
+      "proposedCorrect": "R$ 295.000, R$ 5.000 abaixo do teto.",
+      "proposedExplanation": "310.000 − 15.000 = 295.000; folga de 5.000.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc26-m4-008",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "As despesas da Alfa crescem mais rapidamente que a receita. Qual aspecto do caso explica a adoção do OBZ?",
+      "proposedStem": "Na Alfa, as despesas crescem mais rapidamente que a receita. A diretoria constatou que gastos eram mantidos apenas porque constavam no orçamento anterior. Qual aspecto do caso explica a adoção do OBZ?",
+      "proposedCorrect": "A permanência de gastos sustentados apenas por aprovações anteriores.",
+      "proposedExplanation": "A atividade explicita a manutenção automática de despesas, que o OBZ substitui pela análise e justificativa de cada gasto.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc26-m4-012",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "Uma proposta hipotética para Alfa totaliza R$ 260.000. Qual é a economia em relação ao orçamento original e a folga em relação ao limite?",
+      "proposedStem": "A Alfa tem orçamento original de R$ 310.000 e limite de R$ 300.000. Uma proposta hipotética totaliza R$ 260.000. Qual é a economia em relação ao original e a folga em relação ao limite?",
+      "proposedCorrect": "R$ 50.000 de economia e R$ 40.000 de folga.",
+      "proposedExplanation": "310.000 − 260.000 = 50.000; 300.000 − 260.000 = 40.000.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc26-m5-005",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "Aula 7, slide Setor Público",
+      "originalStem": "Na apresentação do professor, qual contexto é associado ao setor público no orçamento de investimento?",
+      "proposedStem": "Na apresentação do professor, qual contexto é associado ao setor público no orçamento de investimento?",
+      "proposedCorrect": "Empresas estatais independentes, com receitas próprias para suas despesas.",
+      "proposedExplanation": "O slide Setor Público menciona empresas estatais independentes e receitas próprias. Limitar a resposta ao recorte apresentado pelo professor; não generalizar para todo o setor público.",
+      "action": "CONFIRMAR_GABARITO_E_JUSTIFICATIVA"
+    },
+    {
+      "id": "orc26-s008",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "A Alfa propõe treinamento de R$ 50 mil, marketing de R$ 75 mil, viagens de R$ 40 mil, eventos de R$ 25 mil, softwares de R$ 65 mil e materiais de R$ 35 mil. Qual conclusão numérica é correta?",
+      "proposedStem": "Com teto de R$ 300 mil, a Alfa propõe treinamento de R$ 50 mil, marketing de R$ 75 mil, viagens de R$ 40 mil, eventos de R$ 25 mil, softwares de R$ 65 mil e materiais de R$ 35 mil. Qual conclusão numérica é correta?",
+      "proposedCorrect": "O total é R$ 290 mil, com folga de R$ 10 mil.",
+      "proposedExplanation": "50 + 75 + 40 + 25 + 65 + 35 = 290 mil; folga de 10 mil.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    },
+    {
+      "id": "orc26-s014",
+      "previousStatus": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "source": "OBZ, atividade, p. 1",
+      "originalStem": "Um orçamento proposto para Alfa reduz apenas softwares de R$ 70 mil para R$ 65 mil. Qual é a situação financeira da proposta, mantendo os demais valores originais?",
+      "proposedStem": "A Alfa tem despesas originais de R$ 310 mil e teto de R$ 300 mil. Um orçamento proposto reduz apenas softwares de R$ 70 mil para R$ 65 mil. Qual é a situação financeira da proposta?",
+      "proposedCorrect": "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+      "proposedExplanation": "310 − 5 = 305 mil; excede o teto em 5 mil.",
+      "action": "REFORMULAR_OU_COMPLETAR_CONTEXTO"
+    }
+  ],
+  "marketing": {
+    "reference": "Roteiro Plano de Marketing-Atualizado.docx; prova fotografada, questões 1–9; lista de assuntos fornecida pelo proprietário",
+    "priorities": [
+      "Plano de ação (5W2H)",
+      "Avaliação e controle",
+      "SWOT",
+      "4 Ps",
+      "Implementação e controle (5W2H e PDCA)",
+      "Endomarketing",
+      "Segmentação"
+    ],
+    "formatObserved": {
+      "affirmatives": 4,
+      "association": 1,
+      "contextualMultipleChoice": 3,
+      "discursive": 1
+    },
+    "sourceMap": {
+      "SWOT": "p. 5, 7",
+      "Segmentação": "p. 7–8",
+      "4 Ps": "p. 11–13",
+      "5W2H": "p. 14",
+      "Controle e PDCA": "p. 14–16"
+    },
+    "precisionCaveats": [
+      {
+        "id": "mkt26-0089",
+        "action": "Distinguir relações públicas e publicidade como ferramentas listadas separadamente na p. 13; definições específicas não fornecidas."
+      },
+      {
+        "id": "mkt26-0504",
+        "action": "P. 13 lista propaganda entre instrumentos de promoção; não confundir com o composto promocional inteiro. O roteiro não define individualmente propaganda/publicidade; evitar atribuir distinção literal à professora."
+      },
+      {
+        "id": "mkt26-0650",
+        "action": "P. 13 lista propaganda entre instrumentos de promoção; não confundir com o composto promocional inteiro. O roteiro não define individualmente propaganda/publicidade; evitar atribuir distinção literal à professora."
+      },
+      {
+        "id": "mkt26-0712",
+        "action": "P. 13 lista propaganda entre instrumentos de promoção; não confundir com o composto promocional inteiro. O roteiro não define individualmente propaganda/publicidade; evitar atribuir distinção literal à professora."
+      },
+      {
+        "id": "mkt26-0729",
+        "action": "P. 13 lista propaganda entre instrumentos de promoção; não confundir com o composto promocional inteiro. O roteiro não define individualmente propaganda/publicidade; evitar atribuir distinção literal à professora."
+      },
+      {
+        "id": "mkt26-0481",
+        "action": "P. 16 distingue tipo de pesquisa, abordagem e técnicas de coleta; evitar categorias mutuamente exclusivas indevidas."
+      }
+    ],
+    "mandatoryErrata": [
+      {
+        "id": "mkt26-0778",
+        "field": "stem",
+        "old": "obter 100 vendas",
+        "new": "obter pelo menos 100 vendas"
+      },
+      {
+        "id": "mkt26-0361",
+        "field": "editorialReference.pages",
+        "old": "11,13",
+        "new": "5, 11, 13"
+      }
+    ],
+    "endomarketing": {
+      "preserveOriginal": "mkt-endo-r2-001",
+      "pending": "mkt-endo-r2-019",
+      "reason": "Roteiro não apresenta matriz de Ps internos nem definição explícita de endomarketing; manter conteúdo complementar identificado como tal, não como texto docente."
+    }
+  },
+  "limitations": [
+    "Propostas por ID baseadas nos registros da auditoria; não alteram catálogo nem conferem as cinco alternativas originais.",
+    "A revisão de justificativas individuais, dificuldade, diversidade, conciliação integral de Marketing e testes de importação continuam pendentes.",
+    "Sem alterações em OSM, V1, main, produção ou Supabase."
+  ]
+}
