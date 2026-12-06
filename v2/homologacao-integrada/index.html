@@ -2249,7 +2249,7 @@ window.OSM_PROGRESS_EXCHANGE=async(generation,document)=>{
  }
  return result.data;
 };
-window.OSM_RECOVERY_READ=async(expected)=>{
+if(['preview-v2-marketing','preview-v2-planejamento'].includes(syncDiscipline))window.OSM_RECOVERY_READ=async(expected)=>{
  if(reloading||!launched||!approved)throw Error('Sessão indisponível');
  const call=async(name,args)=>{
   const result=await bounded(client.rpc(name,args));
