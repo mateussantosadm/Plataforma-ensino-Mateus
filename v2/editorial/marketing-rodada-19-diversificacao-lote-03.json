@@ -1,0 +1,486 @@
+{
+  "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+  "discipline": "Administração de Marketing",
+  "stage": 5,
+  "round": 19,
+  "activeRevision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "count": 8,
+  "rationaleCount": 40,
+  "scope": "8 ajustes em avaliação, controle, PDCA e metodologia",
+  "items": [
+    {
+      "id": "mkt26-0778",
+      "chapter": 10,
+      "duplicateWith": "mkt26-0211",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Considere duas metas hipotéticas para o mesmo período: obter 100 vendas e registrar no máximo 10 reclamações. Foram realizadas 110 vendas e registradas 12 reclamações. Qual conclusão corresponde à avaliação por objetivo?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Comparação planejado e realizado",
+        "Mensuração por objetivo"
+      ],
+      "originalAnswer": "E",
+      "correct": "A meta de vendas foi superada, mas o limite de reclamações não foi atendido; os resultados exigem interpretações e encaminhamentos distintos.",
+      "why": "A comparação entre planejado e realizado deve respeitar a direção de cada meta: 110 supera o mínimo de 100 vendas, enquanto 12 excede o máximo de 10 reclamações. O resultado favorável de um objetivo não elimina o desvio do outro.",
+      "options": [
+        "Ambas as metas foram superadas favoravelmente, porque os dois resultados excedem os valores planejados.",
+        "Nenhuma meta foi alcançada, pois os resultados não coincidem exatamente com os valores previstos.",
+        "A meta de vendas compensou integralmente a de reclamações, dispensando ajustes.",
+        "A meta de reclamações foi atingida porque houve aumento das vendas.",
+        "A meta de vendas foi superada, mas o limite de reclamações não foi atendido; os resultados exigem interpretações e encaminhamentos distintos."
+      ],
+      "optionRationales": [
+        {
+          "option": "Ambas as metas foram superadas favoravelmente, porque os dois resultados excedem os valores planejados.",
+          "originalLetter": "A",
+          "rationale": "Exceder o limite máximo de reclamações é desfavorável."
+        },
+        {
+          "option": "Nenhuma meta foi alcançada, pois os resultados não coincidem exatamente com os valores previstos.",
+          "originalLetter": "B",
+          "rationale": "Metas com mínimo ou máximo não exigem igualdade exata."
+        },
+        {
+          "option": "A meta de vendas compensou integralmente a de reclamações, dispensando ajustes.",
+          "originalLetter": "C",
+          "rationale": "O roteiro recomenda mensuração para cada objetivo."
+        },
+        {
+          "option": "A meta de reclamações foi atingida porque houve aumento das vendas.",
+          "originalLetter": "D",
+          "rationale": "O resultado de vendas não comprova atendimento do limite de reclamações."
+        },
+        {
+          "option": "A meta de vendas foi superada, mas o limite de reclamações não foi atendido; os resultados exigem interpretações e encaminhamentos distintos.",
+          "originalLetter": "E",
+          "rationale": "A comparação entre planejado e realizado deve respeitar a direção de cada meta: 110 supera o mínimo de 100 vendas, enquanto 12 excede o máximo de 10 reclamações. O resultado favorável de um objetivo não elimina o desvio do outro."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "14–15",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0043",
+      "chapter": 10,
+      "duplicateWith": "mkt26-0435",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Um relatório hipotético registra 40 vendas na região Norte e 60 na Sul na primeira semana. Na segunda semana, registra 60 na Norte e 40 na Sul. Qual interpretação justifica a análise regional prevista no quadro de controle?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Relatório de vendas",
+        "Análise por região",
+        "Interpretação"
+      ],
+      "originalAnswer": "B",
+      "correct": "O total permaneceu em 100 vendas, mas a composição regional mudou; a análise agregada não revela essa mudança.",
+      "why": "Os totais são iguais, porém Norte aumentou 20 vendas e Sul diminuiu 20. O quadro docente recomenda analisar vendas por região; os valores são hipotéticos.",
+      "options": [
+        "O total aumentou 20 vendas porque a região Norte apresentou crescimento.",
+        "O total permaneceu em 100 vendas, mas a composição regional mudou; a análise agregada não revela essa mudança.",
+        "As duas regiões mantiveram o mesmo desempenho porque o total não se alterou.",
+        "O relatório prova que a redução na Sul decorreu do atendimento dos representantes.",
+        "A estabilidade do total comprova que a lucratividade não se alterou."
+      ],
+      "optionRationales": [
+        {
+          "option": "O total aumentou 20 vendas porque a região Norte apresentou crescimento.",
+          "originalLetter": "A",
+          "rationale": "A redução de 20 na Sul compensou o aumento na Norte."
+        },
+        {
+          "option": "O total permaneceu em 100 vendas, mas a composição regional mudou; a análise agregada não revela essa mudança.",
+          "originalLetter": "B",
+          "rationale": "Os totais são iguais, porém Norte aumentou 20 vendas e Sul diminuiu 20. O quadro docente recomenda analisar vendas por região; os valores são hipotéticos."
+        },
+        {
+          "option": "As duas regiões mantiveram o mesmo desempenho porque o total não se alterou.",
+          "originalLetter": "C",
+          "rationale": "As quantidades regionais mudaram."
+        },
+        {
+          "option": "O relatório prova que a redução na Sul decorreu do atendimento dos representantes.",
+          "originalLetter": "D",
+          "rationale": "Os dados não identificam a causa da mudança."
+        },
+        {
+          "option": "A estabilidade do total comprova que a lucratividade não se alterou.",
+          "originalLetter": "E",
+          "rationale": "O relatório não fornece dados suficientes sobre lucratividade."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0614",
+      "chapter": 10,
+      "duplicateWith": "mkt26-0435",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Dois representantes apresentam o mesmo número de vendas em um relatório, mas realizaram quantidades diferentes de visitas. Qual interpretação respeita as funções complementares dos controles do roteiro?",
+      "format": "Questão objetiva",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Relatório de vendas",
+        "Reuniões com representantes",
+        "Interpretação de resultados"
+      ],
+      "originalAnswer": "C",
+      "correct": "O relatório permite comparar vendas; a reunião permite examinar visitas e resultados e investigar dificuldades, sem concluir automaticamente qual representante oferece melhor atendimento.",
+      "why": "O quadro distingue a análise de vendas por representante da reunião que examina visitas, vendas, metas e dificuldades. A diferença no volume de visitas não demonstra isoladamente a qualidade do atendimento.",
+      "options": [
+        "O mesmo número de vendas torna desnecessário examinar o volume de visitas.",
+        "Quem realizou mais visitas apresenta necessariamente atendimento superior.",
+        "O relatório permite comparar vendas; a reunião permite examinar visitas e resultados e investigar dificuldades, sem concluir automaticamente qual representante oferece melhor atendimento.",
+        "O número de vendas permite estabelecer a causa de qualquer diferença no esforço comercial.",
+        "O relatório deve ser substituído pelas reuniões, porque as vendas são iguais."
+      ],
+      "optionRationales": [
+        {
+          "option": "O mesmo número de vendas torna desnecessário examinar o volume de visitas.",
+          "originalLetter": "A",
+          "rationale": "As reuniões contemplam expressamente essa dimensão."
+        },
+        {
+          "option": "Quem realizou mais visitas apresenta necessariamente atendimento superior.",
+          "originalLetter": "B",
+          "rationale": "Quantidade de visitas isolada não comprova qualidade."
+        },
+        {
+          "option": "O relatório permite comparar vendas; a reunião permite examinar visitas e resultados e investigar dificuldades, sem concluir automaticamente qual representante oferece melhor atendimento.",
+          "originalLetter": "C",
+          "rationale": "O quadro distingue a análise de vendas por representante da reunião que examina visitas, vendas, metas e dificuldades. A diferença no volume de visitas não demonstra isoladamente a qualidade do atendimento."
+        },
+        {
+          "option": "O número de vendas permite estabelecer a causa de qualquer diferença no esforço comercial.",
+          "originalLetter": "D",
+          "rationale": "A informação isolada não demonstra causalidade."
+        },
+        {
+          "option": "O relatório deve ser substituído pelas reuniões, porque as vendas são iguais.",
+          "originalLetter": "E",
+          "rationale": "Ambos os controles possuem funções complementares."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0656",
+      "chapter": 10,
+      "duplicateWith": "mkt26-0323",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Em duas semanas hipotéticas, a empresa identificou quatro produtos com defeito antes do envio. Na primeira, foram examinados 100 produtos; na segunda, 200. Considerando a proporção de defeitos entre os produtos examinados, qual conclusão é correta?",
+      "format": "Interpretação de textos, tabelas e gráficos",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Produtos com defeito",
+        "Controle de qualidade",
+        "Interpretação"
+      ],
+      "originalAnswer": "A",
+      "correct": "A quantidade de defeitos permaneceu igual, mas a proporção caiu de 4% para 2%; a mudança deve ser investigada antes de atribuir uma causa.",
+      "why": "O quadro prevê investigar falhas e qualidade do processo produtivo. A proporção solicitada no cenário é calculada por divisão simples: 4/100 e 4/200. Não se atribui essa fórmula ao roteiro nem se infere causalidade.",
+      "options": [
+        "A quantidade de defeitos permaneceu igual, mas a proporção caiu de 4% para 2%; a mudança deve ser investigada antes de atribuir uma causa.",
+        "O desempenho proporcional permaneceu igual porque a quantidade de defeitos não mudou.",
+        "A proporção dobrou porque o número de produtos examinados dobrou.",
+        "A redução proporcional comprova que não houve falhas na segunda semana.",
+        "A redução proporcional comprova que uma ação corretiva específica causou a melhora."
+      ],
+      "optionRationales": [
+        {
+          "option": "A quantidade de defeitos permaneceu igual, mas a proporção caiu de 4% para 2%; a mudança deve ser investigada antes de atribuir uma causa.",
+          "originalLetter": "A",
+          "rationale": "O quadro prevê investigar falhas e qualidade do processo produtivo. A proporção solicitada no cenário é calculada por divisão simples: 4/100 e 4/200. Não se atribui essa fórmula ao roteiro nem se infere causalidade."
+        },
+        {
+          "option": "O desempenho proporcional permaneceu igual porque a quantidade de defeitos não mudou.",
+          "originalLetter": "B",
+          "rationale": "Os totais examinados são diferentes."
+        },
+        {
+          "option": "A proporção dobrou porque o número de produtos examinados dobrou.",
+          "originalLetter": "C",
+          "rationale": "Com o mesmo numerador e denominador maior, a proporção cai."
+        },
+        {
+          "option": "A redução proporcional comprova que não houve falhas na segunda semana.",
+          "originalLetter": "D",
+          "rationale": "Quatro defeitos foram identificados."
+        },
+        {
+          "option": "A redução proporcional comprova que uma ação corretiva específica causou a melhora.",
+          "originalLetter": "E",
+          "rationale": "Os dados não identificam a causa da mudança."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0610",
+      "chapter": 10,
+      "duplicateWith": "mkt26-0763",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Analise as proposições sobre o controle de reclamações: I. Registrar soluções encaminhadas permite acompanhar a resposta da empresa. II. Examinar a origem dos problemas contribui para identificar ações destinadas a reduzir ocorrências. III. O registro de uma solução encaminhada comprova, por si só, que a causa da reclamação foi eliminada. Quais estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Análise de reclamações",
+        "Soluções encaminhadas",
+        "Origem dos problemas"
+      ],
+      "originalAnswer": "D",
+      "correct": "I e II, apenas.",
+      "why": "O quadro da página 16 inclui reclamações, soluções encaminhadas, origem dos problemas e identificação de ações. A existência de um encaminhamento não comprova sua eficácia.",
+      "options": [
+        "I, apenas.",
+        "II, apenas.",
+        "II e III, apenas.",
+        "I e II, apenas.",
+        "I, II e III."
+      ],
+      "optionRationales": [
+        {
+          "option": "I, apenas.",
+          "originalLetter": "A",
+          "rationale": "II também corresponde à finalidade do controle."
+        },
+        {
+          "option": "II, apenas.",
+          "originalLetter": "B",
+          "rationale": "I também é verdadeira."
+        },
+        {
+          "option": "II e III, apenas.",
+          "originalLetter": "C",
+          "rationale": "III é falsa e I é verdadeira."
+        },
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "D",
+          "rationale": "O quadro da página 16 inclui reclamações, soluções encaminhadas, origem dos problemas e identificação de ações. A existência de um encaminhamento não comprova sua eficácia."
+        },
+        {
+          "option": "I, II e III.",
+          "originalLetter": "E",
+          "rationale": "III confunde encaminhamento e resultado efetivamente verificado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "16",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0448",
+      "chapter": 11,
+      "duplicateWith": "mkt26-0257",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Depois de realizar Check, a equipe verifica que a meta foi atingida no período analisado. Qual conclusão respeita o caráter contínuo do PDCA sem presumir que exista um desvio a corrigir?",
+      "format": "Questão objetiva",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "PDCA",
+        "Check",
+        "Act",
+        "Melhoria contínua"
+      ],
+      "originalAnswer": "D",
+      "correct": "O resultado favorável deve informar as decisões de melhoria e o acompanhamento deve continuar; atingir a meta não encerra definitivamente o ciclo.",
+      "why": "O roteiro indica aplicação contínua do método. A verificação de um resultado favorável não prova a necessidade de determinada correção, nem elimina avaliações futuras.",
+      "options": [
+        "Atingir a meta torna desnecessário qualquer novo planejamento.",
+        "Act exige alterar obrigatoriamente todo procedimento que atingiu a meta.",
+        "O resultado favorável permite dispensar Check nos ciclos futuros.",
+        "O resultado favorável deve informar as decisões de melhoria e o acompanhamento deve continuar; atingir a meta não encerra definitivamente o ciclo.",
+        "O cumprimento da meta comprova que todas as estratégias do plano estão adequadas."
+      ],
+      "optionRationales": [
+        {
+          "option": "Atingir a meta torna desnecessário qualquer novo planejamento.",
+          "originalLetter": "A",
+          "rationale": "A continuidade do ciclo permanece pertinente."
+        },
+        {
+          "option": "Act exige alterar obrigatoriamente todo procedimento que atingiu a meta.",
+          "originalLetter": "B",
+          "rationale": "O roteiro orienta identificar correções necessárias, não modificar indiscriminadamente ações bem-sucedidas."
+        },
+        {
+          "option": "O resultado favorável permite dispensar Check nos ciclos futuros.",
+          "originalLetter": "C",
+          "rationale": "A etapa de verificação integra o método."
+        },
+        {
+          "option": "O resultado favorável deve informar as decisões de melhoria e o acompanhamento deve continuar; atingir a meta não encerra definitivamente o ciclo.",
+          "originalLetter": "D",
+          "rationale": "O roteiro indica aplicação contínua do método. A verificação de um resultado favorável não prova a necessidade de determinada correção, nem elimina avaliações futuras."
+        },
+        {
+          "option": "O cumprimento da meta comprova que todas as estratégias do plano estão adequadas.",
+          "originalLetter": "E",
+          "rationale": "A conclusão se limita ao resultado verificado."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0800",
+      "chapter": 11,
+      "duplicateWith": "mkt26-0257",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Considere a relação entre as etapas do PDCA: I. O objetivo definido em Plan fornece referência para Check. II. A execução em Do produz resultados que podem ser examinados em Check. III. A ação corretiva em Act pode orientar o planejamento de um novo ciclo. IV. A comparação em Check torna desnecessário executar as correções identificadas. Quais estão corretas?",
+      "format": "Análise de afirmativas",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "PDCA",
+        "Plan",
+        "Do",
+        "Check",
+        "Act"
+      ],
+      "originalAnswer": "B",
+      "correct": "I, II e III, apenas.",
+      "why": "O roteiro distingue planejamento, execução, verificação e correção, e recomenda aplicação contínua. As três primeiras proposições articulam essas funções; IV contradiz a função de Act.",
+      "options": [
+        "I e II, apenas.",
+        "I, II e III, apenas.",
+        "II e IV, apenas.",
+        "I, III e IV, apenas.",
+        "I, II, III e IV."
+      ],
+      "optionRationales": [
+        {
+          "option": "I e II, apenas.",
+          "originalLetter": "A",
+          "rationale": "III também é coerente com o caráter cíclico."
+        },
+        {
+          "option": "I, II e III, apenas.",
+          "originalLetter": "B",
+          "rationale": "O roteiro distingue planejamento, execução, verificação e correção, e recomenda aplicação contínua. As três primeiras proposições articulam essas funções; IV contradiz a função de Act."
+        },
+        {
+          "option": "II e IV, apenas.",
+          "originalLetter": "C",
+          "rationale": "IV é falsa e I e III são verdadeiras."
+        },
+        {
+          "option": "I, III e IV, apenas.",
+          "originalLetter": "D",
+          "rationale": "IV é falsa e II é verdadeira."
+        },
+        {
+          "option": "I, II, III e IV.",
+          "originalLetter": "E",
+          "rationale": "IV exclui indevidamente a execução das correções."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "15",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    },
+    {
+      "id": "mkt26-0162",
+      "chapter": 12,
+      "duplicateWith": "mkt26-0595",
+      "status": "CANDIDATO_REVISADO_NAO_IMPORTAR",
+      "supersedes": "Proposta anterior preservada para rastreabilidade",
+      "stem": "Um trabalho apresenta a classificação da pesquisa e informa a aplicação de questionários, mas inclui na análise de mercado apenas uma tabela de respostas, sem interpretação. Qual avaliação distingue os requisitos das duas seções do roteiro?",
+      "format": "Questão objetiva",
+      "proposedDifficulty": "Intermediária",
+      "difficultyStatus": "Preliminar; não calibrada",
+      "conceptNames": [
+        "Metodologia",
+        "Pesquisa de mercado",
+        "Técnicas de coleta",
+        "Interpretação"
+      ],
+      "originalAnswer": "A",
+      "correct": "O registro das escolhas metodológicas não substitui a interpretação da tabela; é necessário complementar a apresentação dos resultados e conferir se a metodologia informa todos os elementos solicitados.",
+      "why": "Na página 5, o roteiro exige gráficos ou tabelas acompanhados de interpretação. Na página 16, solicita tipo de pesquisa, método utilizado e técnicas de coleta. As exigências são complementares.",
+      "options": [
+        "O registro das escolhas metodológicas não substitui a interpretação da tabela; é necessário complementar a apresentação dos resultados e conferir se a metodologia informa todos os elementos solicitados.",
+        "A identificação do questionário cumpre automaticamente a exigência de interpretar os dados.",
+        "A tabela substitui a seção metodológica, pois mostra respostas coletadas.",
+        "A interpretação pode substituir a indicação do tipo e do método de pesquisa.",
+        "A presença de uma tabela demonstra que todas as exigências metodológicas estão atendidas."
+      ],
+      "optionRationales": [
+        {
+          "option": "O registro das escolhas metodológicas não substitui a interpretação da tabela; é necessário complementar a apresentação dos resultados e conferir se a metodologia informa todos os elementos solicitados.",
+          "originalLetter": "A",
+          "rationale": "Na página 5, o roteiro exige gráficos ou tabelas acompanhados de interpretação. Na página 16, solicita tipo de pesquisa, método utilizado e técnicas de coleta. As exigências são complementares."
+        },
+        {
+          "option": "A identificação do questionário cumpre automaticamente a exigência de interpretar os dados.",
+          "originalLetter": "B",
+          "rationale": "Informar técnica não interpreta resultados."
+        },
+        {
+          "option": "A tabela substitui a seção metodológica, pois mostra respostas coletadas.",
+          "originalLetter": "C",
+          "rationale": "Os resultados não explicitam necessariamente as escolhas de investigação."
+        },
+        {
+          "option": "A interpretação pode substituir a indicação do tipo e do método de pesquisa.",
+          "originalLetter": "D",
+          "rationale": "Essas informações são solicitadas separadamente."
+        },
+        {
+          "option": "A presença de uma tabela demonstra que todas as exigências metodológicas estão atendidas.",
+          "originalLetter": "E",
+          "rationale": "Uma tabela não comprova a presença de todos os elementos da metodologia."
+        }
+      ],
+      "editorialReference": {
+        "source": "Roteiro Plano de Marketing-Atualizado.docx",
+        "pages": "5,16",
+        "sourceBoundary": "Aplicações autorais; números hipotéticos não são dados docentes. Não atribuir fórmulas ou definições ausentes à fonte."
+      }
+    }
+  ],
+  "limitations": [
+    "Substituem candidatos anteriores; não aumentam acervo.",
+    "Dificuldade proposta, não calibrada; interpretação numérica autoral, não fórmula atribuída à professora.",
+    "Verificar redundância e plausibilidade no catálogo completo; não importar."
+  ],
+  "productionChanges": 0
+}
