@@ -1103,7 +1103,280 @@ html.structure-v8.structure-v8.structure-v8[data-screen=review] body #app .study
 html.structure-v8.structure-v8.structure-v8[data-screen=review] body #app .study-reader .reader-article>h2{font-size:clamp(21px,5.3cqw,29px);line-height:1.25;letter-spacing:-.02em;text-wrap:pretty;margin:0 0 12px!important}
 html.structure-v8.structure-v8.structure-v8[data-screen=review] body #app .study-reader .reader-article>.chapter-subtitle{font-size:clamp(14px,3.7cqw,17px);line-height:1.55;padding:5px 0 5px 10px;margin:0 0 19px!important;border-left:2px solid var(--accent)}
 @media(max-width:350px){html.structure-v8.structure-v8.structure-v8[data-screen=review] body #app .study-reader .editorial-reader-head{padding:13px 13px 8px!important}html.structure-v8.structure-v8.structure-v8[data-screen=review] body #app .study-reader .reader-tab{font-size:11px}}
-</style><link rel="stylesheet" href="./banner-home.css?v=10"><script defer src="./banner-home.js?v=10"></script></head><body><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
+</style><style id="visual-18-paper-and-flash">/* Superfícies da Central. As tintas vêm do tema selecionado pela aplicação. */
+html[data-theme=dark] {
+  --metal: color-mix(in srgb, var(--accent) 38%, var(--line));
+  --glint: color-mix(in srgb, var(--accent) 15%, transparent);
+  --edge-shadow: inset 0 1px 0 #ffffff17, 0 3px 5px #0002, 0 10px 24px -14px #0009;
+  --enamel: radial-gradient(ellipse at 96% -28%, var(--glint), transparent 55%),
+    linear-gradient(145deg, var(--visual-top, var(--soft)) -40%, var(--paper) 46%, var(--visual-deep, var(--bg)));
+  --porcelain: linear-gradient(112deg, color-mix(in srgb, var(--visual-pale) 68%, white),
+    var(--visual-pale) 62%, var(--visual-tint));
+  --snap: cubic-bezier(.22,.72,.22,1);
+}
+#central-mateus #app :is(.card,.perf-stat,.flash-stage,.hub-module,.editorial-quick-card,.reader-pane-card,.resultrow,.adminline) {
+  border-color: var(--metal);
+  box-shadow: var(--edge-shadow);
+}
+#central-mateus #app :is(.authbox,.result-hero,.perf-stat,.flash-stage,.adminline,#progress-sync-panel,.perf-history) {
+  background: var(--enamel);
+}
+#central-mateus #app :is(.authbox,.result-hero,.perf-stat,.adminline) {
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 16px;
+}
+#central-mateus #app .authbox {
+  max-width: 30rem;
+  margin-inline: auto;
+  padding: clamp(20px,5vw,34px);
+}
+#central-mateus #authform input { min-height:44px; border-radius:10px; }
+#central-mateus #app .group-grid { gap:clamp(9px,2.1cqw,14px); }
+#central-mateus #app .group-card {
+  border-radius: 16px;
+  border: 1px solid var(--metal);
+  box-shadow: var(--edge-shadow);
+  transition: transform .18s var(--snap), box-shadow .18s, border-color .18s;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
+  position:relative;
+  isolation:isolate;
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas: "icon arrow" "title title" "desc desc";
+  align-content:start;
+  gap:5px 8px;
+  padding:clamp(12px,2.8cqw,19px);
+  background:var(--enamel);
+}
+/* Capas de papel tingido: grão fosco, filete interno e cunho de metal frio. */
+html[data-screen=home] #central-mateus #app .group-grid {
+  --foil:color-mix(in srgb,var(--visual-tint) 55%,#eee6da);
+  --pressed-ink:color-mix(in srgb,var(--visual-deep) 80%,#333);
+  --grain:url("data:image/png;base64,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");
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card {
+  background:var(--grain),radial-gradient(ellipse at 6% -40%,var(--visual-top),transparent 74%),
+    linear-gradient(122deg,var(--paper),var(--visual-deep));
+  border-color:color-mix(in srgb,var(--foil) 36%,var(--visual-deep));
+  box-shadow:inset 0 1px #ffffff27,inset 0 -2px #0004,0 3px 8px #0003;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card::after {
+  content:""; display:block; position:absolute; pointer-events:none;
+  inset:4px; width:auto; height:auto; z-index:0; border-radius:12px;
+  border:1px solid color-mix(in srgb,var(--foil) 13%,transparent);
+  border-block-end-color:color-mix(in srgb,var(--foil) 6%,transparent);
+  background:none; mask:none; opacity:1; transform:none;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child {
+  background:var(--grain),linear-gradient(112deg,var(--foil),color-mix(in srgb,var(--visual-pale) 70%,white) 48%,var(--visual-tint));
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child::before {
+  inset:0 clamp(8px,3cqw,20px) auto auto; width:clamp(35px,9cqw,46px); height:80%;
+  opacity:1;mask:none;transform:none;
+  background:linear-gradient(90deg,#0003,transparent 9% 91%,#0003),
+    linear-gradient(155deg,var(--visual-top),var(--paper));
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child::after {
+  border-color:color-mix(in srgb,var(--pressed-ink) 19%,transparent);
+  box-shadow:inset 0 1px #fffc;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card h2 {
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600; letter-spacing:-.025em;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child :is(h2,p) {
+  color:var(--pressed-ink);text-shadow:none;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card .group-arrow {
+  background:transparent!important;border:0;box-shadow:none!important;color:var(--foil)!important;
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child >div {
+  border-color:color-mix(in srgb,var(--pressed-ink) 24%,transparent);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card:first-child >div::before {
+  color:var(--v8-icon-ink);
+}
+html[data-screen=home] #central-mateus #app .group-grid > .group-card .glyph {
+  display:grid;place-items:center;
+  border:1px solid color-mix(in srgb,var(--foil) 58%,var(--paper));border-radius:9px;
+  background:linear-gradient(140deg,#faf8f2,var(--foil) 36%,color-mix(in srgb,var(--foil) 70%,var(--visual-top)));
+  color:var(--pressed-ink);box-shadow:inset 0 1px #fffc,inset 0 -1px #0003,0 2px 4px #0003;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {
+  width:36px;height:36px;margin:0 0 4px;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph svg {width:21px;height:21px;}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .group-arrow {
+  align-self:start; justify-self:end; width:26px; height:26px;
+  background:transparent; border:0; box-shadow:none;
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) h2 {letter-spacing:-.025em;line-height:1.16;}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) p {
+  color:color-mix(in srgb,var(--ink) 84%,var(--paper));line-height:1.42;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card {
+  grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-areas:"icon title arrow" "icon desc arrow";
+  row-gap:3px;column-gap:clamp(10px,2.8cqw,18px);
+  padding:clamp(12px,3cqw,20px);
+  background:var(--porcelain); color:var(--visual-text);
+  border-color:var(--visual-tint); box-shadow:inset 0 1px 0 #fffc,0 4px 14px #0003;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card > div {display:contents;}
+html:not([data-screen=home]) #central-mateus #app .group-card :is(h2,p) {
+  color:var(--visual-text); margin:0; text-shadow:none;
+}
+html:not([data-screen=home]) #central-mateus #app .group-card h2 {grid-area:title;align-self:end;letter-spacing:-.023em;}
+html:not([data-screen=home]) #central-mateus #app .group-card p {grid-area:desc;align-self:start;line-height:1.4;}
+html:not([data-screen=home]) #central-mateus #app .group-card .glyph {
+  grid-area:icon; width:clamp(36px,8cqw,48px);height:clamp(36px,8cqw,48px);
+  display:grid;place-items:center;border-radius:12px;color:var(--v8-icon-ink);
+  background:linear-gradient(145deg,#fffa,transparent),var(--v8-icon-bg);
+  border:1px solid color-mix(in srgb,var(--v8-icon-ink) 18%,transparent);
+}
+html:not([data-screen=home]) #central-mateus #app .group-card .group-arrow {grid-area:arrow;align-self:center;}
+#central-mateus #app .group-card .group-arrow svg {display:block;}
+#central-mateus #app .visual-selector-wrap {border-radius:12px;box-shadow:var(--edge-shadow);}
+#central-mateus #app .reader-article {border-block-start:2px solid var(--metal);}
+#central-mateus #app :is(.reader-article,.editorial-quick-text,.option-text) {overflow-wrap:break-word;}
+#central-mateus #app :is(.perf-stat,.score,.timer,.question-progress-label) {font-variant-numeric:tabular-nums;}
+#central-mateus #app .option {text-align:start;transition:border-color .15s,box-shadow .15s;}
+#central-mateus #app .option:is(.selected,.right,.wrong) {box-shadow:inset 3px 0 currentColor;}
+#central-mateus :is(button,summary,input,select,textarea,a):focus-visible {outline:3px solid var(--accent);outline-offset:3px;}
+#central-mateus #visual-dialog {box-shadow:0 16px 64px #0008,inset 0 1px #ffffff24;}
+#central-mateus #visual-dialog::backdrop {background:#080d19bd;}
+@keyframes central-enter {from{opacity:.78;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes central-fill {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:no-preference) {
+  #central-mateus #app :is(.group-grid,.editorial-quick-list,.result-hero,.authbox,.perf-grid),
+  #central-mateus :is(dialog[open],#connection-status) {animation:central-enter .23s var(--snap);}
+  #central-mateus #app :is(.perf-bar,.progress)>i {transform-origin:left;animation:central-fill .32s var(--snap);}
+  #central-mateus #app :is(.right,.wrong) .letter {animation:central-enter .16s ease-out;}
+  #central-mateus :is(.btn,.group-arrow svg,.glyph svg,.visual-choice) {transition:transform .15s var(--snap);}
+  #central-mateus #app :is(.group-card,.btn,.option):active:not(:disabled) {transform:translateY(1px) scale(.987);}
+  @media (hover:hover) and (pointer:fine) {
+    #central-mateus #app .group-card:hover {transform:translateY(-2px);box-shadow:inset 0 1px #ffffff30,0 9px 21px -8px #0009;}
+    #central-mateus #app .group-card:hover .group-arrow svg {transform:translateX(2px);}
+    #central-mateus .visual-choice:hover {transform:translateY(-1px);}
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  #central-mateus #app .group-card,#central-mateus #app .option {transition:none;}
+}
+
+/* Na biblioteca, a numeração funciona como a lombada de cada módulo. */
+#central-mateus #app .hub-module {
+  background: var(--enamel);
+  border-radius: 14px;
+  border-inline-start: 3px solid var(--metal);
+}
+#central-mateus #app .editorial-module-number {
+  min-width:34px;min-height:40px;display:grid;place-items:center;
+  font-variant-numeric:tabular-nums;font-weight:750;
+  background:linear-gradient(165deg,var(--glint),transparent),var(--visual-deep);
+  border:1px solid var(--metal);border-radius:5px 9px 9px 5px;
+}
+#central-mateus #app :is(.reader-head,.editorial-quick-card) {
+  background:var(--enamel);border-inline-start:3px solid var(--metal);
+}
+#central-mateus #app :is(.reader-summary-item,.study-part) + :is(.reader-summary-item,.study-part) {
+  border-block-start:1px solid var(--line);
+}
+#central-mateus #app .perf-stat strong {letter-spacing:-.045em;line-height:1.12;}
+#central-mateus #app .perf-stat span {display:block;margin-top:4px;}
+#central-mateus #app :is(.question-card,.reader-pane-card,.reviewcard) {
+  border-radius:16px;border-top-color:var(--metal);
+}
+html[data-screen=home] #central-mateus #app .group-card:not(:first-child) .glyph {justify-self:start;}
+#central-mateus #app .option:is(.right,.wrong) {opacity:1;}
+#central-mateus #app .option:focus-visible {outline-offset:1px;}
+#central-mateus .site-menu-panel {border-color:var(--metal);box-shadow:var(--edge-shadow);}
+@keyframes central-column {from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:no-preference) {
+  #central-mateus #app .perf-bar>i {transform-origin:bottom;animation-name:central-column;}
+  #central-mateus .site-menu[open] .site-menu-panel {animation:central-enter .16s var(--snap);}
+}
+@media(max-width:359px){
+  html[data-screen=home] #central-mateus #app .group-card:not(:first-child) {
+    grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;
+    grid-template-areas:"icon title arrow" "icon desc arrow";gap:3px 10px;
+  }
+  html[data-screen=home] #central-mateus #app .group-card:not(:first-child) :is(.glyph,.group-arrow) {align-self:center;margin:0;}
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  #central-mateus :is(.logo,.brand,.reader-tab,.site-menu-panel,.visual-selector-wrap) {
+    transition:color .18s, border-color .18s, background-color .18s;
+  }
+  #central-mateus #app :is(.ring,.visual-ring,.perf-stat strong) {
+    animation:central-enter .26s var(--snap);
+  }
+}
+
+
+/* Flashcards — biblioteca e ambiente de recuperação ativa. */
+#central-mateus #app .flash-library-summary{background:var(--enamel,var(--paper));border:1px solid var(--metal,var(--line));border-radius:16px;padding:18px;margin:14px 0 20px;box-shadow:var(--edge-shadow)}
+#central-mateus #app .flash-library-title{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--ink);font-weight:650}
+#central-mateus #app .flash-library-title strong{font-size:26px;letter-spacing:-.04em;color:var(--accent)}
+#central-mateus #app .flash-library-summary p{font-size:13px;color:var(--muted);margin:0 0 14px}
+#central-mateus #app .flash-hub-actions{margin:0}
+#central-mateus #app .flash-library-label{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:0 0 10px}
+#central-mateus #app .flash-library-label h2{font-size:16px;margin:0}
+#central-mateus #app .flash-library-label>span{color:var(--muted);font-size:12px}
+#central-mateus #app .flash-library-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+#central-mateus #app .flash-library-module{display:grid;grid-template-columns:36px minmax(0,1fr) 18px;align-items:center;gap:12px;min-height:78px;width:100%;padding:12px;border:1px solid var(--metal,var(--line));border-radius:12px;background:var(--enamel,var(--paper));color:var(--ink);text-align:left;box-shadow:var(--edge-shadow)}
+#central-mateus #app .flash-module-no{display:grid;place-items:center;width:34px;height:42px;border:1px solid var(--metal,var(--line));background:var(--soft);color:var(--accent);font-size:12px;font-weight:750;border-radius:5px 9px 9px 5px}
+#central-mateus #app .flash-module-info{display:grid;gap:4px;min-width:0}
+#central-mateus #app .flash-module-info strong{font-size:15px;line-height:1.3;overflow-wrap:break-word}
+#central-mateus #app .flash-module-info small{font-size:12px;color:var(--muted)}
+#central-mateus #app .flash-mini-progress{height:3px;width:100%;background:var(--line);border-radius:4px;overflow:hidden}
+#central-mateus #app .flash-mini-progress i{display:block;height:100%;background:var(--accent)}
+#central-mateus #app .flash-module-arrow{width:18px;height:18px;color:var(--accent)}
+#central-mateus #app .flash-library-module:hover{border-color:var(--accent)}
+#central-mateus #app .flash-active-heading h1{font-size:clamp(23px,5.8cqw,34px);margin:6px 0 14px;line-height:1.2}
+#central-mateus #app .flash-studio{max-width:750px;margin:12px auto;min-width:0;padding:0;background:none;border:0;box-shadow:none}
+#central-mateus #app .flash-session-meta{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#central-mateus #app .flash-overline{display:block;color:var(--accent);font-size:10px;letter-spacing:.09em;font-weight:750}
+#central-mateus #app .flash-session-meta strong{display:block;font-size:25px;line-height:1.2;margin:5px 0 0;color:var(--ink);font-variant-numeric:tabular-nums}
+#central-mateus #app .flash-session-meta strong span{font-size:13px;color:var(--muted);font-weight:500}
+#central-mateus #app .flash-session-progress{height:5px;margin:10px 0 5px}
+#central-mateus #app .flash-session-caption{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted);margin:0 0 15px}
+#central-mateus #app .flash-paper{position:relative;overflow:hidden;isolation:isolate;border:1px solid var(--metal,var(--line));border-radius:17px;background:var(--enamel,var(--paper));box-shadow:inset 0 1px #ffffff22,0 8px 24px -13px #000a;min-width:0}
+#central-mateus #app .flash-paper:before{content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--accent) 15%,transparent);border-radius:12px;pointer-events:none;z-index:-1}
+#central-mateus #app .flash-paper-meta{display:flex;align-items:start;justify-content:space-between;gap:10px;margin:0 17px;padding:15px 0 10px;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.4}
+#central-mateus #app .flash-paper-meta span:first-child{min-width:0;overflow-wrap:break-word}
+#central-mateus #app .flash-paper-meta span:last-child{font-size:16px;color:var(--accent);font-weight:750;font-variant-numeric:tabular-nums}
+#central-mateus #app .flash-paper-content{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:18px 19px 23px;min-height:245px}
+#central-mateus #app .flash-paper-topic{font-size:12px;color:var(--accent);font-weight:650;line-height:1.4;overflow-wrap:break-word}
+#central-mateus #app .flash-paper-side{font-size:10px;letter-spacing:.12em;font-weight:750;color:var(--muted)}
+#central-mateus #app .flash-paper h2{font-size:clamp(20px,5.2cqw,29px);line-height:1.4;letter-spacing:-.02em;margin:0;color:var(--ink);overflow-wrap:anywhere}
+#central-mateus #app .flash-paper:not(.is-answer) .flash-paper-content{align-items:center;text-align:center}
+#central-mateus #app .flash-paper:not(.is-answer) h2{margin:auto 0;min-height:0}
+#central-mateus #app .flash-paper .flash-instruction{font-size:13px;line-height:1.45;margin:0;color:var(--muted)}
+#central-mateus #app .flash-paper .flash-reveal{display:flex;justify-content:center;align-items:center;gap:9px;width:100%;min-height:46px;margin:5px 0 0;border-radius:10px}
+#central-mateus #app .flash-paper .flash-reveal svg{width:19px;height:19px;flex:none}
+#central-mateus #app .flash-paper.is-answer .flash-paper-content{min-height:0}
+#central-mateus #app .flash-paper.is-answer h2{font-size:clamp(17px,4.5cqw,23px);padding-bottom:10px;border-bottom:1px solid var(--line);width:100%}
+#central-mateus #app .flash-paper .flash-explanation{font-size:clamp(15px,3.8cqw,18px);line-height:1.65;background:none;border:0;padding:0}
+#central-mateus #app .flash-paper .flash-tip{background:var(--paper);font-size:13px}
+#central-mateus #app .flash-paper .flash-source{font-size:11px;color:var(--muted)}
+#central-mateus #app .flash-return{font-size:12px;color:var(--accent);padding:7px 0}
+#central-mateus #app .flash-assessment{margin:14px 0 0}
+#central-mateus #app .flash-assessment>p{font-size:13px;text-align:center;color:var(--muted);margin:0 0 7px}
+#central-mateus #app .flash-assessment .flash-rating{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+#central-mateus #app .flash-rating .btn{min-height:46px;white-space:normal;font-size:13px}
+#central-mateus #app .flash-known{background:var(--primary);color:#fff}
+#central-mateus #app .flash-studio .flash-controls{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px;margin-top:14px;align-items:center}
+#central-mateus #app .flash-studio .flash-controls .btn{min-height:44px;font-size:12px;padding:7px 4px}
+#central-mateus #app .flash-studio .flash-controls>span{font-size:10px;max-width:85px;text-align:center;overflow-wrap:break-word}
+#central-mateus #app .flash-session-done{margin:15px 0 0;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:13px}
+#central-mateus #app .flash-session-done p{font-size:13px;margin:5px 0 10px;color:var(--muted)}
+@media(min-width:700px){#central-mateus #app .flash-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#central-mateus #app .flash-paper-content{padding:25px 32px 30px;min-height:290px}}
+@media(prefers-reduced-motion:no-preference){@keyframes flash-reveal-soft{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}#central-mateus #app .flash-paper-content{animation:flash-reveal-soft .24s ease-out}}
+@media(max-width:340px){#central-mateus #app .flash-studio .flash-controls>span{max-width:60px}#central-mateus #app .flash-paper-content{padding:16px 14px 20px}}
+</style><link rel="stylesheet" href="./banner-home.css?v=10"><script defer src="./banner-home.js?v=10"></script></head><body id="central-mateus"><header><div class="top"><button class="brand" onclick="if(window.OSM_DATA)home()" aria-label="Página inicial"><span class="logo">M.</span><span><strong>Plataforma de Ensino Mateus</strong><small id="discipline-label">Administração · Ambiente de estudos</small></span></button><details class="site-menu"><summary aria-label="Menu da plataforma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></summary><div class="site-menu-panel"><button class="iconbtn" id="theme" onclick="toggleTheme()" aria-label="Alternar tema">☀  Tema claro</button><button class="btn secondary" id="admin-open" hidden>Autorizações</button><button class="btn secondary" id="content-open" hidden>Gerenciar conteúdos</button><button class="btn secondary" id="auth-out" hidden>Sair</button></div></details></div></header><main id="app"></main><footer>Plataforma de Ensino Mateus · 2026<br><span id="discipline-footer">Material de apoio independente. Não é uma avaliação oficial da instituição.</span></footer><dialog id="confirm"><h2 id="dialog-title">Finalizar avaliação?</h2><p id="dialog-text"></p><div class="row"><button class="btn" id="dialog-yes">Confirmar</button><button class="btn secondary" onclick="document.getElementById('confirm').close()">Cancelar</button></div></dialog><script>/* Tema inicial, antes da autorização. */window.toggleTheme=function(){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;window.OSM_PREAUTH_THEME=t;document.getElementById('theme').textContent=t==='dark'?'☀  Tema claro':'☾  Tema escuro';};</script><script type="text/plain" id="osm-app-code">
 'use strict';const D=window.OSM_DATA,A=document.querySelector('#app'),KEY=(window.OSM_CONTENT_KEY==='osm'?'mateus-osm-v3-2:':'mateus-disciplina:'+window.OSM_CONTENT_KEY+':')+window.OSM_USER_ID;let S=null,R=null,screen='home',timerHandle;const safe=(x)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const read=(k)=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};// Fisher-Yates: cada permutação tem a mesma probabilidade, sem filtros no gabarito.
 function randomIndex(n){if(globalThis.crypto?.getRandomValues){const a=new Uint32Array(1),limit=4294967296-(4294967296%n);do{globalThis.crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}return Math.floor(Math.random()*n)}
 const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){const j=randomIndex(i+1);[b[i],b[j]]=[b[j],b[i]]}return b};
@@ -1333,11 +1606,11 @@ const final=[...primary];while(final.length<30&&(comparisons.length||extra.lengt
 for(const n of st.mindmap||[])if(final.length<30)add(final,`Como resumir “${n.label}” neste módulo?`,[n.text],'Resumo do módulo',st.title,'','Síntese');
 return final.slice(0,30).map((c,j)=>({...c,id:'slide2:'+i+':'+j}));}
 let flashState=null;const flashRating=c=>learn.flash[c.id];
-function flashHub(){const count=D.modules.reduce((n,m,i)=>n+flashDeck(i).length,0);view('flashcards',`${back()}<div class="eyebrow">Memorização ativa</div><h1>Flashcards</h1><p class="muted">${count} cartões com respostas explicadas, organizados por módulo. Escolha um módulo ou estude todos.</p><div class="flash-hub-actions"><button class="btn full" onclick="openFlash(-1)">Estudar todos os cartões →</button></div><div class="hub-grid">${D.modules.map((m,i)=>{const deck=flashDeck(i);return `<button class="hub-module" style="${hubStyle(i)}" onclick="openFlash(${i})"><div class="hub-card-top">${hubIcon(i)}<span class="hub-num">${String(i+1).padStart(2,'0')}</span></div><h3>${esc(m.study?.title||m.title)}</h3><div class="hub-count">${deck.length} cartões · ${deck.filter(c=>flashRating(c)==='known').length} memorizados</div><div class="hub-card-foot">Estudar cartões →</div></button>`}).join('')}</div>`);}
-function openFlash(i=-1,hard=false,inside=false){let cards=i===-1?D.modules.flatMap((_,j)=>flashDeck(j)):flashDeck(i);if(hard)cards=cards.filter(c=>flashRating(c)==='hard');flashState={i,hard,inside,cards:shuffle(cards),pos:0,flipped:false};flashDraw();}
-function flashMarkup(){const f=flashState;if(!f?.cards.length)return '<div class="card"><h2>Nenhum cartão nesta seleção</h2><p class="muted">Estude os cartões disponíveis para criar sua revisão.</p></div>';const c=f.cards[f.pos],module=D.modules[c.module],rating=flashRating(c);return `<section class="flash-card flash-stage" style="${hubStyle(c.module)}"><div class="flash-topline"><div><strong>Flashcard ${f.pos+1} de ${f.cards.length}</strong></div><button class="btn outline flash-shuffle" onclick="openFlash(${f.i},${f.hard},${f.inside})">Embaralhar</button></div><div class="progress"><i style="width:${pct(f.pos+1,f.cards.length)}%"></i></div><article class="flash-slide ${f.flipped?'is-answer':''}"><header class="flash-slide-head"><div class="flash-slide-icon">${hubIcon(c.module)}</div><div><span>${esc(module.study?.title||module.title)}</span><strong>${esc(c.topic)}</strong></div><span class="flash-slide-number">${String(f.pos+1).padStart(2,'0')}</span></header><div class="flash-slide-body"><div class="flash-slide-kicker">${f.flipped?'Resposta comentada':'Pergunta'}</div><h2>${esc(c.front)}</h2>${f.flipped?`<div class="flash-explanation">${c.points.length>1?`<ul>${c.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p>${esc(c.points[0])}</p>`}</div>${c.tip?`<aside class="flash-tip"><strong>Atenção para a prova</strong><p>${esc(c.tip)}</p></aside>`:''}<div class="flash-source">${esc(c.source||'Central de Estudos')}</div>`:`<p class="flash-instruction">Pense na resposta antes de revelar.</p><button class="btn flash-reveal" onclick="flashFlip()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Ver resposta</button>`}</div><footer class="flash-slide-foot" ${f.flipped?'':'hidden'}><span>${f.flipped?'Confira antes de avançar.':''}</span>${f.flipped?'<button class="flash-link" onclick="flashFlip()">Ver pergunta ↑</button>':''}</footer></article>${f.flipped?`<div class="flash-rating"><button class="btn secondary" onclick="flashMark('hard')">Revisar depois</button><button class="btn" onclick="flashMark('known')">Já sei ✓</button></div>`:''}<div class="flash-controls"><button class="btn outline" ${f.pos===0?'disabled':''} onclick="flashMove(-1)" aria-label="Flashcard anterior">←</button><span class="small muted">${f.pos+1} / ${f.cards.length}${rating==='known'?' · Memorizado':rating==='hard'?' · Revisar':''}</span><button class="btn outline" ${f.pos===f.cards.length-1?'disabled':''} onclick="flashMove(1)" aria-label="Próximo flashcard">→</button></div></section>`;}
-function flashDraw(){if(flashState?.inside){const panel=document.querySelector('#reader-panel');if(panel)panel.innerHTML=`<div class="learn-actions"><button class="btn secondary" onclick="openFlash(${flashState.i},false,true)">Todos do módulo</button></div>${flashMarkup()}`;}else view('flashcards',`${back('Flashcards','flashHub()')}<h1>${flashState.i===-1?'Todos os flashcards':esc(D.modules[flashState.i].study?.title||D.modules[flashState.i].title)}</h1>${flashMarkup()}`);}
-function flashFlip(){if(flashState?.cards.length){flashState.flipped=!flashState.flipped;flashDraw();}}function flashMove(d){const f=flashState;if(!f||f.pos+d<0||f.pos+d>=f.cards.length)return;f.pos+=d;f.flipped=false;flashDraw();}function flashMark(status){const f=flashState,c=f?.cards[f.pos];if(!c)return;learn.flash[c.id]=status;learnSave();if(f.pos<f.cards.length-1)flashMove(1);else{f.flipped=false;flashDraw();}}
+function flashHub(){const decks=D.modules.map((m,i)=>({m,i,cards:flashDeck(i)}));const count=decks.reduce((n,d)=>n+d.cards.length,0),known=decks.reduce((n,d)=>n+d.cards.filter(c=>flashRating(c)==='known').length,0);view('flashcards',`${back()}<div class="eyebrow">Memorização ativa</div><h1>Flashcards</h1><p class="muted">Cartões de estudo baseados na teoria dos módulos.</p><section class="flash-library-summary"><div class="flash-library-title"><span>Seu progresso</span><strong>${pct(known,count)}%</strong></div><div class="progress" role="progressbar" aria-label="Cartões memorizados" aria-valuenow="${known}" aria-valuemin="0" aria-valuemax="${count||1}"><i style="width:${pct(known,count)}%"></i></div><p>${known} de ${count} cartões memorizados</p><div class="flash-hub-actions"><button class="btn full" onclick="openFlash(-1)" ${count?'':'disabled'}>Estudar todos os cartões →</button></div></section><div class="flash-library-label"><h2>Escolha um módulo</h2><span>${decks.length} módulos</span></div><div class="flash-library-grid">${decks.map(({m,i,cards})=>{const done=cards.filter(c=>flashRating(c)==='known').length;return `<button class="flash-library-module" onclick="openFlash(${i})" ${cards.length?'':'disabled'}><span class="flash-module-no" aria-hidden="true">${String(i+1).padStart(2,'0')}</span><span class="flash-module-info"><strong>${esc(m.study?.title||m.title)}</strong><small>${cards.length} cartões · ${done} memorizados</small><span class="flash-mini-progress" aria-hidden="true"><i style="width:${pct(done,cards.length)}%"></i></span></span><svg class="flash-module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`}).join('')}</div>`);}
+function openFlash(i=-1,hard=false,inside=false){let cards=i===-1?D.modules.flatMap((_,j)=>flashDeck(j)):flashDeck(i);flashState={i,hard:false,inside,cards:shuffle(cards),pos:0,flipped:false,reviewed:new Set()};flashDraw();}
+function flashMarkup(){const f=flashState;if(!f?.cards.length)return '<div class="card"><h2>Nenhum cartão disponível</h2><p class="muted">Este módulo ainda não possui cartões teóricos.</p></div>';const c=f.cards[f.pos],module=D.modules[c.module],rating=flashRating(c),reviewed=f.reviewed?.size||0,total=f.cards.length;return `<section class="flash-card flash-stage flash-studio" style="${hubStyle(c.module)}"><div class="flash-session-meta"><div><span class="flash-overline">SESSÃO DE ESTUDO</span><strong>${f.pos+1} <span>de ${total}</span></strong></div><button class="btn outline flash-shuffle" onclick="openFlash(${f.i},false,${f.inside})" aria-label="Embaralhar e reiniciar sessão">Embaralhar</button></div><div class="progress flash-session-progress" role="progressbar" aria-label="Cartões avaliados nesta sessão" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${reviewed}"><i style="width:${pct(reviewed,total)}%"></i></div><div class="flash-session-caption"><span>${reviewed} de ${total} revisados nesta sessão</span><span>${pct(reviewed,total)}%</span></div><article class="flash-slide flash-paper ${f.flipped?'is-answer':''}" aria-live="polite"><div class="flash-paper-meta"><span>${esc(module.study?.title||module.title)}</span><span>${String(f.pos+1).padStart(2,'0')}</span></div><div class="flash-paper-content"><div class="flash-paper-topic">${esc(c.topic)}</div><div class="flash-paper-side">${f.flipped?'RESPOSTA COMENTADA':'PERGUNTA'}</div><h2>${esc(c.front)}</h2>${f.flipped?`<div class="flash-explanation">${c.points.length>1?`<ul>${c.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p>${esc(c.points[0])}</p>`}</div>${c.tip?`<aside class="flash-tip"><strong>Atenção para a prova</strong><p>${esc(c.tip)}</p></aside>`:''}<div class="flash-source">${esc(c.source||'Central de Estudos')}</div><button class="flash-link flash-return" onclick="flashFlip()">Voltar à pergunta</button>`:`<p class="flash-instruction">Tente responder mentalmente antes de conferir.</p><button class="btn flash-reveal" onclick="flashFlip()">Revelar resposta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>`}</div></article>${f.flipped?`<div class="flash-assessment"><p>Como foi sua resposta?</p><div class="flash-rating"><button class="btn secondary" onclick="flashMark('hard')">Revisar depois</button><button class="btn flash-known" onclick="flashMark('known')">Já memorizei ✓</button></div></div>`:''}<div class="flash-controls"><button class="btn outline" ${f.pos===0?'disabled':''} onclick="flashMove(-1)" aria-label="Flashcard anterior">← Anterior</button><span class="small muted">${rating==='known'?'Memorizado':rating==='hard'?'Revisar depois':'Não avaliado'}</span><button class="btn outline" ${f.pos===total-1?'disabled':''} onclick="flashMove(1)" aria-label="Próximo flashcard">Próximo →</button></div>${reviewed===total?`<div class="flash-session-done" role="status"><strong>Sessão concluída</strong><p>Todos os cartões desta sessão foram avaliados. Seu progresso foi salvo.</p><button class="btn secondary" onclick="${f.inside?`openFlash(${f.i},false,true)`:'flashHub()'}">${f.inside?'Estudar novamente':'Voltar aos módulos'}</button></div>`:''}</section>`;}
+function flashDraw(){if(flashState?.inside){const panel=document.querySelector('#reader-panel');if(panel)panel.innerHTML=flashMarkup();}else{const stay=!!A.querySelector('.flash-studio');view('flashcards',`${back('Flashcards','flashHub()')}<div class="flash-active-heading"><div class="eyebrow">Memorização ativa</div><h1>${flashState.i===-1?'Todos os flashcards':esc(D.modules[flashState.i].study?.title||D.modules[flashState.i].title)}</h1></div>${flashMarkup()}`,!stay);}}
+function flashFlip(){if(flashState?.cards.length){flashState.flipped=!flashState.flipped;flashDraw();}}function flashMove(d){const f=flashState;if(!f||f.pos+d<0||f.pos+d>=f.cards.length)return;f.pos+=d;f.flipped=false;flashDraw();}function flashMark(status){const f=flashState,c=f?.cards[f.pos];if(!c)return;learn.flash[c.id]=status;f.reviewed?.add(c.id);learnSave();if(f.pos<f.cards.length-1)flashMove(1);else{f.flipped=false;flashDraw();}}
 // Narração local, em trechos curtos; pausa/cancelamento compatíveis com Android.
 let audio={chunks:[],pos:0,running:false,token:0,utterance:null};
 function audioStop(reset=true){audio.token++;audio.running=false;try{window.speechSynthesis?.cancel();}catch{}audio.utterance=null;if(reset){audio.chunks=[];audio.pos=0;}audioStatus();}
@@ -1547,7 +1820,7 @@ function visualInstall(){
     if(s==='revision-group'){const grid=A.querySelector('.group-grid');if(grid){const cards=Array.from(grid.children);const order=['Flashcards','Favoritos','Caderno de erros','Revisão rápida'];for(const name of order){const card=cards.find(x=>x.querySelector('h2')?.textContent===name);if(card)grid.append(card);}const errCard=cards.find(x=>x.querySelector('h2')?.textContent==='Caderno de erros');const errGlyph=errCard?.querySelector('.glyph');if(errGlyph)errGlyph.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2m-6 8 2 2 4-5"/></svg>';}}
   }
   visualAddWave(document.querySelector('body>footer'),'footer');
-  const releaseFooter=document.querySelector('body>footer');if(releaseFooter){const release=node('small','visual-release-id');release.textContent='Visual 17';releaseFooter.append(release);}
+  const releaseFooter=document.querySelector('body>footer');if(releaseFooter){const release=node('small','visual-release-id');release.textContent='Visual 18';releaseFooter.append(release);}
   // Normalize remaining text-only navigation arrows, including dynamically rendered controls.
   // Keep original textContent and accessible labels; do not change navigation actions.
   function alignNavigationArrow(el){
