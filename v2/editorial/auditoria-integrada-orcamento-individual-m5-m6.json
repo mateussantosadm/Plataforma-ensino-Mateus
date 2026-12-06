@@ -1,0 +1,1011 @@
+{
+  "status": "CONFERENCIA_INDIVIDUAL_GABARITO_NAO_IMPORTAR",
+  "discipline": "Planejamento Orçamentário",
+  "revision": "4e4be580-41fe-4bfc-9ce0-c293e8df6357",
+  "sourceMd5": "3b512460e3bef35efb2dd7ff24caad55",
+  "scope": "110 pendências dos módulos de OBZ e investimento/depreciação",
+  "count": 110,
+  "distribution": {
+    "GABARITO_CONCORDANTE": 81,
+    "DEPENDENCIA_DE_FONTE_OU_CONTEXTO": 10,
+    "AMBIGUIDADE_A_REVISAR": 2,
+    "RECALCULO_CONCORDANTE": 17
+  },
+  "items": [
+    {
+      "id": "orc-enade-r1-m5-001",
+      "module": "4",
+      "stem": "A equipe propõe reduzir viagens por meio de reuniões virtuais, preservando visitas técnicas indispensáveis. Qual argumento fortalece a defesa?",
+      "correct": "Demonstrar quais atividades podem ser substituídas sem comprometer o atendimento e estimar a economia.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Demonstrar substituição viável, preservar visitas essenciais e mensurar economia."
+    },
+    {
+      "id": "orc-enade-r1-m5-002",
+      "module": "4",
+      "stem": "Uma empresa pretende cancelar uma licença de software pouco utilizada. A equipe descobre que ela é indispensável em um processo periódico. Qual encaminhamento é coerente?",
+      "correct": "Avaliar a criticidade e alternativas antes de decidir cancelar ou manter.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Pouca utilização não prova ausência de necessidade; avaliar criticidade."
+    },
+    {
+      "id": "orc-enade-r1-m5-003",
+      "module": "4",
+      "stem": "A equipe propõe revisar licenças, viagens e eventos.\n\nAvalie as afirmativas:\nI. É adequado comparar alternativas de menor custo que preservem a finalidade.\nII. É adequado eliminar gastos essenciais apenas por serem os maiores.\nIII. As decisões podem ser diferentes conforme a necessidade de cada rubrica.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e III verdadeiras, II falsa; valor elevado não justifica cortar gasto essencial."
+    },
+    {
+      "id": "orc-enade-r1-m5-004",
+      "module": "4",
+      "stem": "Uma equipe entrega uma planilha de novos valores sem descrever decisões de manutenção, redução ou substituição. Qual exigência da atividade ainda falta?",
+      "correct": "Indicar a decisão por rubrica e apresentar justificativas vinculadas aos objetivos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Decisão e justificativa por rubrica são essenciais ao OBZ."
+    },
+    {
+      "id": "orc-enade-r1-m5-007",
+      "module": "4",
+      "stem": "A direção compara o OBZ a um reajuste uniforme do orçamento anterior.\n\nAvalie as afirmativas:\nI. O reajuste percentual pode manter gastos que perderam finalidade.\nII. O OBZ exige justificar cada gasto no novo exercício.\nIII. Qualquer valor menor que o anterior é necessariamente uma decisão eficiente.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras; III falsa, reduzir não assegura eficiência."
+    },
+    {
+      "id": "orc-enade-r1-m5-008",
+      "module": "4",
+      "stem": "A diretoria pede defesa de uma redução de material de escritório. A equipe responde apenas que o setor gastou menos no ano anterior. Qual complemento é necessário?",
+      "correct": "Explicar como digitalização e controle de compras podem atender à necessidade com menos recursos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Defender redução com alternativas e preservação da finalidade, não apenas histórico."
+    },
+    {
+      "id": "orc-enade-r1-m5-009",
+      "module": "4",
+      "stem": "Uma proposta hipotética da Alfa atende ao limite de R$ 300 mil.\n\nAvalie as afirmativas:\nI. O limite não precisa ser integralmente utilizado.\nII. A economia em relação ao orçamento anterior é diferente da folga frente ao teto.\nIII. Justificativas individuais deixam de ser necessárias quando há folga.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras; economia compara histórico, folga compara teto; III falsa."
+    },
+    {
+      "id": "orc-enade-r1-m5-010",
+      "module": "4",
+      "stem": "A proposta de um departamento fica abaixo do teto e apresenta justificativas frágeis. O diretor afirma que pode aprová-la imediatamente. Qual decisão é coerente?",
+      "correct": "Exigir justificativas adequadas mesmo com folga financeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Respeitar teto não substitui justificar necessidade."
+    },
+    {
+      "id": "orc-enade-r1-m5-011",
+      "module": "4",
+      "stem": "A Alfa possui assinaturas com funcionalidades semelhantes. O setor responsável pede manter o contrato mais caro sem demonstrar uso. Qual evidência deve anteceder a aprovação?",
+      "correct": "Necessidades das equipes, utilização e comparação das alternativas disponíveis.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Verificar utilização, necessidade e alternativas antes de aprovar contrato."
+    },
+    {
+      "id": "orc-enade-r1-m5-014",
+      "module": "4",
+      "stem": "Na Alfa, o gestor sugere cortar todas as rubricas em 4% para respeitar o limite de R$ 300 mil. Qual avaliação é correta?",
+      "correct": "A proposta pode respeitar o teto, mas não comprova a necessidade de cada despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Corte percentual não demonstra necessidade; se base 310 mil, 4% resulta em 297,6 mil."
+    },
+    {
+      "id": "orc-enade-r1-m5-016",
+      "module": "4",
+      "stem": "A proposta inicial supera o limite financeiro. As equipes defendem todos os valores como necessários, mas existem alternativas de execução. Qual procedimento é adequado?",
+      "correct": "Comparar alternativas, priorizar objetivos e negociar valores até obter proposta justificável dentro do teto.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Comparar alternativas e priorizar necessidades para respeitar teto."
+    },
+    {
+      "id": "orc-enade-r1-m5-018",
+      "module": "4",
+      "stem": "A Alfa revisa as rubricas para o próximo exercício.\n\nI. Uma despesa pode ser mantida no mesmo valor em um orçamento base zero.\n\nPORQUE\n\nII. A aprovação depende da justificativa atual, não da obrigação de cortar todas as rubricas.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I; valor pode permanecer se justificado."
+    },
+    {
+      "id": "orc-enade-r1-m5-019",
+      "module": "4",
+      "stem": "Uma proposta da Alfa totaliza menos que o limite definido pela direção.\n\nI. A proposta deve ser aprovada automaticamente por respeitar o teto.\n\nPORQUE\n\nII. O OBZ exige examinar a necessidade de cada despesa.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I falsa e II verdadeira, teto não garante aprovação."
+    },
+    {
+      "id": "orc-enade-r1-m5-020",
+      "module": "4",
+      "stem": "A Alfa propõe trocar viagens por reuniões remotas quando isso preservar o atendimento.\n\nI. A substituição pode ser uma decisão coerente com o OBZ.\n\nPORQUE\n\nII. O teto da atividade original é R$ 300 mil.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, mas II não justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "I verdadeira; II depende da atividade original não localizada. Mesmo admitindo teto de 300 mil, ele não justifica a adequação da substituição."
+    },
+    {
+      "id": "orc-enade-r1-m5-022",
+      "module": "4",
+      "stem": "Uma equipe da Alfa apresenta proposta para a diretoria.\n\nAvalie as afirmativas:\nI. Cada despesa deve ser analisada quanto à necessidade atual.\nII. Todas as despesas precisam ser eliminadas antes da aprovação.\nIII. Uma despesa pode ser mantida quando devidamente justificada.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e III verdadeiras; II falsa, não se exige eliminar todo gasto."
+    },
+    {
+      "id": "orc-enade-r1-m5-023",
+      "module": "4",
+      "stem": "A Alfa cresceu aproximadamente 12% em receita, enquanto despesas administrativas cresceram mais depressa. Qual razão para adoção do OBZ está mais diretamente apoiada no caso?",
+      "correct": "Reavaliar gastos que persistem por tradição e conter a pressão sobre resultados.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Despesas crescendo mais que receita motivam revisão de necessidade e contribuição; não prova por si só que todos os gastos sejam tradicionais."
+    },
+    {
+      "id": "orc-enade-r1-m5-025",
+      "module": "4",
+      "stem": "Uma equipe analisa valores históricos e necessidades atuais.\n\nI. O histórico pode ser usado como informação na elaboração do OBZ.\n\nPORQUE\n\nII. A despesa anterior não constitui autorização automática para o período seguinte.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "I e II são verdadeiras, mas a II formula condição/limite do uso do histórico, não necessariamente explica por que dados históricos são úteis. Reformular vínculo causal ou enunciado antes de aprovar."
+    },
+    {
+      "id": "orc-enade-r1-m5-033",
+      "module": "4",
+      "stem": "Um gerente afirma que usar informações do orçamento anterior viola a base zero. Qual interpretação é adequada?",
+      "correct": "Dados anteriores podem informar a análise, mas não garantem aprovação automática.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Histórico pode subsidiar análise sem aprovação automática."
+    },
+    {
+      "id": "orc-enade-r1-m5-034",
+      "module": "4",
+      "stem": "Uma empresa encontra treinamento essencial a contratos futuros e eventos de integração que podem ser simplificados. Qual proposta se alinha ao OBZ?",
+      "correct": "Justificar a manutenção da capacitação necessária e avaliar opções de menor custo para os eventos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Preservar capacitação essencial; comparar alternativas de eventos."
+    },
+    {
+      "id": "orc-enade-r1-m5-040",
+      "module": "4",
+      "stem": "Uma rubrica permanece no mesmo valor depois de uma análise detalhada das necessidades. Um membro da equipe afirma que isso contraria o OBZ. Qual resposta é adequada?",
+      "correct": "A manutenção é compatível se o valor tiver sido novamente justificado.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Manutenção é coerente quando há nova justificativa."
+    },
+    {
+      "id": "orc-enade-r1-m6-003",
+      "module": "5",
+      "stem": "Um orçamento hipotético reúne equipamentos de informática de R$ 2.400,00 (taxa anual de 20%) e móveis de R$ 3.600,00 (10%). Sem valor residual no modelo simplificado, quais são a depreciação anual total e a mensal correspondente?",
+      "correct": "R$ 840,00; R$ 70,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "2400×20%+3600×10%=840; 840/12=70."
+    },
+    {
+      "id": "orc-enade-r1-m6-004",
+      "module": "5",
+      "stem": "Uma empresa prevê aumento de vendas e modernização da operação.\n\nAvalie as afirmativas:\nI. O orçamento de investimento pode contemplar melhorias de ativos.\nII. A previsão comercial deve ser conciliada com capacidade e recursos.\nIII. A simples aprovação de verba garante capacidade produtiva disponível.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras; III falsa, verba não assegura capacidade efetiva."
+    },
+    {
+      "id": "orc-enade-r1-m6-005",
+      "module": "5",
+      "stem": "Um orçamento hipotético reúne equipamentos de informática de R$ 4.800,00 (taxa anual de 20%) e móveis de R$ 8.400,00 (10%). Sem valor residual no modelo simplificado, quais são a depreciação anual total e a mensal correspondente?",
+      "correct": "R$ 1.800,00; R$ 150,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "4800×20%+8400×10%=1800; 1800/12=150."
+    },
+    {
+      "id": "orc-enade-r1-m6-006",
+      "module": "5",
+      "stem": "Uma empresa compara dois equipamentos substitutos, A de R$ 8.400,00 e B de R$ 11.400,00, ambos à taxa anual de 20% no exercício. Se optar por B, quais são o acréscimo no orçamento de aquisição e o acréscimo de depreciação anual?",
+      "correct": "R$ 3.000,00; R$ 600,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "11400−8400=3000; 3000×20%=600."
+    },
+    {
+      "id": "orc-enade-r1-m6-007",
+      "module": "5",
+      "stem": "Duas áreas apresentam depreciação anual e mensal da mesma máquina. O gestor soma os dois números para obter o total do ano. Qual é o erro?",
+      "correct": "Somar valores de escalas temporais diferentes referentes ao mesmo bem duplica parte do montante.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Somar anual e mensal do mesmo bem duplica parte do montante."
+    },
+    {
+      "id": "orc-enade-r1-m6-009",
+      "module": "5",
+      "stem": "Uma tabela hipotética apresenta duas linhas: 6 freezers, valor TOTAL da linha R$ 14.400,00, taxa de 10%; computador, valor R$ 5.500,00, taxa de 20%. Qual depreciação anual consolidada deve constar do orçamento?",
+      "correct": "R$ 2.540,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "14400×10%+5500×20%=2540."
+    },
+    {
+      "id": "orc-enade-r1-m6-010",
+      "module": "5",
+      "stem": "Uma empresa prevê aquisição de patente e modernização de equipamentos para novos negócios. O gestor afirma que somente bens físicos entram no planejamento de investimentos. Qual revisão é coerente com a aula?",
+      "correct": "Considerar também a aquisição de patentes e os recursos necessários às melhorias.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Patente pode constituir ativo intangível e integrar planejamento de investimento."
+    },
+    {
+      "id": "orc-enade-r1-m6-011",
+      "module": "5",
+      "stem": "Uma empresa compara dois equipamentos substitutos, A de R$ 7.200,00 e B de R$ 9.600,00, ambos à taxa anual de 20% no exercício. Se optar por B, quais são o acréscimo no orçamento de aquisição e o acréscimo de depreciação anual?",
+      "correct": "R$ 2.400,00; R$ 480,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "9600−7200=2400; 2400×20%=480."
+    },
+    {
+      "id": "orc-enade-r1-m6-012",
+      "module": "5",
+      "stem": "Uma organização usa o modelo simplificado da tabela da aula.\n\nAvalie as afirmativas:\nI. O valor anual resulta da base multiplicada pela taxa anual.\nII. O valor mensal é obtido dividindo-se o anual por doze.\nIII. A parcela mensal representa uma nova aquisição mensal do equipamento.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras no modelo simplificado; III falsa, depreciação não é nova compra."
+    },
+    {
+      "id": "orc-enade-r1-m6-013",
+      "module": "5",
+      "stem": "Uma tabela hipotética apresenta duas linhas: 5 freezers, valor TOTAL da linha R$ 10.500,00, taxa de 10%; computador, valor R$ 4.800,00, taxa de 20%. Qual depreciação anual consolidada deve constar do orçamento?",
+      "correct": "R$ 2.010,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "10500×10%+4800×20%=2010."
+    },
+    {
+      "id": "orc-enade-r1-m6-014",
+      "module": "5",
+      "stem": "Uma tabela apresenta dois freezers em uma linha com custo total de R$ 2.600. Um gestor multiplica esse total novamente por dois antes de depreciar. Qual correção deve fazer?",
+      "correct": "Aplicar a taxa da linha aos R$ 2.600, pois o total já contempla os dois bens.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Total da linha já contempla dois bens; não multiplicar novamente."
+    },
+    {
+      "id": "orc-enade-r1-m6-015",
+      "module": "5",
+      "stem": "Uma empresa prepara seu plano de expansão.\n\nAvalie as afirmativas:\nI. A ampliação de capacidade pode exigir novos ativos.\nII. A substituição de ativos também pode integrar o planejamento.\nIII. Somente o valor de aquisição precisa ser considerado na aula.\n\nÉ correto o que se afirma em:",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras; III falsa, planejar investimento pode exigir depreciação e outros recursos."
+    },
+    {
+      "id": "orc-enade-r1-m6-017",
+      "module": "5",
+      "stem": "Uma empresa usa as taxas anuais distintas fornecidas em um exercício simplificado.\n\nI. A depreciação de cada grupo de bens deve ser calculada pela respectiva taxa.\n\nPORQUE\n\nII. O valor anual depende do custo de aquisição e da taxa aplicável.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I no modelo informado."
+    },
+    {
+      "id": "orc-enade-r1-m6-018",
+      "module": "5",
+      "stem": "Uma fábrica prevê crescimento da produção, mas a capacidade atual já está no limite. A direção quer aprovar apenas o orçamento de vendas. Qual complemento é necessário?",
+      "correct": "Planejar investimentos de ampliação ou melhoria necessários para sustentar a capacidade prevista.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Conciliar demanda prevista com investimento necessário em capacidade."
+    },
+    {
+      "id": "orc-enade-r1-m6-019",
+      "module": "5",
+      "stem": "Uma empresa planeja expandir vendas com novos equipamentos. A área comercial já estima o volume, mas compras e investimentos trabalham com premissas anteriores. Qual encaminhamento é mais coerente?",
+      "correct": "Conciliar as projeções de vendas com necessidades de insumos e capacidade de ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Integrar volumes, consumo de insumos e capacidade dos ativos."
+    },
+    {
+      "id": "orc-enade-r1-m6-020",
+      "module": "5",
+      "stem": "Um novo equipamento semelhante ao exemplo da aula será adquirido em outra empresa. O gestor afirma que a taxa da tabela é obrigatória em qualquer contexto. Qual ressalva é apropriada?",
+      "correct": "A taxa fornecida serve ao exercício; sua aplicação em outros casos precisa de fundamentação própria.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Taxa do exercício não é universal; fundamentar taxa aplicável."
+    },
+    {
+      "id": "orc-enade-r1-m6-026",
+      "module": "5",
+      "stem": "Uma empresa precisa substituir um equipamento antigo sem ampliar a quantidade de máquinas. O gestor afirma que não existe investimento porque a capacidade não aumentará. Qual avaliação é correta?",
+      "correct": "A substituição de ativos também pode integrar o orçamento de investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Substituição de ativos também integra orçamento de investimento."
+    },
+    {
+      "id": "orc-enade-r1-m6-027",
+      "module": "5",
+      "stem": "O orçamento prevê uma aquisição de equipamento e sua depreciação. Um gestor soma ambas como pagamentos ao fornecedor no primeiro mês. Qual ajuste é adequado?",
+      "correct": "Distinguir o desembolso da aquisição da apropriação periódica da depreciação.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Depreciação é apropriação periódica, não pagamento ao fornecedor."
+    },
+    {
+      "id": "orc-enade-r1-m6-028",
+      "module": "5",
+      "stem": "Uma tabela hipotética apresenta duas linhas: 4 freezers, valor TOTAL da linha R$ 7.200,00, taxa de 10%; computador, valor R$ 4.100,00, taxa de 20%. Qual depreciação anual consolidada deve constar do orçamento?",
+      "correct": "R$ 1.540,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "7200×10%+4100×20%=1540."
+    },
+    {
+      "id": "orc-enade-r1-m6-029",
+      "module": "5",
+      "stem": "Uma empresa privada estrutura seu planejamento de investimentos.\n\nI. Somente um departamento de projetos tem autorização para elaborar esse orçamento.\n\nPORQUE\n\nII. O slide indica que esse departamento normalmente o elabora.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "I é falsa como exclusividade universal; II depende da redação do slide indisponível."
+    },
+    {
+      "id": "orc-enade-r1-m6-030",
+      "module": "5",
+      "stem": "Uma empresa substitui um equipamento antigo por outro de uso continuado.\n\nI. A substituição pode constar do orçamento de investimento mesmo sem ampliação do número de ativos.\n\nPORQUE\n\nII. O planejamento de investimento contempla também melhorias e substituições.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "As asserções I e II são verdadeiras, e II justifica I.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Ambas verdadeiras e II explica I; substituição pode constituir investimento."
+    },
+    {
+      "id": "orc-enade-r1-m6-031",
+      "module": "5",
+      "stem": "Uma organização possui verba para comprar duas máquinas, mas ainda não definiu as necessidades operacionais. Qual decisão favorece a qualidade do orçamento?",
+      "correct": "Vincular as aquisições a objetivos, capacidade e necessidade de substituição ou expansão.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Vincular aquisições a necessidade operacional e objetivos."
+    },
+    {
+      "id": "orc-enade-r1-m6-032",
+      "module": "5",
+      "stem": "Uma máquina tem depreciação anual calculada conforme a tabela da aula.\n\nI. O valor mensal é uma nova parcela de pagamento ao fornecedor.\n\nPORQUE\n\nII. No modelo do exercício, o valor mensal corresponde ao anual dividido por doze.\n\nA respeito dessas asserções, assinale a opção correta.",
+      "correct": "A asserção I é falsa, e II é verdadeira.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I falsa, II verdadeira no modelo anual dividido em 12 meses."
+    },
+    {
+      "id": "orc-enade-r1-m6-033",
+      "module": "5",
+      "stem": "Um orçamento reúne computadores e móveis com taxas anuais distintas. O diretor pretende aplicar uma média simples das taxas ao total de aquisição. Qual tratamento é adequado?",
+      "correct": "Calcular a depreciação de cada grupo com a respectiva taxa e somar os valores.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Aplicar taxas específicas aos valores de cada grupo, depois somar."
+    },
+    {
+      "id": "orc-enade-r1-m6-034",
+      "module": "5",
+      "stem": "O slide informa que o departamento de projetos normalmente elabora o orçamento de investimento no setor privado. Qual conclusão respeita essa indicação?",
+      "correct": "É uma prática usual descrita na aula, não exclusividade obrigatória da área.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "A distinção entre prática usual e obrigação é correta, mas depende da afirmação literal do slide."
+    },
+    {
+      "id": "orc-enade-r1-m6-037",
+      "module": "5",
+      "stem": "O exercício apresenta uma linha de dois bens com valor total e taxa anual.\n\nAvalie as afirmativas:\nI. A taxa incide sobre o total da linha quando esse é o valor de aquisição informado.\nII. É necessário multiplicar novamente o total pela quantidade de bens.\nIII. Valores anuais de grupos com taxas distintas podem ser somados após o cálculo de cada grupo.\n\nÉ correto o que se afirma em:",
+      "correct": "I e III, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e III verdadeiras; II falsa, total não deve ser multiplicado novamente."
+    },
+    {
+      "id": "orc-enade-r1-m6-038",
+      "module": "5",
+      "stem": "A equipe compara dois orçamentos com custo de aquisição idêntico, mas taxas anuais diferentes estabelecidas no exercício. Qual conclusão é correta?",
+      "correct": "Os valores anuais de depreciação podem diferir mesmo com preços iguais.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Bases iguais multiplicadas por taxas diferentes geram depreciações diferentes."
+    },
+    {
+      "id": "orc-enade-r1-m6-040",
+      "module": "5",
+      "stem": "Uma empresa compara dois equipamentos substitutos, A de R$ 6.000,00 e B de R$ 7.800,00, ambos à taxa anual de 20% no exercício. Se optar por B, quais são o acréscimo no orçamento de aquisição e o acréscimo de depreciação anual?",
+      "correct": "R$ 1.800,00; R$ 360,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "7800−6000=1800; 1800×20%=360."
+    },
+    {
+      "id": "orc-expand-m6-0037",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma loja de calçados, a direção pretende adquirir dois freezers por R$ 4.920,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Além da aquisição, considerar depreciação do tangível e amortização quando houver ativos intangíveis pertinentes."
+    },
+    {
+      "id": "orc-expand-m6-0047",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma fábrica de brinquedos, a direção pretende adquirir balança por R$ 6.120,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Considerar depreciação e amortização somente quando aplicáveis; balança é tangível."
+    },
+    {
+      "id": "orc-expand-m6-0057",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma cooperativa, a direção pretende adquirir três caixas térmicas por R$ 7.320,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Considerar apropriação periódica pertinente; bens tangíveis depreciáveis não se amortizam como intangíveis."
+    },
+    {
+      "id": "orc-expand-m6-0067",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma indústria de móveis, a direção pretende adquirir microcomputador por R$ 8.520,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Microcomputador: depreciação quando aplicável, amortização para intangíveis pertinentes."
+    },
+    {
+      "id": "orc-expand-m6-0077",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma editora, a direção pretende adquirir impressora por R$ 9.720,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Impressora: considerar depreciação, distinguindo amortização de intangíveis."
+    },
+    {
+      "id": "orc-expand-m6-0087",
+      "module": "5",
+      "stem": "Para ampliar a capacidade de uma empresa de manutenção, a direção pretende adquirir mesa por R$ 10.920,00 e reservar recursos para a operação futura. Qual elemento deve ser considerado além do valor de aquisição, de acordo com a aula?",
+      "correct": "Depreciações e amortizações pertinentes aos ativos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Mesa: depreciação quando aplicável; não confundir com desembolso de aquisição."
+    },
+    {
+      "id": "orc-obz-caso-r3-001",
+      "module": "4",
+      "stem": "Uma consultoria cresceu em receita, mas seus gastos administrativos aumentaram mais rapidamente. Para montar o próximo orçamento, o gestor apresenta o quadro abaixo.\n\nQUADRO DE ANÁLISE\nDespesa | Motivo apresentado\nTreinamento | Necessário para atualização técnica\nPublicidade | Mantida porque existia no ano anterior\nAssinaturas | Ferramentas utilizadas nos projetos\n\nQual procedimento distingue o OBZ de um simples reaproveitamento do orçamento anterior?",
+      "correct": "Examinar a necessidade e a contribuição de cada despesa, inclusive as já realizadas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Reavaliar necessidade e contribuição, inclusive gastos históricos."
+    },
+    {
+      "id": "orc-obz-caso-r3-002",
+      "module": "4",
+      "stem": "A empresa Horizonte pretende ampliar a qualidade da consultoria. A diretoria estabelece as seguintes propostas (valores anuais em R$ mil).\n\nQUADRO DE ANÁLISE\nRubrica | Atual | Proposto | Finalidade\nCapacitação | 42 | 42 | Atualização técnica necessária\nEventos | 24 | 12 | Integração interna\nLicenças | 36 | 28 | Cancelar licenças ociosas\n\nQual interpretação da manutenção da capacitação é coerente com OBZ?",
+      "correct": "Manter o valor pode ser adequado se a necessidade técnica justificar integralmente a despesa.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Manter capacitação pode ser adequado se necessidade justificar valor."
+    },
+    {
+      "id": "orc-obz-caso-r3-003",
+      "module": "4",
+      "stem": "A Delta fixou teto de R$ 180 mil e exige preservar a ferramenta essencial de atendimento, cujo custo mínimo é R$ 40 mil. As outras rubricas foram justificadas, conforme o quadro (R$ mil).\n\nQUADRO DE ANÁLISE\nProposta | Atendimento | Outras despesas | Total\nA | 35 | 130 | 165\nB | 40 | 145 | 185\nC | 30 | 145 | 175\nD | 45 | 130 | 175\nE | 50 | 135 | 185\n\nQual proposta satisfaz simultaneamente as duas restrições?",
+      "correct": "Proposta D.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "D: 45≥40 e 175≤180; A e C não atingem mínimo, B e E superam teto."
+    },
+    {
+      "id": "orc-obz-caso-r3-005",
+      "module": "4",
+      "stem": "No planejamento da Vértice, um gestor propõe revisar seus gastos de comunicação.\n\nQUADRO DE ANÁLISE\nDespesa | Atual | Proposto (R$ mil)\nReuniões presenciais | 28 | 10\nPlataforma de vídeo | 8 | 8\nImpressões promocionais | 12 | 0\n\nAs reuniões virtuais substituem deslocamentos dispensáveis, e o material digital substitui as impressões. Qual conclusão está correta?",
+      "correct": "Houve redução de reuniões presenciais, manutenção da plataforma e substituição das impressões.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Reuniões 28→10; plataforma 8→8; impressões 12→0 substituídas por digital."
+    },
+    {
+      "id": "orc-obz-caso-r3-006",
+      "module": "4",
+      "stem": "Uma empresa deve defender seus pedidos de recursos perante a diretoria. Veja as evidências apresentadas.\n\nQUADRO DE ANÁLISE\nDespesa | Evidência\nPublicidade | Campanha com retorno mensurável\nSoftware A | Utilizado diariamente em contratos\nSoftware B | Sem usuários ativos no período\nTreinamento | Necessário para novo serviço\n\nQual decisão apresenta o fundamento mais consistente para reduzir ou eliminar uma rubrica?",
+      "correct": "Reavaliar o Software B, verificando se pode ser cancelado sem comprometer a operação.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Verificar cancelamento do software sem usuários ativos, preservando operação."
+    },
+    {
+      "id": "orc-obz-caso-r3-007",
+      "module": "4",
+      "stem": "A diretoria da Prisma analisa duas formas de orçamento.\n\nQUADRO DE ANÁLISE\nMétodo | Procedimento\nX | Aplicar redução de 8% a cada valor do ano anterior\nY | Analisar cada necessidade, comparar alternativas e justificar novos valores\n\nQual conclusão é coerente com a atividade de OBZ?",
+      "correct": "Y corresponde ao OBZ; X usa o orçamento histórico como base de ajuste.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Y justifica necessidades; X aplica corte incremental sobre histórico."
+    },
+    {
+      "id": "orc-obz-caso-r3-008",
+      "module": "4",
+      "stem": "A Nexo quer reduzir custos administrativos sem prejudicar o atendimento. A equipe avaliou as alternativas abaixo.\n\nQUADRO DE ANÁLISE\nAlternativa | Economia (R$ mil) | Consequência\nA | 18 | Interrompe software indispensável\nB | 12 | Cancela licenças comprovadamente ociosas\nC | 20 | Elimina visitas obrigatórias a clientes\nD | 15 | Suspende treinamento técnico indispensável\nE | 22 | Elimina suporte necessário\n\nConsiderando que qualquer economia acima de R$ 10 mil atende à meta e que os serviços essenciais devem ser preservados, qual alternativa deve ser priorizada?",
+      "correct": "B, por evitar gasto ocioso sem comprometer a operação.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "B economiza 12>10 e preserva atividades essenciais; demais eliminam recursos necessários."
+    },
+    {
+      "id": "orc-obz-caso-r3-010",
+      "module": "4",
+      "stem": "A empresa Atlântica pretende reduzir eventos internos, mas a diretoria exige preservar a integração da equipe.\n\nQUADRO DE ANÁLISE\nProposta | Valor anual (R$ mil) | Estratégia\nI | 0 | Cancelar todos os encontros\nII | 12 | Encontros internos simples e negociação de fornecedores\nIII | 30 | Manter formato anterior sem análise\nIV | 18 | Cortar atividades sem justificar efeitos\nV | 10 | Manter somente encontros externos sem integração\n\nQual proposta oferece a melhor defesa gerencial diante do objetivo informado?",
+      "correct": "II, porque reduz o custo preservando a finalidade da integração.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "II preserva integração com formato mais econômico; outras não demonstram objetivo."
+    },
+    {
+      "id": "orc-obz-caso-r3-011",
+      "module": "4",
+      "stem": "O orçamento revisado da Solis ficou abaixo do teto, conforme o quadro (R$ mil).\n\nQUADRO DE ANÁLISE\nTeto autorizado | 250\nProposta justificada | 228\nSaldo disponível | 22\n\nO gestor sugere gastar os R$ 22 mil restantes apenas para utilizar todo o limite. Como o OBZ orienta a decisão?",
+      "correct": "Exigir que qualquer novo gasto seja necessário e justificado, mesmo havendo margem.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Folga de 250−228=22 não cria obrigação de gastar."
+    },
+    {
+      "id": "orc-obz-caso-r3-012",
+      "module": "4",
+      "stem": "A Rumo apresentou seu plano de despesas anuais (R$ mil).\n\nQUADRO DE ANÁLISE\nCapacitação | 32 → 32 | Necessária a novos contratos\nEventos | 24 → 12 | Encontros mais simples\nAssinaturas | 30 → 20 | Eliminar licenças ociosas\nTeto | 70\n\nI. Manter a capacitação pode ser coerente com OBZ.\nII. Reduzir eventos preservando sua finalidade é admissível.\nIII. O plano atende ao teto informado.\nIV. A manutenção da capacitação dispensa justificativa.\nQuais afirmativas estão corretas?",
+      "correct": "I, II e III, apenas.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "32+12+20=64≤70; I, II e III verdadeiras, IV falsa."
+    },
+    {
+      "id": "orc-obz-caso-r3-014",
+      "module": "4",
+      "stem": "A diretoria da Lume recebeu propostas antes de validar seus custos reais.\n\nQUADRO DE ANÁLISE\nRubrica | Valor estimado (R$ mil) | Situação\nTreinamento | 40 | Cotação a confirmar\nSoftwares | 48 | Contrato em negociação\nViagens | 18 | Agenda de clientes incompleta\n\nQual encaminhamento é mais adequado antes da aprovação final do OBZ?",
+      "correct": "Validar necessidades, cotações e custos reais, mantendo as justificativas de cada rubrica.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Validar custos e necessidades antes de aprovação."
+    },
+    {
+      "id": "orc-obz-caso-r3-015",
+      "module": "4",
+      "stem": "Uma consultoria apresenta os seguintes indicadores anuais:\n\nQUADRO DE ANÁLISE\nIndicador | Variação\nReceita | +10%\nDespesas administrativas | +18%\nNúmero de projetos | +8%\n\nQual justificativa sustenta a adoção do OBZ nesse cenário?",
+      "correct": "Reavaliar despesas que crescem acima da receita, verificar sua contribuição e eliminar desperdícios sem comprometer a qualidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Despesa cresce 18%, acima da receita de 10%; investigar contribuição, sem presumir desperdício."
+    },
+    {
+      "id": "orc-obz-caso-r3-016",
+      "module": "4",
+      "stem": "Durante a construção do OBZ, a empresa Farol compara opções de licenciamento. As exigências técnicas são obrigatórias e os valores são anuais.\n\nQUADRO DE ANÁLISE\nOpção | Custo (R$ mil) | Atende às exigências?\nA | 40 | Não\nB | 52 | Sim\nC | 60 | Sim\nD | 36 | Não\nE | 55 | Sim\n\nTodas as opções que atendem às exigências oferecem o mesmo nível de serviço. Qual deve ser priorizada na análise?",
+      "correct": "B, porque é a opção de menor custo entre as que atendem às exigências.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "Entre B=52, C=60 e E=55 que atendem exigências, B é menor."
+    },
+    {
+      "id": "orc-obz-caso-r3-018",
+      "module": "4",
+      "stem": "A gerência da Ponte apresenta três medidas para justificar os valores do próximo exercício.\n\nQUADRO DE ANÁLISE\nMedida | Objetivo\nI | Negociar fornecedores de eventos e manter integração\nII | Cancelar assinaturas sem uso comprovado\nIII | Cortar todas as despesas de capacitação, mesmo indispensáveis aos contratos\n\nQuais medidas são compatíveis com a priorização de recursos proposta no OBZ, considerando as informações fornecidas?",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II são compatíveis se ausência de necessidade for demonstrada; III corta gasto essencial. Esclarecer expressão sem uso comprovado."
+    },
+    {
+      "id": "orc-obz-caso-r3-019",
+      "module": "4",
+      "stem": "A consultoria Cedro recebeu cinco propostas de orçamento, todas analisadas quanto à necessidade. O teto é de R$ 220 mil e a empresa não pode perder visitas essenciais a clientes.\n\nQUADRO DE ANÁLISE\nProposta | Total (R$ mil) | Visitas essenciais\nA | 210 | Eliminadas\nB | 225 | Mantidas\nC | 200 | Eliminadas\nD | 215 | Mantidas\nE | 230 | Mantidas\n\nQual proposta pode ser aprovada segundo os dois critérios?",
+      "correct": "D, por respeitar o teto e manter as visitas necessárias.",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "D=215≤220, visitas mantidas; A/C eliminadas, B/E acima do teto."
+    },
+    {
+      "id": "orc-obz-caso-r3-020",
+      "module": "4",
+      "stem": "A equipe da empresa Aurora precisa defender uma redução na rubrica de materiais de escritório. O valor passa de R$ 28 mil para R$ 20 mil.\n\nQUADRO DE ANÁLISE\nEvidência | Informação\nCompras anteriores | Acúmulo de materiais sem uso\nAlternativa | Digitalização e controle de estoques\nCondição | Manter os materiais indispensáveis\n\nQual argumento é mais consistente com o OBZ?",
+      "correct": "A redução resulta de eliminar desperdícios identificados e adotar alternativas mais eficientes, preservando os recursos necessários.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Redução de 28 para 20 tem fundamento em desperdícios e substituição, mantendo necessidade."
+    },
+    {
+      "id": "orc-r2-teoria-015",
+      "module": "4",
+      "stem": "Na atividade da Alfa, por que a existência de uma despesa no orçamento anterior não é justificativa suficiente para mantê-la?",
+      "correct": "Porque a necessidade e a contribuição da despesa precisam ser novamente avaliadas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Nova avaliação de necessidade, não mera existência histórica."
+    },
+    {
+      "id": "orc-r2-teoria-016",
+      "module": "4",
+      "stem": "Uma licença de software foi contratada no exercício anterior. A análise mostra que ela é essencial à prestação de serviços e não há substituto mais eficiente identificado. Qual decisão é compatível com OBZ?",
+      "correct": "Mantê-la com justificativa objetiva de necessidade e contribuição.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Manter licença essencial com justificativa."
+    },
+    {
+      "id": "orc-r2-teoria-017",
+      "module": "4",
+      "stem": "Dois gestores defendem despesas diferentes. Um apresenta benefício relevante aos objetivos da Alfa; o outro apenas informa que seu departamento sempre recebeu aquele recurso. Qual abordagem está alinhada à tarefa?",
+      "correct": "Priorizar a avaliação de necessidade, contribuição e eficiência de cada gasto.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Avaliar necessidade, contribuição e eficiência em vez de tradição."
+    },
+    {
+      "id": "orc-r2-teoria-018",
+      "module": "4",
+      "stem": "Uma equipe entrega um plano dentro do limite financeiro, mas deixa sem justificativa os gastos de viagens. Qual conclusão deve ser apresentada?",
+      "correct": "O teto foi respeitado, mas a proposta ainda não satisfaz integralmente o OBZ.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Teto atendido não significa justificativa suficiente."
+    },
+    {
+      "id": "orc-r2-teoria-019",
+      "module": "4",
+      "stem": "Qual diferença explica por que a Alfa optou por OBZ em vez de aplicar uma redução percentual ao orçamento anterior?",
+      "correct": "O OBZ questiona a validade atual das despesas, em vez de apenas ajustar valores históricos.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "OBZ questiona necessidades atuais; ajuste incremental usa base anterior."
+    },
+    {
+      "id": "orc-r2-teoria-020",
+      "module": "4",
+      "stem": "A Alfa identifica que algumas reuniões externas podem ser substituídas por reuniões remotas sem prejudicar os contratos. Qual decisão gerencial se aproxima dos objetivos do OBZ?",
+      "correct": "Avaliar a substituição, justificar seu impacto e incorporar a economia ao novo plano.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Avaliar substituição remota e economia sem prejudicar contratos."
+    },
+    {
+      "id": "orc-r2-teoria-021",
+      "module": "4",
+      "stem": "Ao defender uma redução de despesas perante a diretoria, que argumento é mais consistente com a atividade proposta pelo professor?",
+      "correct": "Explicar a necessidade remanescente, a contribuição aos objetivos e a alternativa mais eficiente.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Defesa vincula necessidade remanescente, objetivo e alternativa eficiente."
+    },
+    {
+      "id": "orc-r2-teoria-022",
+      "module": "4",
+      "stem": "Considere as proposições: I. É possível manter um gasto histórico, desde que ele seja reavaliado e justificado. II. O novo plano deve respeitar o teto estabelecido. III. Toda rubrica deve receber uma redução proporcional. Quais são compatíveis com a atividade?",
+      "correct": "I e II, apenas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I e II verdadeiras, III falsa; corte proporcional não é obrigação."
+    },
+    {
+      "id": "orc-r2-teoria-023",
+      "module": "5",
+      "stem": "A direção pretende substituir equipamentos desgastados e ampliar uma unidade produtiva. Qual descrição reúne corretamente os elementos do orçamento de investimento abordados na aula?",
+      "correct": "Planejar aquisições, melhorias e substituições de ativos, considerando os recursos destinados a elas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Planejar aquisições, melhorias e substituições de ativos."
+    },
+    {
+      "id": "orc-r2-teoria-024",
+      "module": "5",
+      "stem": "Uma empresa espera alcançar um novo nível de produção. Por que elaborar antecipadamente seu orçamento de investimento?",
+      "correct": "Para planejar os recursos necessários à expansão e sustentar a nova capacidade de forma eficiente.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Antecipar recursos necessários a capacidade e expansão."
+    },
+    {
+      "id": "orc-r2-teoria-025",
+      "module": "5",
+      "stem": "Uma proposta de aquisição de máquinas apresenta somente o preço de compra. O que falta considerar, segundo o slide sobre o orçamento de investimento?",
+      "correct": "Depreciações e amortizações pertinentes ao planejamento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Além de preço de aquisição, apropriações de depreciação e amortização quando pertinentes."
+    },
+    {
+      "id": "orc-r2-teoria-026",
+      "module": "5",
+      "stem": "Qual associação entre os indicadores de avaliação de investimentos está correta?",
+      "correct": "VPL: valor dos fluxos trazidos ao presente; TIR: taxa que zera o VPL; Payback: tempo de recuperação do investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "AMBIGUIDADE_A_REVISAR",
+      "reason": "TIR e payback corretos; VPL deve ser explicitado como soma dos fluxos líquidos descontados à data zero, incluindo investimento inicial, não apenas valor presente de entradas. Propor precisão."
+    },
+    {
+      "id": "orc-r2-teoria-027",
+      "module": "5",
+      "stem": "Um gestor quer comparar fluxos financeiros de períodos distintos em uma mesma data, considerando a taxa mínima de atratividade. Qual ferramenta corresponde ao conceito estudado?",
+      "correct": "Valor Presente Líquido (VPL).",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "VPL desconta fluxos líquidos a uma data comum usando taxa de desconto."
+    },
+    {
+      "id": "orc-r2-teoria-028",
+      "module": "5",
+      "stem": "Qual propriedade distingue a TIR da taxa mínima de atratividade empregada para calcular o VPL?",
+      "correct": "A TIR é a taxa de desconto que torna o VPL igual a zero.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "TIR é taxa que zera VPL, quando há solução; TMA é taxa de referência."
+    },
+    {
+      "id": "orc-r2-teoria-029",
+      "module": "5",
+      "stem": "Um empreendedor precisa estimar quanto tempo levará para recuperar o capital inicialmente aplicado em um projeto. Qual indicador responde diretamente a essa pergunta?",
+      "correct": "Payback.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Payback indica prazo de recuperação do capital."
+    },
+    {
+      "id": "orc-r2-teoria-030",
+      "module": "5",
+      "stem": "Analise: I. O VPL considera o valor dos fluxos de caixa em uma data comum. II. A TIR corresponde à taxa que anula o VPL. III. O Payback simples expressa o prazo de recuperação, e não uma taxa de desconto. Quais estão corretas?",
+      "correct": "I, II e III.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "I, II e III corretas no modelo introdutório; VPL e TIR com fluxos líquidos."
+    },
+    {
+      "id": "orc-r2-teoria-031",
+      "module": "5",
+      "stem": "Em relação aos exemplos de aplicação do orçamento de investimento nos setores apresentados, qual afirmação está de acordo com a aula?",
+      "correct": "No setor privado, a aula destaca VPL, TIR e Payback; no setor público, menciona empresas estatais independentes.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "A afirmação depende do conteúdo literal do slide sobre setores, não recuperado."
+    },
+    {
+      "id": "orc-r2-teoria-032",
+      "module": "5",
+      "stem": "Na tabela da aula, o microcomputador e a mesa são apresentados com taxas anuais diferentes. Qual interpretação é adequada para comparar os bens?",
+      "correct": "A tabela distingue a taxa anual do valor monetário da depreciação, que depende também do custo de aquisição.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Taxa anual e valor monetário são diferentes; valor depende também da base."
+    },
+    {
+      "id": "orc26-m4-001",
+      "module": "4",
+      "stem": "A diretoria da Alfa nota que certas assinaturas de software continuam no orçamento apenas porque constavam no ano anterior. Qual é a primeira decisão coerente com o OBZ?",
+      "correct": "Reavaliar a necessidade de cada licença e justificar a alocação antes de aprová-la.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Reavaliar necessidade de licença e justificativa antes de renovar."
+    },
+    {
+      "id": "orc26-m4-003",
+      "module": "4",
+      "stem": "A Alfa comprova que treinamentos de R$ 50.000 são indispensáveis para manter a qualidade de seus serviços. Um gestor afirma que OBZ obriga a cortar essa rubrica. Qual resposta é adequada?",
+      "correct": "O valor pode ser mantido, desde que a necessidade seja novamente demonstrada.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Gasto essencial pode permanecer se novamente justificado."
+    },
+    {
+      "id": "orc26-m4-004",
+      "module": "4",
+      "stem": "Uma proposta hipotética reduz eventos de R$ 30.000 para R$ 15.000 e mantém provisoriamente os demais valores originais da Alfa. Qual é o novo total e sua posição em relação ao teto?",
+      "correct": "R$ 295.000, R$ 5.000 abaixo do teto.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "Se histórico é 310 mil e teto 300 mil, 310000−(30000−15000)=295000; folga 5000. Valores-base não fornecidos no enunciado isolado; inserir dados."
+    },
+    {
+      "id": "orc26-m4-005",
+      "module": "4",
+      "stem": "Para reduzir o orçamento da Alfa, um diretor sugere aplicar o mesmo percentual de corte a cada despesa, sem examinar seus objetivos. Qual é a principal diferença dessa abordagem para o OBZ?",
+      "correct": "O OBZ investiga a necessidade e a contribuição de cada despesa antes de decidir seu valor.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "OBZ analisa necessidade e contribuição, não aplica corte uniforme por regra."
+    },
+    {
+      "id": "orc26-m4-006",
+      "module": "4",
+      "stem": "A equipe de consultoria precisa visitar alguns clientes, mas reuniões internas podem ocorrer à distância. Qual justificativa sustenta uma redução parcial das despesas de viagens?",
+      "correct": "Preservar deslocamentos essenciais e substituir reuniões internas viáveis por alternativas remotas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Preservar deslocamento essencial e substituir reuniões viáveis."
+    },
+    {
+      "id": "orc26-m4-007",
+      "module": "4",
+      "stem": "Uma proposta soma R$ 290.000, porém não apresenta justificativas das categorias. Como a diretoria deveria avaliá-la à luz da atividade?",
+      "correct": "Atende ao teto, mas ainda não comprova a análise exigida pelo OBZ.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Se teto do caso é 300 mil, 290 mil o respeita, mas falta justificativa; explicitar teto no item."
+    },
+    {
+      "id": "orc26-m4-008",
+      "module": "4",
+      "stem": "As despesas da Alfa crescem mais rapidamente que a receita. Qual aspecto do caso explica a adoção do OBZ?",
+      "correct": "A permanência de gastos sustentados apenas por aprovações anteriores.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "Crescimento de despesas acima da receita não demonstra isoladamente que gastos são mantidos por aprovação histórica. Confirmar caso ou explicitar premissa."
+    },
+    {
+      "id": "orc26-m4-009",
+      "module": "4",
+      "stem": "Uma proposta para a Alfa mantém treinamento em R$ 50 mil e marketing em R$ 80 mil; prevê viagens de R$ 30 mil, eventos de R$ 20 mil, softwares de R$ 65 mil e materiais de R$ 30 mil. Qual é o total?",
+      "correct": "R$ 275.000",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "50+80+30+20+65+30=275 mil."
+    },
+    {
+      "id": "orc26-m4-010",
+      "module": "4",
+      "stem": "Uma assinatura duplicada de software não é utilizada e outra ferramenta já atende a mesma finalidade. Qual decisão melhor corresponde ao OBZ, considerando os dados apresentados?",
+      "correct": "Eliminar a licença duplicada, documentando a ausência de necessidade.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Cancelar duplicidade desnecessária documentando ausência de necessidade."
+    },
+    {
+      "id": "orc26-m4-011",
+      "module": "4",
+      "stem": "Um gerente solicita verba argumentando apenas que o setor recebeu R$ 35 mil no ano anterior. O que ainda falta para a aprovação segundo a lógica do OBZ?",
+      "correct": "Demonstrar a necessidade atual, a contribuição aos objetivos e alternativas de uso eficiente.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Justificar necessidade atual, objetivos e alternativa eficiente."
+    },
+    {
+      "id": "orc26-m4-012",
+      "module": "4",
+      "stem": "Uma proposta hipotética para Alfa totaliza R$ 260.000. Qual é a economia em relação ao orçamento original e a folga em relação ao limite?",
+      "correct": "R$ 50.000 de economia e R$ 40.000 de folga.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "Se histórico é 310 mil e teto 300 mil: economia 50 mil e folga 40 mil. Inserir ambas referências no enunciado."
+    },
+    {
+      "id": "orc26-m5-001",
+      "module": "5",
+      "stem": "Uma empresa pretende ampliar sua capacidade com novos equipamentos e substituir ativos antigos. Qual orçamento responde a esse plano?",
+      "correct": "Orçamento de investimento.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Aquisição e substituição de ativos correspondem a orçamento de investimento."
+    },
+    {
+      "id": "orc26-m5-002",
+      "module": "5",
+      "stem": "No exemplo do professor, o microcomputador custa R$ 1.700 e utiliza taxa anual de 20%. Qual é sua depreciação anual?",
+      "correct": "R$ 340,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "1700×20%=340."
+    },
+    {
+      "id": "orc26-m5-003",
+      "module": "5",
+      "stem": "A geladeira do exemplo custa R$ 1.590 e possui taxa anual de 10%. Qual é a depreciação mensal, conforme a tabela?",
+      "correct": "R$ 13,25",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "1590×10%/12=13,25."
+    },
+    {
+      "id": "orc26-m5-004",
+      "module": "5",
+      "stem": "Ao apresentar três indicadores, um gestor precisa identificar o que mede valor na data zero, a taxa que zera esse valor e o tempo de recuperação. Qual sequência está correta?",
+      "correct": "VPL, TIR e Payback.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "VPL: valor líquido à data zero; TIR: taxa que zera; payback: prazo de recuperação."
+    },
+    {
+      "id": "orc26-m5-005",
+      "module": "5",
+      "stem": "Na apresentação do professor, qual contexto é associado ao setor público no orçamento de investimento?",
+      "correct": "Empresas estatais independentes, com receitas próprias para suas despesas.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "Resposta depende de recorte literal da apresentação do professor sobre setor público; fonte não localizada."
+    },
+    {
+      "id": "orc26-m5-006",
+      "module": "5",
+      "stem": "A tabela apresenta os dois freezers em uma única linha de R$ 2.600 com taxa anual de 10%. Qual depreciação anual corresponde à linha?",
+      "correct": "R$ 260,00",
+      "check": "RECALCULO_INDIVIDUAL",
+      "status": "RECALCULO_CONCORDANTE",
+      "reason": "2600×10%=260; total da linha já inclui dois bens."
+    },
+    {
+      "id": "orc26-s007",
+      "module": "4",
+      "stem": "Ao implantar OBZ, uma empresa solicita justificativas até para os gastos aprovados no exercício anterior. Qual princípio está sendo aplicado?",
+      "correct": "Nenhum gasto é automaticamente renovado apenas pelo histórico.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Gasto não é renovado automaticamente por histórico."
+    },
+    {
+      "id": "orc26-s008",
+      "module": "4",
+      "stem": "A Alfa propõe treinamento de R$ 50 mil, marketing de R$ 75 mil, viagens de R$ 40 mil, eventos de R$ 25 mil, softwares de R$ 65 mil e materiais de R$ 35 mil. Qual conclusão numérica é correta?",
+      "correct": "O total é R$ 290 mil, com folga de R$ 10 mil.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "50+75+40+25+65+35=290 mil; folga 10 mil pressupõe teto de 300 mil não explícito no enunciado isolado."
+    },
+    {
+      "id": "orc26-s009",
+      "module": "4",
+      "stem": "Um setor solicita a manutenção de uma despesa essencial, mas o diretor quer cortá-la somente para repetir um percentual de redução aplicado aos demais setores. Qual procedimento segue o OBZ?",
+      "correct": "Examinar a necessidade e as alternativas da despesa antes de fixar o valor.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Examinar necessidade e alternativa, não repetir corte percentual."
+    },
+    {
+      "id": "orc26-s014",
+      "module": "4",
+      "stem": "Um orçamento proposto para Alfa reduz apenas softwares de R$ 70 mil para R$ 65 mil. Qual é a situação financeira da proposta, mantendo os demais valores originais?",
+      "correct": "Total de R$ 305 mil, ainda R$ 5 mil acima do teto.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "DEPENDENCIA_DE_FONTE_OU_CONTEXTO",
+      "reason": "Com base histórica de 310 mil e teto de 300 mil, 310−(70−65)=305 mil; excede 5 mil. Dados-base devem constar no item ou caso vinculado."
+    },
+    {
+      "id": "orc26-s015",
+      "module": "5",
+      "stem": "Em uma apresentação introdutória, o gestor deseja informar apenas quanto tempo leva para recuperar um investimento. Qual indicador identifica esse prazo?",
+      "correct": "Payback.",
+      "check": "GABARITO_CONCEITUAL",
+      "status": "GABARITO_CONCORDANTE",
+      "reason": "Payback indica prazo de recuperação."
+    }
+  ],
+  "limitations": [
+    "Confronto de enunciado e gabarito; não leitura semântica integral de todos os distratores.",
+    "Dependências de contexto podem ser resolvidas por caso-base explícito. Não afirmar fidelidade docente sem material original.",
+    "Sem alteração de produção."
+  ]
+}
