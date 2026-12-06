@@ -1,0 +1,367 @@
+{
+  "disciplina": "Administração de Marketing",
+  "revision": "08272f5b-fcb7-477e-b139-9d744584c6cc",
+  "sourceMd5": "8bc892a549f0743186394f54d33abf79",
+  "escopo": "51 pendências previamente identificadas, confronto dos enunciados e gabaritos originais com conhecimento conceitual geral; não equivale à confirmação pela professora",
+  "total": 51,
+  "ressalvas": 6,
+  "items": [
+    {
+      "id": "mkt26-0004",
+      "resultado": "I1 II2 III3",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0093",
+      "resultado": "I2 II3 III4 IV1",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0166",
+      "resultado": "I2 II3 III5 IV1 V4",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0176",
+      "resultado": "I1 II5 III3 IV4 V2",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0222",
+      "resultado": "I3 II1 III4 IV5 V2",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0320",
+      "resultado": "V F",
+      "nota": "Primeira verdadeira; segunda falsa.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0329",
+      "resultado": "F V",
+      "nota": "Primeira falsa; segunda verdadeira.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0370",
+      "resultado": "I1 II4 III2 IV3",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0386",
+      "resultado": "F V",
+      "nota": "Primeira falsa; segunda verdadeira.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0422",
+      "resultado": "V V com nexo",
+      "nota": "Parcelamento é condição; cartão é meio.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0454",
+      "resultado": "F F",
+      "nota": "Ambas falsas.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0459",
+      "resultado": "F V V V",
+      "nota": "Apenas I falsa.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0491",
+      "resultado": "I5 II1 III3 IV4 V2",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0499",
+      "resultado": "I2 II4 III1 IV5 V3",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0512",
+      "resultado": "V F F V F",
+      "nota": "I e IV verdadeiras.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0524",
+      "resultado": "F V F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0585",
+      "resultado": "V V F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0657",
+      "resultado": "V V sem nexo",
+      "nota": "Tangibilidade não explica uso de cartão.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0759",
+      "resultado": "I3 II2 III1 IV4",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0089",
+      "resultado": "I1 II2 III3 IV4",
+      "nota": "Ressalva: relações públicas e publicidade agrupadas, sem distinção individual.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0175",
+      "resultado": "I5 II4 III2 IV3 V1",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0277",
+      "resultado": "I1 II3 III4 IV2",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0376",
+      "resultado": "I2 II5 III3 IV1 V4",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0389",
+      "resultado": "I1 II2 III4 IV3",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0410",
+      "resultado": "I1 II3 III4 IV2 V5",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0440",
+      "resultado": "V F V F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0447",
+      "resultado": "I2 II3 III4 IV1 V5",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0453",
+      "resultado": "V F F F V",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0458",
+      "resultado": "F V F F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0479",
+      "resultado": "F V F V",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0482",
+      "resultado": "V V sem nexo",
+      "nota": "Proposições verdadeiras sem justificação causal suficiente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0504",
+      "resultado": "I4 II1 III3 IV2",
+      "nota": "Ressalva: definição de propaganda demasiado abrangente; distinguir comunicação promocional e publicidade.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0539",
+      "resultado": "I3 II4 III1 IV2",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0576",
+      "resultado": "I2 II1 III4 IV3",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0582",
+      "resultado": "I3 II4 III2 IV1",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0640",
+      "resultado": "V F",
+      "nota": "Primeira verdadeira; segunda falsa.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0641",
+      "resultado": "V F V V",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0650",
+      "resultado": "I3 II2 III1",
+      "nota": "Ressalva: delimitar definição de propaganda.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0705",
+      "resultado": "F V V F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0712",
+      "resultado": "I3 II2 III1",
+      "nota": "Ressalva: delimitar definição de propaganda.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0729",
+      "resultado": "V F V",
+      "nota": "Ressalva: definição ampla de propaganda não é exclusiva.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0771",
+      "resultado": "V V F",
+      "nota": "Sequência coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0774",
+      "resultado": "V V sem nexo",
+      "nota": "Proposições sem relação causal suficiente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0054",
+      "resultado": "V F",
+      "nota": "Pesquisa descritiva caracteriza; observação não é suposição.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0171",
+      "resultado": "V V sem nexo",
+      "nota": "Ambas verdadeiras sem justificação causal.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0338",
+      "resultado": "V V com nexo",
+      "nota": "Segunda explica escopo da primeira.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0391",
+      "resultado": "F F",
+      "nota": "Bibliográfica não equivale a entrevista direta; qualitativa não se reduz a proporções.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0481",
+      "resultado": "I1 II4 III2 IV5 V3",
+      "nota": "Ressalva: métodos e abordagens podem se sobrepor; delimitar função.",
+      "status": "COERENCIA_GERAL_COM_RESSALVA",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0567",
+      "resultado": "I3 II1 III2 IV4",
+      "nota": "Associação coerente.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0605",
+      "resultado": "I1 II3 III2",
+      "nota": "Associação coerente em termos gerais; conclusão consta apenas como título na fonte.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    },
+    {
+      "id": "mkt26-0752",
+      "resultado": "V F V F V",
+      "nota": "Conclusão, entrevista e bibliografia coerentes; qualitativa não se reduz a proporções; descritiva não é experimento.",
+      "status": "COERENCIA_GERAL",
+      "fidelidade_docente": "PENDENTE"
+    }
+  ]
+}
