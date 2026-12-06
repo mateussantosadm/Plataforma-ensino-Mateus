@@ -2173,7 +2173,7 @@ catch(error){
 storeSelection(content.data.content_key);window.OSM_DISCIPLINES=list;window.OSM_DATA=readablePayload;window.OSM_USER_ID=user.id;window.OSM_USER_NAME=r.data.name;window.OSM_DISCIPLINE=content.data.discipline;window.OSM_CONTENT_KEY=content.data.content_key;activeRevision=content.data.revision;window.OSM_CONTENT_REVISION=activeRevision;
 const syncDiscipline=content.data.content_key;
 window.OSM_PROGRESS_EXCHANGE=async(generation,document)=>{
- const result=await bounded(client.rpc('osm_sync_study_progress',{p_discipline:syncDiscipline,p_generation:generation,p_document:document}));
+ const result=await bounded(client.rpc('osm_sync_study_progress_revision',{p_key:syncDiscipline,p_revision:activeRevision,p_generation:generation,p_document:document}));
  if(result.error){
   if(isSessionRejected(result.error)&&result.error.code!=='42501')invalidate(true);
   else if(result.error.code==='42501')void check(true);
