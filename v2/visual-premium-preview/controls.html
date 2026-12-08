@@ -1,0 +1,83 @@
+<style>
+#comparison {position:fixed;z-index:1001;inset:auto 12px 12px auto;color:#f2f6f7;font:14px/1.5 system-ui,sans-serif}
+#comparison summary {width:max-content;margin-left:auto;padding:10px 14px;border:1px solid #829da9;border-radius:10px;background:#132a35;cursor:pointer}
+#comparison[open] summary {border-radius:0 0 10px 10px}
+#comparison .comparison-panel {position:absolute;bottom:100%;right:0;width:min(310px,calc(100vw - 24px));max-height:70dvh;overflow:auto;padding:16px;background:#132a35;border:1px solid #829da9;border-radius:12px 12px 0 12px;box-shadow:0 10px 28px #0007}
+#comparison fieldset {margin:12px 0;padding:8px 10px;border:1px solid #829da9;border-radius:8px}
+#comparison label {display:block;padding:4px 0}
+#comparison button,#comparison select {margin:4px 4px 4px 0;padding:6px;border:1px solid #829da9;border-radius:6px;background:#203e4a;color:inherit}
+#comparison p {margin:4px 0 10px;color:#ccdde4}
+</style>
+<details id="comparison" hidden>
+  <summary>Comparar proposta</summary>
+  <div class="comparison-panel">
+    <strong>Prévia visual V2</strong>
+    <p>Dados fictícios. As ações de conta e administração são locais.</p>
+    <button type="button" data-compare="before">Antes</button>
+    <button type="button" data-compare="after">Depois</button>
+    <fieldset>
+      <legend>Refinamentos</legend>
+      <label><input type="checkbox" value="superficies" checked> Superfícies e navegação</label>
+      <label><input type="checkbox" value="leitura" checked> Central e leitura</label>
+      <label><input type="checkbox" value="avaliacoes" checked> Avaliações e organização</label>
+      <label><input type="checkbox" value="interface" checked> Acesso, foco e feedback</label>
+    </fieldset>
+    <label for="comparison-state">Estado da demonstração</label>
+    <select id="comparison-state">
+      <option value="admin">Painel com menu administrativo</option>
+      <option value="aluno">Estudante aprovado</option>
+      <option value="entrada">Entrada</option>
+      <option value="cadastro">Cadastro</option>
+      <option value="pendente">Aguardando aprovação</option>
+      <option value="carregando">Carregamento inicial</option>
+      <option value="conexao">Aviso de conexão</option>
+    </select>
+  </div>
+</details>
+<script>
+(() => {
+  const controls = document.getElementById('comparison');
+  const params = new URLSearchParams(location.search);
+  const boxes = [...controls.querySelectorAll('input')];
+  const key = 'mateus-preview-refinements';
+  const all = boxes.map(box => box.value);
+  let initial = all;
+  if (params.has('versao')) initial = params.get('versao') === 'antes' ? [] : all;
+  else {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(key) || 'null');
+      if (Array.isArray(saved)) initial = saved.filter(value => all.includes(value));
+    } catch {
+      // Use the proposed appearance if browser storage is unavailable.
+    }
+  }
+
+  function apply(enabled) {
+    for (const box of boxes) {
+      box.checked = enabled.includes(box.value);
+      const style = document.querySelector('style[data-refinement="' + box.value + '"]');
+      if (style) style.sheet.disabled = !box.checked;
+    }
+    try {sessionStorage.setItem(key, JSON.stringify(enabled));} catch {}
+    controls.querySelector('[data-compare="before"]').setAttribute('aria-pressed', String(!enabled.length));
+    controls.querySelector('[data-compare="after"]').setAttribute('aria-pressed', String(enabled.length === boxes.length));
+  }
+
+  apply(initial);
+  controls.hidden = params.get('limpo') === '1';
+  controls.addEventListener('change', event => {
+    if (event.target.matches('input')) apply(boxes.filter(box => box.checked).map(box => box.value));
+  });
+  controls.querySelector('[data-compare="before"]').onclick = () => apply([]);
+  controls.querySelector('[data-compare="after"]').onclick = () => apply(all);
+  const state = document.getElementById('comparison-state');
+  state.value = params.get('estado') || 'admin';
+  state.onchange = () => {
+    try {sessionStorage.removeItem('mateus-preview-signed-out');} catch {}
+    const url = new URL(location.href);
+    url.searchParams.set('estado', state.value);
+    url.searchParams.delete('versao');
+    location.href = url.href;
+  };
+})();
+</script>
