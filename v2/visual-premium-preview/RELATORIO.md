@@ -1,5 +1,9 @@
 # Auditoria visual da Central de Estudos Mateus V2
 
+## Segunda revisão da prévia
+
+O painel recebeu uma composição própria para desktop. Estudar abre o conjunto como um cartão vertical de papelaria e os quatro atalhos ficam ao lado em duas linhas. No celular, a capa cresce, o cartão Estudar ganha mais presença e os atalhos têm superfícies e ícones redesenhados. A Central e os capítulos passam a usar cabeçalhos editoriais maiores, abas mais distintas e um quadro para a sinopse. A tela de resultado também ganha um placar mais destacado.
+
 Base oficial `46f8afbf744f0f4b44b684f25388647e7029c069` da `main`. Branch de homologação `visual-premium-preview`. A análise abrangeu a composição do HTML, a cascata de CSS, os JavaScripts de renderização visual, os quatro WebP da V2, o SVG do vapor e os componentes que aparecem após o acesso. As telas privadas foram analisadas a partir do código e renderizadas com dados de demonstração. [Base no GitHub](https://github.com/mateussantosadm/Plataforma-ensino-Mateus/tree/46f8afbf744f0f4b44b684f25388647e7029c069/v2)
 
 ## Diagnóstico
@@ -11,7 +15,7 @@ As inconsistências aparecem principalmente na passagem do painel para fluxos ut
 | Área auditada | Diagnóstico da versão oficial | Ajuste em avaliação |
 | --- | --- | --- |
 | Entrada e cadastro | Formulário curto, com hierarquia mais compacta que a do ambiente interno. A tela de entrada antecede a escolha do tema. | Cartão mais bem delimitado, título editorial, campos a 16 px e superfícies discretas de foco. |
-| Painel principal e banners | A fotografia e o cartão Estudar formam a assinatura. Os quatro cartões secundários têm brilho e textura próximos entre si. Em notebooks há pouco espaço para as descrições. | Saudação e pergunta de navegação em serifada, preto editorial mais profundo nos cartões secundários e grade de duas colunas entre 1.024 e 1.199 px. |
+| Painel principal e banners | A fotografia e o cartão Estudar formam a assinatura. Os quatro cartões secundários têm brilho e textura próximos entre si. Em notebooks há pouco espaço para as descrições. | Capa com maior presença fotográfica, Estudar como cartão de abertura e quatro atalhos em uma grade própria para desktop. Em celular, capa e cartões mais legíveis com a ordem original. |
 | Menu personalizado | Perfil e seções estão claros. O fechamento é menor que as outras ações e os textos auxiliares ficam pequenos. | Fechamento de 44 px, legendas de 12 px, acabamento mais discreto e realce do item atual na navegação lateral. |
 | Seletor de disciplinas | O cetim distingue o seletor dos cartões. O controle nativo sobreposto torna o foco pouco perceptível. | Foco no contorno externo do seletor e tratamento do truncamento do rótulo nas larguras estreitas. |
 | Estudar e Central de Estudos | Os sumários numerados são reconhecíveis. O placeholder tem contraste menor e as linhas da grade competem com as bordas dos cartões. | Busca mais legível, títulos dos módulos maiores e superfícies com menos variação de borda. |
@@ -33,7 +37,7 @@ As inconsistências aparecem principalmente na passagem do painel para fluxos ut
 
 | Grupo da prévia | Impacto visual | Benefício | Risco técnico |
 | --- | --- | --- | --- |
-| **Superfícies e navegação** | Alto no painel. A saudação, a grade e o estado atual aparecem acima da dobra. | Médio. As descrições ganham espaço em notebooks e a navegação lateral indica melhor a posição. | Baixo a médio. A grade e a tipografia merecem conferência com nomes reais longos. |
+| **Superfícies e navegação** | Alto no painel. A saudação, a grade e o estado atual aparecem acima da dobra. | Médio. O cartão Estudar ganha prioridade na grade e os atalhos preservam a ordem de leitura. A navegação lateral indica melhor a posição. | Baixo a médio. A grade e a tipografia merecem conferência com nomes reais longos. |
 | **Central e leitura** | Médio a alto em capítulos e flashcards. | Alto. Linhas com medida controlada, foco claro nas abas, mais espaço entre blocos e controles de mapa maiores atuam em tarefas frequentes. | Baixo a médio. A altura do texto depende da fonte de sistema e do comprimento dos conteúdos. |
 | **Avaliações e organização** | Médio. O efeito é maior em resultados e no gráfico de desempenho. | Alto. Seleção, progresso e filtros ganham indicações mais fáceis de localizar. | Médio. Questões longas, gabaritos, gráficos com histórico e estados de simulado pedem homologação com amostras reais. |
 | **Acesso, foco e feedback** | Médio. É visível na entrada, administração e espera. | Alto para navegação por teclado e uso durante conexão instável. | Baixo. São estilos e duas classes de apresentação nos painéis administrativos. |
@@ -42,9 +46,9 @@ A alternativa de manter a tipografia sem serifa em todo o painel é avaliada des
 
 ## Como avaliar e comparar
 
-Baixe e extraia `central-mateus-previa.zip` e abra `central-mateus-previa.html` no navegador. O menu **Comparar proposta** liga e desliga os quatro grupos. **Antes** desliga todos. **Depois** ativa todos. Para trocar de tema, use **Minha conta → Escolher tema**. A prévia abre com um perfil administrativo fictício para permitir vistoriar as duas áreas de administração. No comparador, selecione **Estudante aprovado** para avaliar o menu comum, ou escolha entrada, cadastro, aprovação pendente, carregamento e aviso de conexão.
+Baixe e extraia `central-mateus-previa.zip` e abra `central-mateus-previa-revisao-2.html` no navegador. O menu **Prévia 2** liga e desliga os quatro grupos e indica a versão ativa. **Antes** desliga todos. **Depois** ativa todos. Para trocar de tema, use **Minha conta → Escolher tema**. A prévia abre com um perfil administrativo fictício para permitir vistoriar as duas áreas de administração. No comparador, selecione **Estudante aprovado** para avaliar o menu comum, ou escolha entrada, cadastro, aprovação pendente, carregamento e aviso de conexão.
 
-O arquivo independente incorpora as imagens e os estilos que utiliza. O navegador fica impedido de fazer conexões externas e as respostas de conta, catálogo e administração usam exemplos locais. Use dados fictícios caso experimente os formulários. Para gerar a mesma página a partir dos fontes, execute `python3 v2/visual-premium-preview/build.py /tmp/central-mateus-previa.html`.
+O arquivo independente incorpora as imagens e os estilos que utiliza. O navegador fica impedido de fazer conexões externas e as respostas de conta, catálogo e administração usam exemplos locais. Use dados fictícios caso experimente os formulários. Para gerar a mesma página a partir dos fontes, execute `python3 v2/visual-premium-preview/build.py /tmp/central-mateus-previa-revisao-2.html`.
 
 ### Capturas comparativas
 
@@ -71,7 +75,7 @@ A comprovação numérica e as limitações dos testes estão registradas em [VA
 | `v2/visual-premium-preview/check.cjs` | Varredura de telas, fluxos, contraste, movimento e capturas em Chromium. |
 | `v2/visual-premium-preview/RELATORIO.md`, `VALIDACAO.md`, `capturas/` e `central-mateus-previa.zip` | Relatório, evidências e página independente para baixar. |
 
-Para reverter dentro da prévia, use **Antes** ou desative os grupos desejados. Para retirar os ajustes de um checkout, use `git revert af661c2 956cb38` na branch de avaliação. Os dois commits contêm as mudanças de apresentação e de nomes acessíveis. Para incorporar um subconjunto após aprovação, aplique as seções escolhidas do bloco CSS e mantenha as duas classes `admin-panel` se a proposta de acesso e feedback for aprovada. O material de avaliação e o ZIP podem permanecer na branch de revisão.
+Para reverter dentro da prévia, use **Antes** ou desative os grupos desejados. Para retirar os ajustes de um checkout, use `git revert f84901c af661c2 956cb38` na branch de avaliação. Esse conjunto retira a apresentação e os ajustes de nomes acessíveis, inclusive os controles atualizados da prévia. Para incorporar um subconjunto após aprovação, aplique as seções escolhidas do bloco CSS e mantenha as duas classes `admin-panel` se a proposta de acesso e feedback for aprovada. O material de avaliação e o ZIP podem permanecer na branch de revisão.
 
 ## Refinamentos futuros
 
