@@ -195,9 +195,18 @@ async function checkControls(page) {
     return [target.className, getComputedStyle(target).outlineWidth, getComputedStyle(target).outlineStyle];
   });
   assert.deepEqual(focus, ['brand','2px','solid']);
+  const primaryAndNext = () => page.locator('#app .group-grid .group-card').evaluateAll(cards =>
+    cards.slice(0,2).map(card => {
+      const bounds = card.getBoundingClientRect();
+      return {x:bounds.x, y:bounds.y, height:bounds.height};
+    }));
+  const [primary, next] = await primaryAndNext();
+  assert.ok(next.x > primary.x && Math.abs(next.y - primary.y) < 2 && primary.height > next.height);
   await page.locator('#comparison summary').click();
   await page.locator('[data-compare=before]').click();
   assert.equal(await page.locator('style[data-refinement]').evaluateAll(styles => styles.every(style => style.sheet.disabled)), true);
+  const [basePrimary, baseNext] = await primaryAndNext();
+  assert.ok(Math.abs(baseNext.x - basePrimary.x) < 2 && baseNext.y > basePrimary.y);
   await page.locator('#comparison input[value=leitura]').check();
   assert.deepEqual(await page.locator('style[data-refinement]').evaluateAll(styles => styles.filter(s => !s.sheet.disabled).map(s => s.dataset.refinement)), ['leitura']);
   await page.locator('[data-compare=after]').click();

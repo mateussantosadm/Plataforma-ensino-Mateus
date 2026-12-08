@@ -6,12 +6,13 @@
 #comparison fieldset {margin:12px 0;padding:8px 10px;border:1px solid #829da9;border-radius:8px}
 #comparison label {display:block;padding:4px 0}
 #comparison button,#comparison select {margin:4px 4px 4px 0;padding:6px;border:1px solid #829da9;border-radius:6px;background:#203e4a;color:inherit}
+#comparison [aria-pressed="true"] {background:#d2eef6;color:#132a35}
 #comparison p {margin:4px 0 10px;color:#ccdde4}
 </style>
 <details id="comparison" hidden>
-  <summary>Comparar proposta</summary>
+  <summary>Prévia 2 <span id="comparison-current">· Depois</span></summary>
   <div class="comparison-panel">
-    <strong>Prévia visual V2</strong>
+    <strong>Comparar proposta</strong>
     <p>Dados fictícios. As ações de conta e administração são locais.</p>
     <button type="button" data-compare="before">Antes</button>
     <button type="button" data-compare="after">Depois</button>
@@ -39,7 +40,7 @@
   const controls = document.getElementById('comparison');
   const params = new URLSearchParams(location.search);
   const boxes = [...controls.querySelectorAll('input')];
-  const key = 'mateus-preview-refinements';
+  const key = 'mateus-preview-refinements-r2';
   const all = boxes.map(box => box.value);
   let initial = all;
   if (params.has('versao')) initial = params.get('versao') === 'antes' ? [] : all;
@@ -61,6 +62,8 @@
     try {sessionStorage.setItem(key, JSON.stringify(enabled));} catch {}
     controls.querySelector('[data-compare="before"]').setAttribute('aria-pressed', String(!enabled.length));
     controls.querySelector('[data-compare="after"]').setAttribute('aria-pressed', String(enabled.length === boxes.length));
+    const version = !enabled.length ? 'Antes' : enabled.length === boxes.length ? 'Depois' : 'Personalizada';
+    document.getElementById('comparison-current').textContent = '· ' + version;
   }
 
   apply(initial);
