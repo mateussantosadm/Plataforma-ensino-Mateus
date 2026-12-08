@@ -1,0 +1,462 @@
+/* Directions for the isolated preview. Every control belongs to the original V2. */
+html:is([data-direction=capa], [data-direction=mesa])[data-visual] {
+  --edition-display: Georgia, "Times New Roman", serif;
+  --edition-base: var(--visual-deep);
+  --edition-panel: color-mix(in srgb, var(--paper) 81%, var(--visual-top));
+  --edition-rule: color-mix(in srgb, var(--muted) 37%, var(--visual-deep));
+  --edition-accent: color-mix(in srgb, var(--accent) 72%, var(--ink));
+  --edition-paper: color-mix(in srgb, var(--visual-pale) 78%, #fff);
+  --edition-paper-ink: color-mix(in srgb, var(--visual-deep) 85%, #120e13);
+  --edition-gutter: clamp(14px, 3cqw, 36px);
+}
+
+/* The inherited dashboard selectors repeat the same class for specificity. */
+html:is([data-direction=capa], [data-direction=mesa])[data-screen=home][data-visual] #central-mateus #app#app {
+  .hero[data-visual-art=home] {
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    aspect-ratio: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 20px;
+    background-color: var(--edition-base);
+    box-shadow: 0 16px 26px -20px #000e;
+  }
+  .hero[data-visual-art=home]::after {
+    display: none;
+  }
+  .hero[data-visual-art=home] .visual-copy {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: var(--edition-gutter);
+  }
+  .hero[data-visual-art=home] .visual-copy h1 {
+    font: 500 clamp(40px, 10cqw, 78px)/.92 var(--edition-display);
+    letter-spacing: -.065em;
+    overflow-wrap: anywhere;
+    margin-bottom: 13px;
+  }
+  .hero[data-visual-art=home] .visual-copy h1::before {
+    width: 34px;
+    height: 2px;
+    margin-block-end: 12px;
+  }
+  .hero[data-visual-art=home] .visual-copy h1 span {
+    color: var(--edition-accent);
+  }
+  .hero[data-visual-art=home] .hero-welcome {
+    max-width: 28ch;
+    font-size: clamp(14px, 3.7cqw, 17px);
+    line-height: 1.5;
+  }
+  .hero[data-visual-art=home] #account-role:not([hidden]) {
+    border-color: var(--edition-rule) !important;
+  }
+  .sectionhead {
+    margin: 0;
+    padding: 7px 0 11px;
+    border-block-end: 1px solid var(--edition-rule);
+  }
+  .sectionhead h2 {
+    font: 500 clamp(26px, 7cqw, 43px)/1.08 var(--edition-display);
+    letter-spacing: -.035em;
+  }
+  :is(.sectionhead, .group-card) > .visual-wave-svg {
+    display: none;
+  }
+  .group-grid > .group-card:first-child {
+    min-width: 0;
+    color: var(--edition-paper-ink);
+    background: var(--grain), var(--edition-paper);
+    border-color: var(--edition-rule);
+    border-radius: 14px;
+    box-shadow: inset 0 1px #fffc;
+  }
+  .group-grid > .group-card:first-child :is(h2,p) {
+    color: var(--edition-paper-ink);
+  }
+  .group-grid > .group-card:first-child h2 {
+    font: 600 clamp(25px, 6.7cqw, 39px)/1 var(--edition-display);
+    letter-spacing: -.045em;
+  }
+  .group-grid > .group-card:first-child > .glyph {
+    background: var(--edition-paper);
+    color: var(--edition-paper-ink);
+    box-shadow: none;
+    border: 1px solid color-mix(in srgb, var(--edition-paper-ink) 27%, var(--edition-paper));
+  }
+  .group-grid > .group-card:first-child > div {
+    border-color: color-mix(in srgb, var(--edition-paper-ink) 28%, var(--edition-paper));
+    padding-inline-start: 13px;
+  }
+  .group-grid > .group-card:not(:first-child) {
+    min-width: 0;
+    text-align: start;
+    color: var(--ink);
+    border-color: var(--edition-rule);
+    box-shadow: none;
+  }
+  .group-grid > .group-card:not(:first-child)::after {
+    display: none;
+  }
+  .group-grid > .group-card:not(:first-child) :is(.glyph, .group-arrow) {
+    margin: 0;
+    color: var(--edition-accent) !important;
+  }
+  .group-grid > .group-card:not(:first-child) > .glyph {
+    border-color: var(--edition-rule);
+    background: var(--edition-panel);
+    box-shadow: none;
+  }
+  .group-grid > .group-card:not(:first-child) h2 {
+    font-family: var(--edition-display);
+    font-size: clamp(17px, 4.7cqw, 25px);
+    line-height: 1.13;
+    letter-spacing: -.018em;
+  }
+  .group-grid > .group-card:not(:first-child) p {
+    font-size: clamp(12px, 3.35cqw, 14px);
+    line-height: 1.4;
+  }
+}
+
+/* Capa places the photo and the welcome copy on separate panels. */
+html[data-direction=capa][data-screen=home][data-visual] #central-mateus #app#app {
+  .hero[data-visual-art=home] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+    background: var(--edition-panel);
+    border: 1px solid var(--edition-rule);
+  }
+  .hero[data-visual-art=home] > .banner-home-art {
+    position: relative;
+    z-index: 0;
+    inset: auto;
+    grid-row: 1;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    aspect-ratio: 1439 / 810;
+    mask-image: none;
+  }
+  .hero[data-visual-art=home] > .banner-home-art > rect {
+    opacity: 0;
+  }
+  .hero[data-visual-art=home] .visual-copy {
+    grid-row: 2;
+    align-content: center;
+    background: var(--edition-base);
+    border-block-start: 3px solid var(--edition-accent);
+    padding: clamp(16px, 5.35cqw, 45px);
+  }
+  .hero[data-visual-art=home] .visual-copy h1 {
+    font-size: clamp(35px, 11cqw, 82px);
+  }
+  .hero[data-visual-art=home] .visual-copy h1::before {
+    display: none;
+  }
+  .hero[data-visual-art=home] .visual-copy h1 span {
+    display: inline-block;
+    margin-inline-start: .1em;
+  }
+  .group-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 0;
+    background: var(--edition-base);
+    border: 1px solid var(--edition-rule);
+    border-radius: 15px;
+  }
+  .group-grid > .group-card:first-child {
+    grid-column: 1 / -1;
+    margin: -1px;
+    min-height: 99px;
+  }
+  .group-grid > .group-card:not(:first-child) {
+    grid-template-columns: 35px minmax(0, 1fr) 16px;
+    grid-template-areas: "icon title arrow" "desc desc desc";
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    gap: 8px 7px;
+    padding: clamp(10px, 3.2cqw, 21px);
+    background: transparent;
+    border: 0;
+    border-block-end: 1px solid var(--edition-rule);
+    border-radius: 0;
+  }
+  .group-grid > .group-card:nth-child(even) {
+    border-inline-end: 1px solid var(--edition-rule);
+  }
+  .group-grid > .group-card:nth-child(n+4) {
+    border-block-end: 0;
+  }
+  .group-grid > .group-card:not(:first-child) > .glyph {
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+  }
+  .group-grid > .group-card:not(:first-child) > .group-arrow {
+    align-self: center;
+    width: 16px;
+    height: 22px;
+  }
+  .group-grid > .group-card:not(:first-child) h2 {
+    align-self: center;
+  }
+}
+
+@media (max-width:759px) {
+  html[data-direction=capa][data-screen=home][data-visual] #central-mateus #app#app {
+    .hero[data-visual-art=home] > .banner-home-art {
+      height: clamp(145px, 44cqw, 260px);
+    }
+    .hero[data-visual-art=home] .visual-copy {
+      padding: clamp(16px, 4.4cqw, 28px);
+    }
+  }
+}
+
+@media (min-width:760px) {
+  html[data-direction=capa][data-screen=home][data-visual] #central-mateus #app#app {
+    .hero[data-visual-art=home] {
+      grid-template-columns: minmax(0, 1.63fr) minmax(0, 1fr);
+    }
+    .hero[data-visual-art=home] > .banner-home-art {
+      grid-row: 1;
+      grid-column: 1;
+      height: 100%;
+      min-height: 285px;
+    }
+    .hero[data-visual-art=home] .visual-copy {
+      grid-row: 1;
+      grid-column: 2;
+      border-block-start: 0;
+      border-inline-start: 3px solid var(--edition-accent);
+      padding: clamp(19px, 3.6cqw, 43px);
+    }
+    .hero[data-visual-art=home] .visual-copy h1 span {
+      display: block;
+      margin-inline-start: 0;
+    }
+    .group-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .group-grid > .group-card:first-child {
+      min-height: 115px;
+    }
+    .group-grid > .group-card:not(:first-child) {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: "icon arrow" "title title" "desc desc";
+      border: 0;
+      min-height: 128px;
+    }
+    .group-grid > .group-card:not(:first-child,:last-child) {
+      border-inline-end: 1px solid var(--edition-rule);
+    }
+  }
+}
+@media (max-width:399px) {
+  html[data-direction=capa][data-screen=home][data-visual] #central-mateus #app#app .group-grid > .group-card:not(:first-child) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "icon arrow" "title title" "desc desc";
+  }
+}
+
+/* Mesa makes the actions a table of contents next to a tall photo cover. */
+html[data-direction=mesa][data-screen=home][data-visual] #central-mateus #app#app {
+  .hero[data-visual-art=home] {
+    justify-content: end;
+    min-height: clamp(229px, 71cqw, 310px);
+    overflow: hidden;
+    border: 1px solid var(--edition-rule);
+  }
+  .hero[data-visual-art=home] > .banner-home-art {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    mask-image: none;
+  }
+  .hero[data-visual-art=home] > .banner-home-art > rect {
+    opacity: .25;
+  }
+  .hero[data-visual-art=home] .visual-copy {
+    width: 100%;
+    padding: clamp(45px, 12cqw, 73px) var(--edition-gutter) var(--edition-gutter);
+    background: linear-gradient(0deg, var(--edition-base) 7%, color-mix(in srgb, var(--edition-base) 96%, transparent) 59%, transparent 100%);
+  }
+  .hero[data-visual-art=home] .visual-copy h1 {
+    font-size: clamp(34px, 10.5cqw, 65px);
+  }
+  .hero[data-visual-art=home] .visual-copy h1 span {
+    display: inline-block;
+    margin-inline-start: .1em;
+  }
+  .sectionhead {
+    padding-inline: 1px;
+  }
+  .group-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    gap: 0;
+    background: var(--edition-base);
+    border: 1px solid var(--edition-rule);
+    border-radius: 15px;
+  }
+  .group-grid > .group-card:first-child {
+    min-height: 92px;
+    margin: -1px;
+  }
+  .group-grid > .group-card:not(:first-child) {
+    grid-template-columns: 44px minmax(0, 1fr) 30px;
+    grid-template-rows: auto auto;
+    grid-template-areas: "icon title arrow" "icon desc arrow";
+    align-content: center;
+    padding: 12px clamp(11px, 3.2cqw, 22px);
+    min-height: 69px;
+    gap: 4px 12px;
+    background: transparent;
+    border: 0;
+    border-block-end: 1px solid var(--edition-rule);
+    border-radius: 0;
+  }
+  .group-grid > .group-card:last-child {
+    border-block-end: 0;
+  }
+  .group-grid > .group-card:not(:first-child) > .glyph {
+    width: 43px;
+    height: 43px;
+    border-radius: 9px;
+  }
+  .group-grid > .group-card:not(:first-child) :is(.glyph,.group-arrow) {
+    align-self: center;
+  }
+  .group-grid > .group-card:not(:first-child) > .group-arrow {
+    width: 26px;
+    height: 26px;
+  }
+  .group-grid > .group-card:not(:first-child) h2 {
+    align-self: end;
+  }
+  .group-grid > .group-card:not(:first-child) p {
+    align-self: start;
+  }
+}
+@media (min-width:1024px) {
+  html[data-direction=mesa][data-screen=home][data-visual] #central-mateus #app#app {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-auto-rows: min-content;
+    column-gap: clamp(15px, 3cqw, 37px);
+    row-gap: 12px;
+    align-items: start;
+
+    .hero[data-visual-art=home] {
+      grid-row: 1 / span 4;
+      grid-column: 1;
+      align-self: stretch;
+      min-height: 485px;
+    }
+    .hero[data-visual-art=home] .visual-copy {
+      padding: 78px clamp(22px, 4cqw, 50px) clamp(25px, 4cqw, 50px);
+    }
+    > :is(.premium-discipline, .resume, .sectionhead, .group-grid) {
+      grid-column: 2;
+    }
+    > p.small {
+      grid-column: 1 / -1;
+    }
+    .sectionhead h2 {
+      font-size: clamp(28px, 3.25cqw, 43px);
+    }
+    .group-grid > .group-card:not(:first-child) {
+      min-height: 76px;
+    }
+  }
+}
+
+/* Both reading directions preserve the real chapter index and tab order. */
+html:is([data-direction=capa], [data-direction=mesa])[data-visual] #central-mateus #app#app {
+  :is(.study-hub > .visual-hero, .reader-head, .reader-article) {
+    background: var(--edition-panel);
+    border-color: var(--edition-rule);
+  }
+  :is(.study-hub > .visual-hero, .reader-head) {
+    padding: clamp(19px, 4.6cqw, 48px);
+  }
+  :is(.study-hub > .visual-hero, .reader-head) h1 {
+    font: 500 clamp(33px, 9.5cqw, 69px)/.98 var(--edition-display);
+    letter-spacing: -.055em;
+  }
+  .hub-module {
+    min-height: 105px;
+    background: var(--edition-panel);
+    border-color: var(--edition-rule);
+  }
+  .hub-module h3 {
+    font-family: var(--edition-display);
+    font-size: clamp(19px, 5cqw, 25px);
+  }
+  .reader-tab {
+    min-height: 44px;
+    border-color: var(--edition-rule);
+    background: var(--edition-base);
+  }
+  .reader-tab[aria-selected=true] {
+    color: var(--edition-paper-ink);
+    background: var(--edition-paper);
+    box-shadow: none;
+  }
+  .reader-article {
+    padding: clamp(19px, 5.5cqw, 64px);
+  }
+  .reader-article h2 {
+    font: 500 clamp(31px, 8.5cqw, 62px)/1.06 var(--edition-display);
+    letter-spacing: -.05em;
+  }
+  .reader-article .study-part > p {
+    max-inline-size: 62ch;
+    font-size: clamp(16px, 2.6cqw, 19px);
+    line-height: 1.68;
+  }
+  .reader-article .study-part h3 {
+    font-family: var(--edition-display);
+  }
+}
+
+html[data-direction=capa][data-visual] #central-mateus #app#app {
+  :is(.study-hub > .visual-hero, .reader-head) {
+    border-inline-start: 5px solid var(--edition-accent);
+  }
+  .reader-article {
+    border-block-start: 4px solid var(--edition-accent);
+  }
+}
+
+html[data-direction=mesa][data-visual] #central-mateus #app#app {
+  .reader-article {
+    border: 1px solid var(--edition-rule);
+    box-shadow: inset 10px 0 0 var(--edition-base), inset 11px 0 0 var(--edition-rule), 0 10px 24px -19px #000c;
+  }
+  .reader-article .chapter-subtitle {
+    background: var(--edition-base);
+    padding: 14px;
+  }
+  .reader-head {
+    border-block-start: 4px solid var(--edition-accent);
+  }
+}
+
+@media (hover:hover) and (pointer:fine) {
+  html:is([data-direction=capa], [data-direction=mesa])[data-screen=home][data-visual] #central-mateus #app#app .group-grid > .group-card:not(:first-child):hover {
+    background: var(--edition-panel);
+  }
+}
+
+@media (max-width:359px) {
+  html:is([data-direction=capa], [data-direction=mesa])[data-screen=home][data-visual] #central-mateus #app#app .hero .visual-copy h1 {
+    font-size: 33px;
+  }
+}

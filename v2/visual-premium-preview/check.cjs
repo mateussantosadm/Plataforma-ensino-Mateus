@@ -113,8 +113,8 @@ async function sweep(page, label) {
   }
 }
 
-async function journey(page, theme) {
-  await page.goto(url({tema: theme, limpo: 1}));
+async function journey(page, theme, direction) {
+  await page.goto(url({tema: theme, direcao: direction, limpo: 1}));
   await page.locator('.banner-photo-ready').waitFor();
   const select = page.locator('#discipline-select');
   await select.selectOption('demo-organizacao');
@@ -187,7 +187,7 @@ async function journey(page, theme) {
 }
 
 async function checkControls(page) {
-  await page.goto(url({tema:'azul'}));
+  await page.goto(url({tema:'azul', direcao:'capa'}));
   await page.locator('.banner-photo-ready').waitFor();
   await page.keyboard.press('Tab');
   const focus = await page.evaluate(() => {
@@ -195,22 +195,28 @@ async function checkControls(page) {
     return [target.className, getComputedStyle(target).outlineWidth, getComputedStyle(target).outlineStyle];
   });
   assert.deepEqual(focus, ['brand','2px','solid']);
-  const primaryAndNext = () => page.locator('#app .group-grid .group-card').evaluateAll(cards =>
-    cards.slice(0,2).map(card => {
-      const bounds = card.getBoundingClientRect();
-      return {x:bounds.x, y:bounds.y, height:bounds.height};
-    }));
-  const [primary, next] = await primaryAndNext();
-  assert.ok(next.x > primary.x && Math.abs(next.y - primary.y) < 2 && primary.height > next.height);
-  await page.locator('#comparison summary').click();
-  await page.locator('[data-compare=before]').click();
+
+  const photo = page.locator('.banner-home-art');
+  const copy = page.locator('.hero .visual-copy');
+  const cover = page.locator('.hero[data-visual-art=home]');
+  const actions = page.locator('#app .group-grid');
+  assert.ok((await photo.boundingBox()).x < (await copy.boundingBox()).x);
+  await page.locator('[data-compare=mesa]').click();
+  assert.ok((await actions.boundingBox()).x > (await cover.boundingBox()).x);
+  assert.equal(await page.locator('[data-compare=mesa]').getAttribute('aria-pressed'), 'true');
+  await page.locator('[data-compare=original]').click();
   assert.equal(await page.locator('style[data-refinement]').evaluateAll(styles => styles.every(style => style.sheet.disabled)), true);
-  const [basePrimary, baseNext] = await primaryAndNext();
-  assert.ok(Math.abs(baseNext.x - basePrimary.x) < 2 && baseNext.y > basePrimary.y);
-  await page.locator('#comparison input[value=leitura]').check();
-  assert.deepEqual(await page.locator('style[data-refinement]').evaluateAll(styles => styles.filter(s => !s.sheet.disabled).map(s => s.dataset.refinement)), ['leitura']);
-  await page.locator('[data-compare=after]').click();
-  assert.equal(await page.locator('style[data-refinement]').evaluateAll(styles => styles.every(style => !style.sheet.disabled)), true);
+  assert.ok((await actions.boundingBox()).y > (await cover.boundingBox()).y);
+
+  await run(page,'review',0);
+  await page.locator('[data-compare=capa]').click();
+  await h1(page,'Aprendizagem ativa').waitFor();
+  await page.locator('#comparison summary').click();
+  await page.locator('[data-look=rosa]').click();
+  assert.equal(await page.locator('html').getAttribute('data-visual'), 'feminino');
+  await h1(page,'Aprendizagem ativa').waitFor();
+  await run(page,'home');
+  await page.locator('.banner-photo-ready').waitFor();
   const steam = await page.locator('.coffee-wisp').first().evaluate(el => getComputedStyle(el).animationName);
   assert.equal(steam, 'none');
   await page.emulateMedia({reducedMotion:'no-preference'});
@@ -260,27 +266,14 @@ async function captures(browser) {
   fs.mkdirSync(evidence, {recursive:true});
   for (const theme of Object.keys(themes)) {
     for (const [device, width, height] of [['mobile',390,844],['desktop',1440,1000]]) {
-      for (const version of ['antes','depois']) {
+      for (const direction of ['original','capa','mesa']) {
         const page = await openPage(browser, width, height);
-        await page.goto(url({tema:theme, versao:version, limpo:1}));
+        await page.goto(url({tema:theme, direcao:direction, limpo:1}));
         await page.locator('.banner-photo-ready').waitFor();
-        const prefix = `${theme}-${device}-${version}-`;
+        const prefix = `${theme}-${device}-${direction}-`;
         await snapshot(page,prefix+'painel');
         await run(page,'review',0);
         await snapshot(page,prefix+'leitura');
-        await run(page,'customSetup');
-        await snapshot(page,prefix+'simulado');
-        if (device === 'mobile') {
-          await completeQuiz(page);
-          await snapshot(page,prefix+'resultado');
-        } else {
-          for (const [day, errors] of [[5,7],[6,5],[8,1]]) {
-            await page.clock.setFixedTime(new Date(Date.UTC(2026,11,day,15)));
-            await completeQuiz(page,errors);
-          }
-          await run(page,'performanceHub');
-          await snapshot(page,prefix+'desempenho');
-        }
         await page.close();
       }
     }
@@ -288,13 +281,13 @@ async function captures(browser) {
 }
 
 async function performance(browser) {
-  for (const version of ['antes','depois']) {
+  for (const direction of ['original','capa','mesa']) {
     const page = await openPage(browser,390,844);
     const session = await page.context().newCDPSession(page);
     await session.send('Emulation.setCPUThrottlingRate', {rate:4});
     const timings = [];
     for (let i = 0; i < 7; i++) {
-      await page.goto(url({limpo:1, versao:version, tema:i % 2 ? 'rosa' : 'azul', repeticao:i}));
+      await page.goto(url({limpo:1, direcao:direction, tema:i % 2 ? 'rosa' : 'azul', repeticao:i}));
       await page.locator('.banner-photo-ready').waitFor({timeout:8000});
       timings.push(await page.evaluate(() => {
         const entries = performance.getEntriesByType('paint');
@@ -302,7 +295,7 @@ async function performance(browser) {
       }));
     }
     assert.ok(timings.every(Boolean), 'FCP ausente');
-    diagnostics.performance[version] = {fcpMs:timings, median:timings.slice().sort((a,b) => a-b)[3]};
+    diagnostics.performance[direction] = {fcpMs:timings, median:timings.slice().sort((a,b) => a-b)[3]};
     await page.close();
   }
 }
@@ -314,23 +307,25 @@ async function performance(browser) {
   });
   try {
     console.log('Chromium',browser.version());
-    for (const [theme, visual] of Object.entries(themes)) {
-      for (const width of widths) {
-        const page = await openPage(browser,width,width < 760 ? 844 : 970);
-        await page.goto(url({tema:theme,limpo:1}));
-        await page.locator('.banner-photo-ready').waitFor();
-        assert.equal(await page.locator('html').getAttribute('data-visual'), visual);
-        if (width === 390) await contrast(page,theme);
-        await sweep(page,`${theme} ${width}px`);
-        console.log(`Layout: ${theme} ${width}px`);
+    for (const direction of ['capa','mesa']) {
+      for (const [theme, visual] of Object.entries(themes)) {
+        for (const width of widths) {
+          const page = await openPage(browser,width,width < 760 ? 844 : 970);
+          await page.goto(url({tema:theme,direcao:direction,limpo:1}));
+          await page.locator('.banner-photo-ready').waitFor();
+          assert.equal(await page.locator('html').getAttribute('data-visual'), visual);
+          if (width === 390 && direction === 'capa') await contrast(page,theme);
+          await sweep(page,`${direction} ${theme} ${width}px`);
+          console.log(`Layout: ${direction} ${theme} ${width}px`);
+          await page.close();
+        }
+      }
+      for (const [theme,width] of [['azul',390],['rosa',1440]]) {
+        const page = await openPage(browser,width,900);
+        await journey(page,theme,direction);
+        console.log(`Fluxo interativo: ${direction} ${theme} ${width}px`);
         await page.close();
       }
-    }
-    for (const [theme,width] of [['azul',390],['rosa',1440]]) {
-      const page = await openPage(browser,width,900);
-      await journey(page,theme);
-      console.log(`Fluxo interativo: ${theme} ${width}px`);
-      await page.close();
     }
     const states = [['entrada','Entrar na plataforma'], ['cadastro','Solicitar acesso'],
       ['pendente','Aguardando aprovação'], ['carregando','Carregando disciplina'],

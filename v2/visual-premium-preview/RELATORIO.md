@@ -1,5 +1,7 @@
 # Auditoria visual da Central de Estudos Mateus V2
 
+A comparação navegável mais recente está em [Capa editorial e Mesa de estudos](DIRECOES.md). O relatório abaixo documenta a auditoria e a segunda revisão.
+
 ## Segunda revisão da prévia
 
 O painel recebeu uma composição própria para desktop. Estudar abre o conjunto como um cartão vertical de papelaria e os quatro atalhos ficam ao lado em duas linhas. No celular, a capa cresce, o cartão Estudar ganha mais presença e os atalhos têm superfícies e ícones redesenhados. A Central e os capítulos passam a usar cabeçalhos editoriais maiores, abas mais distintas e um quadro para a sinopse. A tela de resultado também ganha um placar mais destacado.
@@ -46,7 +48,7 @@ A alternativa de manter a tipografia sem serifa em todo o painel é avaliada des
 
 ## Como avaliar e comparar
 
-Baixe e extraia `central-mateus-previa.zip` e abra `central-mateus-previa-revisao-2.html` no navegador. O menu **Prévia 2** liga e desliga os quatro grupos e indica a versão ativa. **Antes** desliga todos. **Depois** ativa todos. Para trocar de tema, use **Minha conta → Escolher tema**. A prévia abre com um perfil administrativo fictício para permitir vistoriar as duas áreas de administração. No comparador, selecione **Estudante aprovado** para avaliar o menu comum, ou escolha entrada, cadastro, aprovação pendente, carregamento e aviso de conexão.
+Para reproduzir especificamente a segunda revisão, baixe o [ZIP do commit ca189c4](https://github.com/mateussantosadm/Plataforma-ensino-Mateus/raw/ca189c435d9cd2a18fd66d5c6d3e620ddc4e4955/v2/visual-premium-preview/central-mateus-previa.zip), extraia e abra `central-mateus-previa-revisao-2.html`. O menu **Prévia 2** liga e desliga os quatro grupos e indica a versão ativa. **Antes** desliga todos. **Depois** ativa todos. Para trocar de tema, use **Minha conta → Escolher tema**. A prévia abre com um perfil administrativo fictício para permitir vistoriar as duas áreas de administração. No comparador, selecione **Estudante aprovado** para avaliar o menu comum, ou escolha entrada, cadastro, aprovação pendente, carregamento e aviso de conexão.
 
 O arquivo independente incorpora as imagens e os estilos que utiliza. O navegador fica impedido de fazer conexões externas e as respostas de conta, catálogo e administração usam exemplos locais. Use dados fictícios caso experimente os formulários. Para gerar a mesma página a partir dos fontes, execute `python3 v2/visual-premium-preview/build.py /tmp/central-mateus-previa-revisao-2.html`.
 

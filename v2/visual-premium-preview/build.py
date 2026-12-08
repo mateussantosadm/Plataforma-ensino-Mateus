@@ -57,6 +57,8 @@ def build():
 
     if 'id="visual-premium-refinement"' in html:
         html = replace_once(html, r'(?s)<style id="visual-premium-refinement">(.*?)</style>', refinements)
+    directions = (HERE / "directions.css").read_text()
+    html = replace_once(html, r'</head>', lambda _: '<style id="visual-directions">' + directions + '</style></head>')
     html = replace_once(html, r'</body></html>',
         lambda _: (HERE / "controls.html").read_text() + "</body></html>")
     if re.search(r"sb_publishable_|\.supabase\.co|<script\b[^>]+src=", html):
