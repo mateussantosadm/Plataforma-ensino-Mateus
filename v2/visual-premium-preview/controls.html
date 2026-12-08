@@ -1,0 +1,92 @@
+<style>
+#comparison {position:fixed;z-index:1001;inset:auto 12px 12px auto;color:#f2f6f7;font:14px/1.35 system-ui,sans-serif}
+#comparison .comparison-bar {display:flex;max-width:calc(100vw - 24px);align-items:center;gap:4px;padding:5px;background:#132a35;border:1px solid #829da9;border-radius:13px;box-shadow:0 10px 30px #0009}
+#comparison button,#comparison select,#comparison summary {min-height:36px;border:0;border-radius:8px;padding:6px 10px;background:transparent;color:inherit;font:inherit;box-sizing:border-box}
+#comparison summary {display:grid;align-items:center;list-style:none;cursor:pointer}
+#comparison summary::-webkit-details-marker {display:none}
+#comparison [aria-pressed="true"] {background:#d2eef6;color:#132a35;font-weight:700}
+#comparison :is(button,select,summary):focus-visible {outline:2px solid #d2eef6;outline-offset:1px}
+#comparison .comparison-panel {position:absolute;bottom:calc(100% + 5px);right:0;width:min(310px,calc(100vw - 24px));max-height:68dvh;overflow:auto;padding:16px;background:#132a35;border:1px solid #829da9;border-radius:12px;box-shadow:0 10px 28px #0007}
+#comparison .comparison-panel > label {display:block;margin:10px 0 4px}
+#comparison .comparison-panel button,#comparison select {background:#203e4a;border:1px solid #829da9}
+#comparison p {margin:4px 0 10px;color:#ccdde4}
+</style>
+<aside id="comparison" aria-label="Comparar direções visuais" hidden>
+  <div class="comparison-bar">
+    <button type="button" data-compare="original">Original</button>
+    <button type="button" data-compare="capa">Capa</button>
+    <button type="button" data-compare="mesa">Mesa</button>
+    <details>
+      <summary>Opções</summary>
+      <div class="comparison-panel">
+        <strong>Prévia da Central V2</strong>
+        <p>Escolha uma direção visual. A demonstração usa dados fictícios.</p>
+        <div role="group" aria-label="Tema da demonstração">
+          <button type="button" data-look="azul">Azul-petróleo</button>
+          <button type="button" data-look="rosa">Rosa e vinho</button>
+        </div>
+        <label for="comparison-state">Estado da demonstração</label>
+        <select id="comparison-state">
+          <option value="admin">Painel com menu administrativo</option>
+          <option value="aluno">Estudante aprovado</option>
+          <option value="entrada">Entrada</option>
+          <option value="cadastro">Cadastro</option>
+          <option value="pendente">Aguardando aprovação</option>
+          <option value="carregando">Carregamento inicial</option>
+          <option value="conexao">Aviso de conexão</option>
+        </select>
+      </div>
+    </details>
+  </div>
+</aside>
+<script>
+(() => {
+  const controls = document.getElementById('comparison');
+  const params = new URLSearchParams(location.search);
+  const buttons = [...controls.querySelectorAll('[data-compare]')];
+  const sheets = [...document.querySelectorAll('style[data-refinement]')];
+  const modes = buttons.map(button => button.dataset.compare);
+  const key = 'mateus-preview-direction';
+  let saved;
+  try {saved = sessionStorage.getItem(key);} catch {}
+  const requested = params.get('direcao') || (params.get('versao') === 'antes' ? 'original' : null);
+  const initial = modes.includes(requested) ? requested : modes.includes(saved) ? saved : 'capa';
+
+  function apply(mode) {
+    document.documentElement.dataset.direction = mode;
+    for (const sheet of sheets) {
+      sheet.sheet.disabled = mode === 'original' || sheet.dataset.refinement === 'superficies';
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.compare === mode));
+    try {sessionStorage.setItem(key, mode);} catch {}
+  }
+
+  apply(initial);
+  controls.hidden = params.get('limpo') === '1';
+  for (const button of buttons) button.onclick = () => apply(button.dataset.compare);
+
+  function changeSetting(name, value) {
+    const url = new URL(location.href);
+    url.searchParams.set(name, value);
+    url.searchParams.set('direcao', document.documentElement.dataset.direction);
+    url.searchParams.delete('versao');
+    location.href = url.href;
+  }
+
+  const state = document.getElementById('comparison-state');
+  state.value = params.get('estado') || 'admin';
+  state.onchange = () => {
+    try {sessionStorage.removeItem('mateus-preview-signed-out');} catch {}
+    changeSetting('estado', state.value);
+  };
+  for (const button of controls.querySelectorAll('[data-look]')) {
+    button.onclick = () => {
+      const appearance = document.querySelector('#visual-appearance');
+      if (!appearance) return changeSetting('tema', button.dataset.look);
+      const theme = button.dataset.look === 'rosa' ? 'feminino' : 'masculino';
+      appearance.click();
+      document.querySelector(`.visual-choice[data-choice="${theme}"]`)?.click();
+    };
+  }
+})();
+</script>
