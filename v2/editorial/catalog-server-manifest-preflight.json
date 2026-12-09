@@ -1,0 +1,43 @@
+{
+  "status": "PREVIEW_ONLY_NO_PUBLICATION_AUTHORIZATION",
+  "environment": "homologacao",
+  "referenceCommit": "fa4f1c5bc107dd7fbc0b4bf7b82d900aded1beed",
+  "manifestFormat": {
+    "base_revision": "current live revision",
+    "changes": "bank (quiz or simulado), group_id, position, old_question, new_question; ordered by source bank, group and position"
+  },
+  "disciplines": [
+    {
+      "discipline": "Administração de Marketing",
+      "key": "preview-v2-marketing",
+      "baseRevision": "ceacacc8-99b1-4e61-81b0-0a8e516fe389",
+      "candidateBlob": "b7c334b19d51b86dd725ce0f09e733f9bb1489d3",
+      "manifestCount": 365,
+      "manifestSha256": "4d219ddde3bb26654aed1047855458c601d671a79cf4aeecb5f52936b3ef1798",
+      "candidateSha256": "2a1c24f473800e5f5b012912ef15429393eff61ba07e483f92e343dd051684d2",
+      "activeCloudDrafts": 1,
+      "historicalIdCollisions": 0,
+      "baseAndMappingValid": true,
+      "schemaAndStudyCardsValid": true
+    },
+    {
+      "discipline": "Planejamento Orçamentário",
+      "key": "preview-v2-planejamento",
+      "baseRevision": "dc1b70ae-7097-4777-9c83-3473aa20080b",
+      "candidateBlob": "6350af9ffa0d1f20141df23312286b6a081ee88d",
+      "manifestCount": 27,
+      "manifestSha256": "40d1372ea455c52d748fd2915df66c309430afa0e9716837a701dee0dc3bc678",
+      "candidateSha256": "9a714cad42af17a115ebe636c5b5a4a7b2ac14753e14084fba57463df200c5f9",
+      "activeCloudDrafts": 0,
+      "historicalIdCollisions": 0,
+      "baseAndMappingValid": true,
+      "schemaAndStudyCardsValid": true
+    }
+  ],
+  "limitations": [
+    "Derived from read-only SQL, not authenticated question_version_preview or publication RPC execution.",
+    "Do not bypass the active-draft block or the joint migration guard.",
+    "No writes to catalogs, accounts or progress; OSM excluded.",
+    "A real user confirmed recovery dialog empty-state on mobile; populated recovery and edit/resume remain untested."
+  ]
+}
