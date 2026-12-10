@@ -1,0 +1,48 @@
+<style>
+#caderno-demo {position:fixed;right:10px;bottom:10px;z-index:1050;max-width:calc(100% - 20px);padding:6px;display:flex;flex-wrap:wrap;align-items:center;gap:4px;background:#101e29;border:1px solid #8399a4;border-radius:12px;color:#f3f8fb;box-shadow:0 7px 22px #0008;font:13px/1.3 system-ui,sans-serif}
+#caderno-demo[hidden] {display:none}
+#caderno-demo strong {padding:0 5px}
+#caderno-demo button {min-height:36px;padding:5px 9px;background:#233a49;color:#f3f8fb;border:1px solid #647e8b;border-radius:7px;font:inherit}
+</style>
+<aside id="caderno-demo" aria-label="Atalhos da demonstração" hidden>
+  <strong>Prévia</strong>
+  <button type="button" data-demo="leitor">Leitor</button>
+  <button type="button" data-demo="resultado">Resultado</button>
+  <button type="button" data-demo="prova">Modo prova</button>
+  <button type="button" id="demo-appearance">Tema</button>
+</aside>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  const bar = document.getElementById('caderno-demo');
+  function show(key) {
+    if (key === 'leitor') return review(0,null,'rev',1);
+    if (key === 'prova') {
+      prepare('sim',0);
+      document.getElementById('exam-limit').value = '30';
+      return;
+    }
+    if (key === 'resultado') {
+      const questions = D.modules.slice(0,4).flatMap(module=>module.questions.slice(0,5));
+      // An example is rendered in memory. The real result renderer still derives the totals.
+      S = null;
+      resultReviewModule = null;
+      const answers = Object.fromEntries(questions.map((q,i)=>[q.id,[0,1,2,5].includes(i)?q.options.find(x=>x!==q.correct):q.correct]));
+      R = {type:'sim',title:'Simulado geral de Gestão',questions,answers,elapsed:19*60,examLimit:30*60,examDeadline:Date.now(),timed:true};
+      results();
+    }
+  }
+  function install() {
+    if (typeof review !== 'function' || !window.OSM_DATA || !document.documentElement.dataset.screen) return;
+    observer.disconnect();
+    bar.hidden = params.get('limpo') === '1';
+    bar.querySelectorAll('[data-demo]').forEach(button=>button.onclick=()=>show(button.dataset.demo));
+    document.getElementById('demo-appearance').onclick=()=>document.getElementById('visual-appearance')?.click();
+    const initial=params.get('tela');
+    if (initial && !(initial==='leitor' && document.documentElement.dataset.screen==='review')) show(initial);
+  }
+  const observer = new MutationObserver(install);
+  observer.observe(document.documentElement,{attributes:true,attributeFilter:['data-screen']});
+  install();
+})();
+</script>
