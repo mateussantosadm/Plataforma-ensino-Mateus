@@ -84,6 +84,65 @@ async function layouts(browser) {
   }
 }
 
+
+async function balancedThemes(browser) {
+  const contrast = {};
+  for (const theme of ['azul','rosa']) {
+    for (const width of [390,1440]) {
+      const page = await pageFor(browser,width,900);
+      await page.goto(url(theme));
+      await page.locator('.banner-photo-ready').waitFor();
+      assert.equal(await page.locator('html').getAttribute('data-visual'),theme==='rosa'?'feminino':'masculino');
+      const colors=await page.evaluate(()=>{
+        const root = getComputedStyle(document.documentElement);
+        const rgb = name=>root.getPropertyValue(name).trim().match(/[\da-f]{2}/gi).map(hex=>parseInt(hex,16));
+        const lum = color=>color.map(byte=>byte/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4)
+          .reduce((sum,x,i)=>sum+x*[.2126,.7152,.0722][i],0);
+        const ratio = (a,b)=>{
+          const [high,low]=[lum(a),lum(b)].sort((x,y)=>y-x);
+          return Number(((high+.05)/(low+.05)).toFixed(2));
+        };
+        const white = [255,255,255], paper = rgb('--paper');
+        return {
+          text: ratio(rgb('--ink'),paper), muted: ratio(rgb('--muted'),paper),
+          button: ratio(white,rgb('--primary')), hover: ratio(white,rgb('--primary-hover')),
+          active: ratio(rgb('--accent'),rgb('--soft')),
+          paper,
+        };
+      });
+      assert.ok([colors.text,colors.muted,colors.button,colors.hover].every(value=>value>=4.5),JSON.stringify(colors));
+      assert.ok(colors.active>=3,JSON.stringify(colors));
+      const [red,green,blue]=colors.paper;
+      assert.ok(theme==='rosa'?red>blue&&blue>green:blue>green&&green>red);
+      contrast[theme]=colors;
+      await checkLayout(page,`Painel ${theme} ${width}`);
+      for (const [name,entry,screen] of [
+        ['Estudar','studyGroup','study-group'],
+        ['Central','studyHub','rev'],
+        ['Praticar','practiceGroup','practice-group'],
+        ['Simulado personalizado','customSetup','custom'],
+        ['Revisar','revisionGroup','revision-group'],
+        ['Flashcards','flashHub','flashcards'],
+        ['Desempenho','performanceHub','performance'],
+        ['Meu espaço','personalGroup','personal-group'],
+      ]) {
+        await page.evaluate(fn=>window[fn](),entry);
+        assert.equal(await page.locator('html').getAttribute('data-screen'),screen);
+        await checkLayout(page,`${name} ${theme} ${width}`);
+      }
+      await page.locator('.site-menu summary').click();
+      await page.locator('#visual-appearance').click();
+      await page.locator('#visual-dialog[open]').waitFor();
+      const samples=await page.locator('.visual-theme-preview').evaluateAll(elements=>elements.map(el=>
+        getComputedStyle(el).getPropertyValue('--paper').trim()));
+      assert.equal(new Set(samples).size,2);
+      await checkLayout(page,`Escolha de tema ${theme} ${width}`);
+      await page.close();
+    }
+  }
+  console.log('Contraste dos tokens por tema',JSON.stringify(contrast));
+}
+
 async function readerAndResults(browser) {
   const page = await pageFor(browser,1440,1020);
   await page.goto(url('azul','leitor'));
@@ -173,6 +232,7 @@ async function manualAndStandard(browser) {
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE||'/usr/bin/chromium',args:['--no-sandbox','--no-proxy-server','--disable-background-networking']});
   try {
     await layouts(browser);
+    await balancedThemes(browser);
     await readerAndResults(browser);
     await automaticSubmission(browser);
     await manualAndStandard(browser);

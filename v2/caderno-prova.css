@@ -399,3 +399,8 @@ html[data-screen=review] #central-mateus #app#app .notebook-index .reader-index 
   color: var(--muted);
   opacity: .9;
 }
+
+/* Native choice indicators follow the same accent as the surrounding controls. */
+html[data-theme=dark][data-visual] #central-mateus #app :is(input[type=checkbox], input[type=radio]) {
+  accent-color: var(--accent);
+}
