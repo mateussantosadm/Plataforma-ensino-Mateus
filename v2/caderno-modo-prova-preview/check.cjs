@@ -96,15 +96,19 @@ async function readingSurfaces(browser) {
       assert.equal(await page.locator('html').getAttribute('data-visual'),theme==='rosa'?'feminino':'masculino');
       async function assess(surface,text,label) {
         await page.locator(surface).first().waitFor();
-        const ratio = await page.locator(surface).first().evaluate((node,selector)=>{
-          const light = value=>value.match(/\d+/g).slice(0,3).map(Number).map(byte=>byte/255)
+        const {ratio,channels} = await page.locator(surface).first().evaluate((node,selector)=>{
+          const rgb = value=>value.match(/\d+/g).slice(0,3).map(Number);
+          const light = color=>color.map(byte=>byte/255)
             .map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((sum,x,i)=>sum+x*[.2126,.7152,.0722][i],0);
-          const bg = light(getComputedStyle(node).backgroundColor);
-          const fg = light(getComputedStyle(node.querySelector(selector)).color);
-          if(bg<.6 || fg>.32)return 0;
-          return Number(((bg+.05)/(fg+.05)).toFixed(2));
+          const channels = rgb(getComputedStyle(node).backgroundColor);
+          const bg = light(channels);
+          const fg = light(rgb(getComputedStyle(node.querySelector(selector)).color));
+          return {ratio:bg<.6 || fg>.32?0:Number(((bg+.05)/(fg+.05)).toFixed(2)),channels};
         },text);
         assert.ok(ratio>=4.5,`${theme} ${width} ${label} ${ratio}`);
+        const [red,green,blue]=channels;
+        assert.ok(theme==='azul'?blue>green&&blue-red>=12:red>blue&&red-green>=10,
+          `Matiz de leitura ${theme} em ${label}: ${channels.join(',')}`);
         samples.push(ratio);
         await checkLayout(page,`${label} ${theme} ${width}`);
       }

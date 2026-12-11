@@ -4,8 +4,9 @@ A branch parte do commit oficial `46f8afbf744f0f4b44b684f25388647e7029c069`. A d
 
 ## Conforto nas áreas de leitura
 
-Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo recebe uma superfície fosca com texto escuro. A lista de quizzes usa cartões claros com selo e botão compactos. Os flashcards mantêm a estrutura da sessão e apresentam pergunta e resposta em faces de papel. O mesmo contraste aparece onde há texto corrido nas questões, dicas e gabarito. O placar e a ação principal de revisão preservam a composição anterior.
+Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo, os cartões de quizzes e as faces dos flashcards recebem superfícies foscas em azul muito claro ou rosa muito claro, conforme o tema, com texto escuro. O mesmo contraste aparece onde há texto corrido nas questões, dicas e gabarito. O placar e a ação principal de revisão preservam a composição anterior.
 
+- [Azul-claro e rosa-claro lado a lado](capturas/tons-suaves.webp)
 - [Comparação no tema azul-petróleo](capturas/leitura-azul.webp)
 - [Comparação no tema rosa e vinho](capturas/leitura-rosa.webp)
 
@@ -25,6 +26,6 @@ Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo recebe u
 
 ## Validação
 
-Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **126 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. Nas superfícies de leitura amostradas, o menor contraste foi **5,89:1 no azul** e **6,42:1 no rosa**. As medições cobrem títulos e descrições das listas, texto e fonte de capítulo, comparações, dicas, as duas faces dos flashcards, enunciados e alternativas. Contas reais e outros navegadores ficaram fora dos testes.
+Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **126 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. Nas superfícies de leitura amostradas, o menor contraste foi **5,66:1 no azul** e **5,91:1 no rosa**. As medições cobrem títulos e descrições das listas, texto e fonte de capítulo, comparações, dicas, as duas faces dos flashcards, enunciados e alternativas. Contas reais e outros navegadores ficaram fora dos testes.
 
 Para gerar a demonstração, execute `python3 v2/caderno-modo-prova-preview/build.py /tmp/central-mateus-caderno-e-prova.html`. Sirva esse HTML em HTTP local e passe a URL a `node v2/caderno-modo-prova-preview/check.cjs`. O argumento seguinte pode apontar para uma pasta de capturas. A fonte local é um subconjunto de Literata para caracteres latinos, com licença incluída no HTML e no repositório.

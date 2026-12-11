@@ -402,19 +402,19 @@ html[data-screen=review] #central-mateus #app#app .notebook-index .reader-index 
 
 /* Separate the content surface from the surrounding blue or wine theme. */
 html[data-theme=dark][data-visual=masculino] #central-mateus #app {
-  --reading-paper: #e8eeef;
-  --reading-wash: #f2f4f3;
-  --reading-soft: #dce7ea;
-  --reading-line: #bacbd1;
+  --reading-paper: #dcebf3;
+  --reading-wash: #e6f0f6;
+  --reading-soft: #d1e3ed;
+  --reading-line: #b3cad7;
   --reading-ink: #23343c;
   --reading-muted: #495d66;
   --reading-accent: #265f73;
 }
 html[data-theme=dark][data-visual=feminino] #central-mateus #app {
-  --reading-paper: #f0eaeb;
-  --reading-wash: #f7f2f2;
-  --reading-soft: #e9dde2;
-  --reading-line: #d1bdc6;
+  --reading-paper: #efdee6;
+  --reading-wash: #f4e8ed;
+  --reading-soft: #e9d1dd;
+  --reading-line: #d4b8c8;
   --reading-ink: #392b34;
   --reading-muted: #624e59;
   --reading-accent: #7c3b56;
