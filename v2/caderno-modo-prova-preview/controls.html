@@ -17,6 +17,11 @@
   const bar = document.getElementById('caderno-demo');
   function show(key) {
     if (key === 'leitor') return review(0,null,'rev',1);
+    if (key === 'quizzes') return listing('quiz');
+    if (key === 'flashcards') {
+      review(0,null,'rev',1);
+      return studyTab('flash');
+    }
     if (key === 'prova') {
       prepare('sim',0);
       document.getElementById('exam-limit').value = '30';

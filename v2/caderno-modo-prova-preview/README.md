@@ -2,12 +2,12 @@
 
 A branch parte do commit oficial `46f8afbf744f0f4b44b684f25388647e7029c069`. A demonstração usa conteúdo e contas fictícias. Os atalhos da barra inferior abrem o leitor, um resultado de exemplo e a preparação do simulado. **Tema** abre o seletor original da V2.
 
-## Equilíbrio dos temas
+## Conforto nas áreas de leitura
 
-Fundos, cartões, molduras e degradês usam tons menos saturados nos dois temas. O rosa aparece sobre um vinho mais discreto, e o azul-petróleo sobre superfícies de ardósia azulada. A cor de acento sinaliza principalmente ações, seleção e progresso. O acabamento acetinado do seletor usa os mesmos tons das miniaturas da escolha de tema. A composição do leitor e a organização da tela de resultado continuam as aprovadas na prévia.
+Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo recebe uma superfície fosca com texto escuro. A lista de quizzes usa cartões claros com selo e botão compactos. Os flashcards mantêm a estrutura da sessão e apresentam pergunta e resposta em faces de papel. O mesmo contraste aparece onde há texto corrido nas questões, dicas e gabarito. O placar e a ação principal de revisão preservam a composição anterior.
 
-- [Rosa e vinho antes e depois, em Praticar e Resultado](capturas/paleta-rosa.webp)
-- [Azul-petróleo antes e depois, no Leitor e no Painel](capturas/paleta-azul.webp)
+- [Comparação no tema azul-petróleo](capturas/leitura-azul.webp)
+- [Comparação no tema rosa e vinho](capturas/leitura-rosa.webp)
 
 ## Prévia e capturas
 
@@ -25,6 +25,6 @@ Fundos, cartões, molduras e degradês usam tons menos saturados nos dois temas.
 
 ## Validação
 
-Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **110 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. As amostras de contraste para texto secundário sobre cartão foram **9,11:1 no azul** e **9,13:1 no rosa**. Para branco no botão principal, **6,66:1** e **6,98:1**. Os estados de hover mediram **5,67:1** e **5,42:1**. A validação usa os tokens das superfícies e ações, com inspeção visual de Praticar, Revisar, flashcards, leitor e resultado. Contas reais e outros navegadores ficaram fora dos testes.
+Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **126 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. Nas superfícies de leitura amostradas, o menor contraste foi **5,89:1 no azul** e **6,42:1 no rosa**. As medições cobrem títulos e descrições das listas, texto e fonte de capítulo, comparações, dicas, as duas faces dos flashcards, enunciados e alternativas. Contas reais e outros navegadores ficaram fora dos testes.
 
 Para gerar a demonstração, execute `python3 v2/caderno-modo-prova-preview/build.py /tmp/central-mateus-caderno-e-prova.html`. Sirva esse HTML em HTTP local e passe a URL a `node v2/caderno-modo-prova-preview/check.cjs`. O argumento seguinte pode apontar para uma pasta de capturas. A fonte local é um subconjunto de Literata para caracteres latinos, com licença incluída no HTML e no repositório.

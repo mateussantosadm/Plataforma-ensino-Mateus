@@ -400,7 +400,135 @@ html[data-screen=review] #central-mateus #app#app .notebook-index .reader-index 
   opacity: .9;
 }
 
-/* Native choice indicators follow the same accent as the surrounding controls. */
-html[data-theme=dark][data-visual] #central-mateus #app :is(input[type=checkbox], input[type=radio]) {
-  accent-color: var(--accent);
+/* Separate the content surface from the surrounding blue or wine theme. */
+html[data-theme=dark][data-visual=masculino] #central-mateus #app {
+  --reading-paper: #e8eeef;
+  --reading-wash: #f2f4f3;
+  --reading-soft: #dce7ea;
+  --reading-line: #bacbd1;
+  --reading-ink: #23343c;
+  --reading-muted: #495d66;
+  --reading-accent: #265f73;
+}
+html[data-theme=dark][data-visual=feminino] #central-mateus #app {
+  --reading-paper: #f0eaeb;
+  --reading-wash: #f7f2f2;
+  --reading-soft: #e9dde2;
+  --reading-line: #d1bdc6;
+  --reading-ink: #392b34;
+  --reading-muted: #624e59;
+  --reading-accent: #7c3b56;
+}
+
+html[data-theme=dark][data-visual] #central-mateus #app#app :is(
+  .notebook-page, .notebook-margin .learn-chapter-tools, .notebook-margin-tip,
+  .reader-pane-card, .modulecard, .question-card, .flash-paper, .exam-tip,
+  .editorial-quick-card, .result-page .reviewcard
+) {
+  --bg: var(--reading-wash);
+  --paper: var(--reading-paper);
+  --soft: var(--reading-soft);
+  --line: var(--reading-line);
+  --ink: var(--reading-ink);
+  --muted: var(--reading-muted);
+  --accent: var(--reading-accent);
+  --primary: var(--reading-accent);
+  --primary-hover: color-mix(in srgb, var(--reading-accent) 82%, #111);
+  --visual-deep: var(--reading-wash);
+  --visual-outline: var(--reading-line);
+  --ui-border: var(--reading-line);
+  --chapter-edge: var(--reading-line);
+  --chapter-mark: var(--reading-accent);
+  --enamel: var(--reading-paper);
+  --green: #225f40;
+  --greenbg: #dfede3;
+  --red: #862b40;
+  --redbg: #f5e3e6;
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: 0 8px 18px -16px #0009;
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .notebook-page {
+  border-inline-start-color: var(--reading-accent);
+}
+#central-mateus #app .notebook-page :is(.notebook-example,.notebook-inline-tip) {
+  background: var(--reading-wash);
+}
+#central-mateus #app .notebook-margin .learn-chapter-tools textarea {
+  background: var(--reading-wash);
+}
+#central-mateus #app .notebook-margin .learn-chapter-tools .btn.secondary {
+  color: var(--reading-accent);
+  background: var(--reading-soft);
+  border-color: var(--reading-line);
+  box-shadow: none;
+}
+#central-mateus #app .notebook-margin .learn-chapter-tools .btn.secondary:hover {
+  color: var(--reading-ink);
+  background: var(--reading-wash);
+}
+
+html[data-theme=dark][data-visual] #central-mateus #app#app .modulecard .pill {
+  background: var(--reading-soft);
+  color: var(--reading-accent);
+  border-color: var(--reading-line);
+  box-shadow: none;
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .modulecard .btn.full {
+  width: auto;
+  max-width: 100%;
+  min-height: 44px;
+  padding-inline: clamp(12px, 3.5cqw, 20px);
+  background: var(--reading-accent);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: none;
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .modulecard .btn.full:hover {
+  background: var(--primary-hover);
+}
+
+html[data-theme=dark][data-visual] #central-mateus #app#app .question-card .option:not(.right,.wrong) {
+  border-color: var(--reading-line);
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .question-card .option.selected:not(.right,.wrong) {
+  border-color: var(--reading-accent);
+  box-shadow: inset 3px 0 var(--reading-accent);
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .question-card :is(.timer,.pill) {
+  background: var(--reading-soft);
+  color: var(--reading-accent);
+  border-color: var(--reading-line);
+}
+#central-mateus #app .question-card .option .letter {
+  background: var(--reading-soft);
+  color: var(--reading-accent);
+}
+#central-mateus #app .question-card .option:is(.right,.wrong) .letter {
+  background: var(--paper);
+  color: inherit;
+}
+#central-mateus #app .question-card :is(.option.right,.feedback.good) {
+  color: var(--green);
+  background: var(--greenbg);
+}
+#central-mateus #app .question-card :is(.option.wrong,.feedback.bad) {
+  color: var(--red);
+  background: var(--redbg);
+}
+
+html[data-theme=dark][data-visual] #central-mateus #app#app .flash-paper.is-answer {
+  background: var(--reading-wash);
+}
+#central-mateus #app .flash-paper .flash-tip {
+  background: var(--reading-soft);
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .flash-paper .flash-reveal {
+  background: var(--reading-accent);
+  color: #fff;
+  box-shadow: none;
+}
+html[data-theme=dark][data-visual] #central-mateus #app#app .flash-paper .flash-reveal:hover {
+  background: var(--primary-hover);
 }
