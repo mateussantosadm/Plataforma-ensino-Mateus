@@ -254,6 +254,14 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     if (url.hostname === 'study.invalid' && url.pathname === '/v2/content-validation.js') {
       return route.fulfill({contentType: 'application/javascript', body: validator});
     }
+    if (url.hostname === 'study.invalid') {
+      const filename = url.pathname.replace(/^\/v2\//, '');
+      if (['banner-home.css', 'banner-home.js', 'caderno-prova.css', 'assets/literata-latin.woff2', 'assets/banner-blue.webp', 'assets/banner-rose.webp',
+        'assets/section-study.webp', 'assets/section-practice.webp'].includes(filename)) {
+        const type = {'.webp':'image/webp', '.woff2':'font/woff2', '.css':'text/css', '.js':'application/javascript'};
+        return route.fulfill({contentType: type[path.extname(filename)], body: readFileSync(path.join(root, filename))});
+      }
+    }
     if (url.hostname === 'cdn.jsdelivr.net') {
       return route.fulfill({contentType: 'application/javascript', body: mock});
     }
@@ -269,6 +277,12 @@ test('Chromium isolado — importação, renderização, navegação e progresso
   const invoke = (fn, ...args) => page.evaluate(([name, values]) => window[name](...values), [fn, args]);
   const open = async (state = 'admin') => {
     await page.goto('https://study.invalid/v2/?state=' + state);
+    if (state !== 'pending') {
+      await page.waitForFunction(() => window.OSM_DATA || document.querySelector('.authbox'));
+      if (await page.evaluate(() => Boolean(window.OSM_DATA) && !localStorage.getItem('mateus-appearance-v2:synthetic-user'))) {
+        await page.locator('.visual-choice[data-choice="masculino"]').click();
+      }
+    }
   };
 
   await t.test('estudante pendente continua sem conteúdo ou acesso administrativo', async () => {
@@ -310,9 +324,11 @@ test('Chromium isolado — importação, renderização, navegação e progresso
     assert.deepEqual(await page.evaluate(() => Object.values(learn.notes)), ['Nota preservada']);
     await invoke('home');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390);
-    const oldTheme = await page.locator('html').getAttribute('data-theme');
-    await invoke('toggleTheme');
-    assert.notEqual(await page.locator('html').getAttribute('data-theme'), oldTheme);
+    await page.locator('.site-menu summary').click();
+    await page.locator('#visual-appearance').click();
+    await page.locator('.visual-choice[data-choice="feminino"]').click();
+    assert.equal(await page.locator('html').getAttribute('data-visual'), 'feminino');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   });
 
   await t.test('quiz e resultado abrem o tópico inteiro como texto', async () => {
@@ -337,13 +353,13 @@ test('Chromium isolado — importação, renderização, navegação e progresso
       finish();
     });
     await visible(heading('19 de 20 acertos'));
-    await page.getByRole('button', {name:'Estudar →',exact:true}).click();
+    await page.getByRole('button', {name:'Estudar',exact:true}).click();
     assert.equal(await page.locator('.reader-focus strong').textContent(), topic);
     await invoke('flashHub');
     await visible(heading('Flashcards'));
     await page.getByRole('button', {name:'Estudar todos os cartões'}).click();
-    await page.getByRole('button', {name:'Ver resposta'}).click();
-    await page.getByRole('button', {name:'Já sei'}).click();
+    await page.getByRole('button', {name:'Revelar resposta'}).click();
+    await page.getByRole('button', {name:/Já memorizei/}).click();
     await invoke('examTipsHub');
     await visible(heading('Dicas para a prova'));
     assert.equal(await page.locator('.exam-tip').count(), 6);
