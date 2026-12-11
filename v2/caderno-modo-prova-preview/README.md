@@ -10,6 +10,11 @@ Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo, os cart
 - [Comparação no tema azul-petróleo](capturas/leitura-azul.webp)
 - [Comparação no tema rosa e vinho](capturas/leitura-rosa.webp)
 
+Na barra da demonstração, o seletor **Contraste** alterna entre **Suave** e **Mais contraste** sem sair da tela atual. A segunda opção mantém a cor clara de cada tema, escurece textos e botões e separa visualmente os cartões de quizzes e flashcards com uma linha lateral. O seletor e a segunda opção estão disponíveis na demonstração.
+
+- [Comparar as duas opções no celular](capturas/contraste-celular.webp)
+- [Comparar as duas opções no desktop](capturas/contraste-desktop.webp)
+
 ## Prévia e capturas
 
 - [Leitor e resultado lado a lado](capturas/leitor-e-resultado.webp)
@@ -26,6 +31,6 @@ Azul-petróleo e vinho continuam no entorno da aplicação. O capítulo, os cart
 
 ## Validação
 
-Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **126 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. Nas superfícies de leitura amostradas, o menor contraste foi **5,66:1 no azul** e **5,91:1 no rosa**. As medições cobrem títulos e descrições das listas, texto e fonte de capítulo, comparações, dicas, as duas faces dos flashcards, enunciados e alternativas. Contas reais e outros navegadores ficaram fora dos testes.
+Os **37 testes da V2** passaram. A prévia foi executada no Chromium em **190 verificações de layout** nos dois temas, de 320 a 1.920 px, sem transbordamento horizontal, exceções de JavaScript ou conexões externas. A verificação navegou entre capítulo, mapa mental e flashcards, salvou anotações, revisou apenas os erros da tentativa e voltou ao resultado. Também confirmou a entrega automática após sair e recarregar, um único registro de histórico para a tentativa testada, a entrega antecipada do personalizado e a regra original do simulado sem limite. Nas superfícies de leitura amostradas, o menor contraste na opção Suave foi **5,66:1 no azul** e **5,91:1 no rosa**. Na opção Mais contraste, o menor valor foi **8,55:1 no azul** e **9,14:1 no rosa**. As medições cobrem títulos e descrições das listas, texto e fonte de capítulo, comparações, dicas, as duas faces dos flashcards, enunciados e alternativas. Contas reais e outros navegadores ficaram fora dos testes.
 
 Para gerar a demonstração, execute `python3 v2/caderno-modo-prova-preview/build.py /tmp/central-mateus-caderno-e-prova.html`. Sirva esse HTML em HTTP local e passe a URL a `node v2/caderno-modo-prova-preview/check.cjs`. O argumento seguinte pode apontar para uma pasta de capturas. A fonte local é um subconjunto de Literata para caracteres latinos, com licença incluída no HTML e no repositório.

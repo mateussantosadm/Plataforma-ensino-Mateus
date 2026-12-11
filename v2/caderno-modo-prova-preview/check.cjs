@@ -12,11 +12,12 @@ const epoch = Date.UTC(2026,11,10,15);
 let layoutChecks = 0;
 if (captures) mkdirSync(captures,{recursive:true});
 
-function url(theme,scene) {
+function url(theme,scene,contrast) {
   const next = new URL(address);
   next.searchParams.set('tema',theme);
   next.searchParams.set('limpo','1');
   if (scene) next.searchParams.set('tela',scene);
+  if (contrast) next.searchParams.set('contraste',contrast);
   return next.href;
 }
 
@@ -85,13 +86,13 @@ async function layouts(browser) {
 }
 
 
-async function readingSurfaces(browser) {
+async function readingSurfaces(browser, contrast, minimum) {
   const lowest = {};
   for (const theme of ['azul','rosa']) {
     const samples = [];
     for (const width of [390,1440]) {
       const page = await pageFor(browser,width,900);
-      await page.goto(url(theme));
+      await page.goto(url(theme,undefined,contrast));
       await page.locator('.banner-photo-ready').waitFor();
       assert.equal(await page.locator('html').getAttribute('data-visual'),theme==='rosa'?'feminino':'masculino');
       async function assess(surface,text,label) {
@@ -105,7 +106,7 @@ async function readingSurfaces(browser) {
           const fg = light(rgb(getComputedStyle(node.querySelector(selector)).color));
           return {ratio:bg<.6 || fg>.32?0:Number(((bg+.05)/(fg+.05)).toFixed(2)),channels};
         },text);
-        assert.ok(ratio>=4.5,`${theme} ${width} ${label} ${ratio}`);
+        assert.ok(ratio>=minimum,`${theme} ${width} ${label} ${ratio}`);
         const [red,green,blue]=channels;
         assert.ok(theme==='azul'?blue>green&&blue-red>=12:red>blue&&red-green>=10,
           `Matiz de leitura ${theme} em ${label}: ${channels.join(',')}`);
@@ -142,7 +143,31 @@ async function readingSurfaces(browser) {
     }
     lowest[theme]=Math.min(...samples);
   }
-  console.log('Menor contraste de texto nas superfícies amostradas',JSON.stringify(lowest));
+  console.log('Menor contraste de texto nas superfícies amostradas',contrast||'suave',JSON.stringify(lowest));
+}
+
+async function comparePalettes(browser) {
+  for (const width of [320,390,768,1440]) {
+    const page = await pageFor(browser,width,width<760?900:1020);
+    for (const theme of ['azul','rosa']) {
+      const addressWithControls = new URL(url(theme,'leitor'));
+      addressWithControls.searchParams.delete('limpo');
+      await page.goto(addressWithControls.href);
+      const palette = page.getByLabel('Contraste',{exact:true});
+      const article = page.locator('.notebook-page');
+      await article.waitFor();
+      const ink = () => article.evaluate(node=>getComputedStyle(node).color);
+      const softInk = await ink();
+      if (width===390 || width===1440) await capture(page,`suave-${theme}-${width}`);
+      await palette.selectOption('strong');
+      assert.notEqual(await ink(),softInk);
+      await checkLayout(page,`Seletor de contraste ${theme} ${width}`);
+      if (width===390 || width===1440) await capture(page,`reforcado-${theme}-${width}`);
+      await palette.selectOption('soft');
+      assert.equal(await ink(),softInk);
+    }
+    await page.close();
+  }
 }
 
 async function readerAndResults(browser) {
@@ -234,7 +259,9 @@ async function manualAndStandard(browser) {
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE||'/usr/bin/chromium',args:['--no-sandbox','--no-proxy-server','--disable-background-networking']});
   try {
     await layouts(browser);
-    await readingSurfaces(browser);
+    await readingSurfaces(browser,null,4.5);
+    await readingSurfaces(browser,'reforcado',7);
+    await comparePalettes(browser);
     await readerAndResults(browser);
     await automaticSubmission(browser);
     await manualAndStandard(browser);
